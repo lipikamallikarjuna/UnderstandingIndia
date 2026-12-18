@@ -1,1 +1,45 @@
-# UnderstandingIndia
+# Understanding India
+
+An open, sourced library about India in every aspect: the festivals and what they mean, food, clothing and crafts, languages and practices; the gods, philosophers, poets and fighters; the empires, invasions and the freedom struggle; and today's states, cities, industries, defence and politics.
+
+Built from openly available sources (government records, census and survey data, encyclopaedias, books, archives) and open to anyone to add to. Its sister project is the [Bengaluru FEW-Nexus Model](https://github.com/lipikamallikarjuna/FEW-NexusModelBengaluru).
+
+## Read it
+- **On GitHub:** every entry is a plain text file in [`content/`](content/), readable right here.
+- **As a website:** run `python3 tools/build.py`, then `cd site && python3 -m http.server 8000` and open http://localhost:8000. Once published, it updates automatically on every change (GitHub Pages).
+
+The website has: a page per theme, a page per entry (key facts, related entries, what links to it, sources), all **states and UTs by region**, a **timeline** from the Indus cities to today, search, and a **Help wanted** list of topics that other entries already point to.
+
+## What's in it
+
+| Theme | Folder | Examples so far |
+|---|---|---|
+| 🗺️ Land & people | `content/land-and-people/` | all 28 states and 8 UTs; Kannada, Tamil, Sanskrit, Hindi; Brahmi script |
+| 🪔 Traditions & culture | `content/traditions/` | Diwali, Holi, Sankranti/Pongal, Onam, Durga Puja, Mysuru Dasara, Bihu, Ugadi, Eid, Christmas, Gurpurab; saree, Mysore silk, Ilkal, khadi; Bharatanatyam, Yakshagana, Carnatic and Hindustani music; millets, ragi mudde; keres, yoga; Shiva, Vishnu, Ganesha, Durga; six religious traditions |
+| 📜 Philosophy & knowledge | `content/philosophy/` | Vedanta, Bhagavad Gita, Thirukkural, Vachanas, Arthashastra, Indian mathematics, Ayurveda |
+| 🏛️ History | `content/history/` | Indus Valley to the Republic; Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara, Mughals, Marathas; Alexander, Ghazni, Plassey, 1857, Partition, the Emergency, 1991 |
+| 👤 People | `content/people/` | Ashoka, Aryabhata, Shankaracharya, Basavanna, Kempegowda, Shivaji, Kittur Chennamma, Lakshmibai, Birsa Munda, Gandhi, Ambedkar, Nehru, Patel, Bose, Bhagat Singh, Tagore, Kuvempu, Savitribai Phule, Visvesvaraya, Bhabha, Sarabhai, Kalam |
+| ⚖️ Polity & politics | `content/polity/` | Constitution, how government is layered, Parliament, Election Commission, Supreme Court, NDA and INDIA bloc, ten parties, 2024 and 2026 elections, the Union and Karnataka governments |
+| 🛡️ Defence & security | `content/defence/` | Army, Navy, Air Force; 1947–48, 1962, 1965, 1971, Kargil, Operation Sindoor; Pokhran; missile programme |
+| 🏭 Economy & development | `content/economy-development/` | Bengaluru, IT services, Green Revolution, Operation Flood, ISRO, UPI |
+| 🤝 Society | `content/society/` | caste, reservation, Census 2027 |
+| 📰 Current affairs | `content/current-affairs/` | monthly logs, starting with December 2026 |
+
+## How reliable is it?
+Each entry carries a status: ✅ **checked** against an official or primary source · 📚 **secondary** (encyclopaedias, news, books) · ⚠️ **to verify** (a draft or lead). Most entries start as *secondary* and get upgraded as they are checked. On politics and contested history, entries give each side's own account and keep fact and claim apart.
+
+## Add to it
+- **No coding:** use the [Suggest an entry](../../issues/new?template=1_add_entry.yml) or [Report a mistake](../../issues/new?template=2_correction.yml) forms.
+- **Directly:** `python3 tools/build.py new festival navaratri "Navaratri"` creates a ready-to-fill file. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Folder layout
+| Path | What |
+|---|---|
+| `content/<theme>/<topic>/<id>.md` | the entries (you can add sub-folders for deeper layers; the theme is the top folder, the type is in the file) |
+| `schema/themes.json`, `schema/types.json` | the themes, entry types and the facts each type needs |
+| `tools/build.py` | checks every entry and builds `site/data/library.json` (no packages to install) |
+| `site/` | the website: plain HTML, CSS and JavaScript, no build step |
+| `docs/` | roadmap, open questions, glossary, trusted sources |
+
+## Licences
+Copyright © 2026 Lipika Mallikarjuna. Code: AGPL-3.0-or-later (`LICENSE`). Written content: CC BY-SA 4.0 (`LICENSE-CONTENT.md`). Sources keep their own licences; this library links to them and summarises rather than copying.

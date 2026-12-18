@@ -1,0 +1,16 @@
+name: Share a source or dataset
+description: A book, archive, dataset or official page that could feed many entries.
+title: "Source: "
+labels: ["source"]
+body:
+  - type: input
+    id: name
+    attributes: { label: "Title / name" }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: "Link (or publisher and year for a book)" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: "What does it cover, and how reliable is it? What is its licence, if known?" }

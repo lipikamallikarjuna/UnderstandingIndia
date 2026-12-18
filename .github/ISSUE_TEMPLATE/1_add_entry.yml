@@ -1,0 +1,33 @@
+name: Suggest an entry
+description: Add something about India — a festival, food, practice, person, place, event, party... No coding needed.
+title: "Add: "
+labels: ["new entry"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you! Tell us what you know and where it comes from. A maintainer will turn it into an entry."
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options: ["Land & people", "Traditions & culture", "Philosophy & knowledge", "History", "People", "Polity & politics", "Defence & security", "Economy & development", "Society", "Current affairs"]
+    validations: { required: true }
+  - type: input
+    id: what
+    attributes: { label: "What is it? (e.g. 'Bathukamma festival', 'Rani Abbakka')" }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: "Which state(s) or region?" }
+  - type: textarea
+    id: about
+    attributes:
+      label: What should people know?
+      description: "What it is, what it means or represents, its history, and how it is today. Plain words are best."
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: "Links to government pages, books (title, author, page), archives, encyclopaedias, or reputable news. Personal or family knowledge is welcome too — just say so."
+    validations: { required: true }

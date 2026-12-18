@@ -1,0 +1,17 @@
+name: Report a mistake
+description: Something is wrong, out of date, one-sided or missing a source.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes: { label: "Which entry? (title or link)" }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: "What is wrong, and what should it say?" }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: "Source for the correction" }
+    validations: { required: true }
