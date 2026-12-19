@@ -8,25 +8,25 @@ Built from openly available sources (government records, census and survey data,
 - **On GitHub:** every entry is a plain text file in [`content/`](content/), readable right here.
 - **As a website:** run `python3 tools/build.py`, then `cd site && python3 -m http.server 8000` and open http://localhost:8000. Once published, it updates automatically on every change (GitHub Pages).
 
-The website has: a page per theme, a page per entry (key facts, related entries, what links to it, sources), all **states and UTs by region**, a **timeline** from the Indus cities to today, search, and a **Help wanted** list of topics that other entries already point to.
+The website opens on a **map of India**: click any state or union territory to see it at a glance, colour the map by region, year formed or how much has been written, and open a page for each state with everything about it grouped by theme. There is also a **timeline** of six eras with a lane for each kind of entry, a page per theme and per entry (key facts, sources, related entries), search, and a **Help wanted** list.
 
 ## What's in it
 
 | Theme | Folder | Examples so far |
 |---|---|---|
-| 🗺️ Land & people | `content/land-and-people/` | all 28 states and 8 UTs; Kannada, Tamil, Sanskrit, Hindi; Brahmi script |
-| 🪔 Traditions & culture | `content/traditions/` | Diwali, Holi, Sankranti/Pongal, Onam, Durga Puja, Mysuru Dasara, Bihu, Ugadi, Eid, Christmas, Gurpurab; saree, Mysore silk, Ilkal, khadi; Bharatanatyam, Yakshagana, Carnatic and Hindustani music; millets, ragi mudde; keres, yoga; Shiva, Vishnu, Ganesha, Durga; six religious traditions |
-| 📜 Philosophy & knowledge | `content/philosophy/` | Vedanta, Bhagavad Gita, Thirukkural, Vachanas, Arthashastra, Indian mathematics, Ayurveda |
-| 🏛️ History | `content/history/` | Indus Valley to the Republic; Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara, Mughals, Marathas; Alexander, Ghazni, Plassey, 1857, Partition, the Emergency, 1991 |
-| 👤 People | `content/people/` | Ashoka, Aryabhata, Shankaracharya, Basavanna, Kempegowda, Shivaji, Kittur Chennamma, Lakshmibai, Birsa Munda, Gandhi, Ambedkar, Nehru, Patel, Bose, Bhagat Singh, Tagore, Kuvempu, Savitribai Phule, Visvesvaraya, Bhabha, Sarabhai, Kalam |
-| ⚖️ Polity & politics | `content/polity/` | Constitution, how government is layered, Parliament, Election Commission, Supreme Court, NDA and INDIA bloc, ten parties, 2024 and 2026 elections, the Union and Karnataka governments |
-| 🛡️ Defence & security | `content/defence/` | Army, Navy, Air Force; 1947–48, 1962, 1965, 1971, Kargil, Operation Sindoor; Pokhran; missile programme |
-| 🏭 Economy & development | `content/economy-development/` | Bengaluru, IT services, Green Revolution, Operation Flood, ISRO, UPI |
-| 🤝 Society | `content/society/` | caste, reservation, Census 2027 |
-| 📰 Current affairs | `content/current-affairs/` | monthly logs, starting with December 2026 |
+| Land & people | `content/land-and-people/` | all 28 states and 8 UTs; Kannada, Tamil, Sanskrit, Hindi; Brahmi script |
+| Traditions & culture | `content/traditions/` | Diwali, Holi, Sankranti/Pongal, Onam, Durga Puja, Mysuru Dasara, Bihu, Ugadi, Eid, Christmas, Gurpurab; saree, Mysore silk, Ilkal, khadi; Bharatanatyam, Yakshagana, Carnatic and Hindustani music; millets, ragi mudde; keres, yoga; Shiva, Vishnu, Ganesha, Durga; six religious traditions |
+| Philosophy & knowledge | `content/philosophy/` | Vedanta, Bhagavad Gita, Thirukkural, Vachanas, Arthashastra, Indian mathematics, Ayurveda |
+| History | `content/history/` | Indus Valley to the Republic; Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara, Mughals, Marathas; Alexander, Ghazni, Plassey, 1857, Partition, the Emergency, 1991 |
+| People | `content/people/` | Ashoka, Aryabhata, Shankaracharya, Basavanna, Kempegowda, Shivaji, Kittur Chennamma, Lakshmibai, Birsa Munda, Gandhi, Ambedkar, Nehru, Patel, Bose, Bhagat Singh, Tagore, Kuvempu, Savitribai Phule, Visvesvaraya, Bhabha, Sarabhai, Kalam |
+| Polity & politics | `content/polity/` | Constitution, how government is layered, Parliament, Election Commission, Supreme Court, NDA and INDIA bloc, ten parties, 2024 and 2026 elections, the Union and Karnataka governments |
+| Defence & security | `content/defence/` | Army, Navy, Air Force; 1947–48, 1962, 1965, 1971, Kargil, Operation Sindoor; Pokhran; missile programme |
+| Economy & development | `content/economy-development/` | Bengaluru, IT services, Green Revolution, Operation Flood, ISRO, UPI |
+| Society | `content/society/` | caste, reservation, Census 2027 |
+| Current affairs | `content/current-affairs/` | monthly logs, starting with December 2026 |
 
 ## How reliable is it?
-Each entry carries a status: ✅ **checked** against an official or primary source · 📚 **secondary** (encyclopaedias, news, books) · ⚠️ **to verify** (a draft or lead). Most entries start as *secondary* and get upgraded as they are checked. On politics and contested history, entries give each side's own account and keep fact and claim apart.
+Each entry carries a status: **checked** against an official or primary source · **secondary** (encyclopaedias, news, books) · **to verify** (a draft or lead). Most entries start as *secondary* and get upgraded as they are checked. On politics and contested history, entries give each side's own account and keep fact and claim apart.
 
 ## Add to it
 - **No coding:** use the [Suggest an entry](../../issues/new?template=1_add_entry.yml) or [Report a mistake](../../issues/new?template=2_correction.yml) forms.

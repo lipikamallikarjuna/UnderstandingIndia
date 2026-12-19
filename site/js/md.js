@@ -22,7 +22,7 @@
       var l = lines[i];
       if (!l.trim()) { i++; continue; }
       var h = /^(#{1,4})\s+(.*)$/.exec(l);
-      if (h) { var lv = Math.min(h[1].length + 1, 5); out.push("<h" + lv + ">" + inline(h[2], titles) + "</h" + lv + ">"); i++; continue; }
+      if (h) { var lv = Math.min(Math.max(h[1].length, 2), 4); out.push("<h" + lv + ">" + inline(h[2], titles) + "</h" + lv + ">"); i++; continue; }
       if (/^---+\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
       if (/^\|/.test(l) && i + 1 < lines.length && /^\|[\s:|-]+\|?\s*$/.test(lines[i + 1])) {
         var row = function (r) { return r.trim().replace(/^\||\|$/g, "").split("|").map(function (c) { return c.trim(); }); };

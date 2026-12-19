@@ -4,29 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Understanding India</title>
-<meta name="description" content="An open, sourced library about India: traditions, culture, languages, history, people, politics, defence, economy and society.">
-<link rel="stylesheet" href="css/site.css">
+<meta name="description" content="An open, sourced library about India: every state, its traditions, languages, history, people, politics, defence and economy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%231c2540%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23b4532a%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css?v=4">
+<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#/">Understanding India</a>
-  <nav>
-    <a href="#/states">States</a>
-    <a href="#/timeline">Timeline</a>
-    <a href="#/wanted">Help wanted</a>
-    <a href="#/about">About &amp; contribute</a>
-  </nav>
-  <form class="search" id="searchForm" role="search">
-    <input id="q" type="search" placeholder="Search festivals, people, states…" aria-label="Search the library">
-  </form>
+  <div class="bar">
+    <a class="brand" href="#/"><span class="logo"></span>Understanding India</a>
+    <nav class="main" aria-label="Main">
+      <a href="#/" data-nav="">Map</a>
+      <a href="#/timeline" data-nav="timeline">Timeline</a>
+      <a href="#/explore" data-nav="explore">Explore</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <span class="spacer"></span>
+    <form id="searchForm" role="search"><input id="q" type="search" placeholder="Search festivals, people, states…" aria-label="Search the library"></form>
+    <a class="hbtn" id="suggest" target="_blank" rel="noopener">Suggest an entry</a>
+    <button class="hbtn" id="themeBtn" title="Switch light and dark" aria-label="Switch light and dark">◐</button>
+  </div>
+  <div class="subbar"><nav class="themes" id="themenav" aria-label="Themes"></nav></div>
 </header>
 <main id="app"><p class="muted">Loading…</p></main>
-<footer class="foot">
-  <span>Written content CC BY-SA 4.0 · Code AGPL-3.0 · Every entry lists its sources</span>
-  <span id="built"></span>
+<footer>
+  <p>Every entry lists its sources and how well it has been checked. Written content CC BY-SA 4.0 · code AGPL-3.0 · © 2026 Lipika Mallikarjuna and contributors · <span id="built"></span></p>
 </footer>
-<script src="js/config.js"></script>
-<script src="js/md.js"></script>
-<script src="js/app.js"></script>
+<div class="maptip" id="maptip"></div>
+<script src="js/config.js?v=4"></script>
+<script src="js/md.js?v=4"></script>
+<script src="js/map.js?v=4"></script>
+<script src="js/timeline.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
 </body>
 </html>

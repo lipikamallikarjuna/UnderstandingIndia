@@ -1,32 +1,132 @@
 [
-  {"id": "land-and-people", "title": "Land & people", "icon": "🗺️",
-   "about": "States and union territories, regions, languages and scripts, and the many communities that make up India.",
-   "types": ["state", "union-territory", "region", "language", "script", "community"]},
-  {"id": "traditions", "title": "Traditions & culture", "icon": "🪔",
-   "about": "Festivals and what they mean, food, clothing and textiles, music, dance, crafts, architecture, everyday practices (water, farming, healing, games), the gods and goddesses, sacred places and the belief traditions behind them.",
-   "types": ["festival", "food", "textile-and-clothing", "art-form", "craft", "architecture", "practice", "deity", "sacred-place", "belief-tradition"]},
-  {"id": "philosophy", "title": "Philosophy & knowledge", "icon": "📜",
-   "about": "Schools of thought, key texts, and India's traditions in mathematics, medicine, astronomy, language and logic.",
-   "types": ["school-of-thought", "text", "knowledge-tradition"]},
-  {"id": "history", "title": "History", "icon": "🏛️",
-   "about": "From the Indus cities to the Republic: eras, empires and kingdoms, invasions and resistance, colonial rule, and the freedom struggle — and why the past still shapes today.",
-   "types": ["era", "dynasty-or-empire", "event", "movement"]},
-  {"id": "people", "title": "People", "icon": "👤",
-   "about": "Thinkers, saints, poets and writers, warriors and rulers, freedom fighters, social reformers, scientists, city builders and leaders.",
-   "types": ["person"]},
-  {"id": "polity", "title": "Polity & politics", "icon": "⚖️",
-   "about": "The Constitution, how government works at each level, institutions, political parties, elections, and the strategies behind them.",
-   "types": ["concept", "institution", "party", "election", "government"]},
-  {"id": "defence", "title": "Defence & security", "icon": "🛡️",
-   "about": "The armed forces, wars and operations as documented in the record, doctrine, and what India builds for itself.",
-   "types": ["force", "war-or-operation", "programme"]},
-  {"id": "economy-development", "title": "Economy & development", "icon": "🏭",
-   "about": "Industries, agriculture, cities and urban growth, technology and science, infrastructure and the money behind them.",
-   "types": ["industry", "city", "programme", "organisation", "concept"]},
-  {"id": "society", "title": "Society", "icon": "🤝",
-   "about": "Caste, gender, family, education, health, migration — how people actually live, with the data.",
-   "types": ["concept", "issue"]},
-  {"id": "current-affairs", "title": "Current affairs", "icon": "📰",
-   "about": "A dated log, month by month: who is doing what, what changed, and why it matters.",
-   "types": ["month-log"]}
+ {
+  "id": "land-and-people",
+  "title": "Land & people",
+  "about": "States and union territories, regions, languages and scripts, and the many communities that make up India.",
+  "types": [
+   "state",
+   "union-territory",
+   "region",
+   "language",
+   "script",
+   "community"
+  ],
+  "ink": "#2f6f8f",
+  "tint": "#e2edf3"
+ },
+ {
+  "id": "traditions",
+  "title": "Traditions & culture",
+  "about": "Festivals and what they mean, food, clothing and textiles, music, dance, crafts, architecture, everyday practices (water, farming, healing, games), the gods and goddesses, sacred places and the belief traditions behind them.",
+  "types": [
+   "festival",
+   "food",
+   "textile-and-clothing",
+   "art-form",
+   "craft",
+   "architecture",
+   "practice",
+   "deity",
+   "sacred-place",
+   "belief-tradition"
+  ],
+  "ink": "#a8432c",
+  "tint": "#f5e3da"
+ },
+ {
+  "id": "philosophy",
+  "title": "Philosophy & knowledge",
+  "about": "Schools of thought, key texts, and India's traditions in mathematics, medicine, astronomy, language and logic.",
+  "types": [
+   "school-of-thought",
+   "text",
+   "knowledge-tradition"
+  ],
+  "ink": "#6d4f9a",
+  "tint": "#ebe5f3"
+ },
+ {
+  "id": "history",
+  "title": "History",
+  "about": "From the Indus cities to the Republic: eras, empires and kingdoms, invasions and resistance, colonial rule, and the freedom struggle — and why the past still shapes today.",
+  "types": [
+   "era",
+   "dynasty-or-empire",
+   "event",
+   "movement"
+  ],
+  "ink": "#8a6428",
+  "tint": "#f1e8d6"
+ },
+ {
+  "id": "people",
+  "title": "People",
+  "about": "Thinkers, saints, poets and writers, warriors and rulers, freedom fighters, social reformers, scientists, city builders and leaders.",
+  "types": [
+   "person"
+  ],
+  "ink": "#2f7356",
+  "tint": "#e0eee6"
+ },
+ {
+  "id": "polity",
+  "title": "Polity & politics",
+  "about": "The Constitution, how government works at each level, institutions, political parties, elections, and the strategies behind them.",
+  "types": [
+   "concept",
+   "institution",
+   "party",
+   "election",
+   "government"
+  ],
+  "ink": "#2b4886",
+  "tint": "#e1e7f3"
+ },
+ {
+  "id": "defence",
+  "title": "Defence & security",
+  "about": "The armed forces, wars and operations as documented in the record, doctrine, and what India builds for itself.",
+  "types": [
+   "force",
+   "war-or-operation",
+   "programme"
+  ],
+  "ink": "#56663f",
+  "tint": "#e7ebdd"
+ },
+ {
+  "id": "economy-development",
+  "title": "Economy & development",
+  "about": "Industries, agriculture, cities and urban growth, technology and science, infrastructure and the money behind them.",
+  "types": [
+   "industry",
+   "city",
+   "programme",
+   "organisation",
+   "concept"
+  ],
+  "ink": "#97701a",
+  "tint": "#f4ebd2"
+ },
+ {
+  "id": "society",
+  "title": "Society",
+  "about": "Caste, gender, family, education, health, migration — how people actually live, with the data.",
+  "types": [
+   "concept",
+   "issue"
+  ],
+  "ink": "#9a4169",
+  "tint": "#f3e1e9"
+ },
+ {
+  "id": "current-affairs",
+  "title": "Current affairs",
+  "about": "A dated log, month by month: who is doing what, what changed, and why it matters.",
+  "types": [
+   "month-log"
+  ],
+  "ink": "#46525e",
+  "tint": "#e5e8eb"
+ }
 ]

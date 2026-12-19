@@ -1,184 +1,263 @@
 // Understanding India — the browsing app. Reads data/library.json (built by tools/build.py).
 (function () {
-  var C = window.CONFIG, esc = MD.esc, L = null, byId = {}, titles = {}, typeLabel = {};
+  var C = window.CONFIG, esc = MD.esc, L = null, byId = {}, titles = {}, typeLabel = {}, themeById = {};
   var app = document.getElementById("app");
+  var state = { mapMode: "region" };
 
-  function h(tag, attrs, html) {
-    var a = Object.keys(attrs || {}).map(function (k) { return " " + k + '="' + esc(String(attrs[k])) + '"'; }).join("");
-    return "<" + tag + a + ">" + (html || "") + "</" + tag + ">";
+  // ---------------------------------------------------------------- helpers
+  function plain(s) {
+    return String(s).replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, function (_, id, t) { return t || titles[id] || id.replace(/-/g, " "); });
   }
-  function badge(s) { var x = C.STATUS[s] || {}; return '<span class="badge s-' + s + '" title="' + esc(x.note || "") + '">' + (x.icon || "") + " " + esc(x.label || s) + "</span>"; }
-  function year(y) { return y == null ? "" : y < 0 ? (-y) + " BCE" : y < 1000 ? y + " CE" : String(y); }
-  function plain(s) { return String(s).replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, function (_, id, t) { return t || titles[id] || id.replace(/-/g, " "); }); }
-  function themeOf(id) { return L.themes.filter(function (t) { return t.id === id; })[0]; }
-  function card(e) {
-    return '<a class="card" href="#/e/' + e.id + '"><span class="kind">' + esc(typeLabel[e.type] || e.type) + "</span>" +
-      h("strong", {}, esc(e.title)) + h("span", { class: "sum" }, esc(plain(e.summary))) + "</a>";
-  }
-  function cards(list) { return list.length ? '<div class="cards">' + list.map(card).join("") + "</div>" : '<p class="muted">Nothing here yet — <a href="#/about">add the first entry</a>.</p>'; }
+  function inline(s) { return MD.render(String(s), titles).replace(/^<p>|<\/p>$/g, ""); }
+  function tstyle(themeId) { var t = themeById[themeId] || {}; return ' style="--ink0:' + t.ink + ";--tint0:" + t.tint + '"'; }
+  function badge(s) { var x = C.STATUS[s] || {}; return '<span class="badge s-' + s + '" title="' + esc(x.note || "") + '">' + esc(x.label || s) + "</span>"; }
+  function isPlace(e) { return e && (e.type === "state" || e.type === "union-territory"); }
+  function places() { return L.entries.filter(isPlace); }
   function editUrl(e) { return "https://github.com/" + C.REPO + "/edit/" + C.BRANCH + "/" + e.path; }
-  function issueUrl(template, title) { return "https://github.com/" + C.REPO + "/issues/new?template=" + template + "&title=" + encodeURIComponent(title); }
-
-  // ---------------------------------------------------------------- views
-  function home() {
-    var recent = L.entries.slice().sort(function (a, b) { return a.updated < b.updated ? 1 : -1; }).slice(0, 6);
-    return '<section class="hero"><h1>Understanding India</h1><p>An open library about the country in every aspect — the festivals and what they mean, food, clothing, languages and practices; the gods, philosophers, poets and fighters; the empires, invasions and the freedom struggle; and today\'s states, cities, industries, defence and politics. Every entry shows its sources and how well it has been checked, and anyone can add to it.</p>' +
-      '<p class="legend">' + Object.keys(C.STATUS).map(badge).join(" ") + "</p></section>" +
-      '<div class="themes">' + L.themes.map(function (t) {
-        var n = L.entries.filter(function (e) { return e.theme === t.id; }).length;
-        return '<a class="theme" href="#/t/' + t.id + '"><span class="icon">' + t.icon + "</span>" + h("strong", {}, esc(t.title)) +
-          h("span", { class: "sum" }, esc(t.about)) + h("span", { class: "count" }, n + (n === 1 ? " entry" : " entries")) + "</a>";
-      }).join("") + "</div>" +
-      "<h2>Recently updated</h2>" + cards(recent) +
-      '<p class="muted">' + L.entries.length + " entries · " + L.wanted.length + ' topics already linked but not yet written — see <a href="#/wanted">Help wanted</a>.</p>';
+  function issueUrl(tpl, title) { return "https://github.com/" + C.REPO + "/issues/new?template=" + tpl + "&title=" + encodeURIComponent(title); }
+  function item(e) {
+    return '<a class="item" href="#/e/' + e.id + '"' + tstyle(e.theme) + "><small>" + esc(typeLabel[e.type] || e.type) + "</small><b>" + esc(e.title) + "</b><span>" + esc(plain(e.summary)) + "</span></a>";
+  }
+  function items(list) { return list.length ? '<div class="items">' + list.map(item).join("") + "</div>" : '<p class="muted">Nothing here yet.</p>'; }
+  function linkedTo(id) {  // entries that point to this one, plus entries that list it as their place
+    var set = {};
+    (byId[id].linked_from || []).forEach(function (x) { set[x] = 1; });
+    L.entries.forEach(function (e) { if (e.states.indexOf(id) >= 0) set[e.id] = 1; });
+    return Object.keys(set).map(function (x) { return byId[x]; }).filter(function (e) { return e && !isPlace(e); });
+  }
+  function counts() {
+    var c = {};
+    places().forEach(function (p) { c[p.id] = linkedTo(p.id).length; });
+    return c;
+  }
+  function groupByTheme(list) {
+    return L.themes.map(function (t) { return { t: t, list: list.filter(function (e) { return e.theme === t.id; }) }; })
+      .filter(function (g) { return g.list.length; });
+  }
+  function factTiles(e, keys, wide) {
+    return keys.map(function (k) {
+      var v = e.facts[k];
+      return '<div class="fact' + (wide && wide.indexOf(k) >= 0 ? " wide" : "") + '"><span>' + esc(k) + "</span><b>" + (v ? inline(v) : '<em class="gap">not filled yet</em>') + "</b></div>";
+    }).join("");
   }
 
-  function theme(id, type) {
-    var t = themeOf(id); if (!t) return notFound();
+  // ---------------------------------------------------------------- home: the map
+  function home(selected) {
+    var P = places(), sel = selected && byId[selected];
+    var nStates = P.filter(function (p) { return p.type === "state"; }).length;
+    var html = '<div class="homehead"><div><h1>Understanding India</h1><p class="lead">Every state and union territory: its languages, festivals, food, history, people and politics, with sources for everything.</p></div>' +
+      '<div class="stats"><div><b>' + nStates + "</b><span>states</span></div><div><b>" + (P.length - nStates) + "</b><span>union territories</span></div><div><b>" +
+      L.entries.length + "</b><span>entries</span></div></div></div>" +
+      '<div class="home"><div class="card mapcard"><div class="maptools"><b>Choose a state</b><label>Colour by <select id="mapMode">' +
+      Object.keys(IndiaMap.MODES).map(function (k) { return '<option value="' + k + '"' + (k === state.mapMode ? " selected" : "") + ">" + IndiaMap.MODES[k].label + "</option>"; }).join("") +
+      '</select></label></div><div id="map"></div><p class="mapnote">Each tile is one state or union territory, placed roughly where it lies. A true-shape map will replace it.</p></div>' +
+      '<div class="panel">' + (sel ? panel(sel) : welcome()) + "</div></div>" +
+      '<div class="section-h"><h2>Explore by theme</h2><a href="#/explore" class="small">Everything →</a></div>' + themeGrid();
+    app.innerHTML = html;
+    IndiaMap.draw(document.getElementById("map"), {
+      places: P, mode: state.mapMode, selected: selected, counts: counts(),
+      onSelect: function (id) { location.hash = "#/map/" + id; },
+      onOpen: function (id) { location.hash = "#/e/" + id; }
+    });
+    document.getElementById("mapMode").addEventListener("change", function (ev) { state.mapMode = ev.target.value; home(selected); });
+  }
+  function welcome() {
+    var ka = byId.karnataka;
+    return '<div class="card"><span class="kind" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2)">Start here</span>' +
+      "<h2>Pick a state on the map</h2><p class=muted>Click a tile to see the state at a glance; open it for everything written about it so far. Union territories are the round tiles.</p>" +
+      (ka ? '<p>Most developed so far: <a href="#/map/karnataka">Karnataka</a>.</p>' : "") +
+      "<h3>Or go by theme</h3><div class=chiplist>" + L.themes.map(function (t) { return '<a class="chip" href="#/t/' + t.id + '"' + tstyle(t.id) + ">" + esc(t.title) + "</a>"; }).join("") + "</div>" +
+      '<h3>Or by time</h3><p class=small><a href="#/timeline">The timeline</a> runs from the Indus cities to today, era by era.</p></div>';
+  }
+  function panel(p) {
+    var linked = linkedTo(p.id), groups = groupByTheme(linked);
+    return '<div class="card"><span class="kind">' + esc(typeLabel[p.type]) + " · " + esc(p.region || "") + "</span><h2>" + esc(p.title) + "</h2>" +
+      '<div class="facts">' + factTiles(p, ["Capital", "Official language(s)", "Formed", "Known for"], ["Formed", "Known for"]) + "</div>" +
+      (groups.length ? "<h3>In the library</h3><div class=chiplist>" + groups.map(function (g) {
+        return '<a class="chip" href="#/e/' + p.id + "#" + g.t.id + '"' + tstyle(g.t.id) + ">" + esc(g.t.title) + " · " + g.list.length + "</a>";
+      }).join("") + "</div>" : '<p class="muted small">Nothing written about this place yet beyond the basics. <a target="_blank" rel="noopener" href="' + issueUrl("1_add_entry.yml", "Add: " + p.title + " — ") + '">Suggest something</a>.</p>') +
+      '<div class="actions"><a class="btn primary" href="#/e/' + p.id + '">Open ' + esc(p.title) + ' →</a><a class="btn" href="#/">Clear</a></div></div>';
+  }
+  function themeGrid() {
+    return '<div class="themegrid">' + L.themes.map(function (t) {
+      var n = L.entries.filter(function (e) { return e.theme === t.id; }).length;
+      return '<a class="tcard" href="#/t/' + t.id + '"' + tstyle(t.id) + "><b>" + esc(t.title) + "</b><span>" + esc(t.about) + "</span><em>" + n + (n === 1 ? " entry" : " entries") + "</em></a>";
+    }).join("") + "</div>";
+  }
+
+  // ---------------------------------------------------------------- state page
+  function placePage(p) {
+    var linked = linkedTo(p.id), groups = groupByTheme(linked);
+    var html = '<p class="crumbs"><a href="#/">Map</a> › ' + esc(p.region || "") + " › " + esc(p.title) + "</p>" +
+      '<div class="hero"' + tstyle("land-and-people") + '><div class="hero-split"><div><span class="kind">' + esc(typeLabel[p.type]) + " · " + esc(p.region || "") + "</span><h1>" + esc(p.title) + "</h1><p>" + esc(plain(p.summary)) + "</p>" +
+      '<div class="facts three">' + factTiles(p, ["Capital", "Formed", "Official language(s)", "Known for"], ["Known for"]) + "</div>" +
+      '<div class="meta">' + badge(p.status) + " Updated " + esc(p.updated) + "</div></div>" +
+      '<div id="minimap"></div></div></div>' +
+      '<div class="page"><div>' +
+      (groups.length ? groups.map(function (g) { return '<section id="' + g.t.id + '"><h2>' + esc(g.t.title) + "</h2>" + items(g.list) + "</section>"; }).join("") : "") +
+      '<section><h2>About ' + esc(p.title) + '</h2><div class="prose">' + MD.render(p.body, titles) + "</div></section>" +
+      sourcesBlock(p) + "</div>" + sideBlock(p, true) + "</div>";
+    app.innerHTML = html;
+    IndiaMap.draw(document.getElementById("minimap"), { places: places(), mode: "region", selected: p.id, compact: true, onOpen: function (id) { location.hash = "#/e/" + id; } });
+  }
+
+  // ---------------------------------------------------------------- entry page
+  function entryPage(id) {
+    var e = byId[id];
+    if (!e) return missingPage(id);
+    if (isPlace(e)) return placePage(e);
+    var t = themeById[e.theme], type = L.types[e.type] || { required: [], suggested: [] };
+    var keys = Object.keys(e.facts).filter(function (k) { return e.facts[k] !== ""; });
+    type.required.concat(type.suggested).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
+    var when = e.start != null ? Timeline.span(e) : "";
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › <a href="#/t/' + t.id + '">' + esc(t.title) + '</a> › <a href="#/t/' + t.id + "/" + e.type + '">' + esc(typeLabel[e.type]) + "</a></p>" +
+      '<div class="hero"' + tstyle(e.theme) + '><span class="kind">' + esc(typeLabel[e.type]) + (when ? " · " + when : "") + "</span><h1>" + esc(e.title) + "</h1><p>" + esc(plain(e.summary)) + "</p>" +
+      (keys.length ? '<div class="facts">' + factTiles(e, keys) + "</div>" : "") +
+      '<div class="meta">' + badge(e.status) + " Updated " + esc(e.updated) + (e.tags.length ? " · " + e.tags.map(function (x) { return '<a href="#/search/' + encodeURIComponent(x) + '">' + esc(x) + "</a>"; }).join(", ") : "") + "</div></div>" +
+      '<div class="page"><div><div class="prose">' + MD.render(e.body, titles) + "</div>" + sourcesBlock(e) + "</div>" + sideBlock(e) + "</div>";
+  }
+  function sourcesBlock(e) {
+    return '<section class="prose"><h2>Sources</h2><ol class="sources">' + e.sources.map(function (s) {
+      return "<li>" + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + "</a>" : esc(s.title)) + "</li>";
+    }).join("") + '</ol><div class="actions"><a class="btn" target="_blank" rel="noopener" href="' + editUrl(e) + '">Edit this entry</a>' +
+      '<a class="btn" target="_blank" rel="noopener" href="' + issueUrl("2_correction.yml", "Correction: " + e.title) + '">Report a mistake</a></div></section>';
+  }
+  function sideBlock(e, isPlacePage) {
+    var rel = e.related.filter(function (x, i, a) { return a.indexOf(x) === i; });
+    var placesHere = e.states.map(function (x) { return byId[x]; }).filter(Boolean);
+    var from = (e.linked_from || []).map(function (x) { return byId[x]; }).filter(function (x) { return x && !isPlace(x); });
+    function li(x) { return '<li><a class="' + (byId[x] ? "" : "missing") + '" href="#/e/' + x + '">' + esc(titles[x] || x.replace(/-/g, " ")) + "</a></li>"; }
+    return '<aside class="side">' +
+      (placesHere.length ? '<div class="card"><h3>Where</h3><ul>' + placesHere.map(function (p) { return li(p.id); }).join("") + "</ul></div>" : "") +
+      (rel.length ? '<div class="card"><h3>Related</h3><ul>' + rel.map(li).join("") + "</ul></div>" : "") +
+      (from.length && !isPlacePage ? '<div class="card"><h3>Mentioned in</h3><ul>' + from.map(function (x) { return li(x.id); }).join("") + "</ul></div>" : "") +
+      '<div class="card"><h3>How reliable</h3><p class="small" style="margin:0">' + badge(e.status) + " " + esc((C.STATUS[e.status] || {}).note || "") + "</p></div></aside>";
+  }
+  function missingPage(id) {
+    var w = L.wanted.filter(function (x) { return x.id === id; })[0];
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a></p><div class="hero"><span class="kind">Not written yet</span><h1>' + esc(id.replace(/-/g, " ")) + "</h1><p>Other entries point here, but nobody has written it yet.</p></div>" +
+      (w ? "<p>Mentioned in: " + w.wanted_by.map(function (x) { return '<a href="#/e/' + x + '">' + esc(titles[x] || x) + "</a>"; }).join(", ") + "</p>" : "") +
+      '<a class="btn primary" target="_blank" rel="noopener" href="' + issueUrl("1_add_entry.yml", "Add: " + id) + '">Suggest content for it</a>';
+  }
+
+  // ---------------------------------------------------------------- theme, explore, search
+  function themePage(id, type) {
+    var t = themeById[id]; if (!t) return notFound();
     var list = L.entries.filter(function (e) { return e.theme === id; });
     var present = t.types.filter(function (ty) { return list.some(function (e) { return e.type === ty; }); });
     var shown = type ? list.filter(function (e) { return e.type === type; }) : list;
-    var groups = {};
-    shown.forEach(function (e) { (groups[e.type] = groups[e.type] || []).push(e); });
-    return '<p class="crumbs"><a href="#/">Home</a> › ' + esc(t.title) + "</p>" +
-      "<h1>" + t.icon + " " + esc(t.title) + "</h1><p class=lead>" + esc(t.about) + "</p>" +
-      '<div class="chips"><a class="chip' + (type ? "" : " on") + '" href="#/t/' + id + '">All</a>' +
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › ' + esc(t.title) + "</p>" +
+      '<div class="hero"' + tstyle(id) + '><span class="kind">Theme · ' + list.length + " entries</span><h1>" + esc(t.title) + "</h1><p>" + esc(t.about) + "</p></div>" +
+      '<div class="chiplist"' + tstyle(id) + '><a class="chip' + (type ? "" : " on") + '" href="#/t/' + id + '">All</a>' +
       present.map(function (ty) { return '<a class="chip' + (ty === type ? " on" : "") + '" href="#/t/' + id + "/" + ty + '">' + esc(typeLabel[ty]) + "</a>"; }).join("") + "</div>" +
-      (id === "land-and-people" && !type ? '<p><a class="button" href="#/states">See all states and union territories by region →</a></p>' : "") +
-      Object.keys(groups).map(function (ty) { return "<h2>" + esc(typeLabel[ty] || ty) + "</h2>" + cards(groups[ty]); }).join("") +
-      (shown.length ? "" : cards([])) +
-      '<p class="muted">Types this theme can hold: ' + t.types.map(function (ty) { return esc(typeLabel[ty]); }).join(" · ") + "</p>";
+      (id === "land-and-people" && !type ? '<p><a href="#/">See the states and union territories on the map →</a></p>' : "") +
+      present.filter(function (ty) { return !type || ty === type; }).map(function (ty) {
+        var group = shown.filter(function (e) { return e.type === ty; });
+        if (ty === "state" || ty === "union-territory") group = group.slice().sort(function (a, b) { return a.title < b.title ? -1 : 1; });
+        return "<h2>" + esc(typeLabel[ty]) + ' <span class="muted small">' + group.length + "</span></h2>" + items(group);
+      }).join("") +
+      '<p class="muted small" style="margin-top:24px">This theme can also hold: ' + t.types.filter(function (ty) { return present.indexOf(ty) < 0; }).map(function (ty) { return esc(typeLabel[ty]); }).join(" · ") + "</p>";
   }
-
-  function entry(id) {
-    var e = byId[id];
-    if (!e) {
-      var w = L.wanted.filter(function (x) { return x.id === id; })[0];
-      return '<p class="crumbs"><a href="#/">Home</a></p><h1>' + esc(id.replace(/-/g, " ")) + "</h1>" +
-        '<p class="lead">This topic is linked from the library but has not been written yet.</p>' +
-        (w ? "<p>Linked from: " + w.wanted_by.map(function (x) { return '<a href="#/e/' + x + '">' + esc(titles[x] || x) + "</a>"; }).join(", ") + "</p>" : "") +
-        '<p><a class="button" target="_blank" rel="noopener" href="' + issueUrl("1_add_entry.yml", "Add: " + id) + '">Suggest content for it</a></p>';
-    }
-    var t = themeOf(e.theme), type = L.types[e.type] || { suggested: [] };
-    var facts = Object.keys(e.facts).filter(function (k) { return e.facts[k] !== ""; });
-    var gaps = type.suggested.filter(function (k) { return !e.facts[k]; });
-    var rel = e.related.concat(e.states).filter(function (x, i, a) { return a.indexOf(x) === i; });
-    var states = L.entries.filter(function (o) { return o.states.indexOf(e.id) >= 0; });
-    return '<p class="crumbs"><a href="#/">Home</a> › <a href="#/t/' + t.id + '">' + esc(t.title) + '</a> › <a href="#/t/' + t.id + "/" + e.type + '">' + esc(typeLabel[e.type]) + "</a></p>" +
-      '<article class="entry"><div class="main">' +
-      "<h1>" + esc(e.title) + "</h1><p class=lead>" + esc(e.summary) + "</p>" +
-      '<p class="meta">' + badge(e.status) + " Updated " + esc(e.updated) + (e.tags.length ? " · " + e.tags.map(function (x) { return '<a class="tag" href="#/search/' + encodeURIComponent(x) + '">' + esc(x) + "</a>"; }).join(" ") : "") + "</p>" +
-      '<div class="body">' + MD.render(e.body, titles) + "</div>" +
-      (states.length ? "<h2>Linked to this place</h2>" + cards(states) : "") +
-      "<h2>Sources</h2><ol class=sources>" + e.sources.map(function (s) {
-        return "<li>" + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + "</a>" : esc(s.title)) + "</li>";
-      }).join("") + "</ol>" +
-      '<p class="actions"><a class="button" target="_blank" rel="noopener" href="' + editUrl(e) + '">Edit this entry</a> ' +
-      '<a class="button ghost" target="_blank" rel="noopener" href="' + issueUrl("2_correction.yml", "Correction: " + e.title) + '">Report a mistake</a> ' +
-      '<a class="button ghost" target="_blank" rel="noopener" href="https://github.com/' + C.REPO + "/blob/" + C.BRANCH + "/" + e.path + '">View source file</a></p>' +
-      "</div><aside>" +
-      (facts.length || gaps.length ? "<h3>Key facts</h3><dl>" + facts.map(function (k) { return "<dt>" + esc(k) + "</dt><dd>" + MD.render(String(e.facts[k]), titles).replace(/^<p>|<\/p>$/g, "") + "</dd>"; }).join("") +
-        gaps.map(function (k) { return '<dt>' + esc(k) + '</dt><dd class="gap">not filled yet</dd>'; }).join("") + "</dl>" : "") +
-      (e.start != null ? "<h3>When</h3><p>" + year(e.start) + (e.end != null ? " – " + year(e.end) : "") + ' · <a href="#/timeline">timeline</a></p>' : "") +
-      (rel.length ? "<h3>Related</h3><ul class=rel>" + rel.map(function (x) { return '<li><a class="' + (byId[x] ? "" : "missing") + '" href="#/e/' + x + '">' + esc(titles[x] || x.replace(/-/g, " ")) + "</a></li>"; }).join("") + "</ul>" : "") +
-      (e.linked_from.length ? "<h3>Mentioned in</h3><ul class=rel>" + e.linked_from.map(function (x) { return '<li><a href="#/e/' + x + '">' + esc(titles[x]) + "</a></li>"; }).join("") + "</ul>" : "") +
-      "</aside></article>";
+  function explore() {
+    var recent = L.entries.filter(function (e) { return !isPlace(e); }).sort(function (a, b) { return a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : 0; }).slice(0, 9);
+    app.innerHTML = '<h1>Explore</h1><p class="lead">Ten themes, from festivals and philosophy to defence and the economy.</p>' + themeGrid() +
+      "<h2>Recently added</h2>" + items(recent) +
+      '<h2>Help wanted <span class="muted small">' + L.wanted.length + '</span></h2><p class="muted">Topics other entries already point to, but nobody has written yet.</p>' +
+      (L.wanted.length ? '<div class="chiplist">' + L.wanted.map(function (w) { return '<a class="chip off" href="#/e/' + w.id + '">' + esc(w.id.replace(/-/g, " ")) + "</a>"; }).join("") + "</div>" : "<p>None right now.</p>");
   }
-
-  function statesView() {
-    var list = L.entries.filter(function (e) { return e.type === "state" || e.type === "union-territory"; });
-    var regions = C.REGIONS.concat(["Other"]);
-    return '<p class="crumbs"><a href="#/">Home</a> › States &amp; UTs</p><h1>States and union territories</h1>' +
-      '<p class="lead">' + list.filter(function (e) { return e.type === "state"; }).length + " states and " + list.filter(function (e) { return e.type === "union-territory"; }).length +
-      " union territories, grouped by region. Each will grow into its own section: languages, food, festivals, crafts, history, people, economy and politics.</p>" +
-      regions.map(function (r) {
-        var inR = list.filter(function (e) { return (e.region || "Other") === r; });
-        if (!inR.length) return "";
-        return "<h2>" + r + '</h2><div class="cards">' + inR.map(function (e) {
-          var n = L.entries.filter(function (o) { return o.states.indexOf(e.id) >= 0; }).length;
-          return '<a class="card" href="#/e/' + e.id + '"><span class="kind">' + esc(typeLabel[e.type]) + "</span>" + h("strong", {}, esc(e.title)) +
-            h("span", { class: "sum" }, esc(plain(e.facts["Known for"] || e.summary))) + h("span", { class: "count" }, "Capital: " + esc(plain(e.facts.Capital || "—")) + (n ? " · " + n + " linked" : "")) + "</a>";
-        }).join("") + "</div>";
-      }).join("");
-  }
-
-  function timeline(themeId) {
-    var list = L.entries.filter(function (e) { return e.start != null && (!themeId || e.theme === themeId); })
-      .sort(function (a, b) { return a.start - b.start; });
-    var used = L.themes.filter(function (t) { return L.entries.some(function (e) { return e.start != null && e.theme === t.id; }); });
-    return '<p class="crumbs"><a href="#/">Home</a> › Timeline</p><h1>Timeline</h1><p class="lead">Every entry with a date, oldest first. Dates before the Common Era are shown as BCE; early dates are approximate.</p>' +
-      '<div class="chips"><a class="chip' + (themeId ? "" : " on") + '" href="#/timeline">All</a>' + used.map(function (t) { return '<a class="chip' + (t.id === themeId ? " on" : "") + '" href="#/timeline/' + t.id + '">' + t.icon + " " + esc(t.title) + "</a>"; }).join("") + "</div>" +
-      '<ol class="tl">' + list.map(function (e) {
-        return '<li class="th-' + e.theme + '"><span class="yr">' + year(e.start) + (e.end != null ? " – " + year(e.end) : "") + '</span><a href="#/e/' + e.id + '">' + esc(e.title) + "</a>" +
-          ' <span class="kind">' + esc(typeLabel[e.type]) + '</span><span class="sum">' + esc(e.summary) + "</span></li>";
-      }).join("") + "</ol>";
-  }
-
   function search(q) {
     q = (q || "").trim().toLowerCase();
     document.getElementById("q").value = q;
     if (!q) return home();
     var words = q.split(/\s+/);
     var scored = L.entries.map(function (e) {
-      var title = e.title.toLowerCase(), hay = [e.title, e.summary, e.tags.join(" "), e.region, JSON.stringify(e.facts), e.body].join(" ").toLowerCase();
-      var s = 0;
-      words.forEach(function (w) { if (title.indexOf(w) >= 0) s += 5; if (e.tags.join(" ").toLowerCase().indexOf(w) >= 0) s += 3; if (hay.indexOf(w) >= 0) s += 1; else s -= 100; });
+      var title = e.title.toLowerCase(), tags = e.tags.join(" ").toLowerCase();
+      var hay = [e.title, e.summary, tags, e.region, JSON.stringify(e.facts), e.body].join(" ").toLowerCase(), s = 0;
+      words.forEach(function (w) { if (title.indexOf(w) >= 0) s += 5; if (tags.indexOf(w) >= 0) s += 3; if (hay.indexOf(w) >= 0) s += 1; else s -= 100; });
       return { e: e, s: s };
     }).filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; });
-    return '<p class="crumbs"><a href="#/">Home</a> › Search</p><h1>Results for “' + esc(q) + "”</h1>" + cards(scored.map(function (x) { return x.e; }));
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › Search</p><h1>“' + esc(q) + '”</h1><p class="muted">' + scored.length + " results</p>" + items(scored.map(function (x) { return x.e; }));
   }
 
-  function wanted() {
-    return '<p class="crumbs"><a href="#/">Home</a> › Help wanted</p><h1>Help wanted</h1><p class="lead">Topics other entries already point to, but which nobody has written yet. Pick one: write it in a file, or open a suggestion with what you know and your sources.</p>' +
-      '<div class="tablewrap"><table><thead><tr><th>Topic</th><th>Wanted by</th></tr></thead><tbody>' + L.wanted.map(function (w) {
-        return '<tr><td><a href="#/e/' + w.id + '">' + esc(w.id.replace(/-/g, " ")) + "</a></td><td>" + w.wanted_by.map(function (x) { return '<a href="#/e/' + x + '">' + esc(titles[x]) + "</a>"; }).join(", ") + "</td></tr>";
-      }).join("") + "</tbody></table></div>";
+  // ---------------------------------------------------------------- timeline
+  function timeline(eraId) {
+    var era = C.ERAS.filter(function (e) { return e.id === eraId; })[0] || C.ERAS[0];
+    var inEra = L.entries.filter(function (e) {
+      if (e.start == null) return false;
+      var end = e.end != null ? e.end : e.start;
+      return e.start < era.to && end >= era.from;
+    }).sort(function (a, b) { return a.start - b.start; });
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › Timeline</p><h1>Timeline</h1>' +
+      '<p class="lead">Five thousand years in six eras. Each era gets equal width, so the crowded recent centuries stay readable. Bars are periods, dots are moments; hover for the name, click to open.</p>' +
+      '<div class="card tl-wrap" id="tl"></div>' +
+      '<div class="section-h"><h2>' + esc(era.title) + ' <span class="muted small">' + esc(era.span) + "</span></h2></div><p class=muted>" + esc(era.about) + " · " + inEra.length + " entries</p>" +
+      '<div class="tl-list">' + inEra.map(function (e) {
+        return '<div class="tl-row"' + tstyle(e.theme) + '><span class="yr">' + Timeline.span(e) + '</span><div><a href="#/e/' + e.id + '">' + esc(e.title) + "</a><span>" + esc(plain(e.summary)) + "</span></div></div>";
+      }).join("") + "</div>";
+    Timeline.draw(document.getElementById("tl"), {
+      entries: L.entries.filter(function (e) { return !isPlace(e) && e.type !== "month-log"; }), themes: L.themes, era: era.id,
+      onEra: function (id) { location.hash = "#/timeline/" + id; },
+      onOpen: function (id) { location.hash = "#/e/" + id; }
+    });
   }
 
   function about() {
-    return '<p class="crumbs"><a href="#/">Home</a> › About</p><h1>About &amp; contribute</h1>' +
-      "<p class=lead>Understanding India is an open library built from openly available sources: government records, census and survey data, encyclopaedias, books and archives. It aims to explain, not to take sides.</p>" +
-      "<h2>How each entry is marked</h2><ul>" + Object.keys(C.STATUS).map(function (k) { return "<li>" + badge(k) + " " + esc(C.STATUS[k].note) + "</li>"; }).join("") + "</ul>" +
-      "<h2>Ways to add</h2><ol><li><strong>Suggest an entry</strong> with a short form — no coding: <a target=_blank rel=noopener href=\"" + issueUrl("1_add_entry.yml", "Add: ") + "\">open the form</a>.</li>" +
-      "<li><strong>Report a mistake</strong> from any entry's page.</li>" +
-      "<li><strong>Edit directly</strong>: every entry is a plain text file. Use “Edit this entry” on GitHub, or copy a file, change it, and open a pull request.</li></ol>" +
-      "<h2>Ground rules</h2><ul><li>Every entry lists its sources; no invented numbers.</li><li>On politics and contested history, give each side's own account and the evidence; keep fact and claim apart.</li><li>On faith and tradition, describe what the tradition itself says and what it means to people, respectfully.</li><li>Plain words first.</li></ul>" +
-      '<p><a href="https://github.com/' + C.REPO + '/blob/' + C.BRANCH + '/CONTRIBUTING.md" target="_blank" rel="noopener">Full contributor guide</a></p>';
+    app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › About</p><div class="page"><div class="prose"><h1>About</h1>' +
+      "<p class=lead>Understanding India is an open library built from openly available sources — government records, census and survey data, encyclopaedias, books and archives. It aims to explain, not to take sides.</p>" +
+      "<h2>How reliable is each entry?</h2><ul>" + Object.keys(C.STATUS).map(function (k) { return "<li>" + badge(k) + " " + esc(C.STATUS[k].note) + "</li>"; }).join("") + "</ul>" +
+      "<h2>Add to it</h2><ol><li><b>Suggest an entry</b> with a short form, no coding: use “Suggest an entry” at the top.</li><li><b>Report a mistake</b> from any entry.</li><li><b>Edit directly</b>: every entry is a plain text file on GitHub.</li></ol>" +
+      "<h2>Ground rules</h2><ul><li>Every entry lists its sources; no invented numbers.</li><li>Politics and contested history: each side's own account, with the evidence; fact and claim kept apart.</li><li>Faith and tradition: what the tradition itself says and what it means to people, respectfully.</li><li>Plain words first.</li></ul>" +
+      '<p><a href="https://github.com/' + C.REPO + "/blob/" + C.BRANCH + '/CONTRIBUTING.md" target="_blank" rel="noopener">Contributor guide</a></p></div></div>';
   }
+  function notFound() { app.innerHTML = '<h1>Not found</h1><p><a href="#/">Back to the map</a></p>'; }
 
-  function notFound() { return '<h1>Not found</h1><p><a href="#/">Back home</a></p>'; }
-
-  // ---------------------------------------------------------------- routing
+  // ---------------------------------------------------------------- routing and chrome
   function route() {
-    var p = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
-    var html;
-    if (!p[0]) html = home();
-    else if (p[0] === "t") html = theme(p[1], p[2]);
-    else if (p[0] === "e") html = entry(p[1]);
-    else if (p[0] === "states") html = statesView();
-    else if (p[0] === "timeline") html = timeline(p[1]);
-    else if (p[0] === "search") html = search(p.slice(1).join("/"));
-    else if (p[0] === "wanted") html = wanted();
-    else if (p[0] === "about") html = about();
-    else html = notFound();
-    app.innerHTML = html;
+    var raw = location.hash.replace(/^#\/?/, ""), p = decodeURIComponent(raw.split("#")[0]).split("/");
+    var anchor = raw.split("#")[1];
+    document.getElementById("maptip").style.display = "none";
+    if (!p[0]) home();
+    else if (p[0] === "map") home(p[1]);
+    else if (p[0] === "e") entryPage(p[1]);
+    else if (p[0] === "t") themePage(p[1], p[2]);
+    else if (p[0] === "timeline") timeline(p[1]);
+    else if (p[0] === "explore" || p[0] === "wanted") explore();
+    else if (p[0] === "search") search(p.slice(1).join("/"));
+    else if (p[0] === "about") about();
+    else notFound();
+    var top = p[0] === "map" ? "" : p[0];
+    document.querySelectorAll("nav.main a").forEach(function (a) { a.classList.toggle("on", a.dataset.nav === top || (top === "e" && a.dataset.nav === "" && isPlace(byId[p[1]]))); });
+    var themeOn = p[0] === "t" ? p[1] : p[0] === "e" && byId[p[1]] ? byId[p[1]].theme : "";
+    document.querySelectorAll("nav.themes a").forEach(function (a) { a.classList.toggle("on", a.dataset.theme === themeOn); });
     var h1 = app.querySelector("h1");
-    document.title = (h1 && p[0] ? h1.textContent + " · " : "") + "Understanding India";
-    window.scrollTo(0, 0);
+    document.title = (p[0] && p[0] !== "map" && h1 ? h1.textContent + " · " : "") + "Understanding India";
+    if (anchor) { var t = document.getElementById(anchor); if (t) { t.scrollIntoView(); return; } }
+    if (p[0] !== "map") window.scrollTo(0, 0);
   }
 
   document.getElementById("searchForm").addEventListener("submit", function (ev) {
     ev.preventDefault(); location.hash = "#/search/" + encodeURIComponent(document.getElementById("q").value);
   });
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var root = document.documentElement, dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+  });
+  document.getElementById("suggest").href = issueUrl("1_add_entry.yml", "Add: ");
 
   fetch("data/library.json").then(function (r) { return r.json(); }).then(function (data) {
     L = data;
     L.entries.forEach(function (e) { byId[e.id] = e; titles[e.id] = e.title; });
+    L.themes.forEach(function (t) { themeById[t.id] = t; });
     Object.keys(L.types).forEach(function (k) { typeLabel[k] = L.types[k].label; });
-    document.getElementById("built").textContent = "Library built " + L.built;
+    document.getElementById("themenav").innerHTML = L.themes.map(function (t) {
+      return '<a href="#/t/' + t.id + '" data-theme="' + t.id + '"' + tstyle(t.id) + ">" + esc(t.title) + "</a>";
+    }).join("");
+    document.getElementById("built").textContent = "library built " + L.built;
     window.addEventListener("hashchange", route);
     route();
-  }).catch(function () {
-    app.innerHTML = "<h1>Couldn't load the library</h1><p>Run <code>python3 tools/build.py</code>, then serve the <code>site/</code> folder (for example <code>cd site && python3 -m http.server 8000</code>).</p>";
+  }).catch(function (err) {
+    console.error(err);
+    app.innerHTML = "<h1>Couldn't load the library</h1><p>Run <code>python3 tools/build.py</code>, then serve the <code>site/</code> folder.</p>";
   });
 })();

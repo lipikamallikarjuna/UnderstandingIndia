@@ -240,7 +240,7 @@ def cmd_types():
     themes = load_json("themes.json")
     types = load_json("types.json")
     for t in themes:
-        print("\n%s %s  (content/%s/)" % (t["icon"], t["title"], t["id"]))
+        print("\n%s  (content/%s/)" % (t["title"], t["id"]))
         for ty in t["types"]:
             d = types[ty]
             print("  %-22s needs: %s" % (ty, ", ".join(d["required"]) or "-"))
