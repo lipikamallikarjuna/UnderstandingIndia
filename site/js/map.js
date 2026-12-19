@@ -40,8 +40,57 @@
     }
   };
 
+  // Real map: state outlines traced from the Survey of India political map (data/india-map.json).
+  var SMALL = ["chandigarh", "delhi", "puducherry", "lakshadweep", "dadra-and-nagar-haveli-and-daman-and-diu", "goa", "sikkim", "tripura"];
+  function drawShapes(host, o) {
+    var mode = MODES[o.mode] || MODES.region, counts = o.counts || {}, geo = o.geo;
+    var svg = el("svg", { viewBox: geo.viewBox.join(" "), class: "india shapes", role: "img", "aria-label": "Map of India's states and union territories" }, host);
+    var tip = document.getElementById("maptip"), byId = {};
+    o.places.forEach(function (p) { byId[p.id] = p; });
+    var gShapes = el("g", {}, svg), gMarks = el("g", {}, svg);
+    function wire(node, p) {
+      var ut = p.type === "union-territory";
+      node.addEventListener("pointermove", function (ev) {
+        var cap = p.facts && p.facts.Capital ? String(p.facts.Capital).replace(/\[\[([a-z0-9-]+)(\|[^\]]+)?\]\]/g, function (_, i) { return (byId[i] || {}).title || i.replace(/-/g, " "); }).split(" (")[0] : "";
+        tip.innerHTML = "<b>" + MD.esc(p.title) + "</b>" + (ut ? "Union territory" : "State") + (cap ? " · capital " + MD.esc(cap) : "") +
+          (counts[p.id] ? "<br>" + counts[p.id] + (counts[p.id] === 1 ? " entry" : " entries") + " in the library" : "");
+        tip.style.display = "block";
+        tip.style.left = Math.min(ev.clientX + 14, window.innerWidth - tip.offsetWidth - 8) + "px";
+        tip.style.top = (ev.clientY + 14) + "px";
+        node.classList.add("hover");
+      });
+      node.addEventListener("pointerleave", function () { tip.style.display = "none"; node.classList.remove("hover"); });
+      node.addEventListener("click", function () { tip.style.display = "none"; (o.onSelect || o.onOpen)(p.id); });
+      node.addEventListener("dblclick", function () { if (o.onOpen) o.onOpen(p.id); });
+      node.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); (o.onSelect || o.onOpen)(p.id); } });
+    }
+    Object.keys(geo.states).forEach(function (id) {
+      var p = byId[id]; if (!p) return;
+      var path = el("path", { d: geo.states[id], class: "st" + (o.selected === id ? " sel" : ""), tabindex: 0, role: "button", "aria-label": p.title, style: "fill:" + mode.colour(p, counts) }, gShapes);
+      wire(path, p);
+    });
+    // small places get a round marker so they can be found and clicked
+    if (!o.compact) SMALL.forEach(function (id) {
+      var p = byId[id], path = gShapes.querySelector('[aria-label="' + (p ? p.title.replace(/"/g, "") : "") + '"]');
+      if (!p || !path) return;
+      // scattered places (Puducherry's enclaves) get the marker on their largest piece
+      var rings = geo.states[id].split("M").filter(Boolean).sort(function (a, b2) { return b2.length - a.length; });
+      var probe = id === "lakshadweep" ? path : el("path", { d: "M" + rings[0] }, gMarks);
+      var b = probe.getBBox(), r = id === "lakshadweep" ? 14 : 9;
+      if (probe !== path) gMarks.removeChild(probe);
+      var c = el("circle", { cx: b.x + b.width / 2, cy: b.y + b.height / 2, r: r, class: "mk" + (o.selected === id ? " sel" : ""), tabindex: -1, style: "fill:" + mode.colour(p, counts) }, gMarks);
+      wire(c, p);
+    });
+    var sel = gShapes.querySelector(".sel"); if (sel) gShapes.appendChild(sel);
+  }
+
   function draw(host, o) {
     host.innerHTML = "";
+    if (o.geo) {
+      drawShapes(host, o);
+      if (!o.compact) legend(host, MODES[o.mode] || MODES.region, true);
+      return;
+    }
     var mode = MODES[o.mode] || MODES.region, counts = o.counts || {};
     var cols = 9, rows = 8, W = cols * (S + G) - G + PAD * 2, H = rows * (S + G) - G + PAD * 2;
     var svg = el("svg", { viewBox: "0 0 " + W + " " + H, class: "india", role: "img", "aria-label": "Tile map of India's states and union territories" }, host);
@@ -83,13 +132,14 @@
     // selected tile on top so its outline isn't covered
     var sel = svg.querySelector(".sel"); if (sel) svg.appendChild(sel);
 
-    if (!o.compact) {
-      var L = document.createElement("div"); L.className = "legend";
-      L.innerHTML = mode.legend().map(function (x) { return '<span><i style="background:' + x[0] + '"></i>' + MD.esc(x[1]) + "</span>"; }).join("") +
-        '<span><i style="background:var(--tile);border-radius:50%"></i>round = union territory</span>';
-      host.appendChild(L);
-    }
+    if (!o.compact) legend(host, mode, false);
     return svg;
+  }
+  function legend(host, mode, shapes) {
+    var L = document.createElement("div"); L.className = "legend";
+    L.innerHTML = mode.legend().map(function (x) { return '<span><i style="background:' + x[0] + '"></i>' + MD.esc(x[1]) + "</span>"; }).join("") +
+      (shapes ? '<span><i style="background:var(--tile);border-radius:50%"></i>circle = small state or UT</span>' : '<span><i style="background:var(--tile);border-radius:50%"></i>round = union territory</span>');
+    host.appendChild(L);
   }
 
   window.IndiaMap = { draw: draw, MODES: MODES };

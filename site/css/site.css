@@ -106,6 +106,12 @@ svg.india { width: 100%; height: auto; max-height: calc(100vh - 290px); min-heig
 .tile:hover rect, .tile:focus rect { stroke: var(--sel); stroke-width: 2.5; }
 .tile.sel rect { stroke: var(--sel); stroke-width: 3.5; }
 .tile.dark text { fill: #fbf8f2; }
+svg.shapes .st { stroke: var(--surface); stroke-width: 1.6; stroke-linejoin: round; cursor: pointer; outline: none; transition: filter .12s; }
+svg.shapes .st.hover, svg.shapes .st:focus { filter: brightness(.92) saturate(1.15); stroke: var(--sel); stroke-width: 2.4; }
+svg.shapes .st.sel { stroke: var(--sel); stroke-width: 4; }
+svg.shapes .mk { stroke: var(--sel); stroke-width: 1.8; cursor: pointer; }
+svg.shapes .mk.sel { stroke-width: 4; }
+#minimap svg.shapes .st { stroke-width: 1.2; }
 .maptip { position: fixed; z-index: 60; pointer-events: none; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); border-radius: 10px; padding: 7px 10px; font-size: 13px; max-width: 260px; display: none; }
 .maptip b { display: block; }
 

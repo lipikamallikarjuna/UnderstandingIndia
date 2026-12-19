@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .claude/settings.local.json
+
+# Source maps (large; not ours to redistribute)
+*.pdf
+data_raw/

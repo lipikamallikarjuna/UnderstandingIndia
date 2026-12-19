@@ -1,6 +1,6 @@
 // Understanding India — the browsing app. Reads data/library.json (built by tools/build.py).
 (function () {
-  var C = window.CONFIG, esc = MD.esc, L = null, byId = {}, titles = {}, typeLabel = {}, themeById = {};
+  var C = window.CONFIG, esc = MD.esc, L = null, GEO = null, byId = {}, titles = {}, typeLabel = {}, themeById = {};
   var app = document.getElementById("app");
   var state = { mapMode: "region" };
 
@@ -50,12 +50,12 @@
       L.entries.length + "</b><span>entries</span></div></div></div>" +
       '<div class="home"><div class="card mapcard"><div class="maptools"><b>Choose a state</b><label>Colour by <select id="mapMode">' +
       Object.keys(IndiaMap.MODES).map(function (k) { return '<option value="' + k + '"' + (k === state.mapMode ? " selected" : "") + ">" + IndiaMap.MODES[k].label + "</option>"; }).join("") +
-      '</select></label></div><div id="map"></div><p class="mapnote">Each tile is one state or union territory, placed roughly where it lies. A true-shape map will replace it.</p></div>' +
+      '</select></label></div><div id="map"></div><p class="mapnote">' + (GEO ? "Boundaries traced from the Survey of India's Political Map of India (January 2026). Click a state to see it here; double-click to open it." : "Each tile is one state or union territory, placed roughly where it lies.") + '</p></div>' +
       '<div class="panel">' + (sel ? panel(sel) : welcome()) + "</div></div>" +
       '<div class="section-h"><h2>Explore by theme</h2><a href="#/explore" class="small">Everything →</a></div>' + themeGrid();
     app.innerHTML = html;
     IndiaMap.draw(document.getElementById("map"), {
-      places: P, mode: state.mapMode, selected: selected, counts: counts(),
+      places: P, mode: state.mapMode, selected: selected, counts: counts(), geo: GEO,
       onSelect: function (id) { location.hash = "#/map/" + id; },
       onOpen: function (id) { location.hash = "#/e/" + id; }
     });
@@ -98,7 +98,7 @@
       '<section><h2>About ' + esc(p.title) + '</h2><div class="prose">' + MD.render(p.body, titles) + "</div></section>" +
       sourcesBlock(p) + "</div>" + sideBlock(p, true) + "</div>";
     app.innerHTML = html;
-    IndiaMap.draw(document.getElementById("minimap"), { places: places(), mode: "region", selected: p.id, compact: true, onOpen: function (id) { location.hash = "#/e/" + id; } });
+    IndiaMap.draw(document.getElementById("minimap"), { places: places(), mode: "region", selected: p.id, compact: true, geo: GEO, onOpen: function (id) { location.hash = "#/e/" + id; } });
   }
 
   // ---------------------------------------------------------------- entry page
@@ -245,7 +245,11 @@
   });
   document.getElementById("suggest").href = issueUrl("1_add_entry.yml", "Add: ");
 
-  fetch("data/library.json").then(function (r) { return r.json(); }).then(function (data) {
+  Promise.all([
+    fetch("data/library.json").then(function (r) { return r.json(); }),
+    fetch("data/india-map.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  ]).then(function (res) {
+    var data = res[0]; GEO = res[1];
     L = data;
     L.entries.forEach(function (e) { byId[e.id] = e; titles[e.id] = e.title; });
     L.themes.forEach(function (t) { themeById[t.id] = t; });
