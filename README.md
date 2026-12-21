@@ -42,4 +42,4 @@ Each entry carries a status: **checked** against an official or primary source �
 | `docs/` | roadmap, open questions, glossary, trusted sources |
 
 ## Licences
-Copyright © 2026 Lipika Mallikarjuna. Code: AGPL-3.0-or-later (`LICENSE`). Written content: CC BY-SA 4.0 (`LICENSE-CONTENT.md`). Sources keep their own licences; this library links to them and summarises rather than copying.
+Copyright © 2026 Lipika Mallikarjuna. Code: Apache License 2.0 (`LICENSE`). Written content: CC BY-SA 4.0 (`LICENSE-CONTENT.md`). Sources keep their own licences; this library links to them and summarises rather than copying.

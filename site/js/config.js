@@ -1,6 +1,6 @@
 // Settings for the site.
 window.CONFIG = {
-  REPO: "lipikamallikarjuna/Understanding-India",
+  REPO: "lipikamallikarjuna/UnderstandingIndia",
   BRANCH: "main",
   STATUS: {
     "checked":   { label: "Checked",   note: "Checked against an official or primary source." },
