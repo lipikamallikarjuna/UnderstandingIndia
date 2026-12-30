@@ -19,6 +19,16 @@
     return '<a class="item" href="#/e/' + e.id + '"' + tstyle(e.theme) + "><small>" + esc(typeLabel[e.type] || e.type) + "</small><b>" + esc(e.title) + "</b><span>" + esc(plain(e.summary)) + "</span></a>";
   }
   function items(list) { return list.length ? '<div class="items">' + list.map(item).join("") + "</div>" : '<p class="muted">Nothing here yet.</p>'; }
+  // A long theme list on a place page is split by kind (food, festivals...), overview entries first.
+  function byKind(g) {
+    var first = function (list) { return list.slice().sort(function (a, b) { return (b.tags.indexOf("overview") >= 0) - (a.tags.indexOf("overview") >= 0); }); };
+    if (g.list.length <= 6) return items(first(g.list));
+    var kinds = [];
+    g.list.forEach(function (e) { if (kinds.indexOf(e.type) < 0) kinds.push(e.type); });
+    var size = function (k) { return g.list.filter(function (e) { return e.type === k; }); };
+    kinds.sort(function (a, b) { return size(b).length - size(a).length; });
+    return kinds.map(function (k) { return '<h3 class="kindhead">' + esc(typeLabel[k] || k) + "</h3>" + items(first(size(k))); }).join("");
+  }
   function linkedTo(id) {  // entries that point to this one, plus entries that list it as their place
     var set = {};
     (byId[id].linked_from || []).forEach(function (x) { set[x] = 1; });
@@ -64,7 +74,7 @@
   function welcome() {
     var ka = byId.karnataka;
     return '<div class="card"><span class="kind" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2)">Start here</span>' +
-      "<h2>Pick a state on the map</h2><p class=muted>Click a tile to see the state at a glance; open it for everything written about it so far. Union territories are the round tiles.</p>" +
+      "<h2>Pick a state on the map</h2><p class=muted>Click a state to see it at a glance; open it for everything written about it so far. The smallest ones have a circle to click.</p>" +
       (ka ? '<p>Most developed so far: <a href="#/map/karnataka">Karnataka</a>.</p>' : "") +
       "<h3>Or go by theme</h3><div class=chiplist>" + L.themes.map(function (t) { return '<a class="chip" href="#/t/' + t.id + '"' + tstyle(t.id) + ">" + esc(t.title) + "</a>"; }).join("") + "</div>" +
       '<h3>Or by time</h3><p class=small><a href="#/timeline">The timeline</a> runs from the Indus cities to today, era by era.</p></div>';
@@ -94,7 +104,7 @@
       '<div class="meta">' + badge(p.status) + " Updated " + esc(p.updated) + "</div></div>" +
       '<div id="minimap"></div></div></div>' +
       '<div class="page"><div>' +
-      (groups.length ? groups.map(function (g) { return '<section id="' + g.t.id + '"><h2>' + esc(g.t.title) + "</h2>" + items(g.list) + "</section>"; }).join("") : "") +
+      (groups.length ? groups.map(function (g) { return '<section id="' + g.t.id + '"><h2>' + esc(g.t.title) + "</h2>" + byKind(g) + "</section>"; }).join("") : "") +
       '<section><h2>About ' + esc(p.title) + '</h2><div class="prose">' + MD.render(p.body, titles) + "</div></section>" +
       sourcesBlock(p) + "</div>" + sideBlock(p, true) + "</div>";
     app.innerHTML = html;
@@ -108,7 +118,7 @@
     if (isPlace(e)) return placePage(e);
     var t = themeById[e.theme], type = L.types[e.type] || { required: [], suggested: [] };
     var keys = Object.keys(e.facts).filter(function (k) { return e.facts[k] !== ""; });
-    type.required.concat(type.suggested).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
+    if (e.tags.indexOf("overview") < 0) type.required.concat(type.suggested).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
     var when = e.start != null ? Timeline.span(e) : "";
     app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › <a href="#/t/' + t.id + '">' + esc(t.title) + '</a> › <a href="#/t/' + t.id + "/" + e.type + '">' + esc(typeLabel[e.type]) + "</a></p>" +
       '<div class="hero"' + tstyle(e.theme) + '><span class="kind">' + esc(typeLabel[e.type]) + (when ? " · " + when : "") + "</span><h1>" + esc(e.title) + "</h1><p>" + esc(plain(e.summary)) + "</p>" +

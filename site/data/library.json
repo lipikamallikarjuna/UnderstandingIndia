@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-30",
  "themes": [
   {
    "id": "land-and-people",
@@ -725,6 +725,7 @@
    ],
    "body": "The first state created on a linguistic basis: Andhra State was carved out of Madras State in 1953 after Potti Sriramulu died fasting for it. In 2014 its north-western part became [[telangana]].\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "ugadi",
     "vijayanagara-empire"
    ]
   },
@@ -1220,14 +1221,73 @@
    ],
    "body": "Bengaluru grew from [[kempegowda]]'s 1537 fort-town and the British **Cantonment** (from 1809) into the capital of [[karnataka]]. Public-sector giants (HAL, BEL, ITI, ISRO — see [[isro]]) made it a science city after 1947; from the 1980s it became the centre of India's [[it-services]] industry and later its start-up hub.\n\nRapid growth has strained its **water** (Cauvery supply and falling groundwater), **lakes** (see [[keres-tank-cascades]]), traffic and flooding. In 2025 the Greater Bengaluru Authority replaced the single BBMP with **five city corporations**.\n\nThis city is the subject of the author's **Bengaluru FEW-Nexus Model** — a food–energy–water digital twin: https://github.com/lipikamallikarjuna/FEW-NexusModelBengaluru\n",
    "linked_from": [
+    "bengaluru-karaga",
     "isro",
     "it-services",
+    "jolada-rotti-oota",
+    "kadalekai-parishe",
     "karnataka",
     "karnataka-government",
     "kempegowda",
     "keres-tank-cascades",
     "m-visvesvaraya",
     "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "bengaluru-karaga",
+   "path": "content/traditions/festivals/karnataka/bengaluru-karaga.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Bengaluru Karaga",
+   "type": "festival",
+   "summary": "The old city's night procession for Draupadi, led by the Thigala community, with a flower-covered pot that must never fall.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Bengaluru",
+    "goddess",
+    "shared traditions"
+   ],
+   "related": [
+    "bengaluru",
+    "karnataka-festivals",
+    "kempegowda"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Chaitra, ending at the full moon — March or April",
+    "Where": "Dharmaraya Swamy temple, Thigalarpete, [[bengaluru]]",
+    "What it marks": "Draupadi's yearly return to her warrior sons"
+   },
+   "sources": [
+    {
+     "title": "Sahapedia — Bengaluru Karaga, folk origins and rituals",
+     "url": "https://www.sahapedia.org/bengalurus-karaga-festival-folk-origins-and-rituals"
+    },
+    {
+     "title": "Down To Earth (2026) — Why the Thigala community worships Draupadi",
+     "url": "https://www.downtoearth.org.in/environment/why-bengalurus-thigala-community-worships-draupadi-protects-nature-through-karaga-festival"
+    },
+    {
+     "title": "Wikipedia — Bangalore Karaga",
+     "url": "https://en.wikipedia.org/wiki/Bangalore_Karaga"
+    },
+    {
+     "title": "Karnataka Tourism — Bengaluru Karaga",
+     "url": "https://karnatakatourism.org/experiences/bengaluru-karaga/"
+    }
+   ],
+   "body": "*Karaga* means a pot of unbaked clay. For the festival it holds the power of the goddess.\n\n## The story\nAs the Pandavas walked towards heaven, Draupadi fell behind and was threatened by the demon Timirasura. She took the form of Adi Shakti, the first power, and brought forth warriors, the **Veerakumaras**, who fought beside her. When they begged her not to leave, she promised to come back once a year. The festival is that visit.\n\n## What happens\n- It runs for about 11 days, with rites at the city's ponds and trees as well as the temple.\n- The priest prepares for months with a strict diet and training in a traditional gymnasium.\n- On the full-moon night, dressed as the goddess in bridal clothes, he carries the tall, jasmine-covered karaga on his head through the old city. Veerakumaras go with him, swords in hand.\n- The procession stops at the **dargah of Tawakkal Mastan**, an 18th-century Sufi saint.\n\n## Who keeps it\nThe Thigalas are known as gardeners. Many came from Tamil country, and Hyder Ali and Tipu Sultan drew on their skill for Lalbagh. The community sees itself as born of fire and descended from the Veerakumaras.\n\n## What it represents\nDivine power as a woman, a community's own origin, and a city's memory of its lakes and gardens.\n\n## How old is it?\nUnsettled. Claims run from 300 to 800 years. Sahapedia dates the present temple to the 18th or 19th century, thinks the festival is older, and notes a record from 1811.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-festivals"
    ]
   },
   {
@@ -1551,6 +1611,56 @@
    "body": "Birsa Munda led the Munda people against the loss of their land and forced labour, and started a religious reform movement. The Ulgulan (1899–1900) was put down and he died in Ranchi jail at about 25. His struggle led to the **Chota Nagpur Tenancy Act (1908)**, which restricted transfer of tribal land. His birthday, 15 November, is Jharkhand's foundation day and is marked nationally as *Janjatiya Gaurav Divas*.\n",
    "linked_from": [
     "freedom-struggle"
+   ]
+  },
+  {
+   "id": "bisi-bele-bath",
+   "path": "content/traditions/food/karnataka/bisi-bele-bath.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Bisi bele bath",
+   "type": "food",
+   "summary": "Hot rice and lentils cooked together with tamarind, ghee and a roasted spice mix; said to come from the Mysore palace.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Mysuru",
+    "rice"
+   ],
+   "related": [
+    "karnataka-food",
+    "mysore-pak",
+    "udupi-cuisine"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Mysuru, [[karnataka]]",
+    "Main ingredients": "Rice, toor dal, tamarind, ghee, spice powder"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bisi bele bath",
+     "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bath"
+    },
+    {
+     "title": "Onmanorama (2021) — Mysore bisi bele bath",
+     "url": "https://onmanorama.com/food/recipe/2021/03/09/mysore-bisi-bele-bath-recipe.html"
+    },
+    {
+     "title": "Wall Street Journal (2007), The Dish: Bisi Bele Bath",
+     "url": ""
+    }
+   ],
+   "body": "The name simply describes it: *bisi* (hot), *bele* (lentils), *bath* (a rice dish). An older name is *bisi bele huliyanna*, 'hot lentil sour rice', for its tamarind.\n\nRice and toor dal are cooked soft, then mixed with tamarind and a roasted spice powder that can include nutmeg and asafoetida. Ghee goes on top, with crisp *boondi* or papad beside it.\n\n## Where it comes from\nIt is said to have begun in the Mysore palace kitchens, first without vegetables, and to have reached the public through [[udupi-cuisine|Udupi]] restaurants, where vegetables were added. This is a widely repeated tradition; we have not found a palace record that confirms it.\n",
+   "linked_from": [
+    "karnataka-food",
+    "mysore-pak"
    ]
   },
   {
@@ -2026,7 +2136,8 @@
    ],
    "body": "Christianity has been in India since early times: Kerala's Saint Thomas Christians trace their church to the apostle Thomas in the 1st century CE. Christmas customs mix local and global: paper star lanterns in Kerala, Goan *kuswar* sweets, and week-long community feasts in the Christian-majority states of the Northeast. See [[christianity-in-india]].\n",
    "linked_from": [
-    "christianity-in-india"
+    "christianity-in-india",
+    "karnataka-festivals"
    ]
   },
   {
@@ -2158,6 +2269,57 @@
    ],
    "body": "Two former Portuguese territories joined into a single union territory in 2020.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": []
+  },
+  {
+   "id": "daiva-kola",
+   "path": "content/traditions/festivals/karnataka/daiva-kola.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Daiva kola (Bhuta kola)",
+   "type": "festival",
+   "summary": "Tulu Nadu's night-long ritual in which a guardian spirit enters a performer, dances, blesses, and answers people's troubles.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Tulu Nadu",
+    "ritual",
+    "spirits"
+   ],
+   "related": [
+    "yakshagana",
+    "kambala",
+    "mangalorean-food",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "December to May",
+    "Where": "Tulu Nadu: Dakshina Kannada and Udupi, coastal [[karnataka]], and Kasaragod in [[kerala]]",
+    "What it marks": "The bond between a village and its guardian spirits"
+   },
+   "sources": [
+    {
+     "title": "People's Archive of Rural India — Daivas, dance and divine intervention",
+     "url": "https://ruralindiaonline.org/articles/daivas-dance-and-divine-intervention"
+    },
+    {
+     "title": "Wikipedia — Buta Kola",
+     "url": "https://en.wikipedia.org/wiki/Buta_Kola"
+    }
+   ],
+   "body": "The *daivas* or *bhutas* are guardian spirits of land, family and village among Tulu speakers. A *kola* is the night they come. For those who take part this is worship, not a show.\n\n## The night\nThe performer, from a family with a hereditary right to the role, is anointed and painted while a relative sings the **paddana**, the spirit's life story in Tulu. He puts on anklets, a mask or crown, and a great halo of coconut leaves. When the spirit is believed to have entered him, he dances, often with fire.\n\n## Asking the daiva\nThen he sits, and people come forward with land disputes, illness, marriage worries and hopes for the harvest. The daiva answers. The ritual has long been a place where quarrels are heard in public.\n\n## Who the spirits are\n- **Panjurli**, the wild boar, and **Pilichamundi**, the tiger: animals a farmer feared.\n- **Jumadi**, both male and female.\n- **Koti and Chennayya**, twin heroes.\n- **Kordabbu**, a hero from a Dalit community. Many paddanas remember people killed unjustly by the powerful.\n- **Koragajja**, asked to help find lost things.\n\n## Caste and respect\nPerformers come mostly from communities such as the Pambada, now listed as Scheduled Castes, while hosts were usually landowners. For one night the order turns over: the landlord stands before the performer to be questioned and blessed. Outside the ritual, inequality has continued.\n\n## Words and dates\nSome scholars treat *daiva* and *bhuta* as the same; others say *bhuta* was used by outsiders to belittle the worship. Prof. B.A. Viveka Rai suggests the ritual was common from about the 15th century.\n",
+   "linked_from": [
+    "kambala",
+    "karnataka",
+    "karnataka-festivals",
+    "mangalorean-food"
+   ]
   },
   {
    "id": "2026-12",
@@ -2317,7 +2479,9 @@
     }
    ],
    "body": "Homes are lit with lamps (*diyas*), people wear new clothes, share sweets and, in many places, worship Lakshmi, goddess of prosperity.\n\n**What it means, region by region**\n- In much of the north: Rama's return to Ayodhya after defeating Ravana (see [[vishnu]]).\n- In the south: Krishna's (or Satyabhama's) victory over the demon Narakasura — *Naraka Chaturdashi*.\n- In Bengal and Odisha: worship of Kali.\n- For [[jainism]]: the nirvana of Mahavira.\n- For [[sikhism]]: *Bandi Chhor Divas*, the release of Guru Hargobind from prison.\n- For many merchants: the start of the new financial year (new account books).\n",
-   "linked_from": []
+   "linked_from": [
+    "karnataka-festivals"
+   ]
   },
   {
    "id": "dmk",
@@ -2507,7 +2671,8 @@
    ],
    "body": "After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad, Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].\n",
    "linked_from": [
-    "islam-in-india"
+    "islam-in-india",
+    "karnataka-festivals"
    ]
   },
   {
@@ -2618,7 +2783,9 @@
     }
    ],
    "body": "Ganesha is invoked first in prayers, ceremonies and even the first page of a book. His large head stands for wisdom, the big ears for listening, the broken tusk for sacrifice (tradition says he broke it to write down the Mahabharata), and the mouse for mastery over desire.\n\n**Ganesh Chaturthi** became a public, community festival in Pune in 1893, when **Bal Gangadhar Tilak** used it to bring people together across castes at a time when British rules restricted political gatherings — a clear example of tradition used for the [[freedom-struggle]].\n",
-   "linked_from": []
+   "linked_from": [
+    "gowri-ganesha"
+   ]
   },
   {
    "id": "general-election-2024",
@@ -2760,6 +2927,53 @@
     "how-government-is-layered",
     "indian-national-congress",
     "karnataka"
+   ]
+  },
+  {
+   "id": "gowri-ganesha",
+   "path": "content/traditions/festivals/karnataka/gowri-ganesha.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Gowri-Ganesha habba",
+   "type": "festival",
+   "summary": "Two linked days in Karnataka: Gowri comes to her parents' home, and her son Ganesha arrives the next day to take her back.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "goddess",
+    "family"
+   ],
+   "related": [
+    "ganesha",
+    "karnataka-festivals",
+    "shiva"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Third and fourth days of bright Bhadrapada — August or September",
+    "Where": "[[karnataka]]",
+    "What it marks": "Gowri's visit home, and [[ganesha]]'s birthday"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gauri Habba",
+     "url": "https://en.wikipedia.org/wiki/Gauri_Habba"
+    },
+    {
+     "title": "Udayavani — Gowri Festival, a festival that reflects love between mother and child",
+     "url": "https://udayavani.com/english-news/gowri-festival-a-festival-that-reflects-love-between-mother-and-child"
+    }
+   ],
+   "body": "Much of India celebrates Ganesha Chaturthi. In Karnataka it begins a day earlier, with his mother.\n\n## Day one: Gowri\nGowri (Parvati) is welcomed as any married daughter coming home would be. Women worship her image, made of clay or turmeric, under a canopy of banana stems and mango leaves. This is the **Swarna Gowri vrata**. A thread with sixteen knots is tied on the right wrist.\n\n**Baagina.** Women exchange winnowing trays filled with turmeric, kumkum, bangles, a comb, a small mirror, a blouse piece, coconut, grains and jaggery. One goes to the goddess first, and the rest to married women.\n\n**The parents' home.** A married woman's parents and brothers send her gifts or money for the worship. The word for that home, *tavaru mane*, carries much feeling in Kannada.\n\n## Day two: Ganesha\nClay images of [[ganesha]] are brought home, worshipped with sweets such as *kadubu*, and later immersed in water. Neighbourhoods also set up large public images.\n\n## What it represents\nThe goddess is treated as a daughter of the house. The festival honours a married woman's lasting tie to the family she was born in.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-festivals"
    ]
   },
   {
@@ -3261,7 +3475,7 @@
    "type": "textile-and-clothing",
    "summary": "A cotton-silk saree from Ilkal in north Karnataka, known for its red 'tope teni' pallu joined by a unique interlocking technique.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "",
    "states": [
     "karnataka"
@@ -3272,24 +3486,33 @@
     "GI"
    ],
    "related": [
-    "saree"
+    "saree",
+    "kasuti",
+    "karnataka-clothing"
    ],
    "start": null,
    "end": null,
    "facts": {
     "Region": "Ilkal, Bagalkot district, [[karnataka]]",
     "Material": "Cotton body, silk border and pallu",
-    "GI tag": "Yes"
+    "GI tag": "Yes (2007)"
    },
    "sources": [
+    {
+     "title": "Deccan Herald (2024) — GI-tagged saris of Karnataka",
+     "url": "https://www.deccanherald.com/lifestyle/design/gi-tagged-saris-of-karnataka-3145009"
+    },
     {
      "title": "Wikipedia — Ilkal saree",
      "url": "https://en.wikipedia.org/wiki/Ilkal_saree"
     }
    ],
-   "body": "Woven in Ilkal (Bagalkot district) since at least the 8th century, the Ilkal saree uses a cotton body with a silk border and pallu. The pallu is joined to the body by the **tope teni** technique of interlocking threads. Its colours and *kasuti* embroidery motifs are part of north Karnataka's identity. It holds a GI tag.\n",
+   "body": "The everyday and wedding saree of north Karnataka: a cotton body, often checked or striped, with a broad red or maroon border and a red-and-white silk pallu.\n\n## What makes it an Ilkal\n- **Tope teni:** the threads of the body and the pallu are set up separately and joined loop by loop. It is the mark of a true Ilkal saree.\n- **The pallu:** solid bands of red with white between them, ending in shapes named after familiar things: *hanige* (comb), *koti kammli* (fort ramparts), *toputenne* (jowar heads) and *rampa* (hills).\n- **The borders:** a few fixed designs, such as *gomi*, *chikki paras* and *gaadi*.\n- **[[kasuti]]:** hand embroidery of chariots, elephants and lotuses, added to special pieces.\n\n## What it represents\nThe patterns are the north's own landscape: forts, hills and fields of jowar. Bridal sarees come in a red called *Giri Kumkum*, linked to the vermilion worn by the wives of priests.\n\n## History, and a disagreement\nIlkal is often said to have woven since the 8th century, but we have not found firm evidence for that date. Temple towers are often described as traditional on the pallu; a fourth-generation Ilkal weaver told the Deccan Herald they were added only about 50 years ago, borrowed from Kanchipuram.\n\n## The work\nA handloom saree takes about a week, and much of it is family work, with women taking a large part.\n",
    "linked_from": [
+    "jolada-rotti-oota",
     "karnataka",
+    "karnataka-clothing",
+    "kasuti",
     "saree"
    ]
   },
@@ -3868,7 +4091,8 @@
    "body": "Jainism teaches **ahimsa** (non-violence to all living beings), **anekantavada** (many-sidedness of truth) and **aparigraha** (non-attachment). Its two main traditions are Digambara and Svetambara. Though small in number, Jains have had a large influence on Indian trade, philanthropy, vegetarian food and ideas of non-violence that shaped [[mahatma-gandhi]].\n\nThe 57-foot statue of **Gommateshwara (Bahubali)** at Shravanabelagola in [[karnataka]] (about 983 CE) is among the world's largest monolithic statues; Chandragupta Maurya is said to have ended his life there as a Jain monk.\n",
    "linked_from": [
     "caste",
-    "diwali"
+    "diwali",
+    "mahamastakabhisheka"
    ]
   },
   {
@@ -4038,6 +4262,220 @@
    ]
   },
   {
+   "id": "jolada-rotti-oota",
+   "path": "content/traditions/food/karnataka/jolada-rotti-oota.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Jolada rotti oota",
+   "type": "food",
+   "summary": "North Karnataka's jowar-bread meal: a thin sorghum flatbread with stuffed brinjal, pulses, raw greens and dry chutney powders.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "North Karnataka",
+    "jowar"
+   ],
+   "related": [
+    "karnataka-food",
+    "millets",
+    "ragi-mudde",
+    "ilkal-saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "North [[karnataka]]",
+    "Main ingredients": "Jowar (sorghum), brinjal, pulses, groundnut, chilli"
+   },
+   "sources": [
+    {
+     "title": "Karnataka Tourism — North Karnataka food trail",
+     "url": "https://karnatakatourism.org/en/experiences/north-karnataka-food-trail"
+    },
+    {
+     "title": "Wikipedia — Jolada rotti",
+     "url": "https://en.wikipedia.org/wiki/Jolada_rotti"
+    },
+    {
+     "title": "Deccan Herald (2020) — Karnataka on a platter",
+     "url": "https://www.deccanherald.com/features/karnataka-on-a-platter-909319.html"
+    }
+   ],
+   "body": "*Jola* is jowar (sorghum), *rotti* is flatbread and *oota* is a meal. Jowar suits the dry plains of the north, which is why it is the daily bread there and [[ragi-mudde|ragi]] is further south.\n\n## On the plate\n- **Jolada rotti:** thin, unleavened and usually made without oil. A crisp, dried version, *kadak rotti*, keeps well and travels.\n- **Ennegai (yennegai):** small brinjals stuffed with spiced masala, the classic partner.\n- **Kalu palya:** a dry dish of whole pulses.\n- **Chutney pudi:** dry powders of groundnut (*shenga*), flax seed (*agasi*) or niger seed (*gurellu*), mixed with curd or ghee.\n- **Shenga holige:** a sweet flatbread filled with groundnut and jaggery, to finish.\n\n## Why it makes sense\nThe meal is built from what a dry-land farm grows: a hardy grain, pulses, oilseeds and chilli. It is filling and light on oil, and parts of it, the crisp rotti and the powders, last for weeks.\n\n## Where people eat it\nSimple eateries called *khanavalis* serve it across the north, and migrants have carried them to [[bengaluru]].\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-food",
+    "ragi-mudde"
+   ]
+  },
+  {
+   "id": "kadalekai-parishe",
+   "path": "content/traditions/festivals/karnataka/kadalekai-parishe.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Kadalekai Parishe",
+   "type": "festival",
+   "summary": "Bengaluru's groundnut fair at the Bull Temple, where farmers offer the first of their crop to Basava.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Bengaluru",
+    "fair",
+    "farmers"
+   ],
+   "related": [
+    "bengaluru",
+    "kempegowda",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Last Monday of Kartika — November or December",
+    "Where": "Basavanagudi, [[bengaluru]]",
+    "What it marks": "The first groundnut harvest"
+   },
+   "sources": [
+    {
+     "title": "Karnataka Tourism — Basavanagudi Kadalekai Parishe",
+     "url": "https://karnatakatourism.org/experiences/basavanagudi-kadalekai-parishe"
+    },
+    {
+     "title": "Deccan Herald — A fair grounded in tradition",
+     "url": "https://www.deccanherald.com/content/297763/a-fair-grounded-tradition.html"
+    }
+   ],
+   "body": "*Kadalekai* is groundnut and *parishe* is a fair. For about two days the streets around the Bull Temple fill with heaps of nuts: raw, roasted and boiled. Farmers come from Karnataka and neighbouring states to sell directly.\n\n## The legend\nWhen Basavanagudi was farmland, a bull kept raiding the groundnut fields. The farmers prayed to Basava, the bull [[shiva|Shiva]] rides, and promised him the first of each crop. The raids stopped, and [[kempegowda]] is said to have built the temple there in the 16th century.\n\n## What it represents\nA bargain between farmers and the god, kept every year. It is also one of the few days when the farming villages that Bengaluru grew over are visible again in the middle of the city.\n\nThe fair is often called 400 or 500 years old. We have not found an early record, so treat that as tradition.\n",
+   "linked_from": [
+    "karnataka-festivals"
+   ]
+  },
+  {
+   "id": "kodava-festivals",
+   "path": "content/traditions/festivals/karnataka/kodava-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Kailpodh, Kaveri Sankramana and Puthari",
+   "type": "festival",
+   "summary": "Kodagu's three great festivals: honouring weapons, the birth of the river Kaveri, and the first sheaf of new rice.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Kodagu",
+    "harvest",
+    "river"
+   ],
+   "related": [
+    "kodava-dress",
+    "kodava-food",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Early September; mid-October; November or December",
+    "Where": "Kodagu (Coorg), [[karnataka]]",
+    "What it marks": "The farming year of a people who were also soldiers"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2021) — Mand, the open-air temples of Kodagu",
+     "url": "https://www.deccanherald.com/india/karnataka/mand-the-open-air-temples-of-kodagu-948120.html"
+    },
+    {
+     "title": "Deccan Herald (2020) — Puthari, Kodagu's harvest festival",
+     "url": "https://www.deccanherald.com/india/karnataka/puthari-kodagus-harvest-festival-920820.html"
+    },
+    {
+     "title": "Karnataka Tourism — Kaveri Sankramana",
+     "url": "https://karnatakatourism.org/en/events/kaveri-sankramana"
+    }
+   ],
+   "body": "The Kodavas were traditionally rice farmers and soldiers who revere the river Kaveri. Each festival honours one part of that life.\n\n## Kailpodh (early September)\nOnce the paddy is transplanted, work pauses. Guns and *odi kathis* (broad blades) are cleaned, decorated with flowers and worshipped. People then gather on the village green to shoot at coconuts.\n\n## Kaveri Sankramana (about 17 October)\nAt **Talakaveri**, the river's source, water is said to well up in a small tank at an exact moment. Thousands come to see it and take some home. The river is a goddess, and this is her yearly return.\n\n## Puthari (November or December)\nThe name means 'new rice'.\n1. The family gathers at the *ainmane*, the ancestral house, after dusk.\n2. A woman with a lamp leads everyone to the field under the full moon.\n3. The eldest man cuts an odd number of sheaves, to cries of \"*Poli, poli, deva!*\", a prayer for plenty.\n4. The rice is carried home and placed before the sacred lamp.\n\nIn the days after come stick dances (*kolaata*), mock duels with canes and shields, and singers who go from house to house.\n\n## The mand\nMuch of this happens on the **mand**, a village green with an old tree, treated as an open-air temple.\n",
+   "linked_from": [
+    "karnataka-festivals",
+    "kodava-dress",
+    "kodava-food"
+   ]
+  },
+  {
+   "id": "kambala",
+   "path": "content/traditions/festivals/karnataka/kambala.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Kambala",
+   "type": "festival",
+   "summary": "Coastal Karnataka's buffalo races through flooded paddy fields: a harvest thanksgiving that became a competitive sport and a court case.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Tulu Nadu",
+    "sport",
+    "animals"
+   ],
+   "related": [
+    "daiva-kola",
+    "mangalorean-food",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "November to March",
+    "Where": "Dakshina Kannada and Udupi, coastal [[karnataka]]",
+    "What it marks": "Thanks after the paddy harvest"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kambala",
+     "url": "https://en.wikipedia.org/wiki/Kambala"
+    },
+    {
+     "title": "Supreme Court of India — judgment of 18 May 2023 (PDF)",
+     "url": "https://api.sci.gov.in/supremecourt/2016/1216/1216_2016_3_1501_44624_Judgement_18-May-2023.pdf"
+    },
+    {
+     "title": "Down To Earth (2023) — Jallikattu, Kambala can go on",
+     "url": "https://www.downtoearth.org.in/governance/jallikattu-kambala-can-go-on-in-tamil-nadu-and-karnataka-rules-supreme-court-89425"
+    },
+    {
+     "title": "India Code — Karnataka Koragas (Prohibition of Ajalu Practice) Act, 2000 (PDF)",
+     "url": "https://indiacode.nic.in/bitstream/123456789/7829/1/30_of_2000_%28e%29.pdf"
+    },
+    {
+     "title": "Deccan Herald — A voice of courage for the Koragas",
+     "url": "https://www.deccanherald.com/dh-changemakers/a-voice-of-courage-for-the-koragas-3337361"
+    }
+   ],
+   "body": "A pair of decorated buffaloes and a runner race down a track of mud and water.\n\n## From ritual to sport\nOlder kambalas were not contests. Landed families held them, pairs ran one at a time, and farmers thanked the gods for keeping their animals from disease. A winning pair once earned coconuts and bananas. Today committees organise more than 45 events a season, with set categories and gold or cash prizes.\n\n## The argument\n- **2014:** the Supreme Court banned *jallikattu* and similar events as cruel.\n- **2017:** Karnataka, like Tamil Nadu and Maharashtra, amended the law to allow its own tradition under rules.\n- **18 May 2023:** a five-judge bench upheld the three states' laws, and told officials to enforce the safeguards.\n\n**Supporters** say kambala is part of coastal identity, that the buffaloes are kept with great care, and that rules now prevent abuse. **Animal-welfare groups**, including PETA, say whipping and forced racing are cruel by nature, and said after the ruling that they would look at further legal steps.\n\n## A harder part of the history\nThe Koragas, among the most excluded communities of the coast, were made to spend the cold night before a kambala in the open (*pani kullunu*, 'sitting in the dew') and to run like buffaloes before the races. This was part of **Ajalu**, a set of degrading customs. The Karnataka Koragas (Prohibition of Ajalu Practice) Act, 2000 made it a crime, with or without the person's consent. The Deccan Herald reports that many Koragas are still struggling to break free of the system.\n",
+   "linked_from": [
+    "daiva-kola",
+    "karnataka",
+    "karnataka-festivals",
+    "mangalorean-food"
+   ]
+  },
+  {
    "id": "kannada",
    "path": "content/land-and-people/languages/kannada.md",
    "theme": "land-and-people",
@@ -4084,10 +4522,62 @@
    "linked_from": [
     "basavanna",
     "eighth-schedule-languages",
+    "kannada-rajyotsava",
     "karnataka",
     "kuvempu",
     "vachana-sahitya",
     "yakshagana"
+   ]
+  },
+  {
+   "id": "kannada-rajyotsava",
+   "path": "content/traditions/festivals/karnataka/kannada-rajyotsava.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Kannada Rajyotsava",
+   "type": "festival",
+   "summary": "1 November, the day Karnataka was formed in 1956: a people's festival of language more than of religion.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "language",
+    "state formation"
+   ],
+   "related": [
+    "karnataka",
+    "kannada",
+    "kuvempu",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "1 November",
+    "Where": "[[karnataka]], and Kannadigas everywhere",
+    "What it marks": "The joining of Kannada-speaking regions into one state"
+   },
+   "sources": [
+    {
+     "title": "Karnataka Tourism — Kannada Rajyotsava",
+     "url": "https://www.karnatakatourism.org/kannada-rajyotsava/"
+    },
+    {
+     "title": "Wikipedia — Karnataka Rajyotsava",
+     "url": "https://en.wikipedia.org/wiki/Karnataka_Rajyotsava"
+    },
+    {
+     "title": "Wikipedia — Unification of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Karnataka"
+    }
+   ],
+   "body": "On this day in 1956, Kannada-speaking areas of Bombay, Madras and Hyderabad were joined with Mysore. The state took the name Karnataka on 1 November 1973.\n\n## How it is kept\nThe red and yellow Kannada flag, designed by Ma. Ramamurthy in the 1960s, goes up on streets, vehicles and offices. The Chief Minister speaks, processions carry images of the goddess Bhuvaneshwari, and the state announces the **Rajyotsava Awards** for achievement in many fields.\n\n## The people behind it\nAluru Venkata Rao argued for one Kannada land from the early 1900s. Writers including [[kuvempu]] and K. Shivaram Karanth gave the movement its voice.\n\n## Why the name mattered\nAt first the whole state was called Mysore. Many in the north felt that described only the old princely state, and 'Karnataka' was chosen as a name for everyone.\n\n## What it represents\nBeing Kannadiga through [[kannada|language]], whatever one's religion or caste. It is also when debates about Kannada in schools, jobs and shop signs grow loudest.\n",
+   "linked_from": [
+    "karnataka-festivals"
    ]
   },
   {
@@ -4136,7 +4626,7 @@
    "type": "state",
    "summary": "Capital: Bengaluru. The Kannada-speaking Deccan state of Hampi, Mysuru Dasara, coffee, sandalwood and India's tech capital.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "South",
    "states": [],
    "tags": [
@@ -4180,11 +4670,15 @@
      "url": "https://thewire.in/politics/karnataka-dks-govt-expands-cabinet-with-19-new-ministers-no-woman-included"
     }
    ],
-   "body": "Karnataka brings together lands once ruled by the Kadambas, the Chalukyas of Badami, the Rashtrakutas, the Hoysalas, the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with Tulu, Konkani, Kodava, Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The **Ekikarana** (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.\n\n## Explore\n- **Traditions:** [[mysuru-dasara]], [[ugadi]], [[makar-sankranti]], [[yakshagana]], [[carnatic-music]], [[mysore-silk]], [[ilkal-saree]], [[ragi-mudde]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[basavanna]] and the [[vachana-sahitya]], [[kuvempu]], Purandara Dasa\n- **Fighters and builders:** [[kittur-chennamma]], [[kempegowda]], [[m-visvesvaraya]]\n- **Cities and economy:** [[bengaluru]], [[it-services]]\n",
+   "body": "Karnataka brings together lands once ruled by the Kadambas, the Chalukyas of Badami, the Rashtrakutas, the Hoysalas, the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with Tulu, Konkani, Kodava, Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The **Ekikarana** (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.\n\n## Explore\n- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]\n- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]\n- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]\n- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[basavanna]] and the [[vachana-sahitya]], [[kuvempu]], Purandara Dasa\n- **Fighters and builders:** [[kittur-chennamma]], [[kempegowda]], [[m-visvesvaraya]]\n- **Cities and economy:** [[bengaluru]], [[it-services]]\n",
    "linked_from": [
     "adi-shankaracharya",
     "basavanna",
     "bengaluru",
+    "bengaluru-karaga",
+    "bisi-bele-bath",
+    "daiva-kola",
+    "gowri-ganesha",
     "how-government-is-layered",
     "ilkal-saree",
     "indian-army",
@@ -4192,20 +4686,224 @@
     "isro",
     "jainism",
     "janata-dal-secular",
+    "jolada-rotti-oota",
+    "kadalekai-parishe",
+    "kambala",
     "kannada",
+    "kannada-rajyotsava",
+    "karnataka-clothing",
+    "karnataka-festivals",
+    "karnataka-food",
     "karnataka-government",
+    "kasuti",
     "kempegowda",
     "keres-tank-cascades",
     "kittur-chennamma",
+    "kodava-dress",
+    "kodava-festivals",
+    "kodava-food",
     "kuvempu",
+    "lambani-dress",
     "m-visvesvaraya",
+    "mahamastakabhisheka",
     "makar-sankranti",
+    "mangalorean-food",
+    "molakalmuru-saree",
+    "mysore-pak",
+    "mysore-peta",
     "mysore-silk",
+    "mysuru-dasara",
     "ragi-mudde",
+    "sankranti-in-karnataka",
+    "udupi-cuisine",
+    "ugadi",
     "vachana-sahitya",
     "vedanta",
     "vijayanagara-empire",
     "yakshagana"
+   ]
+  },
+  {
+   "id": "karnataka-festivals",
+   "path": "content/traditions/festivals/karnataka/karnataka-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Karnataka's festival year",
+   "type": "festival",
+   "summary": "A year of Karnataka's festivals, from sesame and jaggery in January to the groundnut fair in November, and what each one marks.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview"
+   ],
+   "related": [
+    "mysuru-dasara",
+    "ugadi",
+    "sankranti-in-karnataka",
+    "gowri-ganesha",
+    "bengaluru-karaga",
+    "daiva-kola",
+    "kambala",
+    "kodava-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year",
+    "Where": "All of [[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mysore Dasara",
+     "url": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+    },
+    {
+     "title": "Sahapedia — Bengaluru Karaga, folk origins and rituals",
+     "url": "https://www.sahapedia.org/bengalurus-karaga-festival-folk-origins-and-rituals"
+    },
+    {
+     "title": "Deccan Herald (2021) — Mand, the open-air temples of Kodagu",
+     "url": "https://www.deccanherald.com/india/karnataka/mand-the-open-air-temples-of-kodagu-948120.html"
+    },
+    {
+     "title": "Wikipedia — Kambala",
+     "url": "https://en.wikipedia.org/wiki/Kambala"
+    }
+   ],
+   "body": "Most dates follow the moon or the sun's path, so they shift from year to year in the ordinary calendar.\n\n| Time of year | Festival | What it marks |\n|---|---|---|\n| November to March | [[kambala]] | Buffalo races after the coastal paddy harvest |\n| December to May | [[daiva-kola]] | Tulu Nadu's guardian spirits visit and speak |\n| January | [[sankranti-in-karnataka]] | The harvest, the sun's turn north, kind words |\n| March or April | [[ugadi]] | New Year: the bitter and the sweet together |\n| March or April | [[bengaluru-karaga]] | Draupadi returns to her warrior sons |\n| August or September | [[gowri-ganesha]] | A mother visits her parents' home; her son fetches her |\n| September | [[kodava-festivals|Kailpodh]] | Weapons honoured once the paddy is planted |\n| September or October | [[mysuru-dasara]] | The goddess defeats Mahishasura |\n| October | [[kodava-festivals|Kaveri Sankramana]] | The river goddess rises at her source |\n| October or November | [[diwali]] | Lamps, and in many places worship of cattle |\n| 1 November | [[kannada-rajyotsava]] | The birth of the state |\n| November or December | [[kadalekai-parishe]] | The first groundnuts, offered to the bull |\n| November or December | [[kodava-festivals|Puthari]] | The new rice |\n| About every 12 years | [[mahamastakabhisheka]] | The great Bahubali statue is anointed |\n\nEid, Christmas and Jain and Buddhist days are kept across the state too: see [[eid-al-fitr]] and [[christmas-in-india]].\n\n## Three threads\n1. **Farming.** Sowing, harvest, cattle, rivers and first crops sit behind most of them.\n2. **The goddess.** As Chamundeshwari in Mysuru, Gowri in the home, Draupadi in Bengaluru and Kaveri in Kodagu.\n3. **Shared ground.** The Karaga procession stops at a Sufi saint's shrine, and [[daiva-kola]] tells of heroes from many castes.\n",
+   "linked_from": [
+    "bengaluru-karaga",
+    "daiva-kola",
+    "gowri-ganesha",
+    "kadalekai-parishe",
+    "kambala",
+    "kannada-rajyotsava",
+    "karnataka",
+    "kodava-festivals",
+    "mahamastakabhisheka",
+    "makar-sankranti",
+    "mysuru-dasara",
+    "sankranti-in-karnataka",
+    "ugadi"
+   ]
+  },
+  {
+   "id": "karnataka-food",
+   "path": "content/traditions/food/karnataka/karnataka-food.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Karnataka's food, region by region",
+   "type": "food",
+   "summary": "Ragi in the south, jowar in the north, rice and fish on the coast, pork and rice in the hills: the land decides the plate.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview"
+   ],
+   "related": [
+    "ragi-mudde",
+    "jolada-rotti-oota",
+    "udupi-cuisine",
+    "mangalorean-food",
+    "kodava-food",
+    "bisi-bele-bath",
+    "mysore-pak",
+    "millets"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of [[karnataka]]",
+    "Main ingredients": "Ragi, jowar, rice, pulses, coconut, chilli"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2020) — Karnataka on a platter",
+     "url": "https://www.deccanherald.com/features/karnataka-on-a-platter-909319.html"
+    },
+    {
+     "title": "Wikipedia — Karnataka cuisine",
+     "url": "https://en.wikipedia.org/wiki/Karnataka_cuisine"
+    },
+    {
+     "title": "Karnataka Tourism — North Karnataka food trail",
+     "url": "https://karnatakatourism.org/en/experiences/north-karnataka-food-trail"
+    }
+   ],
+   "body": "There is no single Karnataka cuisine. What people eat follows the soil and the rain, so the staple grain changes as you cross the state.\n\n## The regions\n| Region | Staple | What to know |\n|---|---|---|\n| South (Mysuru, Mandya, Hassan) | Ragi, rice | [[ragi-mudde]] with greens or mutton curry; [[bisi-bele-bath]]; [[mysore-pak]] |\n| North (Dharwad, Bagalkot, Vijayapura) | Jowar | [[jolada-rotti-oota]] with stuffed brinjal and dry chutney powders |\n| North-east (Kalaburagi, Raichur, Bidar) | Jowar, rice | Meat, spice and sorrel leaves, with Hyderabad and Andhra influence |\n| Central (around Chitradurga) | Groundnut country | Davanagere is known for its butter dosa |\n| Coast | Rice, fish, coconut | Two worlds side by side: temple-vegetarian [[udupi-cuisine]] and [[mangalorean-food]] |\n| Hills (Kodagu, Malnad) | Rice | [[kodava-food]]; steamed dumplings, wild greens, mushrooms and bamboo shoot |\n\n## What food says about people\n- **A greeting.** \"*Oota aayta?*\" (have you eaten?) is an everyday way of asking how someone is.\n- **Community as well as place.** In the same town, Lingayat and Jain kitchens are vegetarian while others are not. The Savji community of the north is known for fiery meat dishes; the Havyaka Brahmins of Malnad for *tambuli*, cooling yoghurt-based dishes made with herbs.\n- **A banana leaf for occasions.** Festival and wedding meals are served on one, with each dish in its own place.\n\n## Stories told about famous dishes\nThese are popular accounts, not documented history. *Rava idli* is credited to the Bengaluru restaurant MTR, making do with semolina when rice ran short in wartime. The *Maddur vada* is said to come from a railway vendor who flattened his fritters to fry them before an early train left.\n",
+   "linked_from": [
+    "bisi-bele-bath",
+    "jolada-rotti-oota",
+    "karnataka",
+    "kodava-food",
+    "mangalorean-food",
+    "mysore-pak",
+    "ragi-mudde",
+    "udupi-cuisine"
+   ]
+  },
+  {
+   "id": "kasuti",
+   "path": "content/traditions/textiles-and-clothing/karnataka/kasuti.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "Kasuti embroidery",
+   "type": "textile-and-clothing",
+   "summary": "North Karnataka's counted-thread embroidery of temples, chariots and tulsi plants, made to look the same on both sides.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "embroidery",
+    "North Karnataka",
+    "GI"
+   ],
+   "related": [
+    "ilkal-saree",
+    "karnataka-clothing",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Dharwad and north [[karnataka]]",
+    "Material": "Cotton or silk thread on handloom cloth, often the [[ilkal-saree]]",
+    "GI tag": "Yes"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kasuti",
+     "url": "https://en.wikipedia.org/wiki/Kasuti"
+    },
+    {
+     "title": "Incredible India (Government of India) — Kasuti embroidery",
+     "url": "https://www.incredibleindia.gov.in/en/karnataka/kasuti-embroidery"
+    },
+    {
+     "title": "Outlook Traveller — Kasuti, the GI-tagged embroidery",
+     "url": "https://www.outlooktraveller.com/explore/culture/kasuti-the-gi-tagged-geometric-embroidery-from-karnataka"
+    }
+   ],
+   "body": "The name is usually explained as *kai* (hand) and *suti* (cotton thread). The embroiderer draws nothing on the cloth: she counts its threads and builds the pattern stitch by stitch, without knots, so front and back match.\n\n## The four stitches\n- **Gavanti:** a double running stitch for lines; the most common.\n- **Murgi:** a zigzag, like steps.\n- **Neygi:** a running stitch that looks woven in.\n- **Menthi:** a cross-stitch, named after fenugreek seeds, used for filling.\n\n## What the patterns show\nMost come from worship and daily life: temple towers (*gopura*), the chariot and palanquin that carry a deity, lamps, conch shells, the *tulsi* plant in its stand, elephants, peacocks and the lotus. Some echo the *rangoli* drawn at the doorstep. Together they put a village's sacred world onto a saree.\n\nA black silk saree with kasuti, the **Chandrakali**, was a prized part of a bride's trousseau.\n\n## How old is it?\nTradition links it to the Chalukyas, who ruled from the 6th century, but that is a belief rather than a dated record. Women at the 17th-century Mysore court are said to have counted it among the 64 arts.\n\n## Today\nIt is slow work, and fewer people take it up. It now appears on blouses, dupattas and [[mysore-silk]] as well as Ilkal sarees.\n",
+   "linked_from": [
+    "ilkal-saree",
+    "karnataka",
+    "karnataka-clothing",
+    "lambani-dress"
    ]
   },
   {
@@ -4247,6 +4945,8 @@
    "body": "Kempegowda I, a feudatory of the [[vijayanagara-empire]], built a mud fort and town at Bengaluru in 1537, with *petes* (market areas) for different trades — many of which, such as Chickpete and Balepete, still exist. He and his successors built tanks such as Kempambudhi and Dharmambudhi to supply water (see [[keres-tank-cascades]]). Bengaluru's international airport and central bus station are named after him.\n",
    "linked_from": [
     "bengaluru",
+    "bengaluru-karaga",
+    "kadalekai-parishe",
     "karnataka",
     "keres-tank-cascades"
    ]
@@ -4431,6 +5131,111 @@
    ]
   },
   {
+   "id": "kodava-dress",
+   "path": "content/traditions/textiles-and-clothing/karnataka/kodava-dress.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "Kodava dress",
+   "type": "textile-and-clothing",
+   "summary": "Kodagu's wedding and festival dress: the men's kupya, sash and dagger, and the women's saree pleated at the back.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Kodagu",
+    "weddings"
+   ],
+   "related": [
+    "kodava-festivals",
+    "kodava-food",
+    "karnataka-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kodagu (Coorg), [[karnataka]]",
+    "Material": "Wool serge or cotton coat, silk sash; silk or cotton saree"
+   },
+   "sources": [
+    {
+     "title": "Kodagu First — Kuppya Chele: attire of a warrior culture",
+     "url": "https://www.kodagufirst.in/?p=47603"
+    },
+    {
+     "title": "Kodava Clan — Peeche kathi",
+     "url": "https://kodavaclan.com/kodaguheritage/peeche-kathi/"
+    },
+    {
+     "title": "Deccan Herald (2020) — Puthari, Kodagu's harvest festival",
+     "url": "https://www.deccanherald.com/india/karnataka/puthari-kodagus-harvest-festival-920820.html"
+    }
+   ],
+   "body": "Few communities in India have a dress so instantly their own. It is worn today at weddings, festivals and temple events.\n\n## Men\n- **Kupya:** a knee-length, half-sleeved wraparound coat, usually black.\n- **Chele:** a red and gold silk sash at the waist. It was once a much longer working cloth.\n- **Peeche kathi:** an ornamental dagger tucked into the sash.\n- **Odi kathi:** a broad, curved blade worn at the back on major occasions.\n- **Turban**, to complete the dress.\n\n**Black and white.** White is for the bridegroom, the temple or village head, and the dead. The Kodava historian Bacharaniyanda Appanna says coats were white until the British, who came in 1834, objected that they looked like priests' robes; black serge then became usual. This is one historian's account.\n\n## Women\nThe saree is pleated **at the back**, with the loose end brought round and secured at the front.\n- **The story:** when the river goddess Kaveri rushed away from the sage Agastya, her force pushed the women's pleats to the back.\n- **The practical reason given:** it left women free to work in the fields and climb.\n\nA married woman's **pathak**, a pendant with a cobra hood, is tied by her mother at the wedding for protection.\n\n## What it represents\nThe weapons recall a people who were soldiers as well as farmers, and they are honoured at [[kodava-festivals|Kailpodh]]. The river in the saree's story is the community's goddess.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-clothing",
+    "kodava-festivals",
+    "kodava-food"
+   ]
+  },
+  {
+   "id": "kodava-food",
+   "path": "content/traditions/food/karnataka/kodava-food.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Kodava food",
+   "type": "food",
+   "summary": "The hill cooking of Kodagu: pork curry soured with dark kachampuli, and rice steamed in many shapes.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Kodagu",
+    "rice",
+    "pork"
+   ],
+   "related": [
+    "karnataka-food",
+    "kodava-dress",
+    "kodava-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kodagu (Coorg), [[karnataka]]",
+    "Main ingredients": "Rice, pork, pepper, kachampuli, coconut, bamboo shoot, mushrooms"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2021) — Coorg's copious cuisine",
+     "url": "https://www.deccanherald.com/features/coorg-s-copious-cuisine-1018944.html"
+    },
+    {
+     "title": "Deccan Herald (2020) — Karnataka on a platter",
+     "url": "https://www.deccanherald.com/features/karnataka-on-a-platter-909319.html"
+    },
+    {
+     "title": "Wikipedia — Garcinia gummi-gutta",
+     "url": "https://en.wikipedia.org/wiki/Garcinia_gummi-gutta"
+    }
+   ],
+   "body": "The Kodavas were traditionally rice farmers and soldiers in forested hills, and their food shows both: rice from the valley, meat and wild greens from the forest.\n\n## The essentials\n- **Pandi curry:** pork cooked slowly with roasted, almost black spices. It is said to have begun with wild boar hunted to protect the paddy.\n- **Kachampuli:** the dark, thick, smoky vinegar that makes the dish. It is boiled down from the fruit of *Garcinia gummi-gutta*, a tree of the Western Ghats.\n- **Puttus:** rice in many forms. *Kadambuttu* are round dumplings, the usual partner of pandi curry; *paputtu* is steamed with milk and coconut; *noolputtu* are rice noodles.\n- **Akki rotti:** rice flatbread, a common breakfast.\n\n## Not only meat\nMonsoon brings bamboo shoots, wild mushrooms, ferns and colocasia leaves, all part of the traditional table.\n\n## Food and festival\nAt [[kodava-festivals|Puthari]], the harvest festival, families make *thambutt* (roasted rice flour with banana) and rice payasa from the new crop.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-food",
+    "kodava-dress",
+    "kodava-festivals"
+   ]
+  },
+  {
    "id": "kuvempu",
    "path": "content/people/kuvempu.md",
    "theme": "people",
@@ -4468,6 +5273,7 @@
    "body": "K.V. Puttappa, writing as Kuvempu, was the first Kannada writer to win the **Jnanpith Award** (1967), for *Sri Ramayana Darshanam*. His ideal of *vishwa manava* ('universal human') rejected caste and religious divisions; his novels *Kanuru Heggaditi* and *Malegalalli Madumagalu* portray Malnad life. He wrote *Jaya Bharata Jananiya Tanujate*, [[karnataka]]'s state song. He was also Vice-Chancellor of the University of Mysore.\n",
    "linked_from": [
     "kannada",
+    "kannada-rajyotsava",
     "karnataka"
    ]
   },
@@ -4557,6 +5363,57 @@
    "linked_from": []
   },
   {
+   "id": "lambani-dress",
+   "path": "content/traditions/textiles-and-clothing/karnataka/lambani-dress.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "Lambani dress and embroidery",
+   "type": "textile-and-clothing",
+   "summary": "The mirrored, coin-edged skirts, blouses and veils of Karnataka's Lambani (Banjara) women, and Sandur's GI-tagged embroidery.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "embroidery",
+    "Banjara",
+    "GI"
+   ],
+   "related": [
+    "karnataka-clothing",
+    "kasuti"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Sandur (Ballari) and Banjara settlements across [[karnataka]]",
+    "Material": "Cotton cloth and thread, mirrors, cowries, coins, beads",
+    "GI tag": "Yes (Sandur Lambani embroidery, registered 2010)"
+   },
+   "sources": [
+    {
+     "title": "Live History India — Lambani embroidery",
+     "url": "https://livehistoryindia.com/story/living-culture/lambani-embroidery"
+    },
+    {
+     "title": "Wikipedia — Lambada embroidery",
+     "url": "https://en.wikipedia.org/wiki/Lambada_embroidery"
+    },
+    {
+     "title": "Geographical Indications Registry — application 134",
+     "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/134"
+    }
+   ],
+   "body": "The Lambanis, also called Banjaras or Lambadis, were carriers who moved grain and salt across India with their cattle. Many now live in settlements called *tandas* in Karnataka, Telangana, Andhra Pradesh and Maharashtra.\n\n## The dress\n- **Phetiya:** a full, gathered skirt.\n- **Kanchali:** an embroidered, open-backed blouse.\n- **Head-cloth:** a long veil with a heavily worked border.\n\nReds and blues dominate, covered in geometric stitching and small mirrors.\n\n## What the pieces mean\nIn the accounts we found, **cowrie shells** stand for Lakshmi, goddess of prosperity, and **coins** are believed to ward off evil. Embroidered clothes and bags also formed part of a bride's trousseau. We have not found a reliable source for what the mirrors mean, so that is left open.\n\n## The craft\nAbout 14 kinds of stitch are used, along with patchwork. Women learn from older women, often sewing in groups. In Sandur, the Sandur Kushala Kala Kendra helps them sell their work, which earned a Geographical Indication in 2010.\n\n## A note on history\nWhere the community came from, and when it reached the Deccan, is debated. Accounts mention Rajasthan, and supply work for Mughal or Maratha armies.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-clothing"
+   ]
+  },
+  {
    "id": "madhya-pradesh",
    "path": "content/land-and-people/states/madhya-pradesh.md",
    "theme": "land-and-people",
@@ -4597,6 +5454,55 @@
    "body": "The 'heart of India'. Bhimbetka's rock paintings are among the oldest traces of human life in the subcontinent.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "chhattisgarh"
+   ]
+  },
+  {
+   "id": "mahamastakabhisheka",
+   "path": "content/traditions/festivals/karnataka/mahamastakabhisheka.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Mahamastakabhisheka of Shravanabelagola",
+   "type": "festival",
+   "summary": "About every twelve years, the 57-foot statue of Bahubali is bathed from above with water, milk, saffron and sandal.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Jain",
+    "Shravanabelagola"
+   ],
+   "related": [
+    "jainism",
+    "karnataka-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "About every 12 years; last in 2018, next expected in 2030",
+    "Where": "Shravanabelagola, Hassan district, [[karnataka]]",
+    "What it marks": "The consecration of the Bahubali statue, about 981 CE"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gommateshwara statue",
+     "url": "https://en.wikipedia.org/wiki/Gommateshwara_statue"
+    },
+    {
+     "title": "Wikipedia — Mahamastakabhisheka",
+     "url": "https://en.wikipedia.org/wiki/Mahamastakabhisheka"
+    },
+    {
+     "title": "University of Bonn, Jainism in Karnataka — Shravanabelagola",
+     "url": "https://www.ioa.uni-bonn.de/aik/de/forschung/projekte-1/jainism-in-karnataka-history-architecture-and-religion/image-database/karnataka-images/shravanabelgola"
+    }
+   ],
+   "body": "The name means 'great anointing of the head'. Priests and devotees climb a scaffold behind the statue and pour water, milk, sugarcane juice, saffron and other offerings over it.\n\n## Who Bahubali is\nIn [[jainism|Jain]] tradition Bahubali was a prince who defeated his brother Bharata in a contest for the kingdom. At the moment of victory he saw how empty it was, gave everything up, and stood in meditation so long that vines climbed his legs. The statue shows those vines.\n\n## The statue\nIt is cut from a single block of granite, 57 feet (17 m) high. It was commissioned by **Chavundaraya**, a minister and general of the Western Ganga kings. Dates given range from 981 to 983 CE.\n\n## What it represents\nA conqueror who chose to conquer himself: non-violence, letting go of possessions, and inner stillness. The figure is unclothed because he has given up everything.\n\n## The twelve-year cycle\nThe 2018 ceremony was described as the 88th since 981. Firm records of a regular cycle begin only in the late medieval period, so the earlier count is tradition.\n",
+   "linked_from": [
+    "karnataka-festivals"
    ]
   },
   {
@@ -4698,7 +5604,7 @@
    "type": "festival",
    "summary": "The mid-January harvest festival when the sun enters Capricorn, celebrated under many names.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "",
    "states": [],
    "tags": [
@@ -4706,7 +5612,10 @@
     "pongal",
     "harvest"
    ],
-   "related": [],
+   "related": [
+    "sankranti-in-karnataka",
+    "karnataka-festivals"
+   ],
    "start": null,
    "end": null,
    "facts": {
@@ -4722,7 +5631,62 @@
    "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n",
    "linked_from": [
     "bihu",
+    "sankranti-in-karnataka"
+   ]
+  },
+  {
+   "id": "mangalorean-food",
+   "path": "content/traditions/food/karnataka/mangalorean-food.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Mangalorean food",
+   "type": "food",
+   "summary": "The rice, coconut and seafood cooking of Karnataka's southern coast, shared and varied by Bunts, Konkanis, Catholics and Bearys.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
     "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "coast",
+    "seafood",
+    "Tulu Nadu"
+   ],
+   "related": [
+    "karnataka-food",
+    "udupi-cuisine",
+    "kambala",
+    "daiva-kola"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Dakshina Kannada and Udupi, coastal [[karnataka]]",
+    "Main ingredients": "Rice, coconut, fish, red chilli, tamarind"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2020) — Karnataka on a platter",
+     "url": "https://www.deccanherald.com/features/karnataka-on-a-platter-909319.html"
+    },
+    {
+     "title": "The Federal (2022) — Best Mangaluru foods",
+     "url": "https://thefederal.com/states/south/karnataka/best-mangaluru-foods-from-neer-dosa-to-kori-rotti-to-chicken-ghee-roast"
+    },
+    {
+     "title": "Wikipedia — Mangalorean Catholic cuisine",
+     "url": "https://en.wikipedia.org/wiki/Mangalorean_Catholic_cuisine"
+    }
+   ],
+   "body": "On the coast almost everything rests on rice, coconut and the day's catch: ladyfish (*kane*), mackerel (*bangude*), sardine and kingfish.\n\n## One coast, many kitchens\n- **Bunts and other Tulu speakers:** *kori rotti*, a red chicken curry poured over crisp, wafer-thin sheets of rice.\n- **Goud Saraswat Brahmins (Konkani):** vegetarian dishes such as tender cashew curry; idlis steamed in jackfruit-leaf cups.\n- **Mangalorean Catholics:** pork dishes such as *sorpotel*, with Portuguese influence, eaten with soft *sannas*.\n- **Bearys (Muslims of the coast):** biryani, and rice pancakes such as *kalathappa*.\n\n## Dishes shared by all\n- **Neer dosa:** \"water dosa\" in Tulu, a soft, lacy crepe of thin rice batter.\n- **Bangude pulimunchi:** mackerel in a hot, sour gravy. *Puli* is tamarind, *munchi* is chilli.\n- **Chicken ghee roast:** a newer classic from Kundapur, credited to the Shetty Lunch Home restaurant.\n\n## What it tells us\nCenturies of sea trade, temple life and conversion all left something in the pot. The dishes differ by community, but the base of rice, coconut and roasted red chilli is common to them.\n",
+   "linked_from": [
+    "daiva-kola",
+    "kambala",
+    "karnataka",
+    "karnataka-food",
+    "udupi-cuisine"
    ]
   },
   {
@@ -4924,6 +5888,8 @@
    "body": "Millets such as **ragi** (finger millet), **jowar** (sorghum), **bajra** (pearl millet), *navane* (foxtail), *saame* (little) and *haaraka* (kodo) were staple foods across the Deccan and dry regions for thousands of years. After the [[green-revolution]] favoured rice and wheat, their share in Indian diets fell sharply.\n\nThey need far less water than rice, tolerate heat and poor soil, and are rich in fibre and minerals. At India's proposal the United Nations declared **2023 the International Year of Millets**; Karnataka promotes them as *siridhanya*.\n",
    "linked_from": [
     "green-revolution",
+    "jolada-rotti-oota",
+    "karnataka-food",
     "ragi-mudde"
    ]
   },
@@ -4971,6 +5937,58 @@
    ]
   },
   {
+   "id": "molakalmuru-saree",
+   "path": "content/traditions/textiles-and-clothing/karnataka/molakalmuru-saree.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "Molakalmuru saree",
+   "type": "textile-and-clothing",
+   "summary": "A handwoven silk saree from Chitradurga district with contrasting borders and temple-shaped edges.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "silk",
+    "weaving",
+    "GI"
+   ],
+   "related": [
+    "karnataka-clothing",
+    "saree",
+    "mysore-silk"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Molakalmuru, Chitradurga district, [[karnataka]]",
+    "Material": "Mulberry silk, zari",
+    "GI tag": "Yes"
+   },
+   "sources": [
+    {
+     "title": "Incredible India (Government of India) — Molakalmuru sarees",
+     "url": "https://www.incredibleindia.gov.in/en/karnataka/molakalmuru-sarees"
+    },
+    {
+     "title": "Wikipedia — Molakalmuru sari",
+     "url": "https://en.wikipedia.org/wiki/Molakalmuru_sari"
+    },
+    {
+     "title": "Deccan Herald (2024) — Molakalmuru silk saris in new avatars",
+     "url": "https://www.deccanherald.com/lifestyle/design/molakalmuru-silk-saris-in-new-avatars-2938992"
+    }
+   ],
+   "body": "Molakalmuru is a small town of silk looms. Its sarees set a plain or lightly patterned body against a border and pallu in a strong contrasting colour.\n\n## The look\nThe best-known design is the **temple border**: where border meets body, the interlocked threads form a row of pointed towers. Fruits, animals and flowers also appear, and the two-headed *Gandaberunda*, Karnataka's state emblem, is in demand.\n\n## The weavers\nWeaving was traditionally done by communities such as the Padmasali, Pattasali and Devanga; Adi Dravida and Muslim weavers are now part of it too. The craft had the support of the Mysore ruler Krishnaraja Wodeyar.\n\n## Pressures\nWeavers told the Deccan Herald they now also make the better-known Kanchipuram styles to survive. Sources disagree on when the GI tag came: one says 2008, most say 2011.\n",
+   "linked_from": [
+    "karnataka-clothing",
+    "mysore-silk"
+   ]
+  },
+  {
    "id": "mughal-empire",
    "path": "content/history/dynasties-and-empires/mughal-empire.md",
    "theme": "history",
@@ -5010,6 +6028,56 @@
    ]
   },
   {
+   "id": "mysore-pak",
+   "path": "content/traditions/food/karnataka/mysore-pak.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Mysore pak",
+   "type": "food",
+   "summary": "A sweet of gram flour, sugar and a great deal of ghee, credited to the Mysore palace cook Kakasura Madappa.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Mysuru",
+    "sweet"
+   ],
+   "related": [
+    "karnataka-food",
+    "bisi-bele-bath",
+    "mysuru-dasara"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Mysuru, [[karnataka]]",
+    "Main ingredients": "Gram flour, sugar, ghee"
+   },
+   "sources": [
+    {
+     "title": "Live History India — In search of the original Mysore pak",
+     "url": "https://livehistoryindia.com/story/living-culture/mysore-pak-steeped-in-history"
+    },
+    {
+     "title": "Wikipedia — Mysore pak",
+     "url": "https://en.wikipedia.org/wiki/Mysore_pak"
+    },
+    {
+     "title": "Outlook Traveller — A royal delicacy continues to enthral Mysore",
+     "url": "https://www.outlooktraveller.com/experiences/food-and-drink/a-royal-delicacy-continues-to-enthral-mysore"
+    }
+   ],
+   "body": "Gram flour is cooked in sugar syrup while hot ghee is added little by little. *Pak* (from *paka*) refers to the cooked syrup. There are two styles: porous and crumbly, or soft and fudge-like.\n\n## The story\nThe palace cook Kakasura Madappa is said to have made it for Maharaja Krishnaraja Wodeyar IV (1884–1940). Asked for its name, he came up with \"Mysore pak\" on the spot. His descendants still run Guru Sweet Mart in Mysuru.\n\n## What is uncertain\nTellings differ. Some call it a happy accident, while the family says the king asked for it. Some say the king chose the name, and a few name an earlier ruler. The core story, a palace cook and a king, is steady; the details are not documented.\n",
+   "linked_from": [
+    "bisi-bele-bath",
+    "karnataka-food"
+   ]
+  },
+  {
    "id": "mysore-silk",
    "path": "content/traditions/textiles-and-clothing/mysore-silk.md",
    "theme": "traditions",
@@ -5018,7 +6086,7 @@
    "type": "textile-and-clothing",
    "summary": "Pure mulberry silk with real gold zari, made by the Karnataka government's own factory since 1912 and protected by a GI tag.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "",
    "states": [
     "karnataka"
@@ -5029,7 +6097,9 @@
     "GI"
    ],
    "related": [
-    "saree"
+    "saree",
+    "karnataka-clothing",
+    "molakalmuru-saree"
    ],
    "start": null,
    "end": null,
@@ -5048,9 +6118,13 @@
      "url": "https://www.ksicsilk.com/"
     }
    ],
-   "body": "Karnataka is India's largest producer of mulberry silk. The Wodeyar rulers of Mysore set up a silk-weaving factory in 1912 after importing machinery from Switzerland; it is now run by the state-owned Karnataka Silk Industries Corporation (KSIC). Mysore silk sarees use pure silk and zari with 0.65% gold, and are known for plain bodies with rich borders. The name is protected by a **Geographical Indication** (GI) tag.\n",
+   "body": "A soft, heavy silk, usually one plain colour with a gold border. Its richness is in the material more than the pattern.\n\n## History\n- Silk in the Mysore region declined after the fall of the [[vijayanagara-empire]] and was revived under Tipu Sultan in the late 18th century.\n- In 1912 Maharaja Krishnaraja Wodeyar IV founded the silk factory in Mysuru, at first to supply the royal family and ornamental cloth for the army.\n- After independence the state took it over, and in 1980 it passed to the government-owned Karnataka Silk Industries Corporation (KSIC).\n\n## From cocoon to saree\nFarmers, mostly around Ramanagara, sell cocoons at auction. The thread is reeled at T. Narasipura and woven in Mysuru. The *zari* is silver-based (65% silver) with 0.65% gold.\n\n## What it represents\nIt began as cloth for a court and became the saree many Karnataka families keep for weddings and hand down. The name is protected by a **Geographical Indication** (GI) tag.\n\nKarnataka is one of India's main producers of mulberry silk; one account puts it at nearly 45% of the national total.\n",
    "linked_from": [
     "karnataka",
+    "karnataka-clothing",
+    "kasuti",
+    "molakalmuru-saree",
+    "mysore-peta",
     "saree"
    ]
   },
@@ -5063,15 +6137,20 @@
    "type": "festival",
    "summary": "Karnataka's state festival (Nadahabba): ten days of Navaratri in Mysuru, ending in the Jamboo Savari elephant procession.",
    "status": "secondary",
-   "updated": "2026-12-18",
-   "region": "",
-   "states": [],
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
    "tags": [
     "festival",
     "Karnataka"
    ],
    "related": [
-    "navaratri"
+    "navaratri",
+    "durga",
+    "karnataka-festivals",
+    "mysore-peta"
    ],
    "start": null,
    "end": null,
@@ -5082,14 +6161,71 @@
    },
    "sources": [
     {
-     "title": "Wikipedia — Mysuru Dasara",
-     "url": "https://en.wikipedia.org/wiki/Mysuru_Dasara"
+     "title": "Wikipedia — Mysore Dasara",
+     "url": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+    },
+    {
+     "title": "Karnataka Tourism — Mysuru Dasara",
+     "url": "https://karnatakatourism.org/en/events/mysuru-dasara-festival"
+    },
+    {
+     "title": "ThePrint (2026) — Mysuru Dasara over 11 days",
+     "url": "https://theprint.in/india/karnataka-cm-shivakumar-says-mysuru-dasara-will-be-held-on-grand-scale-over-11-days/2983413/"
     }
    ],
-   "body": "The tradition goes back to the Mahanavami festival of the [[vijayanagara-empire]], described by foreign visitors in the 15th–16th centuries. The Wodeyars of Mysore continued it from 1610. Today the palace is lit with nearly 100,000 bulbs, the royal family holds a private durbar, and on Vijaya Dashami a decorated elephant carries the golden *howdah* with the idol of [[durga|Chamundeshwari]] through the city.\n",
+   "body": "Karnataka calls it *Nadahabba*, the festival of the land.\n\n## The story\nThe goddess Chamundeshwari, a form of [[durga]], fought the buffalo demon Mahishasura and killed him on the tenth day. Mysuru is said to take its name from him, and her temple stands on Chamundi Hill above the city.\n\n## From Vijayanagara to Mysuru\n- **15th century:** the [[vijayanagara-empire]] held Mahanavami at Hampi with parades, wrestling, music and fireworks. The Italian traveller Niccolò de' Conti described it, and it is carved on the Hazara Rama temple.\n- **1610:** Raja Wodeyar I continued it at Srirangapatna.\n- **1805:** Krishnaraja Wodeyar III began a special durbar in the palace.\n- **Now:** the state government runs the public festival, while the royal family keeps its private rites.\n\n## The days\n- The palace is lit each evening with nearly 100,000 bulbs, with music and dance in front of it.\n- On the ninth day the royal sword and other weapons are worshipped.\n- On the tenth, **Jamboo Savari**: a decorated elephant carries the goddess in a golden *howdah* of about 750 kg from the palace to Bannimantap.\n- There the *banni* (shami) tree is honoured. In the Mahabharata, the Pandavas hid their weapons in one. The day ends with a torchlight parade.\n\n*Jamboo Savari* is often heard as \"jumbo\", for the elephants. One explanation is that it comes from *Jambi Savari*, 'going to the banni tree'.\n\n## What it represents\nGood defeating evil, a ruler's power coming from the goddess, and, since the kings, the pride of a whole state. In 2026 the government announced it for 11 to 21 October.\n",
    "linked_from": [
     "karnataka",
+    "karnataka-festivals",
+    "mysore-pak",
+    "mysore-peta",
     "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "mysore-peta",
+   "path": "content/traditions/textiles-and-clothing/karnataka/mysore-peta.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "Mysuru peta",
+   "type": "textile-and-clothing",
+   "summary": "The formal silk-and-gold turban of the Mysore court, now placed on the heads of honoured guests.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Mysuru",
+    "honour"
+   ],
+   "related": [
+    "karnataka-clothing",
+    "mysuru-dasara",
+    "mysore-silk"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Mysuru, [[karnataka]]",
+    "Material": "Silk or cotton with gold lace (zari)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mysore peta",
+     "url": "https://en.wikipedia.org/wiki/Mysore_peta"
+    },
+    {
+     "title": "Star of Mysore — Turban Tales",
+     "url": "https://starofmysore.com/turban-tales/amp"
+    }
+   ],
+   "body": "The peta is a long strip of silk or cotton wound into a neat turban, edged with gold lace.\n\n## At court\nThe Wodeyar kings wore jewelled versions at the durbar and during [[mysuru-dasara]]. Officials and visitors were expected to wear a peta too, with a long black coat and white trousers. Pictures of the Mysore turban survive from about 1799; claims that it is over 400 years old are common but harder to prove.\n\n## What it means now\nSince 1947 it has moved from rank to respect. A peta and a shawl are given to people being honoured, and bridegrooms wear it at weddings in Mysuru and Kodagu. Some Karnataka universities have encouraged it at convocations in place of the British-style cap.\n",
+   "linked_from": [
+    "karnataka-clothing",
+    "mysuru-dasara"
    ]
   },
   {
@@ -5566,7 +6702,7 @@
    "type": "food",
    "summary": "Finger-millet balls, the everyday staple of rural Karnataka, eaten with saaru (a thin curry).",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "",
    "states": [
     "karnataka"
@@ -5576,7 +6712,9 @@
     "millet"
    ],
    "related": [
-    "millets"
+    "millets",
+    "karnataka-food",
+    "jolada-rotti-oota"
    ],
    "start": null,
    "end": null,
@@ -5592,7 +6730,9 @@
    ],
    "body": "Ragi flour is stirred into boiling water until it forms a stiff dough, rolled into balls and eaten with *bassaru* or *soppu saaru* (greens curry). Traditionally the ball is not chewed but swallowed in pieces. It is filling, cheap and slow to digest — food for farm work. A Kannada saying: *ragi tinda manushya rogi aagolla* — 'one who eats ragi doesn't fall ill'.\n",
    "linked_from": [
+    "jolada-rotti-oota",
     "karnataka",
+    "karnataka-food",
     "millets"
    ]
   },
@@ -5803,6 +6943,58 @@
    ]
   },
   {
+   "id": "sankranti-in-karnataka",
+   "path": "content/traditions/festivals/karnataka/sankranti-in-karnataka.md",
+   "theme": "traditions",
+   "folder": "festivals/karnataka",
+   "title": "Sankranti in Karnataka",
+   "type": "festival",
+   "summary": "The January harvest festival, when people share sesame and jaggery, ask each other to speak kindly, and honour their cattle.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "harvest",
+    "cattle"
+   ],
+   "related": [
+    "makar-sankranti",
+    "karnataka-festivals",
+    "ugadi"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Mid-January (14 or 15 January)",
+    "Where": "[[karnataka]], especially the south",
+    "What it marks": "The harvest, and the sun's northward turn"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald — Beams of prosperity",
+     "url": "https://www.deccanherald.com/content/128303/beams-prosperity.html"
+    },
+    {
+     "title": "ZEE5 News — How Sankranti is celebrated in Karnataka",
+     "url": "https://zee5.com/zee5news/heres-how-sankranti-is-celebrated-in-karnataka"
+    },
+    {
+     "title": "Wikipedia — Makar Sankranti",
+     "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+    }
+   ],
+   "body": "This is Karnataka's form of [[makar-sankranti]].\n\n## Ellu-bella\n*Ellu* is sesame and *bella* is jaggery. They are mixed with groundnuts, dried coconut and roasted gram. Women and girls in new clothes carry plates of it to relatives and neighbours, with sugarcane and moulded sugar figures. The visit is called **ellu birodu**.\n\nWith it goes a saying: *ellu bella tindu, olle maathaadi* — eat sesame and jaggery, and speak only good words.\n\n## Kichchu haayisuvudu\nIn farming areas, cattle are washed, painted and hung with bells, then led to leap across a line of fire at dusk. It is meant to drive off the evil eye and keep them well. They are the workers of the harvest, and this is their day.\n\n## What it represents\n- Thanks for the crop, and for the animals that made it possible.\n- A turn from the inauspicious part of the year to the auspicious.\n- Repairing relationships: the sweet is a way of starting afresh.\n",
+   "linked_from": [
+    "karnataka-festivals",
+    "makar-sankranti",
+    "ugadi"
+   ]
+  },
+  {
    "id": "sanskrit",
    "path": "content/land-and-people/languages/sanskrit.md",
    "theme": "land-and-people",
@@ -5926,7 +7118,10 @@
    "body": "The saree is one of the oldest garments still in daily use. Being unstitched, it was traditionally seen as pure and suitable for ritual. How it is draped says where someone is from: the *nivi* drape of Andhra (now the most common), the nine-yard *nauvari* of Maharashtra, the back-pleated Kodava (Coorg) style, the Bengali drape with keys tied to the *pallu*, and the two-piece *mundum neriyathum* of Kerala.\n\n**What clothing represents.** Weaves carry regional identity (Banarasi, Kanjeevaram, [[mysore-silk]], [[ilkal-saree]], Patola, Muga). Colour often marks the occasion — red and gold for weddings in much of India, white for mourning in many communities, white and gold for Kerala festivals. In the freedom movement, handspun [[khadi]] turned clothing into politics.\n",
    "linked_from": [
     "ilkal-saree",
+    "karnataka-clothing",
+    "kasuti",
     "khadi",
+    "molakalmuru-saree",
     "mysore-silk"
    ]
   },
@@ -6005,7 +7200,9 @@
    "body": "In the trinity (*Trimurti*) Brahma creates, [[vishnu]] preserves and Shiva destroys — destruction understood as clearing the way for renewal. Shiva holds opposites together: the ascetic yogi in meditation and the householder with a family; the fierce Bhairava and the gentle Shankara.\n\n**Symbols and what they represent:** the *linga* (formless divinity); the third eye (insight that burns illusion); the Ganga in his hair (bringing the river down gently to earth); the blue throat (he drank poison to save the world); and **Nataraja**, the dance of creation and destruction — a Chola bronze form famous worldwide (see [[chola-dynasty]]). The twelve *jyotirlingas* across India are major pilgrimage sites.\n",
    "linked_from": [
     "chola-dynasty",
-    "hinduism"
+    "gowri-ganesha",
+    "hinduism",
+    "kadalekai-parishe"
    ]
   },
   {
@@ -6516,7 +7713,8 @@
    "body": "India's youngest state, formed after a decades-long movement. Hyderabad was the capital of the Nizam's princely state until 1948.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "andhra-pradesh",
-    "indian-national-congress"
+    "indian-national-congress",
+    "ugadi"
    ]
   },
   {
@@ -6807,6 +8005,59 @@
    ]
   },
   {
+   "id": "udupi-cuisine",
+   "path": "content/traditions/food/karnataka/udupi-cuisine.md",
+   "theme": "traditions",
+   "folder": "food/karnataka",
+   "title": "Udupi cuisine",
+   "type": "food",
+   "summary": "The vegetarian temple cooking of Udupi's Krishna Matha, which went on to shape South Indian restaurants everywhere.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "coast",
+    "temple food",
+    "vegetarian"
+   ],
+   "related": [
+    "karnataka-food",
+    "mangalorean-food",
+    "vishnu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Udupi, coastal [[karnataka]]",
+    "Main ingredients": "Rice, pulses, coconut, gourds, jackfruit, colocasia leaves"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Udupi cuisine",
+     "url": "https://en.wikipedia.org/wiki/Udupi_cuisine"
+    },
+    {
+     "title": "Deccan Herald (2020) — Karnataka on a platter",
+     "url": "https://www.deccanherald.com/features/karnataka-on-a-platter-909319.html"
+    },
+    {
+     "title": "South China Morning Post — From Udupi to Hong Kong",
+     "url": "https://www.scmp.com/print/week-asia/lifestyle-culture/article/3137569/udupi-hong-kong-how-indian-temple-towns-vegetarian"
+    }
+   ],
+   "body": "Udupi cooking grew around the Sri Krishna Matha, founded by the philosopher Madhvacharya in the 13th century. Shivalli Brahmin cooks prepared food to offer to Krishna, and then to feed pilgrims.\n\n## Food as offering\n- What is cooked is first offered to the deity, then eaten as *prasada*.\n- During **Chaturmasya**, a four-month vow, certain ingredients are given up in turn. Cooking around those limits may be one reason the cuisine is so inventive.\n- In the traditional full meal, dishes are served in a set order, each on its own spot on a plantain leaf. Everyone starts and finishes together, calling out \"Govinda\", a name of [[vishnu]].\n\n## Was the dosa born here?\nOften claimed, not settled. The masala dosa is believed to have come from adding a potato filling to feed large numbers of pilgrims, and the writer P. Thankappan Nair places the dosa's origin in Udupi. Others trace it elsewhere in the south.\n\n## From temple to restaurant\nCooks trained in this tradition opened small vegetarian \"Udupi hotels\" in other cities. That is how idli, dosa and vada became everyday food far beyond the south.\n\nNot all food in the Udupi area is vegetarian: for the fish and chicken dishes next door, see [[mangalorean-food]].\n",
+   "linked_from": [
+    "bisi-bele-bath",
+    "karnataka",
+    "karnataka-food",
+    "mangalorean-food"
+   ]
+  },
+  {
    "id": "ugadi",
    "path": "content/traditions/festivals/ugadi.md",
    "theme": "traditions",
@@ -6815,14 +8066,21 @@
    "type": "festival",
    "summary": "New Year's Day in Karnataka, Andhra Pradesh and Telangana, celebrated with neem and jaggery.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-30",
    "region": "",
-   "states": [],
+   "states": [
+    "karnataka",
+    "andhra-pradesh",
+    "telangana"
+   ],
    "tags": [
     "festival",
     "new year"
    ],
-   "related": [],
+   "related": [
+    "karnataka-festivals",
+    "sankranti-in-karnataka"
+   ],
    "start": null,
    "end": null,
    "facts": {
@@ -6837,7 +8095,8 @@
    ],
    "body": "The name comes from *yuga* + *adi*, 'beginning of an age'. Families eat **bevu-bella** (neem and jaggery) — and in Andhra/Telangana a *pachadi* of six tastes — as a reminder that the coming year will bring both bitter and sweet. The *panchanga* (almanac) for the year is read aloud.\n",
    "linked_from": [
-    "karnataka"
+    "karnataka-festivals",
+    "sankranti-in-karnataka"
    ]
   },
   {
@@ -7180,6 +8439,7 @@
     "carnatic-music",
     "karnataka",
     "kempegowda",
+    "mysore-silk",
     "mysuru-dasara"
    ]
   },
@@ -7259,7 +8519,8 @@
     "hinduism",
     "holi",
     "onam",
-    "shiva"
+    "shiva",
+    "udupi-cuisine"
    ]
   },
   {
@@ -7310,6 +8571,66 @@
    ]
   },
   {
+   "id": "karnataka-clothing",
+   "path": "content/traditions/textiles-and-clothing/karnataka/karnataka-clothing.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/karnataka",
+   "title": "What Karnataka wears, and what it says",
+   "type": "textile-and-clothing",
+   "summary": "From the Ilkal saree's red pallu to the Kodava dagger and the Mysuru peta: clothing as place, work, marriage and honour.",
+   "status": "secondary",
+   "updated": "2026-12-30",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview"
+   ],
+   "related": [
+    "ilkal-saree",
+    "kasuti",
+    "molakalmuru-saree",
+    "mysore-silk",
+    "mysore-peta",
+    "kodava-dress",
+    "lambani-dress",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of [[karnataka]]",
+    "Material": "Cotton, silk, wool"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2024) — GI-tagged saris of Karnataka",
+     "url": "https://www.deccanherald.com/lifestyle/design/gi-tagged-saris-of-karnataka-3145009"
+    },
+    {
+     "title": "Kodagu First — Kuppya Chele: attire of a warrior culture",
+     "url": "https://www.kodagufirst.in/?p=47603"
+    },
+    {
+     "title": "Wikipedia — Mysore peta",
+     "url": "https://en.wikipedia.org/wiki/Mysore_peta"
+    }
+   ],
+   "body": "Traditional dress in Karnataka can tell you where someone is from, what work their community did, and what the occasion is.\n\n## By region\n| Where | What | What it carries |\n|---|---|---|\n| North (Bagalkot, Dharwad) | [[ilkal-saree]] with [[kasuti]] | Temples, chariots and the tulsi plant, stitched and woven by hand |\n| Chitradurga | [[molakalmuru-saree]] | Silk with temple-edged borders |\n| Mysuru | [[mysore-silk]], [[mysore-peta]] | The court: plain richness and honour |\n| Kodagu | [[kodava-dress]] | A farming and warrior people |\n| Ballari and the *tandas* | [[lambani-dress]] | A travelling community's wealth and protection, worn on the body |\n| Udupi coast | Udupi cotton saree | Light checked cotton for a humid coast; GI tag in 2016 |\n\n## Common threads\n- **Marriage.** Certain pieces belong to weddings: the black *Chandrakali* saree with kasuti, the bridal *Giri Kumkum* red of Ilkal, and the Kodava *pathak* pendant.\n- **Work.** The Kodava saree's pleats sit at the back, which is said to make field work easier.\n- **Honour.** Placing a shawl and a [[mysore-peta|peta]] on a guest is a formal mark of respect.\n\n## The people who make it\nThe state's handloom department counted about 40,000 handlooms, as reported in 2024. Many weaving families combine old designs with ones that sell better, so what is called traditional keeps changing.\n",
+   "linked_from": [
+    "ilkal-saree",
+    "karnataka",
+    "kasuti",
+    "kodava-dress",
+    "lambani-dress",
+    "molakalmuru-saree",
+    "mysore-peta",
+    "mysore-silk"
+   ]
+  },
+  {
    "id": "yakshagana",
    "path": "content/traditions/arts/yakshagana.md",
    "theme": "traditions",
@@ -7344,6 +8665,7 @@
    ],
    "body": "Yakshagana combines music, dance, improvised dialogue and spectacular costume to tell stories from the Ramayana, Mahabharata and Puranas. The **Bhagavata** (singer-director) leads with songs, accompanied by the *chende* and *maddale* drums; actors improvise speeches in [[kannada]] (and Tulu). Performances traditionally ran from dusk to dawn in the open, during the dry season, by troupes (*melas*) attached to temples. There are two main styles: *Tenkutittu* (southern) and *Badagutittu* (northern).\n",
    "linked_from": [
+    "daiva-kola",
     "karnataka"
    ]
   },

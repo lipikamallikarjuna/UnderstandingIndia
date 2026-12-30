@@ -3,9 +3,9 @@ title: Makar Sankranti, Pongal and the January harvest festivals
 type: festival
 summary: The mid-January harvest festival when the sun enters Capricorn, celebrated under many names.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-30
 tags: [festival, pongal, harvest]
-related: []
+related: [sankranti-in-karnataka, karnataka-festivals]
 facts:
   When: Around 14 January (fixed by the solar calendar)
   Where: All of India, with regional names

@@ -3,9 +3,9 @@ title: Ragi mudde
 type: food
 summary: Finger-millet balls, the everyday staple of rural Karnataka, eaten with saaru (a thin curry).
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-30
 tags: [Karnataka, millet]
-related: [millets]
+related: [millets, karnataka-food, jolada-rotti-oota]
 states: [karnataka]
 facts:
   Region: [[karnataka]], also Andhra Pradesh and Tamil Nadu

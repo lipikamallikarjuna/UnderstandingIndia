@@ -3,9 +3,10 @@ title: Ugadi
 type: festival
 summary: New Year's Day in Karnataka, Andhra Pradesh and Telangana, celebrated with neem and jaggery.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-30
 tags: [festival, new year]
-related: []
+related: [karnataka-festivals, sankranti-in-karnataka]
+states: [karnataka, andhra-pradesh, telangana]
 facts:
   When: Chaitra Shukla Pratipada — March or April
   Where: [[karnataka]], [[andhra-pradesh]], [[telangana]] (as Gudi Padwa in [[maharashtra]])

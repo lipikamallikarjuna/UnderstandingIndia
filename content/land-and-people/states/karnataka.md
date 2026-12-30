@@ -3,7 +3,7 @@ title: Karnataka
 type: state
 summary: Capital: Bengaluru. The Kannada-speaking Deccan state of Hampi, Mysuru Dasara, coffee, sandalwood and India's tech capital.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-30
 region: South
 start: 1956
 tags: [South, Kannada, Deccan]
@@ -32,7 +32,10 @@ Kannada speakers were split across the Bombay and Madras presidencies, the Nizam
 - The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.
 
 ## Explore
-- **Traditions:** [[mysuru-dasara]], [[ugadi]], [[makar-sankranti]], [[yakshagana]], [[carnatic-music]], [[mysore-silk]], [[ilkal-saree]], [[ragi-mudde]], [[keres-tank-cascades]]
+- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]
+- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]
+- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]
+- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]
 - **Thinkers and poets:** [[basavanna]] and the [[vachana-sahitya]], [[kuvempu]], Purandara Dasa
 - **Fighters and builders:** [[kittur-chennamma]], [[kempegowda]], [[m-visvesvaraya]]
 - **Cities and economy:** [[bengaluru]], [[it-services]]

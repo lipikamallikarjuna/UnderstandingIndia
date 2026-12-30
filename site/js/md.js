@@ -25,7 +25,7 @@
       if (h) { var lv = Math.min(Math.max(h[1].length, 2), 4); out.push("<h" + lv + ">" + inline(h[2], titles) + "</h" + lv + ">"); i++; continue; }
       if (/^---+\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
       if (/^\|/.test(l) && i + 1 < lines.length && /^\|[\s:|-]+\|?\s*$/.test(lines[i + 1])) {
-        var row = function (r) { return r.trim().replace(/^\||\|$/g, "").split("|").map(function (c) { return c.trim(); }); };
+        var row = function (r) { return r.trim().replace(/^\||\|$/g, "").split(/\|(?![^\[]*\]\])/).map(function (c) { return c.trim(); }); };  // a "|" inside [[id|text]] is not a cell edge
         var head = row(l), body = []; i += 2;
         while (i < lines.length && /^\|/.test(lines[i])) { body.push(row(lines[i])); i++; }
         out.push('<div class="tablewrap"><table><thead><tr>' + head.map(function (c) { return "<th>" + inline(c, titles) + "</th>"; }).join("") +
