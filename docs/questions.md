@@ -2,7 +2,7 @@
 
 - [ ] Who is in the Union Council of Ministers today; was there a 2026 reshuffle? (Education: Pradhan or Joshi?)
 - [ ] What bills come up in the 21–30 Dec 2026 Winter Session?
-- [ ] Confirm the 2026 assembly results against the Election Commission; who is Tamil Nadu's government made of?
+- [ ] Confirm the 2026 assembly results against the Election Commission.
 - [ ] Who is the current BJP national president?
 - [ ] What does the Shivakumar government mean for Bengaluru (BDA, city corporations, water, tunnel road)?
 - [ ] Why has caste stayed central to politics 75+ years after the Constitution?
@@ -30,3 +30,10 @@
 - [ ] Belagavi: accounts from Marathi- and Kannada-speaking families on the border.
 - [ ] Coffee: the Coffee Board's final 2025-26 crop figure.
 - [ ] Cities still to write: Davanagere, Hassan, Tumakuru, Udupi-Manipal, Raichur, Bidar.
+
+## Tamil Nadu: gaps found while writing
+- [ ] Karur crowd crush: was the CBI charge sheet expected on 7 December 2026 filed, and who is named?
+- [ ] AIADMK: outcome of the court challenge to its leadership.
+- [ ] Party seats after resignations and by-elections since May 2026.
+- [ ] Food of Kongu Nadu, Nanjil Nadu and Tamil Muslim kitchens: needs better sources and pages of their own.
+- [ ] Does the TVK take part in national INDIA bloc meetings, or only in the state?

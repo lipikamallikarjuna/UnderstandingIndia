@@ -3,7 +3,7 @@ title: State elections of 2026
 type: election
 summary: Five assembly elections in April–May 2026 reshaped the map: BJP took Bengal, TVK rose in Tamil Nadu, the UDF won Kerala.
 status: to-verify
-updated: 2026-12-18
+updated: 2026-12-31
 start: 2026
 tags: [election, states]
 related: [bjp, tvk, indian-national-congress]
@@ -21,7 +21,7 @@ Results were declared around **4 May 2026**. Seat counts below differ between ne
 | State | Result (reported) | Chief Minister |
 |---|---|---|
 | [[west-bengal]] | [[bjp]] about 206–207 of 294, ending 15 years of [[trinamool-congress]] rule | Suvendu Adhikari |
-| [[tamil-nadu]] | [[tvk]] largest party, about 108 of 234 (majority 118); [[dmk]] far behind | Vijay (reported) |
+| [[tamil-nadu]] | [[tvk]] largest party, 108 of 234 (majority 118); [[dmk]] 59, [[aiadmk]] 47. See [[tamil-nadu-assembly-election-2026]] | C. Joseph Vijay |
 | [[kerala]] | Congress-led UDF defeats the Left (LDF) | V.D. Satheesan (reported) |
 | [[assam]] | BJP third straight term | Himanta Biswa Sarma |
 | [[puducherry]] | AINRC-led NDA retains power | N. Rangaswamy |

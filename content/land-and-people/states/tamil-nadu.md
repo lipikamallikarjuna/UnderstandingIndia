@@ -3,7 +3,7 @@ title: Tamil Nadu
 type: state
 summary: Capital: Chennai. Known for Dravidian temple architecture, Bharatanatyam, Makar Sankranti (Pongal), Sangam literature, car manufacturing.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-31
 region: South
 start: 1956
 tags: [South]
@@ -19,18 +19,15 @@ sources:
   - Ministry of Home Affairs — Zonal Councils (basis for the regions used here) — https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council
 ---
 
-Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. Its politics have been dominated by Dravidian parties since 1967.
+Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. From 1967 to 2026 every government was led by one of two Dravidian parties; in May 2026 a new party, the [[tvk]], took office.
 
-## Explore this state
-Each heading below will become its own set of entries over time.
+## Start here
+- **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]
+- **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]
+- **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]
+- **Language, thought and arts:** [[tamil]], [[thirukkural]], [[carnatic-music]], [[bharatanatyam]]
+- **History:** [[chola-dynasty]], [[bhakti-movement]]
+- **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]
 
-- **Languages and people**
-- **Food**
-- **Festivals**
-- **Clothing, textiles and crafts**
-- **Music, dance and theatre**
-- **Faith and sacred places**
-- **History** — kingdoms, invasions, resistance, freedom fighters
-- **People** — thinkers, poets, leaders
-- **Economy and cities**
-- **Politics today**
+## Still to write
+The Pallavas, Pandyas and Nayaks, the Dravidian movement and Periyar, communities, sacred places, industries and cities.
