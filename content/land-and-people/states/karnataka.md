@@ -27,9 +27,9 @@ Karnataka brings together lands once ruled by the [[kadamba-dynasty|Kadambas]], 
 Kannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The [[karnataka-ekikarana|Ekikarana]] (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.
 
 ## Government now (as of Dec 2026)
-- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].
+- **Chief Minister: [[d-k-shivakumar|D.K. Shivakumar]]** (Congress), sworn in on 3 June 2026, succeeding [[siddaramaiah]] (CM from May 2023). See [[karnataka-government]].
 - He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).
-- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.
+- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that no woman was among those added.
 
 ## Explore
 - **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]
@@ -42,4 +42,8 @@ Kannada speakers were split across the Bombay and Madras presidencies, the Nizam
 - **Rulers and fighters:** [[krishnadevaraya]], [[rani-abbakka]], [[tipu-sultan]], [[kittur-chennamma]], [[sangolli-rayanna]], [[k-m-cariappa]]
 - **Builders and reformers:** [[kempegowda]], [[krishnaraja-wadiyar-iv]], [[m-visvesvaraya]], [[kamaladevi-chattopadhyay]], [[saalumarada-thimmakka]]
 - **Music and cinema:** [[gangubai-hangal]], [[rajkumar]]
-- **Cities and economy:** [[bengaluru]], [[it-services]]
+- **Politics:** [[karnataka-politics|how power works]], [[karnataka-government]], [[karnataka-assembly-election-2023]], [[karnataka-legislature]], [[karnataka-guarantees]]
+- **Live questions:** [[karnataka-caste-survey]], [[cauvery-dispute]], [[belagavi-border-dispute]], [[greater-bengaluru-authority]]
+- **Political leaders:** [[devaraj-urs]], [[h-d-deve-gowda]], [[siddaramaiah]], [[b-s-yediyurappa]], [[d-k-shivakumar]]
+- **Economy:** [[karnataka-economy|who earns what, and where]], [[it-services]], [[bengaluru-aerospace]], [[karnataka-coffee]], [[karnataka-silk]], [[mysore-sandal-soap]], [[ballari-iron-steel]], [[kolar-gold-fields]], [[pavagada-solar-park]], [[channapatna-toys]]
+- **Cities:** [[bengaluru]], [[mysuru]], [[mangaluru]], [[hubballi-dharwad]], [[belagavi]], [[kalaburagi]], [[ballari]], [[vijayapura]], [[shivamogga]]

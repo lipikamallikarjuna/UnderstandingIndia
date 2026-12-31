@@ -6,11 +6,12 @@ status: secondary
 updated: 2026-12-31
 region: South
 tags: [Karnataka, region, development]
-related: [karnataka-ekikarana, rashtrakuta-empire, kalyani-chalukyas, basavanna]
+related: [kalaburagi, ballari, karnataka-ekikarana, rashtrakuta-empire, kalyani-chalukyas, basavanna]
 states: [karnataka]
 facts:
   States: [[karnataka]]: Bidar, Kalaburagi, Yadgir, Raichur, Koppal, Ballari and Vijayanagara districts
 sources:
+  - Deccan Herald — editorial on district incomes and growth — https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754
   - Wikipedia — Kalyana-Karnataka — https://en.wikipedia.org/wiki/Kalyana-Karnataka
   - Wikipedia — Article 371J of the Constitution of India — https://en.wikipedia.org/wiki/Article_371J_of_the_Constitution_of_India
   - PRS — The Constitution (98th Amendment) Act, 2012 (found by search, not read in full) — https://prsindia.org/files/bills_acts/acts_parliament/2012/the-constitution-(98th-amendment)-act,-2012.pdf
@@ -29,4 +30,4 @@ It is dry, and it was poorer than the south when the state was formed. **Article
 - reserved places in education and government jobs for local people
 
 ## The argument
-Supporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. We have not yet added figures on incomes or schooling.
+Supporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. In 2024–25 income per person in [[kalaburagi]] district was about ₹1.44 lakh, against ₹8.56 lakh in Bengaluru Urban. See [[karnataka-economy]]. We have not yet added figures on schooling.

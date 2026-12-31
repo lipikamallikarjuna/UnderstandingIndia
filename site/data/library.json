@@ -615,7 +615,65 @@
     "karnataka-history",
     "karnataka-languages",
     "krishnadevaraya",
-    "vijayanagara-empire"
+    "vijayanagara-empire",
+    "vijayapura"
+   ]
+  },
+  {
+   "id": "bengaluru-aerospace",
+   "path": "content/economy-development/industries/karnataka/bengaluru-aerospace.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Aircraft, space and defence in Bengaluru",
+   "type": "industry",
+   "summary": "India's aircraft and space work is centred on Bengaluru, thanks to a wartime factory.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "aerospace",
+    "defence",
+    "Bengaluru"
+   ],
+   "related": [
+    "bengaluru",
+    "isro",
+    "indian-air-force",
+    "it-services"
+   ],
+   "start": 1940,
+   "end": null,
+   "facts": {
+    "Main centres": "[[bengaluru]], Devanahalli, [[belagavi]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hindustan Aeronautics Limited",
+     "url": "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited"
+    },
+    {
+     "title": "Wikipedia — Bharat Electronics",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Electronics"
+    },
+    {
+     "title": "Wikipedia — Devanahalli",
+     "url": "https://en.wikipedia.org/wiki/Devanahalli"
+    },
+    {
+     "title": "Wikipedia — Hassan, Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Hassan,_Karnataka"
+    }
+   ],
+   "body": "## It began with a war\nIn December **1940** the industrialist Walchand Hirachand founded Hindustan Aircraft in Bengaluru with help from the Mysore government. The Government of India took it over in 1942, and American forces used it to repair aircraft. It became **Hindustan Aeronautics Limited (HAL)**, maker of the Tejas fighter and Dhruv helicopter.\n\n## What gathered around it\n- **Bharat Electronics** (1954): radar and defence electronics\n- **[[isro]]**: India's space agency, with its headquarters in the city\n- **Hassan**: ISRO's Master Control Facility, which has looked after satellites since 1982\n- **Devanahalli**, near the airport: newer aerospace firms, including a large Boeing campus\n\nThese firms trained engineers and drew suppliers and colleges to the city. That base later helped [[it-services|software]] grow.\n\n## Whose land?\nThe state planned to take 1,777 acres in 13 villages near Devanahalli for an aerospace park. Farmers protested for more than three years, and the plan was dropped in July 2025. New industry needs land that somebody already lives from.\n",
+   "linked_from": [
+    "bengaluru",
+    "it-services",
+    "karnataka",
+    "karnataka-economy"
    ]
   },
   {
@@ -1168,6 +1226,61 @@
    ]
   },
   {
+   "id": "b-s-yediyurappa",
+   "path": "content/people/karnataka/b-s-yediyurappa.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "B.S. Yediyurappa",
+   "type": "person",
+   "summary": "The leader who brought the BJP to power in South India for the first time.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "politician",
+    "Chief Minister",
+    "BJP"
+   ],
+   "related": [
+    "bjp",
+    "karnataka-politics",
+    "ballari-iron-steel"
+   ],
+   "start": 1943,
+   "end": null,
+   "facts": {
+    "Lived": "Born 27 February 1943",
+    "Field": "Politics",
+    "Known as": "Chief Minister four times between 2007 and 2021",
+    "Region": "Shikaripura, Shivamogga district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — B. S. Yediyurappa",
+     "url": "https://en.wikipedia.org/wiki/B._S._Yediyurappa"
+    },
+    {
+     "title": "NationPress — B.Y. Vijayendra, state BJP president",
+     "url": "https://www.nationpress.com/national/belagavi-session-shivakumars-first-winter-test"
+    },
+    {
+     "title": "LiveLaw — Supreme Court stays trial (Dec 2025)",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-stays-trial-against-ex-karnataka-cm-bs-yediyurappa-in-pocso-act-case-311888"
+    }
+   ],
+   "body": "Bookanakere Siddalingappa Yediyurappa was jailed during the [[the-emergency|Emergency]] and first entered the Assembly in 1983, when the [[bjp]] was tiny in the state. He built it up over 25 years, with strong support among Lingayats.\n\n## In office\n- **2008:** the BJP's first government in any southern state.\n- **2011:** he resigned after the Lokayukta's report on [[ballari-iron-steel|illegal mining]] named him. He spent 23 days in jail in related land cases, most of which courts later set aside.\n- **2012–14:** he left, started his own party, then returned.\n- **2019–21:** his last term. He stepped down in July 2021, citing the party's age limit, and Basavaraj Bommai followed.\n\nHis son B.Y. Vijayendra now leads the state BJP.\n\n## A case still open\nIn 2024 he was accused under the law that protects children from sexual offences. His lawyers told the Supreme Court it is a political vendetta. The Court **paused the trial in December 2025**. We have found no later ruling.\n",
+   "linked_from": [
+    "ballari-iron-steel",
+    "karnataka",
+    "karnataka-politics",
+    "shivamogga"
+   ]
+  },
+  {
    "id": "bahujan-samaj-party",
    "path": "content/polity/parties/bahujan-samaj-party.md",
    "theme": "polity",
@@ -1204,6 +1317,115 @@
    ],
    "body": "**Kanshi Ram** founded the BSP in **1984** to bring Dalits, backward classes and minorities (the *bahujan*, 'the majority') to power, inspired by [[b-r-ambedkar]]. **Mayawati** became India's first Dalit woman chief minister (1995) and won a full majority in 2007 with a broad caste coalition. Its vote has fallen sharply since; it won no Lok Sabha seats in 2024.\n",
    "linked_from": []
+  },
+  {
+   "id": "ballari",
+   "path": "content/economy-development/cities/karnataka/ballari.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Ballari",
+   "type": "city",
+   "summary": "A fort town in iron country, where Kannada, Telugu and Urdu meet.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "Kalyana Karnataka",
+    "mining"
+   ],
+   "related": [
+    "ballari-iron-steel",
+    "kalyana-karnataka",
+    "karnataka-ekikarana"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Iron ore, steel, jeans-making, hill fort"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bellary",
+     "url": "https://en.wikipedia.org/wiki/Bellary"
+    },
+    {
+     "title": "Wikipedia — Bellary Fort",
+     "url": "https://en.wikipedia.org/wiki/Bellary_Fort"
+    }
+   ],
+   "body": "Ballari is built around a great bare hill of rock. The upper fort was built by Hanumappa Nayaka, a chief under the [[vijayanagara-empire]]; Hyder Ali added the lower one in the 18th century.\n\n## Between languages\nIt was part of the Madras Presidency until the states were redrawn by language. In 2011 about 42% in the city spoke Kannada, 25% Telugu and 24% Urdu.\n\n## Work\n- **Iron and steel:** see [[ballari-iron-steel]] for the wealth and the scandal.\n- **Jeans:** many small workshops cut and stitch denim.\n\nAbout 4.1 lakh people lived in the city in 2011. [[vijayanagara-empire|Hampi]], once in this district, has been in the new Vijayanagara district since 2021.\n",
+   "linked_from": [
+    "ballari-iron-steel",
+    "kalyana-karnataka",
+    "karnataka"
+   ]
+  },
+  {
+   "id": "ballari-iron-steel",
+   "path": "content/economy-development/industries/karnataka/ballari-iron-steel.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Ballari: iron ore, steel and the mining scandal",
+   "type": "industry",
+   "summary": "Rich ore, a giant steel plant, and a plunder that brought down a chief minister.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "mining",
+    "steel",
+    "environment"
+   ],
+   "related": [
+    "ballari",
+    "b-s-yediyurappa",
+    "karnataka-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "[[ballari]], Sandur, Toranagallu",
+    "Mining limit": "35 million tonnes a year for Ballari (Supreme Court, 2022)"
+   },
+   "sources": [
+    {
+     "title": "Supreme Court Observer — Mining lease first, forest clearance later (2026)",
+     "url": "https://www.scobserver.in/journal/mining-lease-first-forest-clearance-later/"
+    },
+    {
+     "title": "Deccan Herald — Supreme Court raises the iron ore limit (2022)",
+     "url": "https://www.deccanherald.com/india/karnataka/karnataka-mining-supreme-court-raises-annual-iron-ore-production-limit-for-three-districts-1139556.html"
+    },
+    {
+     "title": "Wikipedia — Santosh Hegde",
+     "url": "https://en.wikipedia.org/wiki/Santosh_Hegde"
+    },
+    {
+     "title": "Wikipedia — Illegal mining in India",
+     "url": "https://en.wikipedia.org/wiki/Illegal_mining_in_India"
+    },
+    {
+     "title": "Wikipedia — JSW Steel",
+     "url": "https://en.wikipedia.org/wiki/JSW_Steel"
+    }
+   ],
+   "body": "The hills around Sandur and Hosapete hold some of India's best iron ore. A large JSW steel plant at **Toranagallu**, begun in 1994, turns it into steel.\n\n## The boom and the plunder\nIn the 2000s Chinese demand sent ore prices soaring. Mines spread into forest and beyond their limits, and the state was paid far less than the ore was worth. Members of the Reddy family, some of them ministers, were among those accused.\n\n- **July 2011:** the Lokayukta, Justice **Santosh Hegde**, reported on the scale of it. Chief Minister [[b-s-yediyurappa]], who was named, resigned.\n- **July 2011:** in a case brought by the citizens' group Samaj Parivartana Samudaya, the Supreme Court stopped mining in Ballari.\n- **2013:** the Court let mines reopen in stages after repairs to the land, and cancelled the worst offenders' leases.\n- **2022:** it raised the yearly limit instead of removing it.\n\n## Still being decided\nIn September 2026 the Court allowed the state to auction blocks that include untouched forest. No one may mine that forest until clearance is given. Some fear that once a company has paid, saying no becomes harder.\n",
+   "linked_from": [
+    "b-s-yediyurappa",
+    "ballari",
+    "karnataka",
+    "karnataka-economy"
+   ]
   },
   {
    "id": "bangladesh-liberation-war-1971",
@@ -1340,10 +1562,12 @@
     "akka-mahadevi",
     "bhakti-movement",
     "caste",
+    "kalaburagi",
     "kalyana-karnataka",
     "kalyani-chalukyas",
     "kannada",
     "karnataka",
+    "karnataka-legislature",
     "vachana-sahitya"
    ]
   },
@@ -1387,35 +1611,85 @@
    ]
   },
   {
+   "id": "belagavi",
+   "path": "content/economy-development/cities/karnataka/belagavi.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Belagavi",
+   "type": "city",
+   "summary": "A border city of Kannada and Marathi, soldiers and foundries.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "border",
+    "north Karnataka"
+   ],
+   "related": [
+    "belagavi-border-dispute",
+    "karnataka-legislature",
+    "kittur-chennamma"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Winter legislature, army training, foundries, 1924 Congress session"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Belgaum",
+     "url": "https://en.wikipedia.org/wiki/Belgaum"
+    },
+    {
+     "title": "Wikipedia — Belagavi border dispute",
+     "url": "https://en.wikipedia.org/wiki/Belagavi_border_dispute"
+    }
+   ],
+   "body": "Belagavi lies near the Western Ghats, close to both Maharashtra and Goa. The British kept a large garrison here, and it is still an important army and air force station.\n\n## A place in the freedom struggle\nIn December **1924** the city hosted the 39th session of the Indian National Congress, the session [[mahatma-gandhi]] presided over. [[kittur-chennamma|Kittur]] and [[sangolli-rayanna|Sangolli]], names from an earlier fight, are in the same district. See [[karnataka-freedom-struggle]].\n\n## Two languages\nMany families speak Marathi, many Kannada, many both. Maharashtra claims the city; Karnataka holds it. Read [[belagavi-border-dispute]] for both sides. The state [[karnataka-legislature|legislature]] meets here each winter.\n\n## Work\nFoundries, hydraulics and precision parts, including parts for aircraft. About 4.9 lakh people lived in the city in 2011.\n",
+   "linked_from": [
+    "belagavi-border-dispute",
+    "karnataka"
+   ]
+  },
+  {
    "id": "bengaluru",
    "path": "content/economy-development/cities/bengaluru.md",
    "theme": "economy-development",
    "folder": "cities",
    "title": "Bengaluru",
    "type": "city",
-   "summary": "Karnataka's capital: founded by Kempegowda in 1537, once the 'garden city' and city of lakes, now India's technology capital.",
+   "summary": "Founded by Kempegowda in 1537; once a city of gardens and lakes, now India's technology capital, and short of water.",
    "status": "secondary",
-   "updated": "2026-12-18",
-   "region": "",
+   "updated": "2026-12-31",
+   "region": "South",
    "states": [
     "karnataka"
    ],
    "tags": [
     "city",
     "urban",
-    "Bengaluru"
+    "Bengaluru",
+    "Karnataka"
    ],
    "related": [
     "kempegowda",
     "keres-tank-cascades",
     "it-services",
-    "karnataka-government"
+    "bengaluru-aerospace",
+    "greater-bengaluru-authority"
    ],
    "start": 1537,
    "end": null,
    "facts": {
     "State": "[[karnataka]]",
-    "Known for": "IT and start-ups, research institutions, aerospace, lakes and gardens"
+    "Known for": "Software and start-ups, science, aircraft and space, gardens and lakes",
+    "People": "84 lakh (2011 census); far more today"
    },
    "sources": [
     {
@@ -1423,22 +1697,41 @@
      "url": "https://en.wikipedia.org/wiki/Bengaluru"
     },
     {
+     "title": "Deccan Herald — editorial on district incomes and growth",
+     "url": "https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754"
+    },
+    {
+     "title": "Citizen Matters — Promise of Cauvery Stage V",
+     "url": "https://citizenmatters.in/promise-of-cauvery-stage-v-bengalureans-to-be-worry-free/"
+    },
+    {
+     "title": "Wikipedia — Greater Bengaluru Authority",
+     "url": "https://en.wikipedia.org/wiki/Greater_Bengaluru_Authority"
+    },
+    {
      "title": "Bengaluru FEW-Nexus Model",
      "url": "https://github.com/lipikamallikarjuna/FEW-NexusModelBengaluru"
     }
    ],
-   "body": "Bengaluru grew from [[kempegowda]]'s 1537 fort-town and the British **Cantonment** (from 1809) into the capital of [[karnataka]]. Public-sector giants (HAL, BEL, ITI, ISRO — see [[isro]]) made it a science city after 1947; from the 1980s it became the centre of India's [[it-services]] industry and later its start-up hub.\n\nRapid growth has strained its **water** (Cauvery supply and falling groundwater), **lakes** (see [[keres-tank-cascades]]), traffic and flooding. In 2025 the Greater Bengaluru Authority replaced the single BBMP with **five city corporations**.\n\nThis city is the subject of the author's **Bengaluru FEW-Nexus Model** — a food–energy–water digital twin: https://github.com/lipikamallikarjuna/FEW-NexusModelBengaluru\n",
+   "body": "## Two cities that became one\nIn **1537** [[kempegowda]], a chief under [[vijayanagara-empire|Vijayanagara]], built a mud fort and market streets, the *pete*. In **1809** the British set up an army **Cantonment** outside it. For more than a century the two had separate lives: Kannada-speaking traders and weavers in one, soldiers and English shops in the other. You can still feel the difference between Chickpet and Commercial Street.\n\n## How it became the technology capital\n1. Princely Mysore invested early in science, colleges and electricity; see [[m-visvesvaraya]].\n2. From 1940 [[bengaluru-aerospace|aircraft, electronics and space]] work gathered here.\n3. From the 1980s [[it-services|software companies]] drew on those engineers. Start-ups followed.\n\nBengaluru Urban district now produces about 40% of the state's income.\n\n## Water: the city's hardest question\nThe city has no large river. It once lived from a chain of [[keres-tank-cascades|keres]], tanks that caught rain and passed it on. Today it pumps water from the Cauvery, to the south-west, and draws heavily on borewells. In early 2024 a weak monsoon left many of them dry.\n\nStage V of the Cauvery scheme opened in October 2024 to bring 775 million litres a day to 110 villages on the edge of the city. Even so, supply depends on a river that is [[cauvery-dispute|shared and disputed]], and groundwater is being used faster than it returns.\n\n## Who runs it\nSince September 2025, **five city corporations** under the [[greater-bengaluru-authority]]. There has been no elected city council since 2020.\n\n## More than software\n[[bengaluru-karaga]], the groundnut fair in Basavanagudi, [[mysore-sandal-soap|sandal soap]], darshini cafés, [[rajkumar|Kannada cinema]] and a great many languages. How newcomers and Kannada share the city is a live debate; see [[karnataka-languages]].\n\n## Go deeper\nThe author's **Bengaluru FEW-Nexus Model** studies the city's food, energy and water together: https://github.com/lipikamallikarjuna/FEW-NexusModelBengaluru\n",
    "linked_from": [
+    "bengaluru-aerospace",
     "bengaluru-karaga",
+    "cauvery-dispute",
+    "d-k-shivakumar",
+    "greater-bengaluru-authority",
     "isro",
     "it-services",
     "jolada-rotti-oota",
     "kadalekai-parishe",
     "karnataka",
+    "karnataka-economy",
     "karnataka-government",
     "kempegowda",
     "keres-tank-cascades",
     "m-visvesvaraya",
+    "mysuru",
+    "pavagada-solar-park",
     "vijayanagara-empire"
    ]
   },
@@ -1494,6 +1787,7 @@
    ],
    "body": "*Karaga* means a pot of unbaked clay. For the festival it holds the power of the goddess.\n\n## The story\nAs the Pandavas walked towards heaven, Draupadi fell behind and was threatened by the demon Timirasura. She took the form of Adi Shakti, the first power, and brought forth warriors, the **Veerakumaras**, who fought beside her. When they begged her not to leave, she promised to come back once a year. The festival is that visit.\n\n## What happens\n- It runs for about 11 days, with rites at the city's ponds and trees as well as the temple.\n- The priest prepares for months with a strict diet and training in a traditional gymnasium.\n- On the full-moon night, dressed as the goddess in bridal clothes, he carries the tall, jasmine-covered karaga on his head through the old city. Veerakumaras go with him, swords in hand.\n- The procession stops at the **dargah of Tawakkal Mastan**, an 18th-century Sufi saint.\n\n## Who keeps it\nThe Thigalas are known as gardeners. Many came from Tamil country, and Hyder Ali and Tipu Sultan drew on their skill for Lalbagh. The community sees itself as born of fire and descended from the Veerakumaras.\n\n## What it represents\nDivine power as a woman, a community's own origin, and a city's memory of its lakes and gardens.\n\n## How old is it?\nUnsettled. Claims run from 300 to 800 years. Sahapedia dates the present temple to the 18th or 19th century, thinks the festival is older, and notes a record from 1811.\n",
    "linked_from": [
+    "bengaluru",
     "karnataka",
     "karnataka-festivals"
    ]
@@ -1701,7 +1995,10 @@
    "linked_from": [
     "aap",
     "assembly-elections-2026",
+    "b-s-yediyurappa",
     "general-election-2024",
+    "karnataka-assembly-election-2023",
+    "karnataka-politics",
     "nda",
     "trinamool-congress"
    ]
@@ -2076,6 +2373,7 @@
     "b-r-ambedkar",
     "census-2027",
     "kanaka-dasa",
+    "karnataka-caste-survey",
     "reservation",
     "savitribai-phule",
     "vedic-period"
@@ -2118,6 +2416,7 @@
    "linked_from": [
     "2026-12",
     "caste",
+    "karnataka-caste-survey",
     "karnataka-languages"
    ]
   },
@@ -2259,6 +2558,49 @@
    ],
    "body": "A city designed from scratch in the 1950s as Punjab's new capital after Lahore went to Pakistan; now capital of both Punjab and Haryana.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": []
+  },
+  {
+   "id": "channapatna-toys",
+   "path": "content/traditions/crafts/karnataka/channapatna-toys.md",
+   "theme": "traditions",
+   "folder": "crafts/karnataka",
+   "title": "Channapatna toys",
+   "type": "craft",
+   "summary": "Smooth, bright lacquered wooden toys from a town between Bengaluru and Mysuru.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "toys",
+    "craft",
+    "wood"
+   ],
+   "related": [
+    "mysuru-dasara",
+    "tipu-sultan",
+    "karnataka-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Place": "Channapatna",
+    "Made of": "*Aale mara* (ivory-wood) and other woods, coloured lacquer"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Channapatna toys",
+     "url": "https://en.wikipedia.org/wiki/Channapatna_toys"
+    }
+   ],
+   "body": "Channapatna is called *Gombegala Ooru*, the town of toys.\n\n## How they are made\nThe wood is seasoned, cut and shaped. Coloured lacquer is then applied and the piece is polished. The traditional wood is pale, close-grained *aale mara*; rubber, cedar, pine and others are used today. Many makers use vegetable colours.\n\n## Where the craft came from\nToys were made here before [[tipu-sultan]], as gifts at Dasara, but his support made the craft well known.\n\n## Nearly lost\nOrders fell for over a decade and the craft almost died. Training, a state craft centre and new designers helped to revive it. The name now has a Geographical Indication tag.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
+   ]
   },
   {
    "id": "chhatrapati-shivaji-maharaj",
@@ -2455,6 +2797,57 @@
    ]
   },
   {
+   "id": "karnataka-coffee",
+   "path": "content/economy-development/industries/karnataka/karnataka-coffee.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Coffee in Karnataka",
+   "type": "industry",
+   "summary": "The shaded hill farms of Kodagu, Chikkamagaluru and Hassan grow about seven-tenths of India's coffee.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "coffee",
+    "farming",
+    "Kodagu"
+   ],
+   "related": [
+    "kodava-food",
+    "karnataka-economy",
+    "karnataka-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Kodagu, Chikkamagaluru, Hassan",
+    "Output": "2,80,275 tonnes expected in 2025–26 (early estimate)"
+   },
+   "sources": [
+    {
+     "title": "PIB — India’s Coffee Story",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2196210"
+    },
+    {
+     "title": "Wikipedia — Coffee production in India",
+     "url": "https://en.wikipedia.org/wiki/Coffee_production_in_India"
+    },
+    {
+     "title": "AgroSpectrum — 2025-26 crop estimate",
+     "url": "https://agrospectrumindia.com/2025/09/19/indias-coffee-output-poised-to-hit-4-03-lakh-tonnes-in-2025-26-powered-by-karnatakas-9-5-jump.html"
+    }
+   ],
+   "body": "## Seven beans\nTradition says that around 1600 the Sufi saint **Baba Budan**, returning from Mecca, brought seven coffee beans from Mocha in Yemen and planted them in the hills of Chikkamagaluru that now carry his name. Large plantations came later, under the British, in the 19th century.\n\n## Grown under trees\nIndian coffee grows in shade, usually under two layers of trees, with pepper, cardamom, orange and banana among the bushes. That is kinder to soil, birds and streams than open fields.\n- **Arabica** likes the cooler heights and is milder.\n- **Robusta** grows lower and warmer and is stronger. It is now the larger crop.\n\n## Who grows it\nNearly all holdings in India are small, and they give about 70% of the crop. About 70% of the coffee is exported. Kodagu is the largest of the three districts.\n\n## Under strain\nGrowers say heavy rain damaged the 2025 crop, and doubted the early estimate above. We have not yet seen the final figure.\n\nAt home, coffee here means a strong filter brew with hot milk. See [[karnataka-food]].\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
+   ]
+  },
+  {
    "id": "cpi-m",
    "path": "content/polity/parties/cpi-m.md",
    "theme": "polity",
@@ -2544,6 +2937,129 @@
    ]
   },
   {
+   "id": "devaraj-urs",
+   "path": "content/people/karnataka/devaraj-urs.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "D. Devaraj Urs",
+   "type": "person",
+   "summary": "The Chief Minister who gave tenants land and backward classes a voice.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "politician",
+    "land reform",
+    "backward classes"
+   ],
+   "related": [
+    "siddaramaiah",
+    "reservation",
+    "karnataka-caste-survey",
+    "karnataka-ekikarana"
+   ],
+   "start": 1915,
+   "end": 1982,
+   "facts": {
+    "Lived": "1915–1982",
+    "Field": "Politics",
+    "Known as": "Reformer of the backward classes",
+    "Region": "Hunsur, Mysuru district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — D. Devaraj Urs",
+     "url": "https://en.wikipedia.org/wiki/D._Devaraj_Urs"
+    },
+    {
+     "title": "Deccan Herald — Remembering the Havanur \"Bible\"",
+     "url": "https://www.deccanherald.com/opinion/remembering-the-havanur-bible-3808011"
+    },
+    {
+     "title": "Wikipedia — L. G. Havanur",
+     "url": "https://en.wikipedia.org/wiki/L._G._Havanur"
+    }
+   ],
+   "body": "Devaraj Urs (also written *Arasu*) came from a landowning family distantly related to the [[mysore-kingdom|Wodeyars]]. He won his Hunsur seat again and again from 1952, and was Chief Minister in 1972–77 and 1978–80.\n\n## What he changed\n- **Land to the tiller.** His land reforms let tenants become owners of the fields they worked. Outside Kerala and West Bengal, few states went as far.\n- **Backward classes.** He set up the Havanur Commission, whose 1975 report became the base for [[reservation]] in the state.\n- **Dignity.** His government acted against bonded labour and against making people carry human waste.\n- **The name.** Mysore State became **Karnataka** in 1973, while he was in office.\n\n## Why he still matters\nBefore him, power sat mostly with two large landholding communities. He brought together smaller groups who had been left out. Later leaders, among them [[siddaramaiah]], have claimed that inheritance.\n\nHe stood with Indira Gandhi when the Congress split in 1969, and parted from her in 1979. When she returned to power in 1980 his supporters left him, and his government fell.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-caste-survey",
+    "karnataka-politics",
+    "siddaramaiah"
+   ]
+  },
+  {
+   "id": "d-k-shivakumar",
+   "path": "content/people/karnataka/d-k-shivakumar.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "D.K. Shivakumar",
+   "type": "person",
+   "summary": "Chief Minister of Karnataka since June 2026, and the Congress's best-known organiser in the state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "politician",
+    "Chief Minister",
+    "Congress"
+   ],
+   "related": [
+    "karnataka-government",
+    "siddaramaiah",
+    "indian-national-congress",
+    "bengaluru"
+   ],
+   "start": 1962,
+   "end": null,
+   "facts": {
+    "Lived": "Born 15 May 1962",
+    "Field": "Politics, business",
+    "Known as": "Chief Minister since 3 June 2026",
+    "Region": "Kanakapura, Bengaluru South district"
+   },
+   "sources": [
+    {
+     "title": "India TV — Shivakumar on the CBI case (2020)",
+     "url": "https://www.indiatvnews.com/news/india/politically-motivated-dk-shivakumar-cbi-rs-75-cr-disproportionate-assets-case-654638"
+    },
+    {
+     "title": "Wikipedia — D. K. Shivakumar",
+     "url": "https://en.wikipedia.org/wiki/D._K._Shivakumar"
+    },
+    {
+     "title": "Wikipedia — Shivakumar ministry",
+     "url": "https://en.wikipedia.org/wiki/Shivakumar_ministry"
+    },
+    {
+     "title": "The Wire — Supreme Court dismisses money-laundering case (March 2024)",
+     "url": "https://thewire.in/law/supreme-court-dismisses-money-laundering-case-against-karnataka-deputy-cm-dk-shivakumar"
+    },
+    {
+     "title": "Deccan Herald — disproportionate assets case before the Supreme Court",
+     "url": "https://www.deccanherald.com/india/karnataka/justice-surya-kant-led-bench-to-hear-plea-against-d-k-shivakumar-in-disproportionate-assets-case-3738947"
+    }
+   ],
+   "body": "Doddalahalli Kempegowda Shivakumar was a student leader who first won an Assembly seat in 1989, aged 27, and has sat in the Assembly ever since. He belongs to the Vokkaliga community.\n\n## The party's problem-solver\nWhen Congress governments elsewhere were in danger, he hosted their legislators near Bengaluru until the vote had passed: Maharashtra's in 2002 and Gujarat's in 2017. He led the state party into its [[karnataka-assembly-election-2023|2023 victory]], served as Deputy Chief Minister, and took over from [[siddaramaiah]] in 2026. His plans and problems are on the [[karnataka-government]] page.\n\nHe is among India's wealthiest politicians. He declared family assets of about ₹1,414 crore in 2023.\n\n## Court cases\n- **Money laundering:** he was arrested in September 2019 and later given bail. The Supreme Court **quashed the case in March 2024**.\n- **Assets beyond known income:** the CBI filed a case in 2020 over ₹74.93 crore. The state withdrew its consent to that investigation in 2023, and the CBI challenged this in the Supreme Court. We have found no final ruling.\n\nHe has called the assets case \"purely politically motivated\".\n",
+   "linked_from": [
+    "2026-12",
+    "karnataka",
+    "karnataka-assembly-election-2023",
+    "karnataka-caste-survey",
+    "karnataka-government",
+    "karnataka-politics",
+    "siddaramaiah"
+   ]
+  },
+  {
    "id": "d-r-bendre",
    "path": "content/people/karnataka/d-r-bendre.md",
    "theme": "people",
@@ -2583,6 +3099,7 @@
    ],
    "body": "Dattatreya Ramachandra Bendre was born in Dharwad, in a family whose elders wrote in Marathi and Sanskrit. He chose [[kannada]], and the Kannada of the street and the market at that.\n\n## His sound\nBendre used the Dharwad dialect with its rhythm, jokes and folk tunes. That made him loved, and makes him very hard to translate. Many of his poems are better known as songs.\n\n## Two names\nHe signed his poems *Ambikatanayadatta*, \"Datta, son of Ambika\". He said it was not a pen name but an inner voice that spoke to him, which he then passed on.\n\n## Place in history\n- A leader of **Navodaya**, the 20th-century renewal of Kannada writing, at a time when Dharwad was under the Bombay Presidency.\n- One of the writers who backed the [[karnataka-ekikarana|union of Karnataka]].\n- Won the **Jnanpith Award** for *Naaku Tanti* (\"Four Strings\", 1964), a book of poems.\n\nRead him beside [[kuvempu]]: one from the northern plains, the other from the Malnad forests.\n",
    "linked_from": [
+    "hubballi-dharwad",
     "karnataka",
     "karnataka-ekikarana"
    ]
@@ -2677,6 +3194,7 @@
     "karnataka",
     "karnataka-festivals",
     "mangalorean-food",
+    "mangaluru",
     "rani-abbakka",
     "tulu"
    ]
@@ -2690,7 +3208,7 @@
    "type": "month-log",
    "summary": "Parliament's short Winter Session, a still-unclear Union cabinet line-up, and the new governments formed after 2026's state elections.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -2706,6 +3224,14 @@
    "facts": {},
    "sources": [
     {
+     "title": "Udayavani — Karnataka session ends",
+     "url": "https://udayavani.com/karnataka/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-belagavi-winter-session-941242?lang=en"
+    },
+    {
+     "title": "Deccan Herald — Cauvery authority upholds order",
+     "url": "https://www.deccanherald.com/india/karnataka/cauvery-authority-upholds-order-for-karnataka-water-releases-4272904"
+    },
+    {
      "title": "Deccan Herald — Winter Session 21–30 Dec",
      "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330"
     },
@@ -2718,7 +3244,7 @@
      "url": "https://master-cabsec.digifootprint.gov.in/cabinet-secretariat/our-division/details/list-of-council-of-ministers-with-portfolios-gjMxkTMtQWa"
     }
    ],
-   "body": "*First snapshot, 18 Dec 2026. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), Vijay (Tamil Nadu, reported), V.D. Satheesan (Kerala, reported); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: D.K. Shivakumar CM since June 2026 — see [[karnataka-government]].\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
+   "body": "*First snapshot, 18 Dec 2026; Karnataka updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), Vijay (Tamil Nadu, reported), V.D. Satheesan (Kerala, reported); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
    "linked_from": []
   },
   {
@@ -2891,6 +3417,7 @@
    ],
    "body": "Singanalluru Puttaswamaiah Muthuraj joined Gubbi Veeranna's travelling drama company at the age of eight. His first lead role came in *Bedara Kannappa* (1954), and more than 200 films followed.\n\n## Why he meant so much\nHe played the people Kannadigas grew up hearing about: [[kanaka-dasa]], [[krishnadevaraya]], Pulakeshin, the Kadamba king Mayura. For many, that is still how those figures look. ***Bangaarada Manushya*** (\"Man of Gold\"), about an educated man who goes back to farm, ran for about two years in one Bengaluru cinema.\n\nHe also sang, and won a National Award for it.\n\n## The Gokak movement\nIn the early 1980s a report by the scholar V.K. Gokak asked for [[kannada]] to come first in schools. When Rajkumar joined the campaign, his rallies from Belagavi to Bengaluru drew huge crowds, and the government gave way.\n\n## The kidnapping\nOn 30 July 2000 the forest bandit Veerappan took him from his farmhouse. He was held for **108 days**.\n\nWhen he died in 2006, his eyes were donated, as he had wished.\n",
    "linked_from": [
+    "bengaluru",
     "karnataka"
    ]
   },
@@ -3237,6 +3764,7 @@
    ],
    "body": "North Karnataka, around Dharwad and Hubballi, has given [[hindustani-music]] some of its greatest voices. Gangubai was one of the first women among them.\n\n## Against the odds\nHer mother, Ambabai, was a [[carnatic-music|Carnatic]] singer from a **devadasi** family, a background that brought insults as well as training. Gangubai had only a primary education. The family moved to Hubballi in 1928 so that she could learn Hindustani music.\n\nHer main teacher was **Sawai Gandharva**. At first she could learn only when he visited home. Later she had three years of close training.\n\n## The voice\nIt was low, strong and unhurried. She sang *khayal*, the main form of Hindustani classical singing, and let a raga unfold slowly.\n\n## Honours\nPadma Vibhushan in 2002. When she died in 2009, the state declared two days of mourning.\n\n## Why Dharwad?\nThe region sat on the border of two musical worlds: Carnatic to the south, Hindustani to the north through Maharashtra.\n",
    "linked_from": [
+    "hubballi-dharwad",
     "karnataka"
    ]
   },
@@ -3336,52 +3864,86 @@
    "folder": "governments",
    "title": "Government of Karnataka",
    "type": "government",
-   "summary": "Congress government of Karnataka, led since June 2026 by Chief Minister D.K. Shivakumar, after Siddaramaiah's three years.",
+   "summary": "The Congress government led since June 2026 by D.K. Shivakumar, after three years under Siddaramaiah.",
    "status": "secondary",
-   "updated": "2026-12-18",
-   "region": "",
+   "updated": "2026-12-31",
+   "region": "South",
    "states": [
     "karnataka"
    ],
    "tags": [
-    "government",
-    "Karnataka"
+    "Karnataka",
+    "government"
    ],
    "related": [
-    "indian-national-congress",
+    "karnataka-politics",
+    "d-k-shivakumar",
+    "siddaramaiah",
+    "karnataka-legislature",
     "bengaluru"
    ],
    "start": 2023,
    "end": null,
    "facts": {
-    "Head": "Chief Minister D.K. Shivakumar (Congress)",
-    "Since": "June 2026"
+    "Head": "Chief Minister [[d-k-shivakumar]] (Congress)",
+    "Since": "3 June 2026; the Congress has governed since 20 May 2023",
+    "Deputy": "G. Parameshwara"
    },
    "sources": [
+    {
+     "title": "Wikipedia — Shivakumar ministry",
+     "url": "https://en.wikipedia.org/wiki/Shivakumar_ministry"
+    },
+    {
+     "title": "Wikipedia — Second Siddaramaiah ministry",
+     "url": "https://en.wikipedia.org/wiki/Second_Siddaramaiah_ministry"
+    },
+    {
+     "title": "PRS — Karnataka Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/Karnataka-budget-analysis-2026-27"
+    },
+    {
+     "title": "Udayavani — Assembly adjourned, 21 of 23 Bills passed (11 Dec 2026)",
+     "url": "https://udayavani.com/karnataka/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-belagavi-winter-session-941242?lang=en"
+    },
+    {
+     "title": "Vartha Bharati — Shivakumar on the Belagavi session",
+     "url": "https://english.varthabharati.in/karnataka/21-bills-passed-during-belagavi-winter-session-rs-18000-crore-earmarked-for-kittur-karnataka-shivakumar-2298024"
+    },
+    {
+     "title": "The News Minute — Assembly passes Bill to repeal the 2022 law",
+     "url": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-bill-to-repeal-bjp-era-anti-conversion-law"
+    },
+    {
+     "title": "International Christian Concern — repeal awaits the Governor (16 Dec 2026)",
+     "url": "https://persecution.org/2026/12/16/karnataka-moves-to-scrap-anti-conversion-law/"
+    },
     {
      "title": "Outlook — portfolios allocated, Shivakumar keeps Finance",
      "url": "https://www.outlookindia.com/national/karnataka-cabinet-portfolios-allocated-dk-shivakumar-keeps-finance-and-key-departments"
     },
     {
-     "title": "The News Minute — Shivakumar keeps BDA, BMRDA",
-     "url": "https://thenewsminute.com/karnataka/karnataka-cabinet-portfolio-allocation-dk-shivakumar-keeps-bda-bmrda"
+     "title": "The Wire — cabinet expansion with no woman included",
+     "url": "https://thewire.in/politics/karnataka-dks-govt-expands-cabinet-with-19-new-ministers-no-woman-included"
     },
     {
-     "title": "Deccan Herald — cabinet expansion",
-     "url": "https://www.deccanherald.com/india/karnataka/karnataka-cabinet-expansion-live-updates-swearing-in-set-to-take-place-at-500pm-4097401"
-    },
-    {
-     "title": "Wikipedia — 2023 Karnataka Legislative Assembly election",
-     "url": "https://en.wikipedia.org/wiki/2023_Karnataka_Legislative_Assembly_election"
+     "title": "Deccan Herald — guarantee money from SCSP/TSP funds",
+     "url": "https://www.deccanherald.com/india/karnataka/karnataka-budget-2026-27-state-govt-allocates-rs-15066-crore-for-guarantees-from-scsptsp-3922489"
     }
    ],
-   "body": "The [[indian-national-congress]] won Karnataka in May 2023 with 135 of 224 seats, campaigning on **five 'guarantees'**: free bus travel for women (*Shakti*), 200 units of free electricity (*Gruha Jyothi*), ₹2,000 a month to women heads of households (*Gruha Lakshmi*), extra free rice (*Anna Bhagya*) and an allowance for unemployed graduates (*Yuva Nidhi*). Siddaramaiah became CM with D.K. Shivakumar as Deputy CM; the question of whether power would pass to Shivakumar mid-term dominated state politics.\n\n**June 2026:** Shivakumar was sworn in as Chief Minister. He kept Finance, Cabinet Affairs and Personnel, and Bengaluru's planning bodies (BDA, BMRDA). The cabinet reached its full 34 on 3 Aug 2026; critics noted almost no women ministers. A **Praja Seva** department for public grievances was approved in June 2026. 🔎\n\nRelevance to Bengaluru: see [[bengaluru]].\n",
+   "body": "*As of 31 December 2026.*\n\n## How it changed hands\nThe [[indian-national-congress|Congress]] won the [[karnataka-assembly-election-2023|2023 election]]. [[siddaramaiah]] became Chief Minister with [[d-k-shivakumar]] as his deputy. For three years people asked whether the post would be shared. In late May 2026 Siddaramaiah resigned at the direction of the party leadership, and Shivakumar was sworn in on **3 June 2026**.\n\nShivakumar kept Finance, Cabinet Affairs, Personnel and [[bengaluru]]'s planning bodies. The cabinet reached its full 34 members on 3 August 2026; critics noted that no woman was among those added.\n\n## The money, 2026–27\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹33.06 lakh crore |\n| Total spending | ₹4.13 lakh crore |\n| Fiscal deficit | 2.9% of the economy |\n| [[karnataka-guarantees|Five guarantees]] | ₹51,286 crore, about 12% of spending |\n\nSiddaramaiah presented this budget in March 2026. The opposition and Dalit groups object to ₹15,066 crore of guarantee money coming from funds set aside for Scheduled Castes and Tribes.\n\n## The Belagavi session, December 2026\nThe Assembly passed 21 of 23 Bills. The most argued over:\n- **Religious conversion.** The Assembly voted on 10 December to repeal the 2022 law. The government says the law put private choices under state control and could be misused. The BJP protested in the House and has promised to bring the law back. The repeal needs the Governor's assent to take effect; we have not seen a report that it was given.\n- **Cattle.** The Chief Minister says the new Bill protects cattle in line with earlier permissions. The BJP says this and other Bills favour minorities.\n- **Use of public property.** Groups must apply in advance for marches and events. The BJP calls it aimed at the RSS; the Chief Minister denies it.\n- **Kannada flag.** A Bill gives legal recognition to the red and yellow flag. We have not confirmed the Governor's assent.\n\n## Waiting for decisions\n- [[karnataka-caste-survey|Caste survey]]: the report has not been acted on.\n- [[greater-bengaluru-authority|Bengaluru's city elections]]: proposed for March 2027.\n- [[cauvery-dispute|Cauvery]]: drought has sharpened the argument with Tamil Nadu.\n",
    "linked_from": [
     "2026-12",
-    "bengaluru",
+    "cauvery-dispute",
+    "d-k-shivakumar",
+    "greater-bengaluru-authority",
     "how-government-is-layered",
     "indian-national-congress",
-    "karnataka"
+    "karnataka",
+    "karnataka-guarantees",
+    "karnataka-legislature",
+    "karnataka-politics",
+    "siddaramaiah"
    ]
   },
   {
@@ -3429,6 +3991,54 @@
    "linked_from": [
     "karnataka",
     "karnataka-festivals"
+   ]
+  },
+  {
+   "id": "greater-bengaluru-authority",
+   "path": "content/polity/institutions/karnataka/greater-bengaluru-authority.md",
+   "theme": "polity",
+   "folder": "institutions/karnataka",
+   "title": "Greater Bengaluru Authority",
+   "type": "institution",
+   "summary": "The body that since 2025 has coordinated five city corporations in place of one. None has an elected council yet.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city government",
+    "Bengaluru"
+   ],
+   "related": [
+    "bengaluru",
+    "karnataka-government",
+    "how-government-is-layered"
+   ],
+   "start": 2025,
+   "end": null,
+   "facts": {
+    "Set up": "15 May 2025; fully working from 2 September 2025",
+    "Head": "The Chief Minister, as chairperson",
+    "Covers": "About 712 sq km"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Greater Bengaluru Authority",
+     "url": "https://en.wikipedia.org/wiki/Greater_Bengaluru_Authority"
+    },
+    {
+     "title": "Deccan Herald — Election Commission to Supreme Court on polling dates",
+     "url": "https://www.deccanherald.com/india/bengaluru-civic-polls-sec-tells-sc-elections-to-five-corporations-can-be-completed-only-by-march-16-4258059"
+    }
+   ],
+   "body": "Until 2025 one corporation, the BBMP, ran [[bengaluru]]. It has been replaced by **five city corporations**, with the Authority above them to plan and coordinate transport, land use and the environment.\n\n## The case for and against\n- **For:** one corporation had grown too large to manage. A committee proposed the split in 2015.\n- **Against:** the BJP, the JD(S) and civic groups said a body led by the Chief Minister weakens elected city government, which the 74th Amendment to the Constitution protects.\n\n## Waiting for an election\nThe city last elected a council in **2015**, and that council's term ended in **September 2020**. Officials have run it since. In December 2026 the State Election Commission told the Supreme Court it could hold the vote by mid-March 2027. The Court is due to hear the matter on 18 January 2027.\n",
+   "linked_from": [
+    "bengaluru",
+    "karnataka",
+    "karnataka-government"
    ]
   },
   {
@@ -3587,6 +4197,52 @@
    "body": "Celebrations begin with a 48-hour unbroken reading of the Guru Granth Sahib (*Akhand Path*), a procession (*Nagar Kirtan*), and the community kitchen (**langar**), where everyone eats together seated on the floor regardless of caste or status — a direct expression of Guru Nanak's teaching of equality. See [[sikhism]].\n",
    "linked_from": [
     "sikhism"
+   ]
+  },
+  {
+   "id": "h-d-deve-gowda",
+   "path": "content/people/karnataka/h-d-deve-gowda.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "H.D. Deve Gowda",
+   "type": "person",
+   "summary": "The farmer's son from Hassan who became India's Prime Minister.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "politician",
+    "Prime Minister",
+    "farmers"
+   ],
+   "related": [
+    "janata-dal-secular",
+    "karnataka-politics"
+   ],
+   "start": 1933,
+   "end": null,
+   "facts": {
+    "Lived": "Born 18 May 1933",
+    "Field": "Politics",
+    "Known as": "Prime Minister, June 1996 – April 1997",
+    "Region": "Holenarasipura, Hassan district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — H. D. Deve Gowda",
+     "url": "https://en.wikipedia.org/wiki/H._D._Deve_Gowda"
+    }
+   ],
+   "body": "Haradanahalli Doddegowda Deve Gowda was born to a paddy-farming family. He was Karnataka's Chief Minister when he was called to lead the country.\n\n## The unexpected Prime Minister\nThe 1996 general election gave no party a majority. Regional and left parties formed the **United Front**, with support from the Congress. After V.P. Singh and Jyoti Basu declined to lead it, Deve Gowda was chosen. His government lasted under eleven months and ended when the Congress withdrew support.\n\n## In Karnataka\n- Chief Minister from 1994 to 1996.\n- Head of the [[janata-dal-secular|JD(S)]] since 1999, and a leader many Vokkaligas see as their own.\n- His son H.D. Kumaraswamy has twice been Chief Minister: in 2006 with the BJP, against his father's wishes, and in 2018 with the Congress.\n\nAdmirers see a leader who never lost touch with farmers. Critics see a party run by one family.\n",
+   "linked_from": [
+    "janata-dal-secular",
+    "karnataka",
+    "karnataka-politics",
+    "siddaramaiah"
    ]
   },
   {
@@ -3801,7 +4457,8 @@
    "body": "Hindustani music shares the ideas of raga and tala with [[carnatic-music]] but developed differently in the courts of the [[delhi-sultanate]] and [[mughal-empire]], blending Indian and Persian influences. **Amir Khusrau** (13th–14th century) is traditionally linked with *khayal* and *qawwali*; **Tansen** sang at Akbar's court. Forms include *dhrupad*, *khayal*, *thumri*; instruments include sitar, sarod, tabla and *bansuri*. Musical knowledge passes through **gharanas** — lineages of teachers and students.\n",
    "linked_from": [
     "carnatic-music",
-    "gangubai-hangal"
+    "gangubai-hangal",
+    "hubballi-dharwad"
    ]
   },
   {
@@ -3918,6 +4575,7 @@
    "body": "India is a **union of states** with parliamentary government at two levels, plus elected local bodies.\n\n| Level | Law-makers | Formal head | Real executive | Examples of what it controls |\n|---|---|---|---|---|\n| **Union** | [[parliament-of-india]]: Lok Sabha (directly elected) + Rajya Sabha (elected by state legislators) | President | Prime Minister + Council of Ministers ([[union-government]]) | Defence, foreign affairs, railways, currency, income tax |\n| **State** | Legislative Assembly (some states also have a Council) | Governor (appointed by the Centre) | Chief Minister + cabinet | Police, land, agriculture, water, health, most school education |\n| **City** | Municipal corporation / council | Mayor | Commissioner + elected council | Roads, drains, waste, property tax |\n| **Village** | Panchayats (village → block → district) | Sarpanch / President | Panchayat bodies | Local works, rural schemes |\n\n**Three lists** (Seventh Schedule of the [[constitution-of-india]]) decide who may make laws on what: the Union List, the State List and the Concurrent List (both; Union law wins in a clash). Local bodies got constitutional status in 1992 (73rd and 74th Amendments), but their real money and power depend on each state.\n\n**Ministers** come in three ranks: Cabinet Ministers, Ministers of State (Independent Charge), and Ministers of State. A council of ministers may not exceed 15% of the lower house (91st Amendment, 2003).\n\n**Reading the news:** 'the government' could mean any of these levels. Bengaluru's water, for example, involves the state of [[karnataka]], the state water board (BWSSB), the city corporations, and interstate tribunals and courts for the Cauvery.\n",
    "linked_from": [
     "constitution-of-india",
+    "greater-bengaluru-authority",
     "parliament-of-india",
     "union-government"
    ]
@@ -3972,6 +4630,59 @@
    ]
   },
   {
+   "id": "hubballi-dharwad",
+   "path": "content/economy-development/cities/karnataka/hubballi-dharwad.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Hubballi–Dharwad",
+   "type": "city",
+   "summary": "Twin cities of the north: one trades, the other studies and sings.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "north Karnataka"
+   ],
+   "related": [
+    "gangubai-hangal",
+    "d-r-bendre",
+    "karnataka-ekikarana"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Trade and railways (Hubballi); learning, music and peda (Dharwad)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hubli–Dharwad",
+     "url": "https://en.wikipedia.org/wiki/Hubli%E2%80%93Dharwad"
+    },
+    {
+     "title": "Wikipedia — Dharwad pedha",
+     "url": "https://en.wikipedia.org/wiki/Dharwad_pedha"
+    },
+    {
+     "title": "Wikipedia — Karnatak University",
+     "url": "https://en.wikipedia.org/wiki/Karnatak_University"
+    },
+    {
+     "title": "The Federal — longest railway platform (March 2023)",
+     "url": "https://thefederal.com/news/hubballi-in-karnataka-gets-worlds-longest-railway-platform"
+    }
+   ],
+   "body": "The two cities are 20 km apart and have shared one corporation since 1962. Together they had about 9.4 lakh people in 2011.\n\n## Hubballi\nThe business centre of north Karnataka and the headquarters of the South Western Railway. Its station has a platform **1,507 metres** long, a world record in 2023.\n\n## Dharwad\n- **Learning:** Karnatak University dates from 1949–50. Writers' and scholars' groups here led the [[karnataka-ekikarana|movement for one Kannada state]].\n- **Music:** a great centre of [[hindustani-music|Hindustani music]] in the south. [[gangubai-hangal]] lived in Hubballi.\n- **Poetry:** the home of [[d-r-bendre]].\n- **Peda:** a browned milk sweet, about 175 years old, first made by a family that had come from Uttar Pradesh.\n",
+   "linked_from": [
+    "karnataka"
+   ]
+  },
+  {
    "id": "ilkal-saree",
    "path": "content/traditions/textiles-and-clothing/ilkal-saree.md",
    "theme": "traditions",
@@ -4017,6 +4728,7 @@
     "jolada-rotti-oota",
     "karnataka",
     "karnataka-clothing",
+    "karnataka-silk",
     "kasuti",
     "saree"
    ]
@@ -4146,6 +4858,7 @@
    ],
    "body": "The IAF was founded on **8 October 1932** (Air Force Day) as the Indian Air Force under British rule, earning the prefix 'Royal' for service in the Second World War, which it dropped in 1950. It played key roles in 1947–48 (flying troops into Srinagar), 1965, 1971, the [[kargil-war]] (Operation Safed Sagar) and [[operation-sindoor]]. Its home-built **Tejas** light combat aircraft entered service in 2016.\n",
    "linked_from": [
+    "bengaluru-aerospace",
     "indian-army",
     "indian-navy",
     "kargil-war"
@@ -4275,13 +4988,17 @@
    "body": "Founded on **28 December 1885** in Bombay, with A.O. Hume as an organiser and W.C. Bonnerjee as first president, the Congress led the [[freedom-struggle]] under [[mahatma-gandhi]], [[jawaharlal-nehru]], [[sardar-vallabhbhai-patel]] and others. It ruled India almost continuously from 1947 to 1977 and again in 1980–89, 1991–96 and 2004–14 (the last under Manmohan Singh). It split several times, most importantly in 1969 under Indira Gandhi.\n\n**What it says it stands for:** secularism, social welfare, a mixed economy and inclusive nationalism.\n\n**Main criticisms:** dynastic leadership by the Nehru–Gandhi family, [[the-emergency]], corruption scandals in its 2009–14 term, and weak organisation.\n\n**Now:** President **Mallikarjun Kharge** (from Kalaburagi, [[karnataka]]; since 2022); **Rahul Gandhi** is Leader of the Opposition in the Lok Sabha. It leads the [[india-bloc]] and governs [[karnataka]] (see [[karnataka-government]]), [[telangana]], [[himachal-pradesh]] and, since 2026, leads the government in [[kerala]].\n",
    "linked_from": [
     "assembly-elections-2026",
+    "d-k-shivakumar",
     "freedom-struggle",
     "general-election-2024",
     "india-bloc",
     "jawaharlal-nehru",
+    "karnataka-assembly-election-2023",
     "karnataka-government",
+    "karnataka-politics",
     "mahatma-gandhi",
     "sardar-vallabhbhai-patel",
+    "siddaramaiah",
     "the-emergency"
    ]
   },
@@ -4517,7 +5234,7 @@
    "body": "Founded on **15 August 1969** under [[vikram-sarabhai]]. Milestones:\n- **Aryabhata** (1975), India's first satellite, named after [[aryabhata]].\n- **SLV-3** (1980), India's first home-built satellite launcher, led by [[apj-abdul-kalam]].\n- **Chandrayaan-1** (2008), which helped detect water on the Moon.\n- **Mangalyaan** (Mars Orbiter Mission, 2013–14), the first Asian mission to reach Mars orbit, at its first attempt.\n- **Chandrayaan-3** landed near the Moon's south pole on **23 August 2023** — the first landing in that region — now National Space Day.\n- **Gaganyaan**, the human spaceflight programme, is in progress.\n",
    "linked_from": [
     "apj-abdul-kalam",
-    "bengaluru",
+    "bengaluru-aerospace",
     "vikram-sarabhai"
    ]
   },
@@ -4530,7 +5247,7 @@
    "type": "industry",
    "summary": "The software and IT-services industry that made Bengaluru, Hyderabad, Pune and Chennai global outsourcing hubs.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -4538,7 +5255,9 @@
     "services"
    ],
    "related": [
-    "bengaluru"
+    "bengaluru",
+    "karnataka-economy",
+    "bengaluru-aerospace"
    ],
    "start": 1968,
    "end": null,
@@ -4546,6 +5265,14 @@
     "Main centres": "[[bengaluru]], Hyderabad, Pune, Chennai, Noida–Gurugram"
    },
    "sources": [
+    {
+     "title": "IBEF — Karnataka",
+     "url": "https://www.ibef.org/states/karnataka"
+    },
+    {
+     "title": "Wikipedia — Infosys",
+     "url": "https://en.wikipedia.org/wiki/Infosys"
+    },
     {
      "title": "Wikipedia — Information technology in India",
      "url": "https://en.wikipedia.org/wiki/Information_technology_in_India"
@@ -4555,11 +5282,13 @@
      "url": "https://nasscom.in/"
     }
    ],
-   "body": "**Tata Consultancy Services** (1968) was among the first Indian software firms. **Infosys** was founded in Pune in 1981 and moved to Bengaluru; **Texas Instruments** set up a design centre in Bengaluru in 1985 with a direct satellite link. The 1991 reforms ([[economic-liberalisation-1991]]), cheap English-speaking engineers and the **Y2K** work of the late 1990s fuelled growth. The industry body is NASSCOM.\n\nToday the sector is a major source of urban middle-class jobs and of India's services exports; it now faces a shift to AI and automation.\n",
+   "body": "**Tata Consultancy Services** (1968) was among the first Indian software firms. **Infosys** was founded in Pune in 1981 and moved to Bengaluru in 1983; **Texas Instruments** set up a design centre in Bengaluru in 1985 with a direct satellite link. The 1991 reforms ([[economic-liberalisation-1991]]), cheap English-speaking engineers and the **Y2K** work of the late 1990s fuelled growth. The industry body is NASSCOM.\n\n## Why Bengaluru\nPublic firms, laboratories and colleges had already gathered engineers there; see [[bengaluru-aerospace]]. IBEF puts [[karnataka]]'s software and services exports at about US$173 billion in 2025–26, over a third of India's software exports. The benefits are uneven: see [[karnataka-economy]].\n\n## Today\nThe sector is a major source of urban middle-class jobs and of India's services exports; It now faces a shift to AI and automation.\n",
    "linked_from": [
     "bengaluru",
+    "bengaluru-aerospace",
     "economic-liberalisation-1991",
     "karnataka",
+    "karnataka-economy",
     "upi"
    ]
   },
@@ -4659,7 +5388,7 @@
    "type": "party",
    "summary": "Karnataka's regional party led by former Prime Minister H.D. Deve Gowda's family; in the NDA since 2023.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -4685,8 +5414,11 @@
      "url": "https://en.wikipedia.org/wiki/Janata_Dal"
     }
    ],
-   "body": "Formed in **1999** from a split in the Janata Dal, the JD(S) is strongest in the Vokkaliga-majority Old Mysore region of [[karnataka]]. **H.D. Deve Gowda** was Prime Minister in 1996–97; his son **H.D. Kumaraswamy** was Chief Minister twice and became a Union minister in 2024. It joined the [[nda]] in 2023.\n",
+   "body": "Formed in **1999** from a split in the Janata Dal, the JD(S) is strongest in the Vokkaliga-majority Old Mysore region of [[karnataka]]. **[[h-d-deve-gowda]]** was Prime Minister in 1996–97; his son **H.D. Kumaraswamy** was Chief Minister twice and became a Union minister in 2024. It won 19 seats in the [[karnataka-assembly-election-2023|2023 election]] and joined the [[nda]] later that year.\n\nSee [[karnataka-politics]] for how it fits into the state's story.\n",
    "linked_from": [
+    "h-d-deve-gowda",
+    "karnataka-assembly-election-2023",
+    "karnataka-politics",
     "nda"
    ]
   },
@@ -4820,9 +5552,11 @@
    ],
    "body": "*Jola* is jowar (sorghum), *rotti* is flatbread and *oota* is a meal. Jowar suits the dry plains of the north, which is why it is the daily bread there and [[ragi-mudde|ragi]] is further south.\n\n## On the plate\n- **Jolada rotti:** thin, unleavened and usually made without oil. A crisp, dried version, *kadak rotti*, keeps well and travels.\n- **Ennegai (yennegai):** small brinjals stuffed with spiced masala, the classic partner.\n- **Kalu palya:** a dry dish of whole pulses.\n- **Chutney pudi:** dry powders of groundnut (*shenga*), flax seed (*agasi*) or niger seed (*gurellu*), mixed with curd or ghee.\n- **Shenga holige:** a sweet flatbread filled with groundnut and jaggery, to finish.\n\n## Why it makes sense\nThe meal is built from what a dry-land farm grows: a hardy grain, pulses, oilseeds and chilli. It is filling and light on oil, and parts of it, the crisp rotti and the powders, last for weeks.\n\n## Where people eat it\nSimple eateries called *khanavalis* serve it across the north, and migrants have carried them to [[bengaluru]].\n",
    "linked_from": [
+    "kalaburagi",
     "karnataka",
     "karnataka-food",
-    "ragi-mudde"
+    "ragi-mudde",
+    "vijayapura"
    ]
   },
   {
@@ -5019,6 +5753,62 @@
    ]
   },
   {
+   "id": "kalaburagi",
+   "path": "content/economy-development/cities/karnataka/kalaburagi.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Kalaburagi",
+   "type": "city",
+   "summary": "First capital of the Bahmani sultans, a city of a Sufi and a Sharana, in the state’s poorest corner.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "Kalyana Karnataka",
+    "Sufi"
+   ],
+   "related": [
+    "kalyana-karnataka",
+    "basavanna",
+    "jolada-rotti-oota"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Bahmani fort, Bande Nawaz dargah, Sharana Basaveshwara temple, tur dal"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kalaburagi",
+     "url": "https://en.wikipedia.org/wiki/Kalaburagi"
+    },
+    {
+     "title": "Wikipedia — Bande Nawaz",
+     "url": "https://en.wikipedia.org/wiki/Khwaja_Bande_Nawaz"
+    },
+    {
+     "title": "Wikipedia — Kalaburagi Fort",
+     "url": "https://en.wikipedia.org/wiki/Kalaburagi_Fort"
+    },
+    {
+     "title": "Deccan Herald — editorial on district incomes and growth",
+     "url": "https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754"
+    }
+   ],
+   "body": "In **1347** Ala-ud-Din Bahman Shah broke from Delhi and made this city his capital. The mosque in the fort, from 1367, is unusual: it is roofed all over with domes and arches, without the usual open courtyard.\n\n## Two much-loved shrines\n- The dargah of **Khwaja Bande Nawaz** (1321–1422), a Sufi of the Chishti order who settled here around 1400.\n- The temple of **Sharana Basaveshwara**, a Lingayat saint in the tradition of [[basavanna]].\n\nThere is also a large modern Buddha Vihar.\n\n## Hard facts\nThe district is the state's largest producer of tur dal and has growing cement works. But income per person in 2024–25 was about ₹1.44 lakh, a sixth of Bengaluru Urban's. [[kalyana-karnataka]] explains the history and the special help the region receives.\n\nAbout 5.3 lakh people lived in the city in 2011. More than a third spoke Urdu at home.\n",
+   "linked_from": [
+    "kalyana-karnataka",
+    "karnataka",
+    "karnataka-economy"
+   ]
+  },
+  {
    "id": "kalyana-karnataka",
    "path": "content/land-and-people/regions/karnataka/kalyana-karnataka.md",
    "theme": "land-and-people",
@@ -5038,6 +5828,8 @@
     "development"
    ],
    "related": [
+    "kalaburagi",
+    "ballari",
     "karnataka-ekikarana",
     "rashtrakuta-empire",
     "kalyani-chalukyas",
@@ -5049,6 +5841,10 @@
     "States": "[[karnataka]]: Bidar, Kalaburagi, Yadgir, Raichur, Koppal, Ballari and Vijayanagara districts"
    },
    "sources": [
+    {
+     "title": "Deccan Herald — editorial on district incomes and growth",
+     "url": "https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754"
+    },
     {
      "title": "Wikipedia — Kalyana-Karnataka",
      "url": "https://en.wikipedia.org/wiki/Kalyana-Karnataka"
@@ -5066,10 +5862,14 @@
      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fremembering-hyderabad-karnataka-1145293.html"
     }
    ],
-   "body": "The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from \"Hyderabad-Karnataka\" in 2019, recalls that city.\n\n## A different path to freedom\nMost of the region was part of the Nizam's Hyderabad. It joined India on **17 September 1948**, thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.\n\n## Why it has special status\nIt is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:\n- a separate development board, which reports to the state Assembly each year\n- fair shares of development money\n- reserved places in education and government jobs for local people\n\n## The argument\nSupporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. We have not yet added figures on incomes or schooling.\n",
+   "body": "The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from \"Hyderabad-Karnataka\" in 2019, recalls that city.\n\n## A different path to freedom\nMost of the region was part of the Nizam's Hyderabad. It joined India on **17 September 1948**, thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.\n\n## Why it has special status\nIt is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:\n- a separate development board, which reports to the state Assembly each year\n- fair shares of development money\n- reserved places in education and government jobs for local people\n\n## The argument\nSupporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. In 2024–25 income per person in [[kalaburagi]] district was about ₹1.44 lakh, against ₹8.56 lakh in Bengaluru Urban. See [[karnataka-economy]]. We have not yet added figures on schooling.\n",
    "linked_from": [
+    "ballari",
+    "kalaburagi",
+    "karnataka-economy",
     "karnataka-ekikarana",
-    "karnataka-freedom-struggle"
+    "karnataka-freedom-struggle",
+    "karnataka-politics"
    ]
   },
   {
@@ -5296,6 +6096,7 @@
     "karnataka-languages",
     "kodava-takk",
     "kuvempu",
+    "mangaluru",
     "pampa",
     "purandara-dasa",
     "rajkumar",
@@ -5449,34 +6250,49 @@
      "url": "https://thewire.in/politics/karnataka-dks-govt-expands-cabinet-with-19-new-ministers-no-woman-included"
     }
    ],
-   "body": "Karnataka brings together lands once ruled by the [[kadamba-dynasty|Kadambas]], the [[badami-chalukyas|Chalukyas of Badami]], the [[rashtrakuta-empire|Rashtrakutas]], the [[hoysala-kingdom|Hoysalas]], the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with [[tulu]], [[konkani]], [[kodava-takk|Kodava]], Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The [[karnataka-ekikarana|Ekikarana]] (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.\n\n## Explore\n- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]\n- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]\n- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]\n- **History:** [[karnataka-history|ruler by ruler]], [[badami-chalukyas]], [[hoysala-kingdom]], [[vijayanagara-empire]], [[mysore-kingdom]], [[karnataka-freedom-struggle]], [[karnataka-ekikarana]]\n- **Languages:** [[karnataka-languages|who speaks what]], [[kannada]], [[tulu]], [[konkani]], [[kodava-takk]]\n- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[pampa]], [[basavanna]], [[akka-mahadevi]] and the [[vachana-sahitya]], [[purandara-dasa]], [[kanaka-dasa]], [[d-r-bendre]], [[kuvempu]], [[shivaram-karanth]], [[banu-mushtaq]]\n- **Rulers and fighters:** [[krishnadevaraya]], [[rani-abbakka]], [[tipu-sultan]], [[kittur-chennamma]], [[sangolli-rayanna]], [[k-m-cariappa]]\n- **Builders and reformers:** [[kempegowda]], [[krishnaraja-wadiyar-iv]], [[m-visvesvaraya]], [[kamaladevi-chattopadhyay]], [[saalumarada-thimmakka]]\n- **Music and cinema:** [[gangubai-hangal]], [[rajkumar]]\n- **Cities and economy:** [[bengaluru]], [[it-services]]\n",
+   "body": "Karnataka brings together lands once ruled by the [[kadamba-dynasty|Kadambas]], the [[badami-chalukyas|Chalukyas of Badami]], the [[rashtrakuta-empire|Rashtrakutas]], the [[hoysala-kingdom|Hoysalas]], the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with [[tulu]], [[konkani]], [[kodava-takk|Kodava]], Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The [[karnataka-ekikarana|Ekikarana]] (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: [[d-k-shivakumar|D.K. Shivakumar]]** (Congress), sworn in on 3 June 2026, succeeding [[siddaramaiah]] (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that no woman was among those added.\n\n## Explore\n- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]\n- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]\n- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]\n- **History:** [[karnataka-history|ruler by ruler]], [[badami-chalukyas]], [[hoysala-kingdom]], [[vijayanagara-empire]], [[mysore-kingdom]], [[karnataka-freedom-struggle]], [[karnataka-ekikarana]]\n- **Languages:** [[karnataka-languages|who speaks what]], [[kannada]], [[tulu]], [[konkani]], [[kodava-takk]]\n- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[pampa]], [[basavanna]], [[akka-mahadevi]] and the [[vachana-sahitya]], [[purandara-dasa]], [[kanaka-dasa]], [[d-r-bendre]], [[kuvempu]], [[shivaram-karanth]], [[banu-mushtaq]]\n- **Rulers and fighters:** [[krishnadevaraya]], [[rani-abbakka]], [[tipu-sultan]], [[kittur-chennamma]], [[sangolli-rayanna]], [[k-m-cariappa]]\n- **Builders and reformers:** [[kempegowda]], [[krishnaraja-wadiyar-iv]], [[m-visvesvaraya]], [[kamaladevi-chattopadhyay]], [[saalumarada-thimmakka]]\n- **Music and cinema:** [[gangubai-hangal]], [[rajkumar]]\n- **Politics:** [[karnataka-politics|how power works]], [[karnataka-government]], [[karnataka-assembly-election-2023]], [[karnataka-legislature]], [[karnataka-guarantees]]\n- **Live questions:** [[karnataka-caste-survey]], [[cauvery-dispute]], [[belagavi-border-dispute]], [[greater-bengaluru-authority]]\n- **Political leaders:** [[devaraj-urs]], [[h-d-deve-gowda]], [[siddaramaiah]], [[b-s-yediyurappa]], [[d-k-shivakumar]]\n- **Economy:** [[karnataka-economy|who earns what, and where]], [[it-services]], [[bengaluru-aerospace]], [[karnataka-coffee]], [[karnataka-silk]], [[mysore-sandal-soap]], [[ballari-iron-steel]], [[kolar-gold-fields]], [[pavagada-solar-park]], [[channapatna-toys]]\n- **Cities:** [[bengaluru]], [[mysuru]], [[mangaluru]], [[hubballi-dharwad]], [[belagavi]], [[kalaburagi]], [[ballari]], [[vijayapura]], [[shivamogga]]\n",
    "linked_from": [
     "adi-shankaracharya",
     "akka-mahadevi",
     "anglo-mysore-wars",
+    "b-s-yediyurappa",
     "badami-chalukyas",
+    "ballari",
+    "ballari-iron-steel",
     "banu-mushtaq",
     "basavanna",
+    "belagavi",
+    "belagavi-border-dispute",
     "bengaluru",
+    "bengaluru-aerospace",
     "bengaluru-karaga",
     "bijapur-sultanate",
     "bisi-bele-bath",
+    "cauvery-dispute",
+    "channapatna-toys",
+    "d-k-shivakumar",
     "d-r-bendre",
     "daiva-kola",
+    "devaraj-urs",
     "gangubai-hangal",
     "gowri-ganesha",
+    "greater-bengaluru-authority",
+    "h-d-deve-gowda",
     "how-government-is-layered",
     "hoysala-kingdom",
+    "hubballi-dharwad",
     "ilkal-saree",
     "indian-army",
     "indian-national-congress",
     "isro",
+    "it-services",
     "jainism",
     "janata-dal-secular",
     "jolada-rotti-oota",
     "k-m-cariappa",
     "kadalekai-parishe",
     "kadamba-dynasty",
+    "kalaburagi",
     "kalyana-karnataka",
     "kalyani-chalukyas",
     "kamaladevi-chattopadhyay",
@@ -5484,14 +6300,22 @@
     "kanaka-dasa",
     "kannada",
     "kannada-rajyotsava",
+    "karnataka-assembly-election-2023",
+    "karnataka-caste-survey",
     "karnataka-clothing",
+    "karnataka-coffee",
+    "karnataka-economy",
     "karnataka-ekikarana",
     "karnataka-festivals",
     "karnataka-food",
     "karnataka-freedom-struggle",
     "karnataka-government",
+    "karnataka-guarantees",
     "karnataka-history",
     "karnataka-languages",
+    "karnataka-legislature",
+    "karnataka-politics",
+    "karnataka-silk",
     "kasuti",
     "keladi-nayakas",
     "kempegowda",
@@ -5501,6 +6325,7 @@
     "kodava-festivals",
     "kodava-food",
     "kodava-takk",
+    "kolar-gold-fields",
     "konkani",
     "krishnadevaraya",
     "krishnaraja-wadiyar-iv",
@@ -5510,13 +6335,17 @@
     "mahamastakabhisheka",
     "makar-sankranti",
     "mangalorean-food",
+    "mangaluru",
     "molakalmuru-saree",
     "mysore-kingdom",
     "mysore-pak",
     "mysore-peta",
+    "mysore-sandal-soap",
     "mysore-silk",
+    "mysuru",
     "mysuru-dasara",
     "pampa",
+    "pavagada-solar-park",
     "purandara-dasa",
     "ragi-mudde",
     "rajkumar",
@@ -5525,7 +6354,9 @@
     "saalumarada-thimmakka",
     "sangolli-rayanna",
     "sankranti-in-karnataka",
+    "shivamogga",
     "shivaram-karanth",
+    "siddaramaiah",
     "tipu-sultan",
     "tulu",
     "udupi-cuisine",
@@ -5534,8 +6365,59 @@
     "vedanta",
     "vidurashwatha-1938",
     "vijayanagara-empire",
+    "vijayapura",
     "western-ganga-dynasty",
     "yakshagana"
+   ]
+  },
+  {
+   "id": "karnataka-assembly-election-2023",
+   "path": "content/polity/elections/karnataka/karnataka-assembly-election-2023.md",
+   "theme": "polity",
+   "folder": "elections/karnataka",
+   "title": "Karnataka Assembly election, 2023",
+   "type": "election",
+   "summary": "The Congress won 135 of 224 seats, its biggest win in the state since 1989.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "election"
+   ],
+   "related": [
+    "karnataka-politics",
+    "karnataka-guarantees",
+    "siddaramaiah"
+   ],
+   "start": 2023,
+   "end": null,
+   "facts": {
+    "Date": "10 May 2023 (counted 13 May)",
+    "Result": "Congress 135, BJP 66, JD(S) 19, others 4",
+    "Turnout": "73.84%, a record for an Assembly election in the state"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2023 Karnataka Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Karnataka_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Second Siddaramaiah ministry",
+     "url": "https://en.wikipedia.org/wiki/Second_Siddaramaiah_ministry"
+    }
+   ],
+   "body": "| Party | Seats | Share of votes |\n|---|---|---|\n| [[indian-national-congress|Congress]] | 135 | 42.88% |\n| [[bjp|BJP]] | 66 | 36.00% |\n| [[janata-dal-secular|JD(S)]] | 19 | 13.30% |\n\n## Read the two columns together\nThe BJP lost 38 seats but almost none of its vote share. The Congress gained about 4.7 points and the JD(S) lost about 5. In a system where the leading candidate in each seat wins, that shift was enough for a landslide.\n\n## The campaign\n- **Congress** offered [[karnataka-guarantees|five guarantees]] and accused the government of taking a \"40% commission\" on contracts. In November 2024 the state Lokayukta (anti-corruption ombudsman) cleared the BJP's state unit of that charge.\n- **BJP** campaigned on Prime Minister Narendra Modi's leadership and on identity issues. It also moved a 4% Muslim quota to Lingayats and Vokkaligas shortly before the vote. Late in the campaign it attacked a Congress promise to act against the Bajrang Dal, a Hindu nationalist group.\n- **JD(S)** toured the old Mysore region, its base, but fell to 19 seats.\n\n## After\n[[siddaramaiah]] became Chief Minister and [[d-k-shivakumar]] his deputy on 20 May 2023. Months later the JD(S) joined the BJP-led [[nda]].\n",
+   "linked_from": [
+    "d-k-shivakumar",
+    "janata-dal-secular",
+    "karnataka",
+    "karnataka-government",
+    "karnataka-guarantees",
+    "karnataka-politics"
    ]
   },
   {
@@ -5578,13 +6460,192 @@
    ],
    "body": "Under British rule, today's [[karnataka]] was split among as many as 20 administrations. About two-thirds of it lay outside Mysore. Kannada speakers in the Bombay Presidency dealt with offices that worked in Marathi, and those under the Nizam with offices in Urdu.\n\n## It began with a language\n- **1890:** the Karnataka Vidyavardhaka Sangha was founded at Dharwad to support [[kannada]].\n- **Early 1900s:** **Aluru Venkata Rao** called for all Kannada regions to be joined. His book *Karnataka Gatha Vaibhava* retold the region's past to give people pride in it.\n- **1915:** the Kannada Sahitya Parishat was founded in Bengaluru.\n- **1924:** at the Belagavi Congress, Huilgol Narayana Rao's song *Udayavagali namma cheluva Kannada nadu* (\"Let our lovely Kannada land dawn\") was first sung.\n\n## Not everyone agreed\nSome politicians in Mysore were against it. They argued that their state was more developed and would have to carry the poorer, drier north. That worry about north and south has not fully gone; see [[kalyana-karnataka]].\n\n## After 1947\nIndependence did not bring the state at once, and early committees recommended waiting. In 1953 A.J. Doddameti gave up his Assembly seat and went on hunger strike, and there were riots in Hubballi. The government then set up the States Reorganisation Commission.\n\n- **1 November 1956:** the enlarged Mysore State was formed.\n- **1 November 1973:** it was renamed **Karnataka** under Chief Minister Devaraj Urs.\n\nThe date is celebrated as [[kannada-rajyotsava]]. Kasaragod, a centre of the movement, went to [[kerala]], which some still regret.\n",
    "linked_from": [
+    "ballari",
+    "belagavi-border-dispute",
     "d-r-bendre",
+    "devaraj-urs",
+    "hubballi-dharwad",
     "kalyana-karnataka",
     "kannada",
     "karnataka",
     "karnataka-freedom-struggle",
     "karnataka-history",
     "rajkumar"
+   ]
+  },
+  {
+   "id": "karnataka-legislature",
+   "path": "content/polity/institutions/karnataka/karnataka-legislature.md",
+   "theme": "polity",
+   "folder": "institutions/karnataka",
+   "title": "Karnataka Legislature",
+   "type": "institution",
+   "summary": "The two houses that make state law, with roots in the representative assembly of princely Mysore.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "legislature"
+   ],
+   "related": [
+    "karnataka-politics",
+    "karnataka-government",
+    "parliament-of-india"
+   ],
+   "start": 1881,
+   "end": null,
+   "facts": {
+    "Set up": "Mysore Representative Assembly, 1881; Legislative Council, 1907",
+    "Assembly": "224 elected members (*Vidhana Sabha*)",
+    "Council": "75 members (*Vidhana Parishad*)",
+    "Meets at": "Vidhana Soudha, [[bengaluru]]; winter session at Suvarna Vidhana Soudha, [[belagavi]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Karnataka Legislature",
+     "url": "https://en.wikipedia.org/wiki/Karnataka_Legislature"
+    },
+    {
+     "title": "Udayavani — Assembly adjourned, 21 of 23 Bills passed (11 Dec 2026)",
+     "url": "https://udayavani.com/karnataka/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-belagavi-winter-session-941242?lang=en"
+    },
+    {
+     "title": "Vartha Bharati — Shivakumar on the Belagavi session",
+     "url": "https://english.varthabharati.in/karnataka/21-bills-passed-during-belagavi-winter-session-rs-18000-crore-earmarked-for-kittur-karnataka-shivakumar-2298024"
+    }
+   ],
+   "body": "Karnataka is one of only six states with **two houses**. The Assembly is elected directly and decides who governs. The Council is a smaller second house.\n\n## An early start\nOn 7 October 1881 the first Mysore Representative Assembly met, called by Maharaja Chamarajendra Wadiyar X. It was the first in any princely state. A Council was added in 1907. See [[mysore-kingdom]].\n\n## Two buildings, two messages\n- **Vidhana Soudha**, Bengaluru, carries the words *Sarkari kelasa devara kelasa*: government work is God's work. They are linked to Chief Minister Kengal Hanumanthaiah.\n- **Suvarna Vidhana Soudha**, Belagavi, opened on 11 October 2012. Meeting there each winter gives the north a hearing. It also underlines Karnataka's claim in the [[belagavi-border-dispute]]. In December 2026 it was given [[basavanna]]'s words *Kayakave kailasa*: work is heaven.\n\n## A session in numbers\nThe Belagavi session of 2–11 December 2026 sat for 40 hours 15 minutes and passed 21 of 23 Bills. North Karnataka's development got nine and a half hours, with 30 members speaking.\n",
+   "linked_from": [
+    "belagavi",
+    "belagavi-border-dispute",
+    "karnataka",
+    "karnataka-government",
+    "karnataka-politics"
+   ]
+  },
+  {
+   "id": "karnataka-caste-survey",
+   "path": "content/society/karnataka/karnataka-caste-survey.md",
+   "theme": "society",
+   "folder": "karnataka",
+   "title": "Karnataka's caste survey",
+   "type": "issue",
+   "summary": "Two surveys, ten years apart, asked who the state is made of. Neither has yet been acted on.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "caste",
+    "backward classes"
+   ],
+   "related": [
+    "caste",
+    "reservation",
+    "census-2027",
+    "devaraj-urs"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "First survey": 2015,
+    "Second survey": "2025; report submitted May 2026",
+    "Covered": "About 1.66 crore families and 5.86 crore people (2025)"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — Siddaramaiah urges action on the survey (16 Dec 2026)",
+     "url": "https://www.thenewsminute.com/karnataka/siddaramaiah-urges-dk-shivakumar-to-implement-karnataka-caste-survey-report"
+    },
+    {
+     "title": "Deccan Herald — Shivakumar on the caste survey report (16 Dec 2026)",
+     "url": "https://www.deccanherald.com/india/karnataka/committed-to-implementing-the-caste-census-report-karnataka-cm-dk-shivakumar-4257299"
+    },
+    {
+     "title": "Deccan Herald — special cabinet meeting ends without a decision (April 2025)",
+     "url": "https://www.deccanherald.com/india/karnataka/special-cabinet-meeting-on-caste-census-in-karnataka-ends-without-any-major-decision-3498742"
+    },
+    {
+     "title": "Deccan Herald — Remembering the Havanur \"Bible\"",
+     "url": "https://www.deccanherald.com/opinion/remembering-the-havanur-bible-3808011"
+    }
+   ],
+   "body": "[[reservation]] sets aside college places and government jobs for groups kept back by [[caste]]. To share them fairly, a government needs to know who is how many, and how they live. That makes counting itself political.\n\n## What happened\n- **1975:** the Havanur Commission, set up under [[devaraj-urs]], reported on backward classes.\n- **2015:** a new survey was made. Its report reached the cabinet only in April 2025, where ministers put off a decision after Lingayat and Vokkaliga leaders objected.\n- **2025:** the Backward Classes Commission carried out a fresh survey.\n- **May 2026:** its report went to [[siddaramaiah]] days before he left office. Press reports say it advises raising the backward-class quota from **32% to 42%**. The report itself is not public.\n\n## Where it stands (December 2026)\nSiddaramaiah says nothing in law stops the cabinet from acting. [[d-k-shivakumar]] says he is committed to backward classes, but that the commission has asked the High Court whether survey data may be used in this way. In 2025 the court ordered that people's data be kept confidential. The next hearing is reported for 7 January 2027.\n\n## Why it is hard\n- **Supporters** say benefits cannot be fair if they rest on old guesses, and that smaller communities stay invisible.\n- **Critics**, including leaders of the two large landholding communities, dispute the 2015 survey's count of their people.\n- A larger quota would also have to answer the Supreme Court's general limit of 50% on reservation.\n\nThe national [[census-2027]] is also due to count caste.\n",
+   "linked_from": [
+    "2026-12",
+    "devaraj-urs",
+    "karnataka",
+    "karnataka-government",
+    "karnataka-politics",
+    "siddaramaiah"
+   ]
+  },
+  {
+   "id": "karnataka-economy",
+   "path": "content/economy-development/concepts/karnataka/karnataka-economy.md",
+   "theme": "economy-development",
+   "folder": "concepts/karnataka",
+   "title": "Karnataka's economy",
+   "type": "concept",
+   "summary": "One of India's richest large states, where one city earns two-fifths of the income and two-fifths of workers still farm.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview",
+    "economy"
+   ],
+   "related": [
+    "bengaluru",
+    "it-services",
+    "karnataka-guarantees",
+    "kalyana-karnataka"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "PRS — Karnataka Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/Karnataka-budget-analysis-2026-27"
+    },
+    {
+     "title": "Deccan Herald — editorial on district incomes and growth",
+     "url": "https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754"
+    },
+    {
+     "title": "IBEF — Karnataka",
+     "url": "https://www.ibef.org/states/karnataka"
+    },
+    {
+     "title": "Wikipedia — Economy of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Karnataka"
+    }
+   ],
+   "body": "## Where the money comes from, and where people work\n| | Share of the economy (2025–26) |\n|---|---|\n| Services: software, trade, finance, transport | 70% |\n| Industry | 19% |\n| Farming | 11% |\n\nAbout **42% of workers are in farming**, sharing roughly a tenth of the income. That gap explains much of the state's [[karnataka-politics|politics]].\n\n## One city, thirty-one districts\nBengaluru Urban district alone produced about **40%** of the state's output in 2024–25. Income per person there was ₹8.56 lakh; in [[kalaburagi]] it was ₹1.44 lakh, about a sixth. Only five of 31 districts are above the state average: Bengaluru Urban, Dakshina Kannada, Udupi, Chikkamagaluru and Shivamogga.\n\nSo \"Karnataka is rich\" and \"much of Karnataka is poor\" are both true.\n\n## What each part is known for\n- **Bengaluru:** [[it-services|software]], [[bengaluru-aerospace|aircraft, space and defence]], start-ups, electronics\n- **Hills:** [[karnataka-coffee|coffee]], pepper, cardamom, areca nut\n- **Southern plains:** [[karnataka-silk|silk]], [[mysore-sandal-soap|sandalwood]], sugar cane, [[channapatna-toys|wooden toys]]\n- **Coast:** port, cashew, fishing, banking and education around [[mangaluru]]\n- **North:** [[ballari-iron-steel|iron and steel]], cotton, pulses, sugar\n- **Dry east:** the old [[kolar-gold-fields|gold mines]] and the [[pavagada-solar-park|solar park]]\n\n## How it was built\nPrincely Mysore started state factories early in the 20th century under [[krishnaraja-wadiyar-iv]] and [[m-visvesvaraya]]. After 1947 the Union government placed large public firms in Bengaluru. Software grew on that base from the 1980s.\n\n## Selling to the world\nGoods exports were about ₹3.04 lakh crore in 2025–26, led by engineering goods and electronics. Services, mainly software, earn several times more. The state's 2025–30 industrial policy hopes for ₹7.5 lakh crore of investment and 20 lakh jobs; that is a target, not a result.\n",
+   "linked_from": [
+    "ballari-iron-steel",
+    "channapatna-toys",
+    "it-services",
+    "kalyana-karnataka",
+    "karnataka",
+    "karnataka-coffee",
+    "karnataka-guarantees",
+    "karnataka-silk",
+    "kolar-gold-fields",
+    "mysore-sandal-soap",
+    "pavagada-solar-park"
    ]
   },
   {
@@ -5709,6 +6770,7 @@
     "bisi-bele-bath",
     "jolada-rotti-oota",
     "karnataka",
+    "karnataka-coffee",
     "kodava-food",
     "mangalorean-food",
     "mysore-pak",
@@ -5919,6 +6981,7 @@
    "linked_from": [
     "adi-shankaracharya",
     "assembly-elections-2026",
+    "cauvery-dispute",
     "cpi-m",
     "indian-national-congress",
     "karnataka-ekikarana",
@@ -5969,6 +7032,7 @@
    "body": "On the dry Deccan plateau, rulers, temples and village communities built **keres** (tanks) in chains along the slope of the land, so that overflow from one filled the next. They stored water for irrigation, drinking and cattle, recharged wells and supported fisheries. Inscriptions record kings and local donors building and repairing them, and villages organised labour (often called *shramadana*) to desilt them.\n\n[[bengaluru]] was built around such cascades by [[kempegowda]] and his successors; many of its lakes were later encroached, polluted or built over. Their revival is a theme of the author's Bengaluru FEW-Nexus Model.\n",
    "linked_from": [
     "bengaluru",
+    "cauvery-dispute",
     "karnataka",
     "kempegowda",
     "saalumarada-thimmakka"
@@ -6068,10 +7132,13 @@
    "body": "Tradition says two brothers, Yaduraya and Krishnaraya, founded the kingdom around 1399. Their origin is legend and still debated. The first clear mention of the Wodeyars comes in the 16th century.\n\n## Five stages\n1. **Vassals** of the [[vijayanagara-empire]], growing stronger as it weakened.\n2. **An expanding kingdom** in the 17th century. **Chikka Devaraja** (1672–1704) steered between the Marathas and the Mughals and still gained land.\n3. **Hyder Ali and [[tipu-sultan]]** (1761–1799). The Wodeyars stayed on in name while the army commander Hyder Ali, and then his son, held power. The [[anglo-mysore-wars]] ended it.\n4. **Under the British** (1799–1881). The Company put a Wodeyar child on the throne of a smaller Mysore, then took over direct rule in 1831 after a revolt. In 1876–77 a famine killed an estimated 700,000 to 1,100,000 people, nearly a fifth of the population.\n5. **The \"model state\"** (1881–1947). Rule was handed back. A Representative Assembly met from 1881, power came from Shivanasamudra on the Kaveri, and [[krishnaraja-wadiyar-iv]] and his Diwans built dams, colleges and industry.\n\n## Praise and its limits\nGandhi admired the Maharaja. But the government answered to the ruler rather than to an elected legislature, and people campaigned for \"responsible government\". In 1938 police shot villagers at [[vidurashwatha-1938|Vidurashwatha]], and a final campaign, *Mysore Chalo*, came after Independence in September 1947.\n\nMysore joined India in 1947, and became the core around which today's [[karnataka]] was formed.\n",
    "linked_from": [
     "anglo-mysore-wars",
+    "devaraj-urs",
     "karnataka",
     "karnataka-history",
+    "karnataka-legislature",
     "keladi-nayakas",
     "krishnaraja-wadiyar-iv",
+    "mysuru",
     "tipu-sultan",
     "vidurashwatha-1938"
    ]
@@ -6116,6 +7183,7 @@
    ],
    "body": "When the Company refused to recognise her adopted son and tried to annex Kittur under its rules on succession, Chennamma resisted. In October 1824 her forces defeated a Company army and killed the collector, St John Thackeray. A second, larger force captured her; she died in prison at Bailhongal in 1829. Her lieutenant [[sangolli-rayanna]] continued guerrilla resistance until he was hanged in 1831. She is one of the earliest women rulers to take up arms against British rule.\n",
    "linked_from": [
+    "belagavi",
     "karnataka",
     "karnataka-freedom-struggle",
     "keladi-nayakas",
@@ -6225,6 +7293,7 @@
    "body": "The Kodavas were traditionally rice farmers and soldiers in forested hills, and their food shows both: rice from the valley, meat and wild greens from the forest.\n\n## The essentials\n- **Pandi curry:** pork cooked slowly with roasted, almost black spices. It is said to have begun with wild boar hunted to protect the paddy.\n- **Kachampuli:** the dark, thick, smoky vinegar that makes the dish. It is boiled down from the fruit of *Garcinia gummi-gutta*, a tree of the Western Ghats.\n- **Puttus:** rice in many forms. *Kadambuttu* are round dumplings, the usual partner of pandi curry; *paputtu* is steamed with milk and coconut; *noolputtu* are rice noodles.\n- **Akki rotti:** rice flatbread, a common breakfast.\n\n## Not only meat\nMonsoon brings bamboo shoots, wild mushrooms, ferns and colocasia leaves, all part of the traditional table.\n\n## Food and festival\nAt [[kodava-festivals|Puthari]], the harvest festival, families make *thambutt* (roasted rice flour with banana) and rice payasa from the new crop.\n",
    "linked_from": [
     "karnataka",
+    "karnataka-coffee",
     "karnataka-food",
     "kodava-dress",
     "kodava-festivals",
@@ -6291,6 +7360,53 @@
    ]
   },
   {
+   "id": "kolar-gold-fields",
+   "path": "content/economy-development/industries/karnataka/kolar-gold-fields.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Kolar Gold Fields (KGF)",
+   "type": "industry",
+   "summary": "For over a century India's most famous gold mine; since 2001, a town waiting for an answer.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "gold",
+    "mining",
+    "Kolar"
+   ],
+   "related": [
+    "karnataka-economy",
+    "cauvery-dispute"
+   ],
+   "start": 1880,
+   "end": 2001,
+   "facts": {
+    "Main centres": "Kolar Gold Fields, Kolar district",
+    "Worked": "About 1880 to 28 February 2001",
+    "Produced": "800–900 tonnes of gold (sources differ)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kolar Gold Fields",
+     "url": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields"
+    },
+    {
+     "title": "Deccan Herald — Revive KGF, stop mining paralysis (Aug 2026)",
+     "url": "https://www.deccanherald.com/amp/story/opinion/editorial/revive-kgf-stop-mining-paralysis-4096828"
+    }
+   ],
+   "body": "## The mine\nThe British firm **John Taylor & Sons** ran the mines from 1880. In **1902** a 140 km line brought power from the Shivanasamudra falls on the Cauvery, among India's earliest large electricity projects. The mines passed to government in 1956.\n\n## The people\nMost miners were brought from Tamil- and Telugu-speaking districts. The managers' families lived in the centre of town; workers lived around it. Tamil is still widely heard here.\n\nBetween the 1960s and 1992, scientists also used the mine for physics experiments.\n\n## After the gold\nThe mines closed on **28 February 2001**: the price of gold had fallen and losses had mounted. The town lost its main employer.\n\nSome 33 million tonnes of mine waste still contain gold. The Union government wants to auction it. Former workers fear that selling the waste alone will end any hope of reopening the mine. As of August 2026 nothing had been settled.\n\nThe *KGF* films made the name famous. Their story is fiction.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
+   ]
+  },
+  {
    "id": "konkani",
    "path": "content/land-and-people/languages/karnataka/konkani.md",
    "theme": "land-and-people",
@@ -6342,6 +7458,7 @@
    "linked_from": [
     "karnataka",
     "karnataka-languages",
+    "mangaluru",
     "tulu"
    ]
   },
@@ -6453,7 +7570,11 @@
    "body": "He became Maharaja in 1895, while still a boy, and his mother ruled for him until 1902. *Nalvadi* means \"the fourth\". Gandhi called him a *Rajarshi*, a saintly king.\n\n## What changed in his time\n- **Power and water:** electric street lights in Bengaluru in 1905, and the Krishna Raja Sagara dam, with [[m-visvesvaraya]].\n- **Learning:** the University of Mysore, founded in 1916.\n- **Women and girls:** the *devadasi* system in temples was ended in 1909. Marriage of girls under eight was banned, and widows were offered scholarships.\n- **Assembly:** a second house, the Legislative Council, from 1907.\n\n## Reservation, early\nBrahmins held most government posts. Lingayat, Vokkaliga and other leaders protested, and in **1918** he set up a committee under Justice Leslie Miller. It proposed keeping up to two-thirds of lower posts and half of higher ones for non-Brahmins. The Maharaja accepted, and orders followed in 1921. It is one of India's early [[reservation]] policies. His Diwan, Visvesvaraya, disagreed and resigned.\n\n## A fair reading\nThe praise is well earned. He was also an unelected ruler and one of the richest men in the world, and the [[vidurashwatha-1938|1938 police firing]] happened in his reign.\n",
    "linked_from": [
     "karnataka",
-    "mysore-kingdom"
+    "karnataka-economy",
+    "mysore-kingdom",
+    "mysore-sandal-soap",
+    "mysuru",
+    "shivamogga"
    ]
   },
   {
@@ -6498,6 +7619,8 @@
     "kannada-rajyotsava",
     "karnataka",
     "karnataka-ekikarana",
+    "mysuru",
+    "shivamogga",
     "shivaram-karanth"
    ]
   },
@@ -6771,6 +7894,7 @@
    ],
    "body": "Formed after the Samyukta Maharashtra movement; home of the Maratha state and India's largest state economy.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "belagavi-border-dispute",
     "chhatrapati-shivaji-maharaj",
     "general-election-2024",
     "maratha-empire",
@@ -6814,6 +7938,7 @@
    ],
    "body": "Mohandas Karamchand Gandhi developed **satyagraha** (non-violent resistance) in South Africa (1893–1914). In India he led the Champaran and Kheda campaigns, the Non-Cooperation movement, the **Salt March** (1930) and **Quit India** (1942) (see [[freedom-struggle]]). He promoted [[khadi]] and village self-reliance, worked against untouchability, and for Hindu–Muslim unity. His views on caste were sharply criticised by [[b-r-ambedkar]].\n\nHe was assassinated on 30 January 1948 by Nathuram Godse. His birthday, 2 October, is the UN's International Day of Non-Violence.\n",
    "linked_from": [
+    "belagavi",
     "bhagavad-gita",
     "freedom-struggle",
     "gujarat",
@@ -6915,7 +8040,60 @@
     "karnataka",
     "karnataka-food",
     "konkani",
+    "mangaluru",
     "udupi-cuisine"
+   ]
+  },
+  {
+   "id": "mangaluru",
+   "path": "content/economy-development/cities/karnataka/mangaluru.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Mangaluru",
+   "type": "city",
+   "summary": "Karnataka's port on the Arabian Sea, a meeting place of languages and faiths.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "port",
+    "coast"
+   ],
+   "related": [
+    "tulu",
+    "konkani",
+    "mangalorean-food",
+    "rani-abbakka"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Port, coffee and cashew exports, roof tiles, colleges, coastal food"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mangalore",
+     "url": "https://en.wikipedia.org/wiki/Mangalore"
+    },
+    {
+     "title": "Wikipedia — New Mangalore Port",
+     "url": "https://en.wikipedia.org/wiki/New_Mangalore_Port"
+    },
+    {
+     "title": "Wikipedia — Mangalore tiles",
+     "url": "https://en.wikipedia.org/wiki/Mangalore_tiles"
+    }
+   ],
+   "body": "Mangaluru has traded across the Arabian Sea for many centuries. Travellers described ships loading rice here in 1506. The city is named after the goddess Mangaladevi.\n\n## Many tongues\n[[tulu]], [[konkani]], Beary and [[kannada]] are all heard in the same market. The [[mangalorean-food|food]] shows it. So do [[daiva-kola]] and [[yakshagana]] in the district around.\n\n## The red roofs\nIn 1865 a tile factory of the Swiss **Basel Mission** began making interlocking clay tiles from river clay. \"Mangalore tiles\" spread across India.\n\n## The city today\nNew Mangalore Port, Karnataka's only major port, was declared in 1974 and formally opened in 1975. It handles about three-quarters of India's coffee and cashew exports. There is a large oil refinery and many colleges.\n\nThe coast has also seen religious tension and violence in recent decades. This page does not yet cover that properly; it needs careful, well-sourced work.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
    ]
   },
   {
@@ -7352,11 +8530,59 @@
    "linked_from": [
     "karnataka",
     "karnataka-clothing",
+    "karnataka-silk",
     "kasuti",
     "molakalmuru-saree",
     "mysore-peta",
+    "mysuru",
     "saree",
     "tipu-sultan"
+   ]
+  },
+  {
+   "id": "mysuru",
+   "path": "content/economy-development/cities/karnataka/mysuru.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Mysuru",
+   "type": "city",
+   "summary": "The old royal capital: palaces, Dasara, silk, sandal and a gentler pace than Bengaluru.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "heritage"
+   ],
+   "related": [
+    "mysuru-dasara",
+    "mysore-kingdom",
+    "mysore-silk",
+    "krishnaraja-wadiyar-iv"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "[[mysuru-dasara]], the palace, silk, sandalwood, yoga, jasmine"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mysore",
+     "url": "https://en.wikipedia.org/wiki/Mysore"
+    },
+    {
+     "title": "Wikipedia — University of Mysore",
+     "url": "https://en.wikipedia.org/wiki/University_of_Mysore"
+    }
+   ],
+   "body": "Mysuru was the seat of the Wodeyars, rulers of [[mysore-kingdom|Mysore]], for most of the time from 1399 to 1947. [[bengaluru]] became the state capital, but Mysuru is still often called the cultural one.\n\n## What to look for\n- **The palace and Dasara:** see [[mysuru-dasara]].\n- **Things named after the city:** [[mysore-silk]], [[mysore-sandal-soap|sandal soap]], Mysore pak, Mysore painting, the *peta* turban and Mysore *mallige* (jasmine).\n- **Learning:** the University of Mysore (1916) was the first in India outside British-ruled territory. [[kuvempu]] taught there and led it.\n\n## The city today\nAbout 9.2 lakh people lived here in 2011. It has ranked among India's cleanest cities. The question it faces is how to grow without losing what people come for.\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -7406,6 +8632,7 @@
    ],
    "body": "Karnataka calls it *Nadahabba*, the festival of the land.\n\n## The story\nThe goddess Chamundeshwari, a form of [[durga]], fought the buffalo demon Mahishasura and killed him on the tenth day. Mysuru is said to take its name from him, and her temple stands on Chamundi Hill above the city.\n\n## From Vijayanagara to Mysuru\n- **15th century:** the [[vijayanagara-empire]] held Mahanavami at Hampi with parades, wrestling, music and fireworks. The Italian traveller Niccolò de' Conti described it, and it is carved on the Hazara Rama temple.\n- **1610:** Raja Wodeyar I continued it at Srirangapatna.\n- **1805:** Krishnaraja Wodeyar III began a special durbar in the palace.\n- **Now:** the state government runs the public festival, while the royal family keeps its private rites.\n\n## The days\n- The palace is lit each evening with nearly 100,000 bulbs, with music and dance in front of it.\n- On the ninth day the royal sword and other weapons are worshipped.\n- On the tenth, **Jamboo Savari**: a decorated elephant carries the goddess in a golden *howdah* of about 750 kg from the palace to Bannimantap.\n- There the *banni* (shami) tree is honoured. In the Mahabharata, the Pandavas hid their weapons in one. The day ends with a torchlight parade.\n\n*Jamboo Savari* is often heard as \"jumbo\", for the elephants. One explanation is that it comes from *Jambi Savari*, 'going to the banni tree'.\n\n## What it represents\nGood defeating evil, a ruler's power coming from the goddess, and, since the kings, the pride of a whole state. In 2026 the government announced it for 11 to 21 October.\n",
    "linked_from": [
+    "channapatna-toys",
     "karnataka",
     "karnataka-festivals",
     "karnataka-history",
@@ -7413,6 +8640,7 @@
     "mysore-kingdom",
     "mysore-pak",
     "mysore-peta",
+    "mysuru",
     "vijayanagara-empire"
    ]
   },
@@ -7549,6 +8777,7 @@
     "india-bloc",
     "indian-national-congress",
     "janata-dal-secular",
+    "karnataka-assembly-election-2023",
     "samajwadi-party",
     "trinamool-congress",
     "tvk",
@@ -7592,7 +8821,8 @@
    ],
    "body": "The Nayakas began as vassals of the [[vijayanagara-empire]] and became independent after its defeat in 1565. They held the hills *and* the ports below them, so they controlled the pepper trade.\n\n## People to know\n- **Shivappa Nayaka** (1645–1660) took the throne from his nephew, extended the kingdom to its widest, and reformed the land tax. Later British officials praised his system.\n- **Keladi Chennamma** (1672–1697) ruled as queen in a dangerous time. When Rajaram, Shivaji's son, was fleeing the Mughal emperor Aurangzeb's army, she sheltered him. She is still remembered in local stories. She is a different person from [[kittur-chennamma]], who lived more than a century later.\n\n## Trade and faith\nThe kingdom traded with the Portuguese, Dutch and English, and also fought the Portuguese. The Nayakas were Veerashaivas by faith.\n\n## What to see\nThe **Aghoreshwara temple at Ikkeri** and the **Rameshwara temple at Keladi**, in granite, mix Hoysala, Vijayanagara and local styles.\n\n## The end\nHyder Ali defeated them in 1763 and joined their land to the [[mysore-kingdom|Mysore kingdom]]. Another line, the Haleri rajas of Kodagu, was founded by a member of the Keladi family and lasted until 1834.\n",
    "linked_from": [
-    "karnataka-history"
+    "karnataka-history",
+    "shivamogga"
    ]
   },
   {
@@ -7843,7 +9073,51 @@
    "body": "- **Lok Sabha** (House of the People): 543 members elected from single-member constituencies by first-past-the-post, for five years. The party or coalition with a majority (272) forms the government.\n- **Rajya Sabha** (Council of States): up to 250 members — 238 elected by state and UT legislators, 12 nominated by the President for their work in arts, science, literature or social service. One-third retire every two years.\n\nParliament makes Union laws, approves the budget and holds the government to account through questions and debates. It usually meets in three sessions: Budget (Feb–May), Monsoon (Jul–Aug) and Winter (Nov–Dec). A new Parliament building was inaugurated on 28 May 2023. PRS Legislative Research tracks bills and sittings.\n",
    "linked_from": [
     "how-government-is-layered",
+    "karnataka-legislature",
     "uttar-pradesh"
+   ]
+  },
+  {
+   "id": "pavagada-solar-park",
+   "path": "content/economy-development/programmes/karnataka/pavagada-solar-park.md",
+   "theme": "economy-development",
+   "folder": "programmes/karnataka",
+   "title": "Pavagada Solar Park",
+   "type": "programme",
+   "summary": "In a taluk used to drought, farmers rent their land to the sun.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "solar",
+    "energy",
+    "Tumakuru"
+   ],
+   "related": [
+    "karnataka-economy",
+    "bengaluru"
+   ],
+   "start": 2015,
+   "end": null,
+   "facts": {
+    "Where": "Pavagada, Tumakuru district",
+    "Size": "2,050 MW on about 13,000 acres",
+    "Completed": 2019
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pavagada Solar Park",
+     "url": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park"
+    }
+   ],
+   "body": "Pavagada has been declared drought-hit 54 times in about 60 years, and many families had left for [[bengaluru]]. Land that is poor for crops, under a clear sky, is good for solar power.\n\n## Renting, not selling\nFarmers did not want to part with their land, so the state **leases** it. Owners were offered ₹21,000 an acre each year for 25 to 35 years. They keep the title.\n\n## What to ask\nA steady rent helps those who own land. People who only worked on it have no lease and fewer farm jobs. We would like to add studies or accounts from the five villages on how life has changed.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
    ]
   },
   {
@@ -7890,6 +9164,73 @@
    ]
   },
   {
+   "id": "karnataka-politics",
+   "path": "content/polity/concepts/karnataka/karnataka-politics.md",
+   "theme": "polity",
+   "folder": "concepts/karnataka",
+   "title": "Politics in Karnataka",
+   "type": "concept",
+   "summary": "Who governs the state, how power has moved between parties, and the questions that decide elections.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview",
+    "politics"
+   ],
+   "related": [
+    "karnataka-government",
+    "karnataka-legislature",
+    "karnataka-assembly-election-2023",
+    "devaraj-urs",
+    "karnataka-caste-survey"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "Wikipedia — List of chief ministers of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Karnataka"
+    },
+    {
+     "title": "Wikipedia — 2023 Karnataka Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Karnataka_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Shivakumar ministry",
+     "url": "https://en.wikipedia.org/wiki/Shivakumar_ministry"
+    },
+    {
+     "title": "Wikipedia — 2018 Karnataka Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2018_Karnataka_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Lingayatism",
+     "url": "https://en.wikipedia.org/wiki/Lingayatism"
+    },
+    {
+     "title": "Wikipedia — B. S. Yediyurappa",
+     "url": "https://en.wikipedia.org/wiki/B._S._Yediyurappa"
+    }
+   ],
+   "body": "Three parties matter most: the [[indian-national-congress|Congress]], the [[bjp|BJP]] and the regional [[janata-dal-secular|Janata Dal (Secular)]]. In December 2026 the Congress governs, with [[d-k-shivakumar]] as Chief Minister.\n\n## How power moved\n| When | What changed |\n|---|---|\n| 1956–1983 | The Congress and groups that broke from it supplied every chief minister |\n| 1972–1980 | [[devaraj-urs]] brings backward classes and tenants to the centre of politics |\n| 1983 | Ramakrishna Hegde of the Janata Party is the first chief minister from outside the Congress family |\n| 1994–1996 | [[h-d-deve-gowda]] governs for the Janata Dal, then becomes Prime Minister |\n| 2008 | [[b-s-yediyurappa]] leads the BJP to its first state government in South India |\n| 2018–2019 | No majority: a JD(S)–Congress coalition governs, then falls, and the BJP returns |\n| 2023 | The Congress wins [[karnataka-assembly-election-2023|135 of 224 seats]] |\n| June 2026 | [[siddaramaiah]] resigns and Shivakumar takes over |\n\n## What shapes a vote\n- **Community.** Lingayats and Vokkaligas are the two most influential landholding communities. The BJP has drawn heavily on the first, the JD(S) on the second. Siddaramaiah built a different alliance, *AHINDA*: a Kannada short form for minorities, backward classes and Dalits. These are tendencies; no community votes as one.\n- **Region.** The old Mysore country, the coast, Kittur Karnataka and [[kalyana-karnataka]] have different histories and often vote differently.\n- **Welfare.** Since 2023 the [[karnataka-guarantees|five guarantees]] have been at the centre of the argument.\n- **Faith and identity.** Conversion, cattle slaughter, the hijab in schools and the memory of [[tipu-sultan]] divide the parties sharply. So did the 2018 proposal to recognise Lingayats as a separate religion.\n- **Language and water.** On Kannada, the [[cauvery-dispute]] and the [[belagavi-border-dispute]], the parties mostly stand together.\n\n## Next\nThe next Assembly election is expected by May 2028. See [[karnataka-government]] for what the present government is doing.\n",
+   "linked_from": [
+    "b-s-yediyurappa",
+    "h-d-deve-gowda",
+    "janata-dal-secular",
+    "karnataka",
+    "karnataka-assembly-election-2023",
+    "karnataka-economy",
+    "karnataka-government",
+    "karnataka-legislature"
+   ]
+  },
+  {
    "id": "puducherry",
    "path": "content/land-and-people/union-territories/puducherry.md",
    "theme": "land-and-people",
@@ -7930,6 +9271,7 @@
    "body": "Four former French enclaves (Puducherry, Karaikal, Mahé, Yanam) spread across three states; has its own elected assembly.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "assembly-elections-2026",
+    "cauvery-dispute",
     "tamil"
    ]
   },
@@ -8247,6 +9589,7 @@
    "linked_from": [
     "karnataka",
     "karnataka-freedom-struggle",
+    "mangaluru",
     "tulu"
    ]
   },
@@ -8381,6 +9724,8 @@
     "caste",
     "census-2027",
     "constitution-of-india",
+    "devaraj-urs",
+    "karnataka-caste-survey",
     "krishnaraja-wadiyar-iv"
    ]
   },
@@ -8476,6 +9821,50 @@
    ]
   },
   {
+   "id": "mysore-sandal-soap",
+   "path": "content/economy-development/industries/karnataka/mysore-sandal-soap.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Sandalwood and Mysore Sandal Soap",
+   "type": "industry",
+   "summary": "How a wartime glut of sandalwood became a soap that a state still makes.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "sandalwood",
+    "Mysuru"
+   ],
+   "related": [
+    "krishnaraja-wadiyar-iv",
+    "m-visvesvaraya",
+    "karnataka-economy"
+   ],
+   "start": 1916,
+   "end": null,
+   "facts": {
+    "Main centres": "[[bengaluru]], [[mysuru]], [[shivamogga]]",
+    "Made by": "Karnataka Soaps and Detergents Limited, owned by the state"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mysore Sandal Soap",
+     "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap"
+    }
+   ],
+   "body": "Mysore was one of the world's great producers of sandalwood, and most of it went to Europe. The **First World War** stopped the ships, and wood piled up.\n\nMaharaja [[krishnaraja-wadiyar-iv]] and his Diwan [[m-visvesvaraya]] chose to press oil from it at home. Sandalwood oil was distilled at Mysuru, and a government soap factory opened in Bengaluru in **1916**. A second oil factory followed at Shivamogga in 1944.\n\nThe soap has a Geographical Indication tag, which protects its name. About 85% has been sold in the southern states.\n\n## The missing trees\nThe forests that made it possible have been badly depleted. Too few trees were replanted, and the company has had to buy wood on the open market.\n",
+   "linked_from": [
+    "bengaluru",
+    "karnataka",
+    "karnataka-economy",
+    "mysuru"
+   ]
+  },
+  {
    "id": "sangolli-rayanna",
    "path": "content/people/karnataka/sangolli-rayanna.md",
    "theme": "people",
@@ -8519,6 +9908,7 @@
    ],
    "body": "Rayanna, from a Kuruba family of Sangolli village in Belagavi district, served in the army of [[kittur-chennamma]]. He was arrested after the 1824 rising and later released.\n\n## Why he fought again\nThe Company took most of his land as punishment and taxed the rest heavily. Many farmers around him were angry for the same reasons.\n\n## How\nIn **1829** he raised a force from the villages. They struck Company offices and treasuries, then moved on before a larger army could arrive. The aim was to put **Shivalingappa**, Chennamma's adopted son, on the throne of Kittur.\n\nHe was captured in April 1830 and hanged on **26 January 1831**, at the age of 32.\n\n## Remembered\n- There is a memorial to him in Sangolli, and the main railway station in Bengaluru carries his name.\n- By chance, his birthday, 15 August, and the date of his death, 26 January, are now India's two national days.\n- His life has been told in ballads and in two Kannada films (1967 and 2012).\n",
    "linked_from": [
+    "belagavi",
     "karnataka",
     "karnataka-freedom-struggle",
     "kittur-chennamma"
@@ -8789,6 +10179,55 @@
    ]
   },
   {
+   "id": "shivamogga",
+   "path": "content/economy-development/cities/karnataka/shivamogga.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Shivamogga",
+   "type": "city",
+   "summary": "Gateway to the Malnad, on the Tunga river.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "Malnad"
+   ],
+   "related": [
+    "keladi-nayakas",
+    "kuvempu",
+    "m-visvesvaraya"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Malnad forests, areca nut, Keladi history, nearby Bhadravati steel"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Shimoga",
+     "url": "https://en.wikipedia.org/wiki/Shimoga"
+    },
+    {
+     "title": "Wikipedia — Visvesvaraya Iron and Steel Plant",
+     "url": "https://en.wikipedia.org/wiki/Visvesvaraya_Iron_and_Steel_Plant"
+    },
+    {
+     "title": "Wikipedia — Bhadravati",
+     "url": "https://en.wikipedia.org/wiki/Bhadravati,_Karnataka"
+    }
+   ],
+   "body": "Where the plains meet the rainy hills. The country around belonged to the [[keladi-nayakas]] until Hyder Ali took it in 1763.\n\n## Bhadravati, 20 km away\n[[m-visvesvaraya]] and [[krishnaraja-wadiyar-iv]] started an iron works here; it opened in **1923** and first burned charcoal from the forests. A paper mill followed in 1936. The steel plant now belongs to a Union government company. Its story shows both the ambition of princely Mysore and how hard it is to keep an old factory alive.\n\n## People and ideas\nThe district gave Karnataka the poet [[kuvempu]] and the political base of [[b-s-yediyurappa]]. About 3.2 lakh people lived in the city in 2011.\n",
+   "linked_from": [
+    "karnataka"
+   ]
+  },
+  {
    "id": "shivaram-karanth",
    "path": "content/people/karnataka/shivaram-karanth.md",
    "theme": "people",
@@ -8842,6 +10281,77 @@
    "body": "Karanth wrote 47 novels, 31 plays, books on art, and encyclopaedias, and still found time to dance, travel and argue with governments.\n\n## Start here\n- ***Chomana Dudi*** (\"Choma's Drum\"): an \"untouchable\" farm worker's one wish is to farm his own land, and society will not let him. The 1975 film of it won him a National Award for best story.\n- ***Marali Mannige*** (\"Return to the Soil\"): three generations of a coastal family.\n- ***Mookajjiya Kanasugalu*** (\"Mookajji's Visions\"): a grandmother who sees the past and questions belief itself. It won the **Jnanpith Award**.\n\n## Yakshagana\nHe studied [[yakshagana]] closely, wrote two books on it, and worked to renew it as an art for the modern stage.\n\n## Conscience\nHe returned his Padma Bhushan in protest at [[the-emergency]]. In later life he campaigned for the environment. The historian Ramachandra Guha compared him to [[rabindranath-tagore|Tagore]].\n\nHis home at Puttur is now a museum and park, *Balavana*.\n",
    "linked_from": [
     "karnataka"
+   ]
+  },
+  {
+   "id": "siddaramaiah",
+   "path": "content/people/karnataka/siddaramaiah.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Siddaramaiah",
+   "type": "person",
+   "summary": "Karnataka's longest-serving Chief Minister, who built his politics on those outside the dominant communities.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "politician",
+    "Chief Minister",
+    "Congress"
+   ],
+   "related": [
+    "karnataka-government",
+    "devaraj-urs",
+    "karnataka-guarantees",
+    "indian-national-congress"
+   ],
+   "start": 1947,
+   "end": null,
+   "facts": {
+    "Lived": "Born 3 August 1947",
+    "Field": "Politics, law",
+    "Known as": "Chief Minister 2013–18 and 2023–26",
+    "Region": "Siddaramanahundi, Mysuru district"
+   },
+   "sources": [
+    {
+     "title": "Business Standard — Siddaramaiah on his wife's return of the plots (Oct 2024)",
+     "url": "https://www.business-standard.com/india-news/muda-scam-row-siddaramaiah-surprised-by-wife-s-move-to-return-plots-124100100265_1.html"
+    },
+    {
+     "title": "Wikipedia — Siddaramaiah",
+     "url": "https://en.wikipedia.org/wiki/Siddaramaiah"
+    },
+    {
+     "title": "Wikipedia — Second Siddaramaiah ministry",
+     "url": "https://en.wikipedia.org/wiki/Second_Siddaramaiah_ministry"
+    },
+    {
+     "title": "The Federal — court accepts Lokayukta report (Jan 2026)",
+     "url": "https://thefederal.com/category/states/south/karnataka/muda-case-big-win-for-siddaramaiah-as-court-accepts-lokayuktas-b-report-227349"
+    },
+    {
+     "title": "Star of Mysore — Enforcement Directorate challenges it in High Court",
+     "url": "https://starofmysore.com/enforcement-directorate-challenges-lokayukta-b-report-in-high-court/"
+    },
+    {
+     "title": "The News Minute — Siddaramaiah urges action on the survey (16 Dec 2026)",
+     "url": "https://www.thenewsminute.com/karnataka/siddaramaiah-urges-dk-shivakumar-to-implement-karnataka-caste-survey-report"
+    }
+   ],
+   "body": "Siddaramaiah was born into a farming family of the Kuruba community, traditionally shepherds, and became a lawyer. He spent years in the Janata parties, twice as Deputy Chief Minister. The JD(S) expelled him in 2005 after he fell out with [[h-d-deve-gowda]], and he joined the Congress.\n\n## His politics\nHe speaks for *AHINDA*: minorities, backward classes and Dalits together. His governments are known for cheap or free grain and, from 2023, the [[karnataka-guarantees|five guarantees]]. Supporters call this social justice; critics call it costly and divisive. As finance minister he has presented the state budget 17 times.\n\nHe served more than eight years in all, passing [[devaraj-urs]]'s record. He resigned in late May 2026, when the party asked him to make way for [[d-k-shivakumar]]. He now presses the government to act on the [[karnataka-caste-survey]].\n\n## The Mysuru land case\nIn 2024 he was accused of misusing his position when the Mysuru development authority (MUDA) gave 14 house sites to his wife in exchange for land. He said he had done no wrong. She gave the sites back in October 2024.\n- In **January 2026** a special court accepted the Lokayukta police's report that there was not enough evidence against him, his wife and two others.\n- The Enforcement Directorate has **challenged that in the High Court**. We have found no ruling yet.\n",
+   "linked_from": [
+    "d-k-shivakumar",
+    "devaraj-urs",
+    "karnataka",
+    "karnataka-assembly-election-2023",
+    "karnataka-caste-survey",
+    "karnataka-government",
+    "karnataka-politics"
    ]
   },
   {
@@ -8927,6 +10437,53 @@
    ]
   },
   {
+   "id": "karnataka-silk",
+   "path": "content/economy-development/industries/karnataka/karnataka-silk.md",
+   "theme": "economy-development",
+   "folder": "industries/karnataka",
+   "title": "Silk farming in Karnataka",
+   "type": "industry",
+   "summary": "India's largest silk-producing state, from mulberry leaf to cocoon market to saree.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "silk",
+    "farming",
+    "textiles"
+   ],
+   "related": [
+    "mysore-silk",
+    "ilkal-saree",
+    "karnataka-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Ramanagara, Sidlaghatta, Mysuru",
+    "Output": "12,463 tonnes of raw silk in 2023–24, about 32% of India's total"
+   },
+   "sources": [
+    {
+     "title": "PIB — Ministry of Textiles, sericulture (April 2025)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2117112"
+    },
+    {
+     "title": "Deccan Herald — silk output drops as farmers switch crops (April 2025)",
+     "url": "https://www.deccanherald.com/india/karnataka/karnataka-silk-output-drops-as-pests-force-farmers-to-switch-crops-3512637"
+    }
+   ],
+   "body": "## From leaf to thread\n1. Farmers grow **mulberry** and feed the leaves to silkworms indoors.\n2. Each worm spins a cocoon.\n3. Cocoons are sold at markets such as **Ramanagara** and **Sidlaghatta**.\n4. Reelers draw out the thread, which is twisted, dyed and woven.\n\nThe best-known cloth is [[mysore-silk]]. Silk also goes into the borders of the [[ilkal-saree]].\n\n## Why some farmers are leaving\nFarmers in Sidlaghatta told a reporter in 2025 that mulberry disease, a shortage of labour, rising costs and cheap Chinese silk had pushed many into fruit, flowers and vegetables. Cocoons could fetch up to ₹650 a kilo when growing them cost about ₹500.\n\nBoiling cocoons to free the thread kills the insect inside. Some people avoid silk for that reason.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-economy"
+   ]
+  },
+  {
    "id": "sino-indian-war-1962",
    "path": "content/defence/wars-and-operations/sino-indian-war-1962.md",
    "theme": "defence",
@@ -9001,9 +10558,13 @@
    ],
    "body": "Mokshagundam Visvesvaraya designed automatic flood gates and flood protection for Hyderabad, and as chief engineer and then **Diwan of Mysore** (1912–1918) built the **Krishna Raja Sagara (KRS) dam**, and founded or helped found the Mysore Iron and Steel Works at Bhadravati, the University of Mysore and the State Bank of Mysore. He was awarded the Bharat Ratna in 1955. His birthday, 15 September, is Engineers' Day in India.\n",
    "linked_from": [
+    "bengaluru",
     "karnataka",
+    "karnataka-economy",
     "krishnaraja-wadiyar-iv",
-    "mysore-kingdom"
+    "mysore-kingdom",
+    "mysore-sandal-soap",
+    "shivamogga"
    ]
   },
   {
@@ -9264,6 +10825,7 @@
     "apj-abdul-kalam",
     "assembly-elections-2026",
     "bharatanatyam",
+    "cauvery-dispute",
     "chola-dynasty",
     "makar-sankranti",
     "tamil",
@@ -9412,6 +10974,127 @@
    ]
   },
   {
+   "id": "belagavi-border-dispute",
+   "path": "content/society/karnataka/belagavi-border-dispute.md",
+   "theme": "society",
+   "folder": "karnataka",
+   "title": "The Belagavi border dispute",
+   "type": "issue",
+   "summary": "Maharashtra claims Belagavi and hundreds of villages; Karnataka says the matter was settled in 1967. The case is before the Supreme Court.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "maharashtra"
+   ],
+   "tags": [
+    "Karnataka",
+    "border",
+    "language",
+    "Marathi"
+   ],
+   "related": [
+    "belagavi",
+    "karnataka-ekikarana",
+    "maharashtra",
+    "karnataka-legislature"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Between": "Karnataka and [[maharashtra]]",
+    "Since": 1956,
+    "In court": "Maharashtra v. Karnataka, filed 2004, still pending"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Belagavi border dispute",
+     "url": "https://en.wikipedia.org/wiki/Belagavi_border_dispute"
+    },
+    {
+     "title": "ETV Bharat — Maharashtra asks for an early hearing (Sept 2026)",
+     "url": "https://www.etvbharat.com/en/bharat/maha-urges-sc-for-early-hearing-on-its-2004-lawsuit-on-border-dispute-with-karnataka-enn26090102729"
+    },
+    {
+     "title": "NationPress — Fadnavis on the Karnataka resolution (15 Dec 2026)",
+     "url": "https://www.nationpress.com/national/fadnavis-to-flag-karnataka-border-move-in-sc"
+    }
+   ],
+   "body": "When states were redrawn by language in 1956, Belagavi district moved from Bombay State to Mysore State, now Karnataka. Many people in and around the city speak Marathi. Whose home it is has been argued ever since. See [[karnataka-ekikarana]].\n\n## The two cases\n- **Maharashtra** says areas where most people speak Marathi should have joined it, as language was the rule for drawing states. It claims 865 villages and towns, including Belagavi, Karwar and Nipani.\n- **Karnataka** relies on the **Mahajan Commission** of 1967, which Maharashtra had asked for. It would have moved about 264 places to Maharashtra and 247 to Karnataka, and left Belagavi where it was. Maharashtra rejected the report as unfair.\n\n## In daily life\nThe Maharashtra Ekikaran Samiti, founded in 1948, long won local elections on this one question. There has been violence, notably in 1986. Karnataka built its second legislature building here; see [[karnataka-legislature]].\n\n## Now\nIn September 2026 Maharashtra asked the Supreme Court for an early hearing. The Chief Justice said he would look at it but promised no date. In December, Karnataka's legislature resolved that the Mahajan report should be carried out in full. Maharashtra's Chief Minister, Devendra Fadnavis, said this was improper while the case is in court.\n\nWe would like to add the voices of people who live along the border.\n",
+   "linked_from": [
+    "2026-12",
+    "belagavi",
+    "karnataka",
+    "karnataka-legislature",
+    "karnataka-politics"
+   ]
+  },
+  {
+   "id": "cauvery-dispute",
+   "path": "content/society/karnataka/cauvery-dispute.md",
+   "theme": "society",
+   "folder": "karnataka",
+   "title": "The Cauvery water dispute",
+   "type": "issue",
+   "summary": "Karnataka and Tamil Nadu have argued over one river since the 1890s. In a dry year, the argument returns.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "tamil-nadu",
+    "kerala",
+    "puducherry"
+   ],
+   "tags": [
+    "Karnataka",
+    "water",
+    "Cauvery",
+    "farming"
+   ],
+   "related": [
+    "bengaluru",
+    "tamil-nadu",
+    "keres-tank-cascades",
+    "karnataka-government"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Between": "Karnataka, [[tamil-nadu]], [[kerala]] and [[puducherry]]",
+    "Settled by": "Supreme Court, 16 February 2018",
+    "Run by": "Cauvery Water Management Authority"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kaveri River water dispute",
+     "url": "https://en.wikipedia.org/wiki/Kaveri_River_water_dispute"
+    },
+    {
+     "title": "Deccan Herald — Authority upholds release order (30 Dec 2026)",
+     "url": "https://www.deccanherald.com/india/karnataka/cauvery-authority-upholds-order-for-karnataka-water-releases-4272904"
+    },
+    {
+     "title": "Land Conflict Watch — Mekedatu project",
+     "url": "https://www.landconflictwatch.org/conflicts/mekedatu-project-inter-state-water-rights-urban-demand-and-the-cauvery-dispute"
+    },
+    {
+     "title": "The Hans India — Supreme Court dismisses review plea on Mekedatu",
+     "url": "https://www.thehansindia.com/karnataka/supreme-court-dismisses-tamil-nadu-plea-against-mekedatu-project-setback-for-cm-vijay-1079535"
+    }
+   ],
+   "body": "The Cauvery rises in Kodagu, waters the fields of Mandya and Mysuru, gives [[bengaluru]] its drinking water, and then feeds Tamil Nadu's delta. Everyone's claim is real. There is not always enough.\n\n## The long argument\n- **1892 and 1924:** agreements between Mysore and the Madras Presidency. Karnataka later held that the 1924 agreement had run out and no longer suited the times. Tamil Nadu held that it should be extended.\n- **1990:** a tribunal is set up. Its interim order of 1991 and final order of 2007 did not end the dispute.\n- **2018:** the Supreme Court gives the shares below and a permanent authority is created to apply them.\n\n| | Share (tmcft a year) |\n|---|---|\n| Tamil Nadu | 404.25 |\n| Karnataka | 284.75 |\n| Kerala | 30 |\n| Puducherry | 7 |\n\n*One tmcft is a thousand million cubic feet, about 28 billion litres.*\n\n## This winter\nThe 2018 shares are for a normal year. **2026 was dry.** On 30 December the Authority upheld an order that Karnataka keep up the required flow.\n- **Karnataka** said its reservoirs held 34.95 tmcft against 42 needed until July 2027, and that it had already met a drought-adjusted share.\n- **Tamil Nadu** said it was still owed 12.61 tmcft.\n\nThe next review is on 19 January 2027.\n\n## Mekedatu\nKarnataka wants to build a reservoir at Mekedatu, near the border: 67.16 tmcft of storage, drinking water for Bengaluru and about 400 MW of power. Tamil Nadu fears less water downstream. Conservation groups warn that it would drown forest in the Cauvery Wildlife Sanctuary.\n\nThe Supreme Court refused in November 2025 to stop the planning, and later turned down Tamil Nadu's request to review that. This is **not permission to build**: expert and environmental clearances are still needed.\n",
+   "linked_from": [
+    "2026-12",
+    "bengaluru",
+    "karnataka",
+    "karnataka-government",
+    "karnataka-politics",
+    "kolar-gold-fields"
+   ]
+  },
+  {
    "id": "the-emergency",
    "path": "content/history/events/the-emergency.md",
    "theme": "history",
@@ -9443,9 +11126,69 @@
    ],
    "body": "On 25 June 1975, after the Allahabad High Court voided Indira Gandhi's election and amid a mass movement led by **Jayaprakash Narayan**, a national emergency was declared under Article 352. Elections were postponed, opposition leaders jailed, the press censored, and a forced sterilisation drive carried out. In the March 1977 election the Congress was defeated and the Janata Party formed India's first non-Congress government. The 44th Amendment (1978) made it much harder to declare an emergency again.\n",
    "linked_from": [
+    "b-s-yediyurappa",
     "indian-national-congress",
     "republic-of-india",
     "shivaram-karanth"
+   ]
+  },
+  {
+   "id": "karnataka-guarantees",
+   "path": "content/economy-development/programmes/karnataka/karnataka-guarantees.md",
+   "theme": "economy-development",
+   "folder": "programmes/karnataka",
+   "title": "The five guarantees",
+   "type": "programme",
+   "summary": "Free bus travel for women, free power, cash, food and support for unemployed graduates: what they give, cost and are argued over.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "welfare",
+    "women"
+   ],
+   "related": [
+    "karnataka-government",
+    "karnataka-assembly-election-2023",
+    "karnataka-economy"
+   ],
+   "start": 2023,
+   "end": null,
+   "facts": {
+    "Started": 2023,
+    "Cost": "₹51,286 crore budgeted for 2026–27",
+    "Run by": "[[karnataka-government]]"
+   },
+   "sources": [
+    {
+     "title": "PRS — Karnataka Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/Karnataka-budget-analysis-2026-27"
+    },
+    {
+     "title": "The South First — Karnataka Budget 2026-27",
+     "url": "https://thesouthfirst.com/karnataka/karnataka-budget-2026-27-%E2%82%B928608-crore-for-gruha-lakshmi-%E2%82%B95300-crore-for-shakti/"
+    },
+    {
+     "title": "Wikipedia — 2023 Karnataka Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Karnataka_Legislative_Assembly_election"
+    },
+    {
+     "title": "Deccan Herald — guarantee money from SCSP/TSP funds",
+     "url": "https://www.deccanherald.com/india/karnataka/karnataka-budget-2026-27-state-govt-allocates-rs-15066-crore-for-guarantees-from-scsptsp-3922489"
+    }
+   ],
+   "body": "| Guarantee | What it gives | Budget 2026–27 |\n|---|---|---|\n| **Gruha Lakshmi** | ₹2,000 a month to the woman who heads a household | ₹28,608 crore |\n| **Gruha Jyothi** | Up to 200 units of free electricity a month | ₹10,578 crore |\n| **Anna Bhagya** | Free grain; from 2026–27 a kit of dal, oil, sugar and salt replaces the extra 5 kg of rice | ₹6,200 crore |\n| **Shakti** | Free travel for women on state buses | ₹5,300 crore |\n| **Yuva Nidhi** | An allowance for unemployed graduates and diploma holders | not listed here |\n\nThe government says it spent ₹1,21,598 crore on them up to February 2026.\n\n## Two honest views\n- **In favour:** the money reaches women directly, and a free bus ride can open up a job, a college or a hospital. Supporters call it a floor under family life, not a gift.\n- **Against:** it is money not spent on roads, water or schools. The national auditor (CAG) found that in 2023–24 the guarantees widened the gap between the state's income and its running costs, and that spending on infrastructure fell by ₹5,229 crore.\n\nTaking part of the cost from funds meant for Scheduled Castes and Tribes is a separate dispute.\n\n## Look up next\nIndependent studies of what the schemes changed: women's work, food at home and school attendance. We have not yet found one we trust enough to quote.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-assembly-election-2023",
+    "karnataka-economy",
+    "karnataka-government",
+    "karnataka-politics",
+    "siddaramaiah"
    ]
   },
   {
@@ -9551,6 +11294,7 @@
    ],
    "body": "There was no single \"Karnataka\" then. People lived under Bombay, Madras, Kodagu, the Nizam or the Maharaja of Mysore, so the struggle was different in each place.\n\n## Early risings\n- **Coast, 16th century:** [[rani-abbakka]] of Ullal against the Portuguese.\n- **Kittur, 1824–1831:** [[kittur-chennamma]], then [[sangolli-rayanna]].\n\n## With the Congress\n**Belagavi, 1924:** Gandhi presided over the Congress session here. The first conference for [[karnataka-ekikarana|uniting Karnataka]] met at the same place.\n\n## In Mysore: the flag\nCongress policy had been to stay out of princely states, and Gandhi respected the Maharaja. That changed in 1938.\n- **Shivapura, April 1938:** Congress workers raised the flag near Maddur in spite of a ban. The flag post was a tall areca palm, carried in on bullock carts so that it would not touch the ground. Women sat around it to guard it.\n- **[[vidurashwatha-1938|Vidurashwatha]], 25 April 1938:** police fired on a crowd that had gathered to do the same.\n\n## A village declares independence\nDuring Quit India in 1942, **Issuru** in Shivamogga district refused to pay revenue and announced its own government. Accounts say teenagers held its offices. A clash with officials followed, and five men were hanged in March 1943.\n\n## Freedom came in parts\n- **15 August 1947:** British-ruled districts.\n- **September 1947:** *Mysore Chalo*, a campaign for an elected government in Mysore.\n- **17 September 1948:** Bidar, Kalaburagi and Raichur, when Indian forces ended the Nizam's rule. The day is still marked there. See [[kalyana-karnataka]].\n",
    "linked_from": [
+    "belagavi",
     "karnataka",
     "karnataka-history",
     "kittur-chennamma",
@@ -9624,6 +11368,7 @@
    ],
    "body": "Borders were drawn around languages in 1956, but people never fit neatly inside them.\n\n## Mother tongues, 2011 Census\n| Language | Share of the state | Where you hear it |\n|---|---|---|\n| [[kannada]] | about 66.5% | Everywhere, in very different regional forms |\n| Urdu, often as Deccani | about 10.8% | The north, Bengaluru and most towns |\n| Telugu | about 5.8% | The eastern border and Bengaluru |\n| Tamil | about 3.5% | Bengaluru and the south-east |\n| Marathi | about 3.4% | Belagavi and the northern border |\n| [[tulu]] | about 2.6% | Dakshina Kannada and Udupi |\n| [[konkani]] | about 1.3% | The coast |\n| [[kodava-takk]] | under 0.2% | Kodagu |\n\nThe figures are from summaries of the census, not the official tables, and are 15 years old. [[census-2027]] will replace them.\n\n## Smaller languages worth knowing\n- **Beary (Byari)**, spoken by the Muslim community of the same name on the coast, is close to Malayalam with a strong Tulu influence. The state set up a Beary academy in 2007.\n- **Lambani**, spoken by the community in [[lambani-dress]], is related to the languages of Rajasthan.\n- **Deccani** grew under the [[bijapur-sultanate|Deccan sultanates]] and shaped early Urdu literature.\n\n## A living argument\nOn 18 September 2026 the state cabinet made [[tulu]] an additional administrative language in two coastal districts. Speakers of Urdu, Kodava and Lambani then asked for more recognition too. Kannada stays the state's main official language.\n",
    "linked_from": [
+    "bengaluru",
     "bijapur-sultanate",
     "kannada",
     "karnataka",
@@ -9811,7 +11556,9 @@
    "body": "Few people here are seen so differently by different communities. This page sets out the record and the disagreement.\n\n## Broadly agreed\n- He fought the East India Company in three of the four [[anglo-mysore-wars]] and was killed defending Srirangapatna on 4 May 1799.\n- He developed iron-cased rockets, and brought in new coins, a calendar and a land revenue system. The [[mysore-silk]] industry is traced to his time.\n- Hindus held high office under him, including Purnaiya.\n- His campaigns in **Kodagu** and Malabar were harsh, and included mass captivity and conversions. **Catholics of Mangaluru** were also marched to Srirangapatna as captives. Estimates run from 30,000 to 80,000, and many did not survive.\n\n## The evidence people point to\n| Seen as tolerant | Seen as a persecutor |\n|---|---|\n| 34 deeds of gifts to temples, and silver still kept at Nanjangud and Melkote | Kodava memory of families killed, captured and converted |\n| About 30 letters in Kannada with the Sringeri matha, which he helped after a Maratha raid in 1791 | His own letter claiming 40,000 Kodava prisoners \"raised to the honour of Islam\" |\n| | At Melkote, Iyengars are said not to celebrate Deepavali, in mourning for killings blamed on him |\n\n## Where historians differ\n- **Irfan Habib and Mohibbul Hasan** warn that the harshest accounts were written by British officers who had fought him. Hasan doubts the numbers for Kodagu.\n- **Others** answer that his own letters and community memory cannot be put down to British propaganda.\n- **Kate Brittlebank**, his biographer, says his gifts to temples, dargahs and mosques are well documented. She reads the punishment of Kodavas, Nairs and Christians as political: he saw them as siding with his enemies. That explains the violence; it does not make it less.\n\n## In politics now\nThe Congress government began an official *Tipu Jayanti* in 2015. There were violent protests, with deaths, in Kodagu that year. The BJP government ended it in 2019. Each side accuses the other of using him for votes.\n",
    "linked_from": [
     "anglo-mysore-wars",
+    "channapatna-toys",
     "karnataka",
+    "karnataka-politics",
     "mysore-kingdom"
    ]
   },
@@ -9922,6 +11669,7 @@
     "karnataka-languages",
     "kodava-takk",
     "konkani",
+    "mangaluru",
     "rani-abbakka"
    ]
   },
@@ -10417,6 +12165,8 @@
    ],
    "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under [[krishnadevaraya]] (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
    "linked_from": [
+    "ballari",
+    "bengaluru",
     "bijapur-sultanate",
     "carnatic-music",
     "hoysala-kingdom",
@@ -10429,6 +12179,51 @@
     "mysore-silk",
     "mysuru-dasara",
     "purandara-dasa"
+   ]
+  },
+  {
+   "id": "vijayapura",
+   "path": "content/economy-development/cities/karnataka/vijayapura.md",
+   "theme": "economy-development",
+   "folder": "cities/karnataka",
+   "title": "Vijayapura",
+   "type": "city",
+   "summary": "The city of the Adil Shahi sultans and of the Gol Gumbaz.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "city",
+    "heritage",
+    "north Karnataka"
+   ],
+   "related": [
+    "bijapur-sultanate",
+    "jolada-rotti-oota"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[karnataka]]",
+    "Known for": "Gol Gumbaz, Ibrahim Rauza, Adil Shahi buildings"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bijapur",
+     "url": "https://en.wikipedia.org/wiki/Bijapur,_Karnataka"
+    },
+    {
+     "title": "Wikipedia — Gol Gumbaz",
+     "url": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+    }
+   ],
+   "body": "Formerly Bijapur. It was the capital of the [[bijapur-sultanate]] until the Mughals took it in 1686. At its height in the early 1600s it may have held half a million people or more. After the conquest, disease and other disasters sharply cut its numbers.\n\n## Gol Gumbaz\nThe tomb of Mohammad Adil Shah has a dome **44 metres** across on the outside, among the largest of its age. Visitors come to hear a whisper carry around the gallery inside.\n\n## The city today\nAbout 3.3 lakh people in 2011. It became a city corporation in 2013. Around it is [[jolada-rotti-oota|jowar roti]] country.\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -10698,6 +12493,7 @@
    "linked_from": [
     "daiva-kola",
     "karnataka",
+    "mangaluru",
     "rani-abbakka",
     "shivaram-karanth",
     "tulu"

@@ -19,5 +19,14 @@
 - [ ] Rani Abbakka: one queen, or two or three? Portuguese records and Pietro della Valle's letters would settle the dates.
 - [ ] Vidurashwatha, 1938: official papers on the number killed (10, 32 or 33?).
 - [ ] Karnataka mother tongues: replace summary percentages with the official 2011 Census C-16 table.
-- [ ] Kalyana Karnataka: income, schooling and Article 371J spending compared with the rest of the state.
+- [ ] Kalyana Karnataka: schooling and Article 371J spending compared with the rest of the state.
 - [ ] Tipu Sultan: Kodava and Mangalorean Catholic histories in their own words, beside the Sringeri letters.
+- [ ] Did the Governor assent to the December 2026 Bills (conversion law repeal, Kannada flag, cattle)?
+- [ ] Caste survey: what did the High Court decide on 7 January 2027, and is the report public?
+- [ ] Bengaluru city elections: were the March 2027 dates confirmed at the 18 January hearing?
+- [ ] Five guarantees: independent studies of what changed for women, food and schooling.
+- [ ] Pavagada: how did life change for people who worked on the leased land but did not own it?
+- [ ] Mangaluru and the coast: a careful, balanced account of religious tension since the 1990s.
+- [ ] Belagavi: accounts from Marathi- and Kannada-speaking families on the border.
+- [ ] Coffee: the Coffee Board's final 2025-26 crop figure.
+- [ ] Cities still to write: Davanagere, Hassan, Tumakuru, Udupi-Manipal, Raichur, Bidar.
