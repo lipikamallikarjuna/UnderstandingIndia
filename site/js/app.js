@@ -256,7 +256,7 @@
   document.getElementById("suggest").href = issueUrl("1_add_entry.yml", "Add: ");
 
   Promise.all([
-    fetch("data/library.json").then(function (r) { return r.json(); }),
+    fetch("data/library.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
     fetch("data/india-map.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (res) {
     var data = res[0]; GEO = res[1];
