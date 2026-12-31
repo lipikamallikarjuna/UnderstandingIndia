@@ -1,36 +1,45 @@
 ---
-title: Kerala
+title: Keralam (Kerala)
 type: state
 summary: Capital: Thiruvananthapuram. Known for Backwaters, Onam, Kathakali, spices, high literacy and life expectancy.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-31
 region: South
 start: 1956
 tags: [South]
-related: []
+related: [kerala-government, onam, kerala-food]
 facts:
   Capital: Thiruvananthapuram
-  Formed: 1 Nov 1956
+  Formed: 1 Nov 1956; renamed [[keralam-name|Keralam]] on 25 Aug 2026
   Official language(s): Malayalam
   Known for: Backwaters, [[onam]], Kathakali, spices, high literacy and life expectancy
 sources:
+  - Wikipedia — Kerala (Alteration of Name) Act, 2026 — https://en.wikipedia.org/wiki/Kerala_(Alteration_of_Name)_Act,_2026
   - Know India (Government of India) — States and UTs — https://knowindia.india.gov.in/states-uts/
   - Wikipedia — Kerala — https://en.wikipedia.org/wiki/Kerala
   - Ministry of Home Affairs — Zonal Councils (basis for the regions used here) — https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council
 ---
 
-The spice coast traded with Rome, Arabia and China for two thousand years; today known for its social indicators and its migrants in the Gulf.
+A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.
 
-## Explore this state
-Each heading below will become its own set of entries over time.
+It has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.
 
-- **Languages and people**
-- **Food**
-- **Festivals**
-- **Clothing, textiles and crafts**
-- **Music, dance and theatre**
-- **Faith and sacred places**
-- **History** — kingdoms, invasions, resistance, freedom fighters
-- **People** — thinkers, poets, leaders
-- **Economy and cities**
-- **Politics today**
+A little over half the people are Hindu; Muslims and Christians make up most of the rest.
+
+Since **25 August 2026** its official name is **Keralam**: see [[keralam-name]].
+
+## How the state was made
+On **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.
+
+## Government now (as of Dec 2026)
+**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].
+
+## Start here
+- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]
+- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]
+- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]
+- **Sacred places:** [[sabarimala]]
+- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]
+
+## Still to write
+Malayalam and its writers; the Cheras, Travancore, Cochin and the Zamorins; the Portuguese and the pepper wars; Vaikom, Sree Narayana Guru and the end of untouchability; the communists of 1957; Kathakali and Kalaripayattu; the Gulf; cities, industries and leaders.

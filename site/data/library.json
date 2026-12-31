@@ -621,6 +621,7 @@
     "bhagavad-gita",
     "karnataka-sacred-places",
     "sringeri",
+    "theyyam",
     "udupi-krishna-matha",
     "vedanta"
    ]
@@ -974,6 +975,7 @@
    ],
    "body": "Ambur and Vaniyambadi, on the road between Chennai and [[bengaluru]], have large Muslim communities. Their biryani is said to date from the **Nawabs of Arcot**, who once ruled the area.\n\nIt uses **seeraga samba**, a tiny grain named after cumin (*seeragam*) for its shape, in place of the long basmati of the north.\n\nDindigul, further south, is famous for another biryani.\n\n## Older than the Mughals?\nBiryani is usually linked to Persian cooking and Mughal kitchens. Some writers think that meat-and-rice dishes reached the south earlier by other routes. The question is open.\n",
    "linked_from": [
+    "malabar-food",
     "tamil-nadu",
     "tamil-nadu-communities",
     "tamil-nadu-food",
@@ -1326,6 +1328,7 @@
     "brahmi",
     "buddhism",
     "chola-dynasty",
+    "keralam-name",
     "maurya-empire",
     "odisha",
     "pandya-dynasty",
@@ -1374,6 +1377,54 @@
    "linked_from": [
     "assembly-elections-2026",
     "makar-sankranti"
+   ]
+  },
+  {
+   "id": "attukal-pongala",
+   "path": "content/traditions/festivals/kerala/attukal-pongala.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Attukal Pongala",
+   "type": "festival",
+   "summary": "For one morning the capital belongs to women, with a million small fires on its streets.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "women",
+    "goddess"
+   ],
+   "related": [
+    "silappatikaram",
+    "pongal",
+    "kerala-goddess-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "February–March",
+    "Where": "Thiruvananthapuram",
+    "What it marks": "The goddess of Attukal"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kannaki",
+     "url": "https://en.wikipedia.org/wiki/Kannaki"
+    },
+    {
+     "title": "Wikipedia — Attukal Pongala",
+     "url": "https://en.wikipedia.org/wiki/Attukal_Pongala"
+    }
+   ],
+   "body": "Women line the roads for miles around the Attukal temple, each with a clay pot, some bricks and firewood. When the temple hearth is lit, the flame is passed from one to the next. They cook rice with jaggery and coconut and offer it to the goddess they call *Attukal Amma*.\n\nMany link her with **Kannaki**, heroine of [[silappatikaram]], who burnt Madurai for its injustice and is said to have rested here.\n\nGuinness counted 1.5 million women in 1997 and 2.5 million in 2009, the largest yearly gathering of women. Reports for 2026 said about four million.\n\nCompare [[pongal]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-festivals",
+    "kerala-goddess-festivals"
    ]
   },
   {
@@ -2314,6 +2365,7 @@
     "general-election-2024",
     "karnataka-assembly-election-2023",
     "karnataka-politics",
+    "kerala-assembly-election-2026",
     "lingayats",
     "nda",
     "tamil-nadu-assembly-election-2026",
@@ -3074,6 +3126,7 @@
     "saundatti-yellamma",
     "savitribai-phule",
     "tamil-nadu-communities",
+    "theyyam",
     "vedic-period",
     "virundhu"
    ]
@@ -3801,6 +3854,7 @@
    "linked_from": [
     "christmas-in-india",
     "coastal-karnataka-tension",
+    "syrian-christian-food",
     "velankanni-and-nagore"
    ]
   },
@@ -3838,6 +3892,7 @@
    "linked_from": [
     "christianity-in-india",
     "karnataka-festivals",
+    "kerala-festivals",
     "tamil-nadu-festivals"
    ]
   },
@@ -3978,9 +4033,11 @@
      "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India"
     }
    ],
-   "body": "The CPI(M) was formed in **1964** when the Communist Party of India split. It led the Left Front in [[west-bengal]] from 1977 to 2011 (Jyoti Basu, then Buddhadeb Bhattacharjee) — the longest-serving democratically elected communist government anywhere — and governed [[tripura]] and [[kerala]] for many terms. Its land reforms (Operation Barga in Bengal) and Kerala's social-development record are widely studied; its decline in Bengal followed the Singur and Nandigram land-acquisition protests (2006–07).\n\nWith the reported loss of Kerala in 2026, the Left leads no state government. 🔎\n",
+   "body": "The CPI(M) was formed in **1964** when the Communist Party of India split. It led the Left Front in [[west-bengal]] from 1977 to 2011 (Jyoti Basu, then Buddhadeb Bhattacharjee) — the longest-serving democratically elected communist government anywhere — and governed [[tripura]] and [[kerala]] for many terms. Its land reforms (Operation Barga in Bengal) and Kerala's social-development record are widely studied; its decline in Bengal followed the Singur and Nandigram land-acquisition protests (2006–07).\n\nIn 2026 it lost [[kerala|Keralam]] after ten years and fell to 26 seats there, so the Left leads no state government. Pinarayi Vijayan leads the opposition. See [[kerala-assembly-election-2026]].\n",
    "linked_from": [
     "assembly-elections-2026",
+    "kerala",
+    "kerala-assembly-election-2026",
     "kilvenmani-1968"
    ]
   },
@@ -4029,6 +4086,7 @@
     "delimitation-2026",
     "hindi",
     "how-government-is-layered",
+    "keralam-name",
     "parliament-of-india",
     "republic-of-india",
     "reservation",
@@ -4399,6 +4457,7 @@
     "mangalorean-food",
     "mangaluru",
     "rani-abbakka",
+    "theyyam",
     "tulu"
    ]
   },
@@ -4501,7 +4560,7 @@
      "url": "https://master-cabsec.digifootprint.gov.in/cabinet-secretariat/our-division/details/list-of-council-of-ministers-with-portfolios-gjMxkTMtQWa"
     }
    ],
-   "body": "*First snapshot, 18 Dec 2026; Karnataka updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan (Kerala, reported); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
+   "body": "*First snapshot, 18 Dec 2026; Karnataka, Tamil Nadu and Keralam updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan ([[kerala-government|Keralam]]); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n- Keralam (the [[keralam-name|new official name]] of Kerala since August):\n  - A law letting in private and foreign universities passed on 9 Dec. 🔎\n  - A package for the tribal villages of Attappadi on 16 Dec, after children's deaths. 🔎\n  - [[sabarimala]]: record crowds, bookings stopped on 25 Dec, and the temple board's president dies on 27 Dec. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
    "linked_from": []
   },
   {
@@ -4975,6 +5034,7 @@
    "linked_from": [
     "durga-puja",
     "hinduism",
+    "kerala-goddess-festivals",
     "mysuru-dasara",
     "navaratri"
    ]
@@ -5315,6 +5375,53 @@
    ]
   },
   {
+   "id": "keralam-name",
+   "path": "content/polity/concepts/keralam-name.md",
+   "theme": "polity",
+   "folder": "concepts",
+   "title": "From Kerala to Keralam",
+   "type": "concept",
+   "summary": "Since 25 August 2026 the state's official name in every language is the one its people always used.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "name",
+    "law"
+   ],
+   "related": [
+    "kerala",
+    "constitution-of-india",
+    "kerala-government"
+   ],
+   "start": 2026,
+   "end": null,
+   "facts": {
+    "Law": "Kerala (Alteration of Name) Act, 2026",
+    "In force": "25 August 2026"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kerala (Alteration of Name) Act, 2026",
+     "url": "https://en.wikipedia.org/wiki/Kerala_(Alteration_of_Name)_Act,_2026"
+    },
+    {
+     "title": "Kerala Kaumudi — Centre notifies the new name (August 2026)",
+     "url": "https://keralakaumudi.com/en/kerala/general/centre-issues-notification-officially-renaming-kerala-as-keralam-1796153"
+    }
+   ],
+   "body": "In Malayalam it was always **Keralam**. \"Kerala\" was the form used in English, Hindi and the Constitution.\n\n## How a state changes its name\nOnly Parliament can do it, under **Article 3** of the [[constitution-of-india|Constitution]], after asking the state.\n\n1. **August 2023:** the Assembly asks for the change, with no one against.\n2. **June 2024:** it asks again, in corrected words.\n3. **February 2026:** the Union Cabinet agrees.\n4. **July 2026:** the Assembly approves the draft law. The government had changed by then from Left to Congress; both backed it.\n5. **August 2026:** Parliament passes it. The President signs on 14 August, and it takes effect on **25 August**.\n\nLaws and offices have time to change over, so you will see both names for a while. In this library the state is *Keralam*. We keep \"Kerala\" for older events and titles.\n\n## What it means\nNo one is sure. It may come from the **Chera** kings of the [[sangam-age]], or from words for coconut and land. [[ashoka]]'s inscriptions, in the 3rd century BCE, name the *Keralaputras*.\n\nOthers have gone before: Mysore became [[karnataka]] in 1973, and Madras State became [[tamil-nadu]] in 1969.\n",
+   "linked_from": [
+    "2026-12",
+    "kerala",
+    "kerala-government"
+   ]
+  },
+  {
    "id": "ganesha",
    "path": "content/traditions/faith/ganesha.md",
    "theme": "traditions",
@@ -5570,6 +5677,83 @@
     "karnataka-legislature",
     "karnataka-politics",
     "siddaramaiah"
+   ]
+  },
+  {
+   "id": "kerala-government",
+   "path": "content/polity/governments/kerala-government.md",
+   "theme": "polity",
+   "folder": "governments",
+   "title": "Government of Keralam",
+   "type": "government",
+   "summary": "V.D. Satheesan's Congress-led government: free buses, an empty treasury and quarrels at home.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "government"
+   ],
+   "related": [
+    "kerala-assembly-election-2026",
+    "keralam-name",
+    "sabarimala",
+    "indian-national-congress"
+   ],
+   "start": 2026,
+   "end": null,
+   "facts": {
+    "Head": "Chief Minister V.D. Satheesan ([[indian-national-congress|Congress]])",
+    "Since": "18 May 2026",
+    "Front": "United Democratic Front (UDF)"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — UDF manifesto (April 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/04/02/udf-releaases-election-manifesto-live.html"
+    },
+    {
+     "title": "PRS — Kerala Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+    },
+    {
+     "title": "Onmanorama — Keralam's political year in review (29 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/29/kerala-political-developments-2026-assembly-election-satheesan-controversies-sabarimala.html"
+    },
+    {
+     "title": "Onmanorama — White paper tabled (4 June 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/06/04/cm-satheesan-presents-economic-report.html"
+    },
+    {
+     "title": "Onmanorama — Attappadi package (16 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/16/keralam-announces-comprehensive-attappadi-package-amid-pinarayi-attack-on-udf-government.html"
+    },
+    {
+     "title": "Onmanorama — Row over party panel (31 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/31/kerala-congress-coordination-committee-satheesan-highcommand-row.html"
+    },
+    {
+     "title": "Onmanorama — Wayanad township, second phase (28 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html"
+    },
+    {
+     "title": "The News Minute — The first 100 days",
+     "url": "https://www.thenewsminute.com/kerala/vd-satheesans-udf-government-an-assessment-of-the-first-100-days"
+    },
+    {
+     "title": "Wikipedia — Satheesan ministry",
+     "url": "https://en.wikipedia.org/wiki/Satheesan_ministry"
+    }
+   ],
+   "body": "*As of 31 December 2026.*\n\n## How it began\nThe [[kerala-assembly-election-2026|April election]] gave the UDF 102 of 140 seats. Three men wanted the top post: Satheesan, K.C. Venugopal and Ramesh Chennithala. The Congress leadership chose **V.D. Satheesan**, a lawyer born in 1964, who had led the opposition for five years. He was sworn in on **18 May** with 20 ministers.\n\nHe keeps Finance. **Ramesh Chennithala** has Home, **P.K. Kunhalikutty** of the Muslim League has Industries, and **K. Muraleedharan** has Health and temples. **Pinarayi Vijayan**, Chief Minister from 2016 to 2026, leads the opposition.\n\n## Money\nA white paper in June said the Left had left the state short of cash and deep in off-budget debt through a fund called KIIFB. The Left called it a political document. In October an expert panel advised that KIIFB stop borrowing.\n\nThe June budget, in numbers:\n\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹16.29 lakh crore |\n| Spending, without debt repayment | ₹2.28 lakh crore |\n| Debt to be repaid this year | ₹1.40 lakh crore |\n| Fiscal deficit | 3.5% of the economy |\n\n## What it has done\n- **Priyadarshini:** free travel for women and transgender people on ordinary state buses, from 15 June\n- **Health cover** of up to ₹25 lakh a family, announced in the budget\n- A department for **older people**, in a state that is ageing\n- **Private and foreign universities** allowed in special zones by a law passed on 9 December, replacing the Left's own law of 2025\n- **The name.** In July the Assembly approved the change to *Keralam*: see [[keralam-name]]\n\n## Under pressure\n- **Attappadi.** Pinarayi Vijayan said 11 children had died in six months in these tribal villages. The Chief Minister called deaths from malnutrition a shame and announced a package on 16 December.\n- **The private jet.** He flew to a flood area in September and would not say who paid. The Lok Ayukta, the state's anti-corruption body, ordered a first inquiry.\n- **A police officer.** On 23 December a senior officer, M.R. Ajith Kumar, was brought back from suspension while still under investigation. It drew criticism within his own ranks.\n- **[[sabarimala]].** Overcrowding, and inquiries into the temple's gold and ghee.\n- **His own party.** On 31 December he was protesting to Delhi about a committee named without asking him.\n\n## Wayanad\nLandslides in July 2024 destroyed Mundakkai and Chooralmala. The last government handed over the first 178 new houses in March 2026. Another 149 were due by the end of December, with keys in January.\n\n## Watch next\nThe Supreme Court on Sabarimala, KIIFB's future, the budget, and whether the welfare pension rises to the promised ₹3,000.\n",
+   "linked_from": [
+    "2026-12",
+    "kerala",
+    "kerala-assembly-election-2026",
+    "keralam-name"
    ]
   },
   {
@@ -6707,6 +6891,7 @@
    "body": "One batter makes two dishes. Steamed, it becomes a soft white **idli**. Spread on a hot pan, it becomes a **dosa**. Leaving it overnight lets natural yeasts and bacteria raise it, and makes it easier to digest.\n\n## Whose is it?\nBoth Tamil Nadu and [[karnataka]] claim them. What the books show:\n- A word like idli, *iddalige*, appears in a **Kannada** work of about **920 CE**, but that dish was made from black gram alone.\n- The food historian K.T. Achaya noted that the modern method, with rice, long fermenting and steaming, is recorded only after about 1250. He guessed that it came from Indonesia. That is a theory, not a settled fact.\n- For dosa, Achaya pointed to Tamil **Sangam** poems, nearly 2,000 years old. Another historian places its birth in Udupi.\n\nThe Tamil dosa was traditionally soft and thick. The thin, crisp one now eaten everywhere was first made in what is now Karnataka.\n\n## At the table\nWith coconut chutney, [[sambar]], or *milagai podi*, a dry chilli-and-lentil powder mixed with oil.\n",
    "linked_from": [
     "coimbatore",
+    "puttu-and-appam",
     "sambar",
     "tamil-nadu",
     "tamil-nadu-food"
@@ -7080,6 +7265,9 @@
     "karnataka-assembly-election-2023",
     "karnataka-government",
     "karnataka-politics",
+    "kerala",
+    "kerala-assembly-election-2026",
+    "kerala-government",
     "mahatma-gandhi",
     "sardar-vallabhbhai-patel",
     "siddaramaiah",
@@ -7280,7 +7468,8 @@
     "coastal-karnataka-tension",
     "eid-al-fitr",
     "karnataka-sacred-places",
-    "mahmud-of-ghazni"
+    "mahmud-of-ghazni",
+    "malabar-food"
    ]
   },
   {
@@ -7747,7 +7936,8 @@
    "body": "A leader of the Congress and of the [[freedom-struggle]], Nehru was Prime Minister for 17 years. He favoured parliamentary democracy, secularism, state-led industrialisation through five-year plans, and science (founding the IITs and supporting atomic and space research — see [[homi-bhabha]]). He co-founded the **Non-Aligned Movement**. The defeat in the [[sino-indian-war-1962]] badly damaged his standing. His legacy is central to today's political debates.\n",
    "linked_from": [
     "indian-national-congress",
-    "k-m-cariappa"
+    "k-m-cariappa",
+    "vallam-kali"
    ]
   },
   {
@@ -8534,6 +8724,7 @@
    "body": "Kanchipuram was the capital of the Pallavas and is still a city of temples and looms.\n\n## What makes it special\nThe body and the border are **woven as separate parts and locked together** on the loom, often in strongly contrasting colours. Two people work side by side, with three shuttles. The *mundhi* (the end that hangs from the shoulder) may be woven apart and joined too; look for the zigzag line. The join is said to be so firm that the cloth may tear before the border comes away.\n\nDesigns are often taken from temples: lines of peaks along the border, birds, leaves, checks.\n\n## What it means\nIt is the wedding saree across much of the south, kept for decades and handed down.\n\n## The weavers\nAbout 5,000 families were at work in 2008. The film *Kanchivaram* (2008) tells of a weaver who cannot afford silk for his own daughter's wedding. Power looms and cheap copies are the pressure now. The GI tag protects the name; it does not by itself raise a weaver's wage.\n\nThe silk often comes from [[karnataka-silk|Karnataka's farms]].\n",
    "linked_from": [
     "kanchipuram",
+    "kasavu-saree",
     "pallava-dynasty",
     "tamil-nadu",
     "tamil-nadu-clothing",
@@ -8644,6 +8835,7 @@
     "karnataka-ekikarana",
     "karnataka-history",
     "karnataka-languages",
+    "kerala-handlooms",
     "kodava-takk",
     "kuvempu",
     "mangaluru",
@@ -8796,6 +8988,7 @@
    ],
    "body": "The town is named after **Kanya Kumari**, the maiden goddess. The story says she was to marry Shiva, but the hour passed and he did not come. She waits at the shore still.\n\nTwo rocks stand off the coast.\n- One holds a memorial (1970) to [[swami-vivekananda]], who is said to have meditated there in 1892.\n- The other holds a 133-foot statue of Valluvar, one foot for each chapter of the [[thirukkural]].\n\nThe district was part of Travancore, now [[kerala]]. Its Tamil speakers campaigned to join Tamil Nadu, and did so on **1 November 1956**. It is green like Kerala and has many Christians. See [[nadars]].\n",
    "linked_from": [
+    "kerala",
     "tamil-nadu"
    ]
   },
@@ -8976,6 +9169,7 @@
     "kasuti",
     "keladi-nayakas",
     "kempegowda",
+    "keralam-name",
     "keres-tank-cascades",
     "kittur-chennamma",
     "kodava-dress",
@@ -9558,6 +9752,54 @@
    ]
   },
   {
+   "id": "kasavu-saree",
+   "path": "content/traditions/textiles-and-clothing/kerala/kasavu-saree.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/kerala",
+   "title": "Kasavu saree",
+   "type": "textile-and-clothing",
+   "summary": "Off-white cotton with a border of gold thread, worn by women of every faith at Onam.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "saree",
+    "gold"
+   ],
+   "related": [
+    "kerala-clothing",
+    "kerala-handlooms",
+    "onam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Material": "Cotton with gold-coated thread"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kasavu",
+     "url": "https://en.wikipedia.org/wiki/Kasavu"
+    },
+    {
+     "title": "Wikipedia — Mundum neriyathum",
+     "url": "https://en.wikipedia.org/wiki/Mundum_neriyathum"
+    }
+   ],
+   "body": "**Kasavu** is the gold thread, and the border made from it. The cloth is left its natural cream colour.\n\nThe older dress is the **mundum neriyathum**: one piece wrapped at the waist, a second taken across the body over the left shoulder. It keeps the form of the two-piece dress seen in very old Indian art. The kasavu saree joins the two into one.\n\nAt a Nair wedding the groom gives the bride this cloth. At [[vishu]] a new kasavu cloth is laid beside the lamp.\n\nCompare [[kanchipuram-silk]], next door, where colour and silk do the talking.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-clothing",
+    "kerala-handlooms",
+    "onam"
+   ]
+  },
+  {
    "id": "kasuti",
    "path": "content/traditions/textiles-and-clothing/karnataka/kasuti.md",
    "theme": "traditions",
@@ -9731,26 +9973,34 @@
    "path": "content/land-and-people/states/kerala.md",
    "theme": "land-and-people",
    "folder": "states",
-   "title": "Kerala",
+   "title": "Keralam (Kerala)",
    "type": "state",
    "summary": "Capital: Thiruvananthapuram. Known for Backwaters, Onam, Kathakali, spices, high literacy and life expectancy.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "South",
    "states": [],
    "tags": [
     "South"
    ],
-   "related": [],
+   "related": [
+    "kerala-government",
+    "onam",
+    "kerala-food"
+   ],
    "start": 1956,
    "end": null,
    "facts": {
     "Capital": "Thiruvananthapuram",
-    "Formed": "1 Nov 1956",
+    "Formed": "1 Nov 1956; renamed [[keralam-name|Keralam]] on 25 Aug 2026",
     "Official language(s)": "Malayalam",
     "Known for": "Backwaters, [[onam]], Kathakali, spices, high literacy and life expectancy"
    },
    "sources": [
+    {
+     "title": "Wikipedia — Kerala (Alteration of Name) Act, 2026",
+     "url": "https://en.wikipedia.org/wiki/Kerala_(Alteration_of_Name)_Act,_2026"
+    },
     {
      "title": "Know India (Government of India) — States and UTs",
      "url": "https://knowindia.india.gov.in/states-uts/"
@@ -9764,20 +10014,100 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "The spice coast traded with Rome, Arabia and China for two thousand years; today known for its social indicators and its migrants in the Gulf.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
+   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]\n\n## Still to write\nMalayalam and its writers; the Cheras, Travancore, Cochin and the Zamorins; the Portuguese and the pepper wars; Vaikom, Sree Narayana Guru and the end of untouchability; the communists of 1957; Kathakali and Kalaripayattu; the Gulf; cities, industries and leaders.\n",
    "linked_from": [
     "adi-shankaracharya",
     "assembly-elections-2026",
+    "attukal-pongala",
     "cauvery-dispute",
     "cpi-m",
     "indian-national-congress",
     "kanyakumari",
     "karnataka-ekikarana",
+    "kasavu-saree",
+    "kerala-assembly-election-2026",
+    "kerala-clothing",
+    "kerala-festivals",
+    "kerala-food",
+    "kerala-goddess-festivals",
+    "kerala-government",
+    "kerala-handlooms",
+    "keralam-name",
+    "malabar-food",
+    "mundu",
     "onam",
+    "onam-sadya",
+    "puttu-and-appam",
+    "sabarimala",
+    "syrian-christian-food",
     "tamil-nadu-food",
     "tamil-nadu-history",
+    "theyyam",
+    "thrissur-pooram",
     "tulu",
-    "vikram-sarabhai"
+    "vallam-kali",
+    "vikram-sarabhai",
+    "vishu"
+   ]
+  },
+  {
+   "id": "kerala-assembly-election-2026",
+   "path": "content/polity/elections/kerala/kerala-assembly-election-2026.md",
+   "theme": "polity",
+   "folder": "elections/kerala",
+   "title": "Keralam Assembly election 2026",
+   "type": "election",
+   "summary": "After ten years of the Left, the Congress-led front won 102 of 140 seats.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "election"
+   ],
+   "related": [
+    "kerala-government",
+    "cpi-m",
+    "indian-national-congress",
+    "assembly-elections-2026"
+   ],
+   "start": 2026,
+   "end": null,
+   "facts": {
+    "Date": "9 April 2026; results 4 May",
+    "Result": "UDF 102, LDF 35, NDA 3"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2021 Kerala Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2021_Kerala_Legislative_Assembly_election"
+    },
+    {
+     "title": "The News Minute — The first 100 days",
+     "url": "https://www.thenewsminute.com/kerala/vd-satheesans-udf-government-an-assessment-of-the-first-100-days"
+    },
+    {
+     "title": "Onmanorama — Keralam's political year in review (29 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/29/kerala-political-developments-2026-assembly-election-satheesan-controversies-sabarimala.html"
+    },
+    {
+     "title": "Wikipedia — 2026 Kerala Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2026_Kerala_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — 16th Kerala Assembly",
+     "url": "https://en.wikipedia.org/wiki/16th_Kerala_Assembly"
+    }
+   ],
+   "body": "Power usually swings between two fronts. In 2021 the Left became the first since 1977 to win twice running. In 2026 the swing came back hard.\n\n| Front | Led by | 2021 | 2026 |\n|---|---|---|---|\n| **UDF** | [[indian-national-congress|Congress]], with the Muslim League | 41 | **102** |\n| **LDF** | [[cpi-m]] | 99 | 35 |\n| **NDA** | [[bjp]] | 0 | 3 |\n\nThe Congress alone has 63 seats and the Indian Union Muslim League 22. The CPI(M) fell to 26.\n\n## What stood out\n- **Rebels.** Three former CPI(M) leaders beat their old party in its own strongholds, among them ex-minister G. Sudhakaran.\n- **The BJP** won three seats, its most ever here: Nemom, Kazhakoottam and Chathannoor.\n- **The Left** now governs no state in India.\n\n## How people explain it\nWeariness after ten years, minority voters gathering behind the UDF, and quarrels inside the CPI(M). The CPI(M)'s own Central Committee named one more reason: signing up to the Union government's PM SHRI schools scheme, which its partner the CPI had opposed.\n\nIt then took the Congress ten days to choose a Chief Minister: see [[kerala-government]].\n",
+   "linked_from": [
+    "assembly-elections-2026",
+    "cpi-m",
+    "kerala",
+    "kerala-government"
    ]
   },
   {
@@ -11472,6 +11802,7 @@
     "karnataka",
     "karnataka-food",
     "konkani",
+    "malabar-food",
     "mangaluru",
     "udupi-cuisine"
    ]
@@ -11570,6 +11901,56 @@
    ],
    "body": "A former princely kingdom; since May 2023 it has been through serious ethnic conflict between Meitei and Kuki-Zo communities.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": []
+  },
+  {
+   "id": "malabar-food",
+   "path": "content/traditions/food/kerala/malabar-food.md",
+   "theme": "traditions",
+   "folder": "food/kerala",
+   "title": "Mappila food of Malabar",
+   "type": "food",
+   "summary": "What a thousand years of Arab trade did to a rice-and-coconut kitchen.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Muslim",
+    "biryani"
+   ],
+   "related": [
+    "kerala-food",
+    "islam-in-india"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kozhikode, Kannur, Thalassery and Malappuram",
+    "Season or occasion": "Ramadan, weddings, every day"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thalassery cuisine",
+     "url": "https://en.wikipedia.org/wiki/Thalassery_cuisine"
+    },
+    {
+     "title": "Wikipedia — Pathiri",
+     "url": "https://en.wikipedia.org/wiki/Pathiri"
+    },
+    {
+     "title": "Wikipedia — Cuisine of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Cuisine_of_Kerala"
+    }
+   ],
+   "body": "Arab sailors waited here for the wind to turn, and some married and stayed. The **Mappila** Muslims come from that meeting. So does the food.\n\n- **Thalassery biryani.** Made with short, scented *kaima* rice, not basmati, and layered with meat and fried onions.\n- **Pathiri.** A thin, white rice bread. The name may come from Arabic *fateer*. It is eaten when the Ramadan fast ends each evening.\n- **Arikkadukka.** Mussels stuffed with rice and coconut, steamed and fried.\n- **Unnakkaya.** Ripe plantain filled with cashews, raisins and sugar, and fried.\n- **Muttamala.** \"Egg garland\", a sweet made of eggs.\n- **Kuzhi mandi.** Rice and meat cooked in a pit, a newer arrival from Yemen by way of the Gulf.\n\nCompare [[ambur-biryani]] and [[mangalorean-food]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-festivals",
+    "kerala-food"
+   ]
   },
   {
    "id": "maratha-empire",
@@ -11727,6 +12108,58 @@
     "m-s-subbulakshmi",
     "tamil-nadu",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "kerala-goddess-festivals",
+   "path": "content/traditions/festivals/kerala/kerala-goddess-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Masks, swords and songs for the goddess",
+   "type": "festival",
+   "summary": "Kodungallur's wild Bharani and the painted masks of Padayani.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "goddess",
+    "masks"
+   ],
+   "related": [
+    "theyyam",
+    "attukal-pongala",
+    "durga"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "December to May",
+    "Where": "Kodungallur; Pathanamthitta district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kodungallur Bhagavathy Temple",
+     "url": "https://en.wikipedia.org/wiki/Kodungallur_Bhagavathy_Temple"
+    },
+    {
+     "title": "Wikipedia — Padayani",
+     "url": "https://en.wikipedia.org/wiki/Padayani"
+    },
+    {
+     "title": "Wikipedia — Chettikulangara Devi Temple",
+     "url": "https://en.wikipedia.org/wiki/Chettikulangara_Devi_Temple"
+    }
+   ],
+   "body": "The mother goddess here is **Bhagavathi** or **Bhadrakali**. She killed the demon Darika, and her anger had to be cooled. Many rites begin from that.\n\n## Kodungallur Bharani\nIn March or April, oracles in red run round the temple with swords. Pilgrims sing songs full of sexual abuse at the goddess. She is said to enjoy them. The next day the temple is closed and purified.\n\n## Padayani\n\"Rows of warriors\". In villages of central Travancore men dance in huge painted masks made from the areca palm. **Kadammanitta** is a famous village for it.\n\n## Chettikulangara\nThirteen neighbourhoods each build a towering decorated horse or chariot, and haul it to the temple through the fields.\n\nSee also [[theyyam]], [[attukal-pongala]] and [[durga]].\n",
+   "linked_from": [
+    "attukal-pongala",
+    "kerala",
+    "kerala-festivals",
+    "theyyam"
    ]
   },
   {
@@ -12032,6 +12465,46 @@
     "delhi",
     "hindustani-music",
     "islam-in-india"
+   ]
+  },
+  {
+   "id": "mundu",
+   "path": "content/traditions/textiles-and-clothing/kerala/mundu.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/kerala",
+   "title": "Mundu",
+   "type": "textile-and-clothing",
+   "summary": "A white cloth with rules: which way it faces, and when to fold it up.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "men"
+   ],
+   "related": [
+    "veshti",
+    "kerala-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Material": "Cotton"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mundu",
+     "url": "https://en.wikipedia.org/wiki/Mundu"
+    }
+   ],
+   "body": "A *mundu* is wrapped at the waist and falls to the ankles. The better kind is double. The thin coloured edge is called the *kara*.\n\n## The rules\n- Hindu and Christian men wear the edge to the right, Muslim men to the left.\n- To walk fast or work, a man folds it up to the knee. He lets it down when he meets someone he respects.\n- For weddings the border is gold.\n- Many temples ask men to come in a mundu and without a shirt.\n\nMinisters and party workers wear it plain and starched. Students bring it out for [[onam]] with coloured shirts.\n\nIn Tamil Nadu it is the [[veshti]]; in Karnataka the *panche*.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-clothing"
    ]
   },
   {
@@ -12476,6 +12949,7 @@
    "body": "Most climbed the palmyra palm for its sap, which becomes jaggery or toddy. Higher castes treated them as polluting and barred them from many temples.\n\n## The right to cover\nIn Travancore, which then held Kanyakumari, women of low castes were not allowed to cover their breasts before higher castes. Nadar women, many of them new Christians, began to wear an upper cloth. They were attacked and stripped. The struggle ran from 1813 to **1859**, when the right was granted.\n\n## Rising together\n- Traders gathered in towns like [[sivakasi-fireworks|Sivakasi]] and Virudhunagar and pooled money.\n- They were shut out of temples, and fights followed. In 1899 there were deadly riots at Sivakasi.\n- In 1910 they set up the **Nadar Mahajana Sangam**. It gave loans to students and opened schools.\n- In 1921 the government dropped the older name *Shanar*, which had become an insult.\n\n[[k-kamaraj]] came from this community, though many of its own rich men opposed him at first.\n\nIt is often told as the great Indian story of a group lifting itself. Palm climbers who stayed behind remained poor.\n",
    "linked_from": [
     "kanyakumari",
+    "kerala-clothing",
     "tamil-nadu",
     "tamil-nadu-communities"
    ]
@@ -12765,17 +13239,21 @@
    "folder": "festivals",
    "title": "Onam",
    "type": "festival",
-   "summary": "Kerala's harvest festival, welcoming back the legendary King Mahabali.",
+   "summary": "Keralam's harvest festival, welcoming back the legendary King Mahabali.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
-   "states": [],
+   "states": [
+    "kerala"
+   ],
    "tags": [
     "festival",
     "harvest"
    ],
    "related": [
-    "kerala"
+    "kerala",
+    "onam-sadya",
+    "vallam-kali"
    ],
    "start": null,
    "end": null,
@@ -12789,8 +13267,15 @@
      "url": "https://en.wikipedia.org/wiki/Onam"
     }
    ],
-   "body": "Tradition says Mahabali was a just and generous king whose reign was a golden age. [[vishnu]], as the dwarf Vamana, sent him to the underworld, but granted him a yearly visit to his people. Onam celebrates that homecoming.\n\nCustoms: flower carpets (*pookalam*), the vegetarian **Onasadya** feast served on a banana leaf, snake-boat races (*vallam kali*) and the tiger dance (*pulikali*). It is celebrated by Malayalis of all religions and is Kerala's state festival.\n",
+   "body": "Tradition says Mahabali was a just and generous king whose reign was a golden age. [[vishnu]], as the dwarf Vamana, sent him to the underworld, but granted him a yearly visit to his people. Onam celebrates that homecoming.\n\n## The ten days\nIt runs from **Atham** to **Thiruvonam**. Each day the flower carpet, *pookalam*, at the door grows by a ring. On Atham the flag goes up at the Thrikkakara temple in Kochi, held to be Mahabali's own seat, and a great parade fills Thrippunithura nearby.\n\n- New clothes for everyone, often [[kasavu-saree|white and gold]]\n- The [[onam-sadya|great vegetarian meal]] on a banana leaf\n- [[vallam-kali|Snake boat races]]\n- *Pulikali*: men painted as tigers, bellies and all, dance through Thrissur on the fourth day\n- Women's ring dances, swings and games\n\nMalayalis of all faiths keep it, at home and abroad. It is the state festival.\n\n## What it says\nAn old song remembers Mahabali's time: *all people were as one; there was no lying, no cheating*. So the festival honours the king who lost, not only the god who won. Yet it begins at a temple of Vamana, and both figures are set at the door.\n",
    "linked_from": [
+    "kasavu-saree",
+    "kerala",
+    "kerala-clothing",
+    "kerala-festivals",
+    "mundu",
+    "onam-sadya",
+    "vallam-kali",
     "vishnu"
    ]
   },
@@ -13531,6 +14016,7 @@
    "body": "*Pongal* means \"boiling over\". New rice is cooked with milk and jaggery in a decorated pot, in the open, facing the sun. When it spills over, everyone calls out \"**Pongalo Pongal!**\" The overflow is the point: may there be more than enough.\n\n## The four days\n1. **Bhogi.** The house is cleaned, and old things are thrown out, often on a bonfire.\n2. **Thai Pongal.** The pot, sugarcane, turmeric plants, kolams, thanks to the sun.\n3. **Mattu Pongal.** For cattle: they are washed, their horns painted, and they are garlanded and fed. In some southern districts this is the season of [[jallikattu]].\n4. **Kaanum Pongal.** \"Kaanum\" is about seeing: visits, outings, family.\n\n## How old is it?\nAn inscription of the Chola king Kulottunga I (1070–1122) gives land to a temple for the yearly Pongal. See [[chola-dynasty]].\n\n## Shared by more than one faith\nIt is a Hindu festival in its rites, but its heart is the harvest. Many Tamils of other faiths keep it as a Tamil festival. Others see it as Hindu and do not. Both are true to people's lives.\n\nThe same turn of the sun is [[makar-sankranti]] elsewhere and [[sankranti-in-karnataka|Sankranti]] next door.\n",
    "linked_from": [
     "aadi-perukku",
+    "attukal-pongala",
     "jallikattu",
     "puthandu",
     "tamil-nadu",
@@ -13723,7 +14209,57 @@
    "linked_from": [
     "pongal",
     "tamil-nadu",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "vishu"
+   ]
+  },
+  {
+   "id": "puttu-and-appam",
+   "path": "content/traditions/food/kerala/puttu-and-appam.md",
+   "theme": "traditions",
+   "folder": "food/kerala",
+   "title": "Puttu, appam and the Kerala breakfast",
+   "type": "food",
+   "summary": "Steamed cylinders, lace-edged pancakes and string noodles, all from rice and coconut.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "breakfast",
+    "rice"
+   ],
+   "related": [
+    "kerala-food",
+    "idli-dosa"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Main ingredients": "Rice and coconut"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Puttu",
+     "url": "https://en.wikipedia.org/wiki/Puttu"
+    },
+    {
+     "title": "Wikipedia — Appam",
+     "url": "https://en.wikipedia.org/wiki/Appam"
+    },
+    {
+     "title": "Wikipedia — Kerala porotta",
+     "url": "https://en.wikipedia.org/wiki/Kerala_porotta"
+    }
+   ],
+   "body": "- **Puttu.** Damp rice flour and grated coconut in layers, steamed in a tube. Once the tube was bamboo. It is eaten with black chickpea curry (*kadala*), or with banana.\n- **Appam.** A soft pancake with a thin crisp edge, from rice batter and coconut milk, left to rise. Toddy was the old way to raise it. It goes with vegetable or meat stew.\n- **Idiyappam.** Rice pressed into fine threads and steamed in nests.\n- **Porotta.** Layered, flaky and beaten soft, from refined wheat flour. It is the evening food of roadside shops, with beef or egg curry.\n\nAppam is old. An 18th-century friar wrote that the St Thomas Christians shared it at their love feast. The Jews of Kochi made it too.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-food"
    ]
   },
   {
@@ -14369,6 +14905,75 @@
    ]
   },
   {
+   "id": "sabarimala",
+   "path": "content/traditions/faith/kerala/sabarimala.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Sabarimala",
+   "type": "sacred-place",
+   "summary": "A forest hill where caste is left below, and a long court fight over whether women may climb.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "temple",
+    "pilgrimage",
+    "women"
+   ],
+   "related": [
+    "shiva",
+    "vishnu",
+    "kerala-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Pathanamthitta district, [[kerala|Keralam]]",
+    "Tradition": "Ayyappan worship"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Makaravilakku",
+     "url": "https://en.wikipedia.org/wiki/Makaravilakku"
+    },
+    {
+     "title": "Wikipedia — Sabarimala Temple",
+     "url": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+    },
+    {
+     "title": "Wikipedia — Ayyappan",
+     "url": "https://en.wikipedia.org/wiki/Ayyappan"
+    },
+    {
+     "title": "Wikipedia — Entry of women to Sabarimala",
+     "url": "https://en.wikipedia.org/wiki/Entry_of_women_to_Sabarimala"
+    },
+    {
+     "title": "The Federal — Nine judges reserve their ruling (May 2026)",
+     "url": "https://thefederal.com/category/news/nine-judges-to-rule-on-where-religious-freedom-ends-and-women-rights-begin-243117"
+    },
+    {
+     "title": "Onmanorama — Keralam's political year in review (29 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/29/kerala-political-developments-2026-assembly-election-satheesan-controversies-sabarimala.html"
+    },
+    {
+     "title": "Onmanorama — Mandala Puja and Makaravilakku dates (December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/26/sabarimala-mandala-puja.html"
+    }
+   ],
+   "body": "**Ayyappan** is the son of Shiva and of Vishnu in the form of Mohini. A king found him as a baby in the forest. Grown, he fetched tiger's milk riding on a tiger. He chose to live on this hill as a celibate.\n\n## The pilgrimage\nFor **41 days** a pilgrim keeps a vow: no meat, drink or sex, plain food, black or blue clothes, a bead chain. Then he walks up through the forest with a bundle on his head and climbs **eighteen steps**.\n\nEveryone is called *Swami*, whoever he is. Men of all castes and faiths may go. Many first stop at the mosque at Erumeli to honour **Vavar**, Ayyappan's Muslim friend.\n\nThe season runs from mid-November to **Makaravilakku** in mid-January, when a light is seen on a far hill. A former head of the temple board has said that police and board officials light it.\n\n## Women\nBy custom girls and women from 10 to 50 do not go, as the god is celibate.\n\n- **1991:** the Kerala High Court makes the custom binding.\n- **September 2018:** the Supreme Court, 4 to 1, says all women may enter.\n- **January 2019:** two women enter under police guard. There are protests and strikes, and the priests close the shrine to purify it.\n- **November 2019:** wider questions go to a larger bench.\n- **14 May 2026:** nine judges finish hearing and reserve their ruling. We have found no report of it yet.\n\n**For entry:** barring women for their age and bodies treats them as impure, against the Constitution. **Against:** this is one god's vow, not contempt for women, and judges should not rewrite faith. In January 2019 women formed a human wall along the length of the state in support of entry; other women have said they are willing to wait.\n\n## This season\nPilgrims passed one lakh on several days in December 2026, and the High Court stopped bookings on the spot from 25 December. Two inquiries watched by the court are looking into alleged irregularities over the temple's gold and ghee, dating from the last government's time. On 27 December the temple board's president, the poet K. Jayakumar, died after a cardiac arrest on his way down.\n",
+   "linked_from": [
+    "2026-12",
+    "kerala",
+    "kerala-festivals",
+    "kerala-government"
+   ]
+  },
+  {
    "id": "karnataka-sacred-places",
    "path": "content/traditions/faith/karnataka/karnataka-sacred-places.md",
    "theme": "traditions",
@@ -14468,6 +15073,59 @@
    "body": "A temple here was never only a place of prayer. It held land, fed people, trained dancers and kept accounts on its walls in stone. Many towns grew in rings around one.\n\n| Place | Who is honoured | What stands out |\n|---|---|---|\n| [[meenakshi-temple|Madurai]] | Meenakshi and Sundareswarar | The goddess comes first |\n| [[srirangam]] | Vishnu, asleep | A town inside seven walls |\n| [[chidambaram]] | Shiva as Nataraja, the dancer | The secret is an empty space |\n| [[tiruvannamalai]] | Shiva as fire | The hill itself is holy |\n| [[rameswaram]] | Shiva, worshipped by Rama | The far end of the pilgrim's road |\n| [[murugan-six-abodes]] | Murugan | Six shrines of the Tamil god |\n| [[velankanni-and-nagore]] | Mary; a Sufi saint | Visited by people of all faiths |\n\nFor the buildings themselves: [[mamallapuram]], [[brihadisvara-temple]] and [[kanchipuram]].\n\n## Who runs the temples\nA state department looks after about 43,800 Hindu temples, as well as some Jain ones.\n\n- **For:** before this, a few families and priests often controlled temple land and money, and shut people out.\n- **Against:** critics ask why the state runs temples but not mosques or churches, and say it neglects or misuses their property.\n\nEntry was once barred to many castes. That changed through protest: see [[madurai]] and [[periyar]].\n",
    "linked_from": [
     "tamil-nadu"
+   ]
+  },
+  {
+   "id": "onam-sadya",
+   "path": "content/traditions/food/kerala/onam-sadya.md",
+   "theme": "traditions",
+   "folder": "food/kerala",
+   "title": "Sadya, the feast on a leaf",
+   "type": "food",
+   "summary": "Two dozen or more vegetarian dishes, each with its own place on the banana leaf.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "vegetarian",
+    "feast"
+   ],
+   "related": [
+    "onam",
+    "kerala-food",
+    "virundhu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Season or occasion": "[[onam]], [[vishu]], weddings"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sadhya",
+     "url": "https://en.wikipedia.org/wiki/Sadhya"
+    },
+    {
+     "title": "Wikipedia — Avial",
+     "url": "https://en.wikipedia.org/wiki/Avial"
+    },
+    {
+     "title": "Wikipedia — Payasam",
+     "url": "https://en.wikipedia.org/wiki/Payasam"
+    }
+   ],
+   "body": "People sit in rows on the floor and eat with the right hand. A usual sadya has 24 to 28 dishes, all served at once. The one given to the boat crews of **Aranmula** can have more than 64.\n\n## Reading the leaf\n- **Top left:** pickles, and small strong tastes\n- **Bottom left:** banana, and chips of plantain, plain and sweet\n- **Along the top:** *avial*, a mix of vegetables in coconut; *thoran*, dry-cooked with coconut; *olan*, mild and white\n- **In the middle:** rice. First with lentils and ghee, then [[sambar]], then thin *rasam*\n- **At the end:** **payasam**, a sweet pudding of milk or coconut milk and jaggery, often three kinds. Then buttermilk\n\nBy custom there is no onion or garlic.\n\n## Why it matters\nAt [[onam]] every home tries to make it, rich or poor. The feast says that for one day, as in King Mahabali's time, everyone is equal.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-food",
+    "onam",
+    "vallam-kali",
+    "vishu"
    ]
   },
   {
@@ -14597,6 +15255,7 @@
    "body": "Lentils cooked soft, soured with tamarind and simmered with vegetables such as drumstick, pumpkin or small onions. It goes with rice at noon and with [[idli-dosa]] in the morning.\n\n## The legend\nIn the Maratha court at Thanjavur, under Shahuji I (1684–1712), the kitchen had no *kokum* to sour the lentils, so tamarind was used. The dish was named after a royal guest, **Sambhaji**.\n\n## The doubt\nA Telugu poem by the emperor [[krishnadevaraya]], from about **1517**, already mentions *sambar* ingredients and tamarind, in a scene set in the Tamil town of Srivilliputhur. If that reading is right, the word is far older than the legend.\n\nIt is a good reminder to enjoy food stories and still check them.\n",
    "linked_from": [
     "idli-dosa",
+    "onam-sadya",
     "tamil-nadu",
     "tamil-nadu-food",
     "thanjavur-marathas",
@@ -14945,6 +15604,7 @@
     "kanchipuram-silk",
     "karnataka-clothing",
     "kasuti",
+    "kerala-clothing",
     "khadi",
     "molakalmuru-saree",
     "mysore-silk",
@@ -15036,7 +15696,9 @@
     "meenakshi-temple",
     "rajaraja-chola",
     "rameswaram",
+    "sabarimala",
     "tamil-nadu-sacred-places",
+    "thrissur-pooram",
     "tiruvannamalai"
    ]
   },
@@ -15395,6 +16057,7 @@
    ],
    "body": "Most epics are about princes. This one is about a merchant's wife.\n\n## The story\n**Kannagi** and **Kovalan** marry in the Chola port of Puhar. He leaves her for the dancer **Madhavi**, spends everything and comes home ashamed. Kannagi forgives him. They walk to Madurai to start again, with nothing but her anklets to sell.\n\nA dealer accuses Kovalan of stealing the queen's anklet, and the king has him killed without a hearing. Kannagi walks into the court and shows her other anklet, proving the first was hers. The king sees what he has done and dies. Kannagi's curse burns Madurai.\n\nIn the last part a Chera king builds her a temple. She becomes the goddess **Pattini**, whose worship lives on in Sri Lanka.\n\n## What it stands for\nJustice is owed to ordinary people, and a ruler who fails at it loses the right to live. The poem crosses all three Tamil kingdoms, and has Jains, Buddhists and Hindus living side by side. It is also a treasure of detail on old music and dance.\n\n## The sequel\n*Manimekalai* follows the daughter of Kovalan and Madhavi. A prince pursues her, but she becomes a Buddhist nun and feeds the hungry from a bowl that never empties. It is a rare window on Tamil Buddhism.\n\n## The five great epics\nWith *Civaka Cintamani*, *Valaiyapathi* and *Kundalakesi* these make up the traditional five. The last two survive only in pieces. All five were written by Jains or Buddhists.\n",
    "linked_from": [
+    "attukal-pongala",
     "pandya-dynasty",
     "sangam-literature",
     "tamil",
@@ -15585,7 +16248,58 @@
    "linked_from": [
     "nadars",
     "tamil-nadu",
-    "tamil-nadu-economy"
+    "tamil-nadu-economy",
+    "thrissur-pooram"
+   ]
+  },
+  {
+   "id": "vallam-kali",
+   "path": "content/traditions/festivals/kerala/vallam-kali.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Snake boat races",
+   "type": "festival",
+   "summary": "A hundred men, one long black boat, and a song to keep the paddles together.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "boats",
+    "sport"
+   ],
+   "related": [
+    "onam",
+    "onam-sadya"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "July to September",
+    "Where": "The backwaters around Alappuzha; Aranmula on the Pamba"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vallam kali",
+     "url": "https://en.wikipedia.org/wiki/Vallam_kali"
+    },
+    {
+     "title": "Wikipedia — Nehru Trophy Boat Race",
+     "url": "https://en.wikipedia.org/wiki/Nehru_Trophy_Boat_Race"
+    },
+    {
+     "title": "Wikipedia — Chundan Vallam",
+     "url": "https://en.wikipedia.org/wiki/Chundan_Vallam"
+    }
+   ],
+   "body": "The **chundan vallam**, or snake boat, is over 100 feet long. Its stern rises like a cobra's hood. The first are said to have been built for war between small kingdoms of the rice country.\n\nAround a hundred or more men paddle to a boat song, the *vanchippattu*, at 80 to 100 strokes a minute. Each boat belongs to a village, which picks its best oarsmen.\n\n## Two kinds\n- **Nehru Trophy**, Alappuzha. In 1952 [[jawaharlal-nehru]] was met by snake boats and climbed into the winner. A trophy was given in his name. It is now the great race of the year.\n- **Aranmula.** Not a race so much as worship. Boats escort offerings to the temple of Krishna as Parthasarathy, and the rowers get a vast [[onam-sadya|sadya]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-festivals",
+    "onam"
    ]
   },
   {
@@ -15857,10 +16571,11 @@
      "url": "https://results.eci.gov.in/"
     }
    ],
-   "body": "Results were declared around **4 May 2026**. Seat counts below differ between news sources and must be checked against the Election Commission. ⚠\n\n| State | Result (reported) | Chief Minister |\n|---|---|---|\n| [[west-bengal]] | [[bjp]] about 206–207 of 294, ending 15 years of [[trinamool-congress]] rule | Suvendu Adhikari |\n| [[tamil-nadu]] | [[tvk]] largest party, 108 of 234 (majority 118); [[dmk]] 59, [[aiadmk]] 47. See [[tamil-nadu-assembly-election-2026]] | C. Joseph Vijay |\n| [[kerala]] | Congress-led UDF defeats the Left (LDF) | V.D. Satheesan (reported) |\n| [[assam]] | BJP third straight term | Himanta Biswa Sarma |\n| [[puducherry]] | AINRC-led NDA retains power | N. Rangaswamy |\n\n**Why it matters:** a first BJP government in Bengal; the first break in Dravidian-party rule in Tamil Nadu since 1967; and the Left left without a state government (see [[cpi-m]]).\n",
+   "body": "Results were declared around **4 May 2026**. Seat counts below differ between news sources and must be checked against the Election Commission. ⚠\n\n| State | Result (reported) | Chief Minister |\n|---|---|---|\n| [[west-bengal]] | [[bjp]] about 206–207 of 294, ending 15 years of [[trinamool-congress]] rule | Suvendu Adhikari |\n| [[tamil-nadu]] | [[tvk]] largest party, 108 of 234 (majority 118); [[dmk]] 59, [[aiadmk]] 47. See [[tamil-nadu-assembly-election-2026]] | C. Joseph Vijay |\n| [[kerala]] | Congress-led UDF wins 102 of 140; the Left 35, [[bjp]] 3. See [[kerala-assembly-election-2026]] | V.D. Satheesan |\n| [[assam]] | BJP third straight term | Himanta Biswa Sarma |\n| [[puducherry]] | AINRC-led NDA retains power | N. Rangaswamy |\n\n**Why it matters:** a first BJP government in Bengal; the first break in Dravidian-party rule in Tamil Nadu since 1967; and the Left left without a state government (see [[cpi-m]]).\n",
    "linked_from": [
     "2026-12",
     "bjp",
+    "kerala-assembly-election-2026",
     "tamil-nadu-assembly-election-2026"
    ]
   },
@@ -16125,6 +16840,55 @@
     "chidambaram",
     "tamil-nadu",
     "tamil-nadu-crafts"
+   ]
+  },
+  {
+   "id": "syrian-christian-food",
+   "path": "content/traditions/food/kerala/syrian-christian-food.md",
+   "theme": "traditions",
+   "folder": "food/kerala",
+   "title": "Syrian Christian food",
+   "type": "food",
+   "summary": "Appam and stew, duck, fish in sour red curry, and the fifty-day fast that comes before the feast.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Christian",
+    "Easter"
+   ],
+   "related": [
+    "kerala-food",
+    "christianity-in-india"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kottayam, Pala, Thiruvalla and Kochi",
+    "Season or occasion": "Easter, Christmas, Sundays"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Saint Thomas Christians",
+     "url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians"
+    },
+    {
+     "title": "Wikipedia — Cuisine of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Cuisine_of_Kerala"
+    },
+    {
+     "title": "Wikipedia — Appam",
+     "url": "https://en.wikipedia.org/wiki/Appam"
+    }
+   ],
+   "body": "The St Thomas Christians hold that the apostle Thomas came to this coast in 52 CE. They were here long before Europe's churches arrived: see [[christianity-in-india]].\n\n## The table\n- **Appam and stew** (*ishtu*), pale with coconut milk, for Sunday and feast mornings\n- **Beef *ularthiyathu***, dry-roasted with coconut slivers and pepper\n- **Fish curry** made dark and sour with *kudampuli*, a smoked fruit\n- **Duck roast**\n- *Achappam*, a crisp flower-shaped snack, and *kuzhalappam*, a crisp tube\n\n## The fast\nFor fifty days before Easter, families that keep the old rule eat no meat, fish or egg. On the evening before Good Friday the head of the house breaks unleavened **Pesaha appam** and shares it with a sweet coconut drink. It is a last supper at home, close to the Jewish Passover.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-food"
    ]
   },
   {
@@ -16452,6 +17216,7 @@
     "kanyakumari",
     "karthigai-deepam",
     "keeladi",
+    "keralam-name",
     "kilvenmani-1968",
     "m-g-ramachandran",
     "m-k-stalin",
@@ -17583,6 +18348,78 @@
    ]
   },
   {
+   "id": "kerala-festivals",
+   "path": "content/traditions/festivals/kerala/kerala-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "The festival year in Keralam",
+   "type": "festival",
+   "summary": "A year of harvests, drums, elephants, fire-lit gods, church feasts and mosque fairs.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "elephants"
+   ],
+   "related": [
+    "onam",
+    "vishu",
+    "thrissur-pooram",
+    "theyyam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year; thickest from December to May",
+    "Where": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "AP via WTOP — Robotic elephants in temples (July 2026)",
+     "url": "https://wtop.com/animals-pets/2026/07/robotic-elephants-draw-crowds-and-controversy-in-some-of-indias-hindu-temples/"
+    },
+    {
+     "title": "Wikipedia — Pooram",
+     "url": "https://en.wikipedia.org/wiki/Pooram"
+    },
+    {
+     "title": "Wikipedia — Theyyam",
+     "url": "https://en.wikipedia.org/wiki/Theyyam"
+    },
+    {
+     "title": "Wikipedia — Attukal Pongala",
+     "url": "https://en.wikipedia.org/wiki/Attukal_Pongala"
+    },
+    {
+     "title": "Wikipedia — Arthunkal",
+     "url": "https://en.wikipedia.org/wiki/Arthunkal"
+    },
+    {
+     "title": "Wikipedia — Beemapally",
+     "url": "https://en.wikipedia.org/wiki/Beemapally"
+    },
+    {
+     "title": "Wikipedia — Thiruvathirakali",
+     "url": "https://en.wikipedia.org/wiki/Thiruvathirakali"
+    },
+    {
+     "title": "Wikipedia — Elephants in Kerala culture",
+     "url": "https://en.wikipedia.org/wiki/Elephants_in_Kerala_culture"
+    }
+   ],
+   "body": "| When | Festival | What it is |\n|---|---|---|\n| Nov–Jan | [[sabarimala|Sabarimala season]] | Millions of men, and some women, in black go to the hill of Ayyappan |\n| Oct–May | [[theyyam]] | In the north, gods come to dance |\n| December | [[christmas-in-india|Christmas]] | Paper stars on every house |\n| Dec–Jan | Thiruvathira | Women dance in a ring round a lamp |\n| January | Arthunkal feast | St Sebastian's fortnight by the sea |\n| Feb–Mar | [[attukal-pongala]] | Millions of women cook in the streets |\n| Dec–May | [[kerala-goddess-festivals|Goddess festivals]] | Masks, swords and rude songs |\n| April | [[vishu]] | The new year begins with a beautiful sight |\n| Apr–May | [[thrissur-pooram]] | Drums, umbrellas, elephants |\n| Aug–Sep | [[onam]] | The king comes home |\n| Jul–Sep | [[vallam-kali]] | Snake boats race |\n\n**Eid** is a public holiday loved for its food: see [[malabar-food]]. At **Beemapally** in the capital, a yearly fair at a woman saint's tomb draws people of all faiths.\n\n## The elephant question\nFestival elephants in gold are a deep pride. But they are captive animals made to stand for hours among crowds, heat and noise. About 400 were left in 2025, down from over 500 in 2018. In November 2024 the Kerala High Court gave wide directions to protect them. Since 2023 some temples have used life-size **robot elephants**.\n\n- **For the machines:** no fear of a frightened animal in a crowd, and no captive elephant.\n- **Against:** several temple managers say a machine has no place in a rite.\n",
+   "linked_from": [
+    "kerala",
+    "sabarimala",
+    "thrissur-pooram"
+   ]
+  },
+  {
    "id": "tamil-fishing-coast",
    "path": "content/land-and-people/communities/tamil-nadu/tamil-fishing-coast.md",
    "theme": "land-and-people",
@@ -17693,6 +18530,64 @@
     "karnataka-politics",
     "siddaramaiah",
     "tamil-nadu-welfare"
+   ]
+  },
+  {
+   "id": "kerala-food",
+   "path": "content/traditions/food/kerala/kerala-food.md",
+   "theme": "traditions",
+   "folder": "food/kerala",
+   "title": "The food of Keralam",
+   "type": "food",
+   "summary": "Coconut in everything, rice in every shape, fish from two waters, and three great kitchens side by side.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "coconut",
+    "fish"
+   ],
+   "related": [
+    "onam-sadya",
+    "malabar-food",
+    "syrian-christian-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Main ingredients": "Rice, coconut, fish, curry leaves, black pepper, tapioca"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Cuisine of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Cuisine_of_Kerala"
+    },
+    {
+     "title": "Wikipedia — Cassava",
+     "url": "https://en.wikipedia.org/wiki/Cassava"
+    },
+    {
+     "title": "Wikipedia — Karimeen",
+     "url": "https://en.wikipedia.org/wiki/Karimeen"
+    },
+    {
+     "title": "Wikipedia — Toddy",
+     "url": "https://en.wikipedia.org/wiki/Toddy"
+    }
+   ],
+   "body": "Rain, backwaters and a long coast give this land rice, fish and coconut. The hills give pepper and cardamom, which brought the world to its door.\n\nCoconut is there as oil, as milk, grated and roasted. Curry leaves and black pepper do much of the rest.\n\n## Three kitchens\n| Kitchen | Try | Page |\n|---|---|---|\n| **Hindu feast** | Many small vegetarian dishes on a banana leaf | [[onam-sadya]] |\n| **Mappila (Muslim), north** | Thalassery biryani, *pathiri*, stuffed mussels | [[malabar-food]] |\n| **Syrian Christian, centre** | *Appam* with stew, beef fry, fish in sour curry | [[syrian-christian-food]] |\n\nPeople eat across all three. For breakfast, see [[puttu-and-appam]].\n\n## Fish, and tapioca\nSardine and mackerel come from the sea. **Karimeen**, the pearl spot, comes from the backwaters and is the state fish. It is often cooked in a banana leaf.\n\n**Kappa** (tapioca) came from South America. A Travancore king is said to have promoted it in the 1880s, in a time of famine. Boiled and mashed, eaten with a red fish curry, it went from poor man's food to everyone's favourite.\n\nIt is what you find in a **toddy shop**, beside the lightly alcoholic sap of the palm.\n\n## Beef\nUnlike in much of India, beef is ordinary food here for people of many faiths, including many Hindus. Others do not eat it.\n",
+   "linked_from": [
+    "kerala",
+    "malabar-food",
+    "onam-sadya",
+    "puttu-and-appam",
+    "syrian-christian-food"
    ]
   },
   {
@@ -18487,6 +19382,7 @@
    "linked_from": [
     "chola-dynasty",
     "keeladi",
+    "keralam-name",
     "madurai",
     "pandya-dynasty",
     "sangam-literature",
@@ -18645,6 +19541,112 @@
    ]
   },
   {
+   "id": "kerala-handlooms",
+   "path": "content/traditions/textiles-and-clothing/kerala/kerala-handlooms.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/kerala",
+   "title": "The weaving villages of Keralam",
+   "type": "textile-and-clothing",
+   "summary": "Balaramapuram, Chendamangalam, Kuthampully and Kannur: four places, each founded by weavers invited from elsewhere.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "handloom"
+   ],
+   "related": [
+    "kasavu-saree",
+    "kerala-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "GI tag": "Chendamangalam, Kuthampully (2011) and Kannur (2009) among others"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — Chekutty dolls (2018)",
+     "url": "https://www.thenewsminute.com/kerala/chekutty-dolls-how-kerala-got-its-new-symbol-hope-88236"
+    },
+    {
+     "title": "Wikipedia — Balaramapuram Handlooms",
+     "url": "https://en.wikipedia.org/wiki/Balaramapuram_Handlooms"
+    },
+    {
+     "title": "Wikipedia — Chendamangalam Saree",
+     "url": "https://en.wikipedia.org/wiki/Chendamangalam_Saree"
+    },
+    {
+     "title": "Wikipedia — Kuthampully Saree",
+     "url": "https://en.wikipedia.org/wiki/Kuthampully_Saree"
+    },
+    {
+     "title": "Wikipedia — Kannur",
+     "url": "https://en.wikipedia.org/wiki/Kannur"
+    }
+   ],
+   "body": "| Village | Who came, and why | Known for |\n|---|---|---|\n| **Balaramapuram**, south | Weavers from Nagercoil, called by a Travancore king around 1800 | Pit looms, pure gold borders |\n| **Chendamangalam**, near Kochi | Devanga weavers settled in the 16th century by the Paliam family, ministers of Kochi | Fine, light cloth |\n| **Kuthampully**, Thrissur | Devangas from Mysore, who still speak [[kannada]] at home | Sarees with woven figures in the border |\n| **Kannur**, north | An old handloom centre | Curtains and furnishing cloth for export |\n\n## After the flood\nIn August 2018 the great floods ruined looms and Onam stock at Chendamangalam. Volunteers washed the spoiled cloth and made it into small dolls called **Chekutty**, sold to help the weavers start again.\n",
+   "linked_from": [
+    "kasavu-saree",
+    "kerala",
+    "kerala-clothing"
+   ]
+  },
+  {
+   "id": "theyyam",
+   "path": "content/traditions/festivals/kerala/theyyam.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Theyyam",
+   "type": "festival",
+   "summary": "In the villages of the north, a man of low caste is painted and crowned, and becomes a god whom all must honour.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "ritual",
+    "dance",
+    "caste"
+   ],
+   "related": [
+    "daiva-kola",
+    "kerala-goddess-festivals",
+    "caste"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "October to May",
+    "Where": "Kannur and Kasaragod; parts of Wayanad and Kozhikode",
+    "What it marks": "Ancestors, heroes and goddesses"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Theyyam",
+     "url": "https://en.wikipedia.org/wiki/Theyyam"
+    },
+    {
+     "title": "Wikipedia — Muthappan",
+     "url": "https://en.wikipedia.org/wiki/Muthappan"
+    }
+   ],
+   "body": "It is not a show. The performer fasts and prays. Before a shrine, his face is painted for hours and a great headdress is set on him. From then he *is* the god. He dances, sometimes through fire, blesses people and hears their troubles.\n\nThere are about 400 theyyams: mother goddesses, serpents, ancestors, and men and women wrongly killed.\n\n## Turned upside down\nThe performers come from communities such as the **Vannan** and **Malayan**, and Pulayar, long treated as low in caste. While the god is in them, landlords and high castes bow and ask for blessing.\n\nOne theyyam, **Pottan**, tells of a low-caste man who stood in the way of the philosopher [[adi-shankaracharya|Shankara]] on a road. Told to move aside so as not to pollute him, he asks why, and argues against caste itself.\n\n## Muthappan\nThe best loved. He is a hunter god who drinks toddy and eats fish, with dogs always near. His shrines turn no one away, whatever their caste or faith.\n\nIts close relation over the border is [[daiva-kola]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-festivals",
+    "kerala-goddess-festivals"
+   ]
+  },
+  {
    "id": "thirukkural",
    "path": "content/philosophy/texts/thirukkural.md",
    "theme": "philosophy",
@@ -18741,6 +19743,57 @@
     "tamil-nadu-economy",
     "thoothukudi-2018",
     "tirunelveli"
+   ]
+  },
+  {
+   "id": "thrissur-pooram",
+   "path": "content/traditions/festivals/kerala/thrissur-pooram.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Thrissur Pooram",
+   "type": "festival",
+   "summary": "Two temples compete in elephants, umbrellas and drums before Shiva's gate. In 2026 it was held in mourning.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "elephants",
+    "drums",
+    "fireworks"
+   ],
+   "related": [
+    "kerala-festivals",
+    "shiva",
+    "sivakasi-fireworks"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "April–May",
+    "Where": "Thrissur"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thrissur Pooram",
+     "url": "https://en.wikipedia.org/wiki/Thrissur_Pooram"
+    },
+    {
+     "title": "Wikipedia — Panchavadyam",
+     "url": "https://en.wikipedia.org/wiki/Panchavadyam"
+    },
+    {
+     "title": "The News Minute — Pooram held without fireworks after the blast (April 2026)",
+     "url": "https://www.thenewsminute.com/kerala/no-fireworks-shortened-kudamattam-thrissur-pooram-held-in-wake-of-accident"
+    }
+   ],
+   "body": "In 1796 rain made the temples of Thrissur late for a festival at Arattupuzha, and they were turned away. **Sakthan Thampuran**, ruler of Kochi, told them to hold their own. It outgrew the first.\n\n## The two sides\n**Paramekkavu** and **Thiruvambady**, both temples in the town, each bring a line of fifteen elephants to the Vadakkunnathan temple of Shiva. Other temples join in.\n\n- **Ilanjithara Melam.** Drums, trumpets, pipes and cymbals play together inside the temple from two in the afternoon.\n- **Kudamattam.** Men on the elephants change bright umbrellas in quick turns. Each side tries to surprise the other.\n- **Fireworks.** Before dawn, loud enough to feel in the chest.\n\n## 2026\nOn **21 April 2026** a unit making fireworks for the festival blew up at Mundathikode, and **15 people died**. The Pooram was held five days later with no fireworks, and the umbrellas were cut to about twenty minutes.\n\nThe danger is not new. Some ask whether the fireworks should come back at all. Others say safer rules are the answer. Compare [[sivakasi-fireworks]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-festivals"
    ]
   },
   {
@@ -20015,6 +21068,7 @@
    ],
    "body": "An unstitched cloth wrapped round the waist and tucked in. It is worn to temples, weddings and offices, and by many Tamil politicians. The coloured, stitched **lungi** is its everyday cousin.\n\n## The judge at the club\nIn July 2014 a cricket club in Chennai turned away a High Court **judge** because he was wearing a veshti. Some clubs still kept the dress rules of British days. The anger was wide. In August the Assembly **unanimously** passed a law: no one may be kept out of a public place for wearing a veshti or other Indian dress. A club that does so can be fined ₹25,000 and lose its licence, and those responsible can be jailed for up to a year.\n\nA small story about cloth, and a larger one about who sets the rules after an empire has gone.\n",
    "linked_from": [
+    "mundu",
     "tamil-nadu",
     "tamil-nadu-clothing"
    ]
@@ -20251,6 +21305,7 @@
    ],
    "body": "*Virundhu* means a feast, and also the guest it is made for. The [[thirukkural]] gives a whole chapter to looking after guests.\n\n## What comes\nRice arrives several times, each with a new companion:\n1. *Paruppu* (plain dal) and ghee\n2. [[sambar]] or another *kuzhambu*\n3. *Rasam*\n4. Curd or buttermilk to finish\n\nAround it sit dry vegetables (*poriyal*), vegetables with lentils (*kootu*), pickle, *appalam*, *vadai* and the sweet *payasam*. A banana and betel leaf close the meal.\n\n## Why a leaf?\nIt is large, clean, free in a land of banana groves, and needs no washing. Afterwards it can feed the cattle.\n\nIn the past, who could sit together at such a meal was decided by [[caste]]. Reformers made eating side by side a cause of its own.\n",
    "linked_from": [
+    "onam-sadya",
     "tamil-nadu",
     "tamil-nadu-food"
    ]
@@ -20297,11 +21352,56 @@
     "holi",
     "onam",
     "rameswaram",
+    "sabarimala",
     "shiva",
     "srirangam",
     "tamil-nadu-sacred-places",
     "udupi-cuisine",
     "udupi-krishna-matha"
+   ]
+  },
+  {
+   "id": "vishu",
+   "path": "content/traditions/festivals/kerala/vishu.md",
+   "theme": "traditions",
+   "folder": "festivals/kerala",
+   "title": "Vishu",
+   "type": "festival",
+   "summary": "The new year, which must begin with the right thing before your eyes.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "new year",
+    "Krishna"
+   ],
+   "related": [
+    "puthandu",
+    "onam-sadya"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "14 or 15 April",
+    "Where": "[[kerala|Keralam]]",
+    "What it marks": "The sun's new year"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vishu",
+     "url": "https://en.wikipedia.org/wiki/Vishu"
+    }
+   ],
+   "body": "The night before, someone in the house, often the mother or grandmother, sets out the **kani**. There is a lamp and an image of Krishna. Around it go rice, a golden cucumber, coconut, a mirror, new cloth, coins and a book. Over it all hang the yellow flowers of the **konna** tree, which blooms just in time.\n\nBefore dawn she wakes the others one by one and leads them with eyes shut. The first thing they see in the year is plenty.\n\nThen elders give the young money, *kaineettam*. There are crackers and a [[onam-sadya|sadya]].\n\nThe mirror is there so that you see yourself among the good things.\n\nThe same day is new year for others too: see [[puthandu]] in Tamil Nadu.\n",
+   "linked_from": [
+    "kasavu-saree",
+    "kerala",
+    "kerala-clothing",
+    "kerala-festivals"
    ]
   },
   {
@@ -20569,6 +21669,71 @@
     "molakalmuru-saree",
     "mysore-peta",
     "mysore-silk"
+   ]
+  },
+  {
+   "id": "kerala-clothing",
+   "path": "content/traditions/textiles-and-clothing/kerala/kerala-clothing.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/kerala",
+   "title": "What people wear in Keralam",
+   "type": "textile-and-clothing",
+   "summary": "White cotton with a line of gold, and how a plain cloth came to carry a hard history.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "caste"
+   ],
+   "related": [
+    "mundu",
+    "kasavu-saree",
+    "kerala-handlooms",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Material": "Unbleached cotton"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mundu",
+     "url": "https://en.wikipedia.org/wiki/Mundu"
+    },
+    {
+     "title": "Wikipedia — Mundum neriyathum",
+     "url": "https://en.wikipedia.org/wiki/Mundum_neriyathum"
+    },
+    {
+     "title": "Wikipedia — Kasavu",
+     "url": "https://en.wikipedia.org/wiki/Kasavu"
+    },
+    {
+     "title": "Wikipedia — Saint Thomas Christians",
+     "url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians"
+    },
+    {
+     "title": "Wikipedia — Channar revolt",
+     "url": "https://en.wikipedia.org/wiki/Channar_revolt"
+    },
+    {
+     "title": "Wikipedia — Nangeli",
+     "url": "https://en.wikipedia.org/wiki/Nangeli"
+    }
+   ],
+   "body": "Few places dress so simply for their greatest days: off-white cotton with a border.\n\n| Garment | Who | What it is |\n|---|---|---|\n| [[mundu]] | Men | One white cloth from waist to ankle |\n| *Mundum neriyathum* | Women | Two cloths, older than the sari: see [[kasavu-saree]] |\n| [[kasavu-saree]] | Women | One long cloth with a gold edge |\n| *Chatta* and *mundu* | Older Syrian Christian women | White blouse and a cloth pleated like a fan behind |\n| Lungi (*kaili*) | Everyone, at home and work | Coloured, checked or printed |\n\nToday most young women wear salwar or jeans, and gold borders come out for [[onam]], [[vishu]] and weddings.\n\n## Who was allowed to cover\nUntil the 19th century dress marked rank. In Travancore women of low castes were not to cover their breasts before higher castes. Nadar women fought for that right from 1813 to **1859**: see [[nadars]].\n\nPeople also tell of **Nangeli**, an Ezhava woman of Cherthala who is said to have cut off her breasts and offered them to the man who came for the tax. It is a village tale, not found in the historical records. The rule that low-caste women must not cover themselves is on record.\n\nThe cloth is made by hand in a few villages: [[kerala-handlooms]].\n",
+   "linked_from": [
+    "kasavu-saree",
+    "kerala",
+    "kerala-handlooms",
+    "mundu"
    ]
   },
   {

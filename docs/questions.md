@@ -57,6 +57,16 @@
 - [ ] Basha Commission on honour killings: report due by April 2027.
 - [ ] Cities still to write: Nagercoil, Karur, Dindigul, Tiruppur, Nagapattinam.
 
+## Keralam: gaps found while writing
+- [ ] Sabarimala: the nine-judge ruling reserved on 14 May 2026, and the findings of the gold and ghee inquiries.
+- [ ] Attappadi: official count of child deaths in 2026, beyond the opposition's figure of 11.
+- [ ] Wayanad township: were the 149 second-phase houses handed over in January 2027?
+- [ ] KIIFB: will the government close, shrink or keep it?
+- [ ] Attukal Pongala 2026: an official count, beyond the reported four million.
+- [ ] Thrissur Pooram: findings on the April 2026 blast, and will fireworks return in 2027?
+- [ ] Theyyam, Padayani and Bharani: replace Wikipedia with books and performers' own accounts.
+- [ ] Food and dress pages: need cookbooks, GI Registry entries and family accounts.
+
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?
 - [ ] Will women's seats be ready for the 2029 Lok Sabha election?

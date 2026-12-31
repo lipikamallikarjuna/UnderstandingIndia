@@ -22,7 +22,7 @@ Results were declared around **4 May 2026**. Seat counts below differ between ne
 |---|---|---|
 | [[west-bengal]] | [[bjp]] about 206–207 of 294, ending 15 years of [[trinamool-congress]] rule | Suvendu Adhikari |
 | [[tamil-nadu]] | [[tvk]] largest party, 108 of 234 (majority 118); [[dmk]] 59, [[aiadmk]] 47. See [[tamil-nadu-assembly-election-2026]] | C. Joseph Vijay |
-| [[kerala]] | Congress-led UDF defeats the Left (LDF) | V.D. Satheesan (reported) |
+| [[kerala]] | Congress-led UDF wins 102 of 140; the Left 35, [[bjp]] 3. See [[kerala-assembly-election-2026]] | V.D. Satheesan |
 | [[assam]] | BJP third straight term | Himanta Biswa Sarma |
 | [[puducherry]] | AINRC-led NDA retains power | N. Rangaswamy |
 
