@@ -14,3 +14,10 @@
 - [ ] Were temple towers on the Ilkal pallu before the 1970s? Museum pieces or old photographs would settle it.
 - [ ] Is there an early record of Kadalekai Parishe or Bengaluru Karaga before 1811?
 - [ ] Home recipes and family customs from each region (personal accounts welcome).
+- [ ] In Kanaka Dasa's *Ramadhanya Charite*, what exactly does Rama decide between rice and ragi? (Need the text or a scholarly summary.)
+- [ ] How many of Purandara Dasa's songs can be shown to be his?
+- [ ] Rani Abbakka: one queen, or two or three? Portuguese records and Pietro della Valle's letters would settle the dates.
+- [ ] Vidurashwatha, 1938: official papers on the number killed (10, 32 or 33?).
+- [ ] Karnataka mother tongues: replace summary percentages with the official 2011 Census C-16 table.
+- [ ] Kalyana Karnataka: income, schooling and Article 371J spending compared with the rest of the state.
+- [ ] Tipu Sultan: Kodava and Mangalorean Catholic histories in their own words, beside the Sringeri letters.

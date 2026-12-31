@@ -570,6 +570,106 @@
    ]
   },
   {
+   "id": "bijapur-sultanate",
+   "path": "content/history/dynasties-and-empires/karnataka/bijapur-sultanate.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Adil Shahis of Bijapur",
+   "type": "dynasty-or-empire",
+   "summary": "The Deccan sultanate behind the Gol Gumbaz, where Persian, Deccani, Marathi and Kannada worlds met.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Deccan",
+    "architecture"
+   ],
+   "related": [
+    "vijayanagara-empire",
+    "maratha-empire",
+    "karnataka-languages"
+   ],
+   "start": 1490,
+   "end": 1686,
+   "facts": {
+    "Period": "1490–1686",
+    "Capital": "Bijapur (Vijayapura)",
+    "Founder": "Yusuf Adil Shah"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sultanate of Bijapur",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Bijapur"
+    },
+    {
+     "title": "Wikipedia — Deccani language",
+     "url": "https://en.wikipedia.org/wiki/Deccani_language"
+    }
+   ],
+   "body": "The Bahmani Sultanate, which ruled the Deccan from the 14th century, broke into five. Bijapur, once its province, became one of the strongest.\n\n## War and alliance\n- For decades Bijapur and the [[vijayanagara-empire]] fought over the land between the Krishna and the Tungabhadra. Krishnadevaraya won a major victory in 1520.\n- In **1565** Bijapur joined other Deccan sultanates and defeated Vijayanagara at Talikota.\n- In the 17th century it was squeezed between Shivaji, who built the [[maratha-empire]] partly out of its territory, and the Mughals. Aurangzeb conquered it in **1686**.\n\n## A king who sang\n**Ibrahim Adil Shah II** wrote the *Kitab-i Nauras*, a book of songs in Deccani, and supported architecture that mixed Hindu and Muslim ideas. The historian Firishta worked at his court.\n\n## What to see\n- **Gol Gumbaz:** the tomb of Mohammed Adil Shah. When it was nearly finished in 1656, its dome was the largest in the Islamic world.\n- **Ibrahim Rauza** (1626): a paired tomb and mosque.\n- **Bara Kaman:** arches of a royal tomb left unfinished in 1672.\n\n## What stayed\n**Deccani**, the southern form of Urdu that grew at courts like this one, is still spoken across north Karnataka and in Bengaluru. See [[karnataka-languages]].\n",
+   "linked_from": [
+    "karnataka-history",
+    "karnataka-languages",
+    "krishnadevaraya",
+    "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "akka-mahadevi",
+   "path": "content/people/karnataka/akka-mahadevi.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Akka Mahadevi",
+   "type": "person",
+   "summary": "12th-century poet and mystic who left home, marriage and convention for Shiva.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "poet",
+    "women",
+    "bhakti"
+   ],
+   "related": [
+    "basavanna",
+    "vachana-sahitya",
+    "bhakti-movement"
+   ],
+   "start": 1130,
+   "end": 1160,
+   "facts": {
+    "Lived": "12th century (about 1130–1160)",
+    "Field": "Poet, mystic",
+    "Known as": "Akka, elder sister",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Akka Mahadevi",
+     "url": "https://en.wikipedia.org/wiki/Akka_Mahadevi"
+    },
+    {
+     "title": "Wikipedia — Vachana sahitya",
+     "url": "https://en.wikipedia.org/wiki/Vachana_sahitya"
+    }
+   ],
+   "body": "She is one of the first women whose own voice we can still read in [[kannada]]. About 430 vachanas are credited to her, signed with the name of her god, **Chenna Mallikarjuna**. The poet A.K. Ramanujan translated it as \"lord white as jasmine\".\n\n## Her life, as it is told\nShe was born at Udutadi, near Shivamogga. A local ruler, Kaushika, wanted to marry her. Some accounts say she married him on conditions and left when he broke them; others say she refused. The early sources do not agree, so this part cannot be settled.\n\nShe walked away from everything, including clothes, covered only by her hair. She travelled to Kalyana, met [[basavanna]] and Allama Prabhu, and went on to Srisailam, where tradition says she became one with Shiva.\n\n## Her idea\nHer poems treat Shiva as her only real husband, and mortal husbands as things that decay. The gathering at Kalyana called her *Akka*, elder sister, although she was young. It was a mark of respect.\n\n## How to read her\nAs religious poetry first. Many readers today also find in her a woman claiming the right to choose how to live. Both readings start from her own words. See [[vachana-sahitya]].\n",
+   "linked_from": [
+    "banu-mushtaq",
+    "kalyani-chalukyas",
+    "kannada",
+    "karnataka"
+   ]
+  },
+  {
    "id": "alexanders-invasion",
    "path": "content/history/events/alexanders-invasion.md",
    "theme": "history",
@@ -725,8 +825,56 @@
    ],
    "body": "The first state created on a linguistic basis: Andhra State was carved out of Madras State in 1953 after Potti Sriramulu died fasting for it. In 2014 its north-western part became [[telangana]].\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "krishnadevaraya",
     "ugadi",
     "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "anglo-mysore-wars",
+   "path": "content/history/events/karnataka/anglo-mysore-wars.md",
+   "theme": "history",
+   "folder": "events/karnataka",
+   "title": "Anglo-Mysore Wars",
+   "type": "event",
+   "summary": "Four wars between Mysore and the East India Company, ending with the fall of Srirangapatna in 1799.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "war",
+    "British"
+   ],
+   "related": [
+    "tipu-sultan",
+    "mysore-kingdom",
+    "battle-of-plassey"
+   ],
+   "start": 1767,
+   "end": 1799,
+   "facts": {
+    "Date": "1767–1799",
+    "Where": "South India; ended at Srirangapatna"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Anglo-Mysore wars",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Mysore_wars"
+    },
+    {
+     "title": "Wikipedia — Tipu Sultan",
+     "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+    }
+   ],
+   "body": "For thirty years Mysore was one of the hardest opponents the East India Company met in India.\n\n| War | What happened | How it ended |\n|---|---|---|\n| First, 1767–69 | Hyder Ali fought his way towards Madras | The Company asked for peace |\n| Second, 1780–84 | [[tipu-sultan]] beat a British force at Pollilur. Hyder died in 1782 | Treaty of Mangalore: both sides went back to where they started |\n| Third, 1790–92 | Began after Tipu attacked Travancore, a British ally | Siege of Srirangapatna; Tipu gave up territory |\n| Fourth, 1799 | The Company, Hyderabad and the Marathas all attacked | Tipu was killed defending the city on 4 May 1799 |\n\n## Why Mysore lost\nIts neighbours were as wary of Mysore as of the British. The Nizam and the Marathas joined the Company against it in the last two wars. French help, which Tipu hoped for, was not enough.\n\n## Rockets\nMysore's rockets used iron tubes, which let them fly farther, up to about 2 km. The British took captured ones home, where they influenced the Congreve rocket used in the Napoleonic Wars.\n\n## What followed\nA smaller [[mysore-kingdom|Mysore]] went back to the Wodeyars under British supervision. The rest was divided among the winners.\n",
+   "linked_from": [
+    "karnataka-history",
+    "mysore-kingdom",
+    "tipu-sultan"
    ]
   },
   {
@@ -1095,6 +1243,62 @@
    ]
   },
   {
+   "id": "banu-mushtaq",
+   "path": "content/people/karnataka/banu-mushtaq.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Banu Mushtaq",
+   "type": "person",
+   "summary": "Lawyer, activist and short-story writer whose Heart Lamp won the 2025 International Booker Prize.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "writer",
+    "women",
+    "Kannada"
+   ],
+   "related": [
+    "kannada",
+    "pampa",
+    "akka-mahadevi",
+    "vachana-sahitya"
+   ],
+   "start": 1948,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1948",
+    "Field": "Writer, lawyer, activist",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Banu Mushtaq",
+     "url": "https://en.wikipedia.org/wiki/Banu_Mushtaq"
+    },
+    {
+     "title": "The Booker Prizes — Heart Lamp",
+     "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp"
+    },
+    {
+     "title": "NPR (2025) — Heart Lamp wins International Booker",
+     "url": "https://www.npr.org/2025/05/20/nx-s1-5399605/international-booker-prize-winner-heart-lamp"
+    },
+    {
+     "title": "WBUR (2025) — Heart Lamp story collections",
+     "url": "https://www.wbur.org/hereandnow/2025/07/15/heart-lamp-story-collections"
+    }
+   ],
+   "body": "Born in Hassan in a Muslim family, she was sent to a [[kannada]] school at eight, on condition that she learn to read and write it in six months. She was writing within days.\n\n## The stories\nShe has worked as a reporter and a lawyer, and her fiction comes from the lives she saw there: Muslim women in southern India dealing with husbands, families, clerics and money, often with dark humour.\n\n***Heart Lamp*** collects 12 stories written between 1990 and 2023, translated by **Deepa Bhasthi**. In May 2025 it won the International Booker Prize. It was the first book from Kannada to win, and the first collection of short stories.\n\n## The cost of speaking\nIn 2000 she argued that Muslim women have the right to enter mosques. A three-month social boycott was declared against her family, and a man tried to stab her.\n\n## Why it matters\nKannada literature has never belonged to one community. It runs from the Jain poet [[pampa]] and the sharanas of the [[vachana-sahitya]] to her.\n",
+   "linked_from": [
+    "karnataka"
+   ]
+  },
+  {
    "id": "basavanna",
    "path": "content/people/basavanna.md",
    "theme": "people",
@@ -1133,8 +1337,11 @@
    ],
    "body": "Basavanna was chief minister to King Bijjala of the Kalachuris at Kalyana. He wrote [[vachana-sahitya|vachanas]] in plain [[kannada]] and gathered the **sharanas** — people of every caste and many women — who discussed spiritual and social questions together. His teachings: devotion to Shiva without priests or temples ('the body is the temple'), *kayaka* (dignity of work) and *dasoha* (sharing). An inter-caste marriage his followers supported led to violent backlash around 1167.\n\nHe is a defining figure of [[karnataka]]'s identity; in 2024 the state government declared him its 'cultural leader' (*Samskritika Nayaka*).\n",
    "linked_from": [
+    "akka-mahadevi",
     "bhakti-movement",
     "caste",
+    "kalyana-karnataka",
+    "kalyani-chalukyas",
     "kannada",
     "karnataka",
     "vachana-sahitya"
@@ -1175,6 +1382,7 @@
    ],
    "body": "Robert Clive's Company army defeated **Siraj ud-Daulah**, the Nawab of Bengal, after his commander **Mir Jafar** was promised the throne in exchange for holding back his troops. The Company then ruled Bengal through puppet nawabs and, after the Battle of Buxar (1764), gained the right to collect revenue (*diwani*) of Bengal, Bihar and Orissa. This marked the start of about 190 years of British power.\n",
    "linked_from": [
+    "anglo-mysore-wars",
     "british-raj"
    ]
   },
@@ -1404,8 +1612,11 @@
    ],
    "body": "It began with the Tamil **Alvars** (devotees of Vishnu) and **Nayanars** (devotees of Shiva), then spread north: [[basavanna]] and the sharanas in Karnataka; the Haridasas (Purandara Dasa, Kanaka Dasa); Jnaneshwar, Tukaram and the Varkaris in Maharashtra; Kabir, Ravidas, Mirabai, Surdas and Tulsidas in the north; Chaitanya in Bengal; Shankardev in Assam. Saints wrote in people's own languages rather than Sanskrit, which helped shape modern Indian languages. Many came from lower castes or were women.\n",
    "linked_from": [
+    "akka-mahadevi",
     "basavanna",
     "caste",
+    "kanaka-dasa",
+    "purandara-dasa",
     "vachana-sahitya",
     "vishnu"
    ]
@@ -1815,8 +2026,10 @@
    "body": "Carnatic music is organised around the **raga** (melodic framework) and **tala** (rhythmic cycle). **Purandara Dasa** (1484–1564), a saint-poet of the [[vijayanagara-empire]], created the graded lessons still used to teach it and is called the 'father of Carnatic music'. The 18th–19th-century **Trinity** — Tyagaraja, Muthuswami Dikshitar and Syama Sastri — composed much of today's concert repertoire. Chennai's December music season is its biggest annual festival.\n\nCompare [[hindustani-music]], the northern system; the two shared roots until roughly the 13th–16th centuries.\n",
    "linked_from": [
     "bharatanatyam",
+    "gangubai-hangal",
     "hindustani-music",
     "karnataka",
+    "purandara-dasa",
     "vijayanagara-empire"
    ]
   },
@@ -1862,6 +2075,7 @@
    "linked_from": [
     "b-r-ambedkar",
     "census-2027",
+    "kanaka-dasa",
     "reservation",
     "savitribai-phule",
     "vedic-period"
@@ -1903,7 +2117,106 @@
    "body": "The census due in 2021 was postponed. The government announced in 2025 that it will be held in two phases: house-listing (2026) and population count with **reference date 1 March 2027** (1 October 2026 for snow-bound areas of the Himalaya). It is planned to be largely digital and to include **caste enumeration**. Its results will drive the delimitation of constituencies, the start of women's reservation (see [[reservation]]), and how central money is shared between states — politically sensitive questions, especially for southern states with slower population growth.\n\nStatus and dates to be checked against the Office of the Registrar General. ⚠\n",
    "linked_from": [
     "2026-12",
-    "caste"
+    "caste",
+    "karnataka-languages"
+   ]
+  },
+  {
+   "id": "badami-chalukyas",
+   "path": "content/history/dynasties-and-empires/karnataka/badami-chalukyas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Chalukyas of Badami",
+   "type": "dynasty-or-empire",
+   "summary": "The first great empire based in Karnataka: it stopped Harsha at the Narmada and turned the Malaprabha valley into a workshop of temple design.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "temples",
+    "empire"
+   ],
+   "related": [
+    "rashtrakuta-empire",
+    "kalyani-chalukyas",
+    "kadamba-dynasty"
+   ],
+   "start": 543,
+   "end": 753,
+   "facts": {
+    "Period": "Middle of the 6th century to 753",
+    "Capital": "Vatapi (Badami)",
+    "Founder": "Pulakeshin I"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chalukya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Pattadakal",
+     "url": "https://en.wikipedia.org/wiki/Pattadakal"
+    }
+   ],
+   "body": "With the Chalukyas, the south moved from small kingdoms to large empires. At its widest theirs covered the land between the Kaveri and the Narmada.\n\n## Pulakeshin II\nThe best-known king of the line. He defeated **Harsha**, the most powerful ruler of the north, on the banks of the Narmada. The Chinese traveller Xuanzang visited his kingdom and praised how it was run, and envoys were exchanged with Persia.\n\nIt did not last. In 642 the Pallava king Narasimhavarman attacked and occupied Badami for a time.\n\n## Taking revenge without destroying\nAbout a century later, Vikramaditya II took the Pallava capital, Kanchi. He is remembered for being generous to its people and monuments. He left his record there as a Kannada inscription on a pillar of the Kailasanatha temple.\n\n## A valley of experiments\nNearly a hundred monuments survive in the Malaprabha valley, in reddish-gold sandstone:\n- **Badami:** cave temples cut into the cliff. Cave 3, for Vishnu, is dated to 578.\n- **Aihole:** early caves for Vedic, Jain and Buddhist worship.\n- **Pattadakal:** the coronation place. Northern and southern temple styles stand side by side here, and one temple, Papanatha, mixes the two. It is a UNESCO World Heritage Site.\n\n## The end\nIn 753 a vassal, Dantidurga, overthrew them and founded the [[rashtrakuta-empire]]. Their descendants returned two centuries later as the [[kalyani-chalukyas]].\n",
+   "linked_from": [
+    "kadamba-dynasty",
+    "kalyani-chalukyas",
+    "karnataka",
+    "karnataka-history",
+    "rashtrakuta-empire",
+    "western-ganga-dynasty"
+   ]
+  },
+  {
+   "id": "kalyani-chalukyas",
+   "path": "content/history/dynasties-and-empires/karnataka/kalyani-chalukyas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Chalukyas of Kalyani",
+   "type": "dynasty-or-empire",
+   "summary": "The later Chalukyas, whose capital Kalyani became the scene of the 12th-century vachana movement.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "empire",
+    "temples"
+   ],
+   "related": [
+    "basavanna",
+    "vachana-sahitya",
+    "hoysala-kingdom",
+    "badami-chalukyas"
+   ],
+   "start": 973,
+   "end": 1189,
+   "facts": {
+    "Period": "973–1189",
+    "Capital": "Manyakheta, then Kalyani (Basavakalyan, Bidar)",
+    "Founder": "Tailapa II"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Western Chalukya Empire",
+     "url": "https://en.wikipedia.org/wiki/Western_Chalukya_Empire"
+    }
+   ],
+   "body": "They claimed descent from the [[badami-chalukyas]] and brought the name back after two centuries. Someshvara I moved the capital to **Kalyani** in about 1042.\n\n## A long war\nFor over a century they fought the [[chola-dynasty]] over Vengi, the rich delta land on the east coast. Both sides won and lost, and both were worn out by it.\n\n## Vikramaditya VI\nHis fifty-year reign, ending in 1126, was the high point. The poet **Bilhana** came from Kashmir and wrote the king's life in Sanskrit, including how he took the throne from his elder brother. As a court poet, he tells it from the winner's side.\n\n## Temples in between\nTheir builders worked mostly along the Tungabhadra, at places such as **Lakkundi, Itagi, Bagali and Kuruvatti**. Historians see the style as the bridge between early Chalukya work and the [[hoysala-kingdom|Hoysala]] temples.\n\n## The capital of a revolution\nAs the empire weakened, a vassal family, the Kalachuris, seized Kalyani. Under their king Bijjala, [[basavanna]], [[akka-mahadevi]] and Allama Prabhu led the movement that produced the [[vachana-sahitya]].\n\nBy 1189 the Seunas had driven out the last king. Former vassals, the Seunas and Hoysalas among them, divided the land.\n",
+   "linked_from": [
+    "badami-chalukyas",
+    "hoysala-kingdom",
+    "kalyana-karnataka",
+    "karnataka-history",
+    "rashtrakuta-empire"
    ]
   },
   {
@@ -2063,6 +2376,7 @@
    "body": "The Cholas appear in [[tamil]] Sangam literature, but their imperial phase began with Vijayalaya (about 850 CE). **Rajaraja I** built the Brihadeeswara temple at Thanjavur (1010) and **Rajendra I** led a naval expedition against Srivijaya in South-East Asia (1025). They had well-documented village self-government (the Uttaramerur inscriptions describe elections to village councils) and perfected bronze casting — including the Nataraja form of [[shiva]].\n",
    "linked_from": [
     "indian-navy",
+    "kalyani-chalukyas",
     "shiva",
     "tamil-nadu"
    ]
@@ -2230,6 +2544,50 @@
    ]
   },
   {
+   "id": "d-r-bendre",
+   "path": "content/people/karnataka/d-r-bendre.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "D.R. Bendre",
+   "type": "person",
+   "summary": "The Dharwad poet who made everyday north Karnataka speech sing.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "poet",
+    "Kannada"
+   ],
+   "related": [
+    "kuvempu",
+    "kannada",
+    "karnataka-ekikarana"
+   ],
+   "start": 1896,
+   "end": 1981,
+   "facts": {
+    "Lived": "1896–1981",
+    "Field": "Poet",
+    "Known as": "Ambikatanayadatta; Varakavi (gifted poet)",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — D. R. Bendre",
+     "url": "https://en.wikipedia.org/wiki/D._R._Bendre"
+    }
+   ],
+   "body": "Dattatreya Ramachandra Bendre was born in Dharwad, in a family whose elders wrote in Marathi and Sanskrit. He chose [[kannada]], and the Kannada of the street and the market at that.\n\n## His sound\nBendre used the Dharwad dialect with its rhythm, jokes and folk tunes. That made him loved, and makes him very hard to translate. Many of his poems are better known as songs.\n\n## Two names\nHe signed his poems *Ambikatanayadatta*, \"Datta, son of Ambika\". He said it was not a pen name but an inner voice that spoke to him, which he then passed on.\n\n## Place in history\n- A leader of **Navodaya**, the 20th-century renewal of Kannada writing, at a time when Dharwad was under the Bombay Presidency.\n- One of the writers who backed the [[karnataka-ekikarana|union of Karnataka]].\n- Won the **Jnanpith Award** for *Naaku Tanti* (\"Four Strings\", 1964), a book of poems.\n\nRead him beside [[kuvempu]]: one from the northern plains, the other from the Malnad forests.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-ekikarana"
+   ]
+  },
+  {
    "id": "dadra-and-nagar-haveli-and-daman-and-diu",
    "path": "content/land-and-people/union-territories/dadra-and-nagar-haveli-and-daman-and-diu.md",
    "theme": "land-and-people",
@@ -2318,7 +2676,9 @@
     "kambala",
     "karnataka",
     "karnataka-festivals",
-    "mangalorean-food"
+    "mangalorean-food",
+    "rani-abbakka",
+    "tulu"
    ]
   },
   {
@@ -2481,6 +2841,57 @@
    "body": "Homes are lit with lamps (*diyas*), people wear new clothes, share sweets and, in many places, worship Lakshmi, goddess of prosperity.\n\n**What it means, region by region**\n- In much of the north: Rama's return to Ayodhya after defeating Ravana (see [[vishnu]]).\n- In the south: Krishna's (or Satyabhama's) victory over the demon Narakasura — *Naraka Chaturdashi*.\n- In Bengal and Odisha: worship of Kali.\n- For [[jainism]]: the nirvana of Mahavira.\n- For [[sikhism]]: *Bandi Chhor Divas*, the release of Guru Hargobind from prison.\n- For many merchants: the start of the new financial year (new account books).\n",
    "linked_from": [
     "karnataka-festivals"
+   ]
+  },
+  {
+   "id": "rajkumar",
+   "path": "content/people/karnataka/rajkumar.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Dr Rajkumar",
+   "type": "person",
+   "summary": "The actor and singer who became the face of Kannada cinema and of Kannada pride.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "cinema",
+    "Kannada"
+   ],
+   "related": [
+    "kannada",
+    "kannada-rajyotsava",
+    "karnataka-ekikarana"
+   ],
+   "start": 1929,
+   "end": 2006,
+   "facts": {
+    "Lived": "1929–2006",
+    "Field": "Actor, singer",
+    "Known as": "Annavru (elder brother)",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rajkumar (actor)",
+     "url": "https://en.wikipedia.org/wiki/Rajkumar_(actor)"
+    },
+    {
+     "title": "Wikipedia — Bangaarada Manushya",
+     "url": "https://en.wikipedia.org/wiki/Bangaarada_Manushya"
+    },
+    {
+     "title": "Wikipedia — Gokak agitation",
+     "url": "https://en.wikipedia.org/wiki/Gokak_agitation"
+    }
+   ],
+   "body": "Singanalluru Puttaswamaiah Muthuraj joined Gubbi Veeranna's travelling drama company at the age of eight. His first lead role came in *Bedara Kannappa* (1954), and more than 200 films followed.\n\n## Why he meant so much\nHe played the people Kannadigas grew up hearing about: [[kanaka-dasa]], [[krishnadevaraya]], Pulakeshin, the Kadamba king Mayura. For many, that is still how those figures look. ***Bangaarada Manushya*** (\"Man of Gold\"), about an educated man who goes back to farm, ran for about two years in one Bengaluru cinema.\n\nHe also sang, and won a National Award for it.\n\n## The Gokak movement\nIn the early 1980s a report by the scholar V.K. Gokak asked for [[kannada]] to come first in schools. When Rajkumar joined the campaign, his rallies from Belagavi to Bengaluru drew huge crowds, and the government gave way.\n\n## The kidnapping\nOn 30 July 2000 the forest bandit Veerappan took him from his farmhouse. He was held for **108 days**.\n\nWhen he died in 2006, his eyes were donated, as he had wished.\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -2747,6 +3158,7 @@
    "linked_from": [
     "indian-army",
     "jammu-and-kashmir",
+    "k-m-cariappa",
     "partition-of-india"
    ]
   },
@@ -2785,6 +3197,47 @@
    "body": "Ganesha is invoked first in prayers, ceremonies and even the first page of a book. His large head stands for wisdom, the big ears for listening, the broken tusk for sacrifice (tradition says he broke it to write down the Mahabharata), and the mouse for mastery over desire.\n\n**Ganesh Chaturthi** became a public, community festival in Pune in 1893, when **Bal Gangadhar Tilak** used it to bring people together across castes at a time when British rules restricted political gatherings — a clear example of tradition used for the [[freedom-struggle]].\n",
    "linked_from": [
     "gowri-ganesha"
+   ]
+  },
+  {
+   "id": "gangubai-hangal",
+   "path": "content/people/karnataka/gangubai-hangal.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Gangubai Hangal",
+   "type": "person",
+   "summary": "The deep-voiced singer from Dharwad who became a giant of Hindustani music.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "music",
+    "women"
+   ],
+   "related": [
+    "hindustani-music",
+    "carnatic-music"
+   ],
+   "start": 1913,
+   "end": 2009,
+   "facts": {
+    "Lived": "1913–2009",
+    "Field": "Hindustani vocalist (Kirana gharana)",
+    "Region": "Dharwad and Hubballi, [[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gangubai Hangal",
+     "url": "https://en.wikipedia.org/wiki/Gangubai_Hangal"
+    }
+   ],
+   "body": "North Karnataka, around Dharwad and Hubballi, has given [[hindustani-music]] some of its greatest voices. Gangubai was one of the first women among them.\n\n## Against the odds\nHer mother, Ambabai, was a [[carnatic-music|Carnatic]] singer from a **devadasi** family, a background that brought insults as well as training. Gangubai had only a primary education. The family moved to Hubballi in 1928 so that she could learn Hindustani music.\n\nHer main teacher was **Sawai Gandharva**. At first she could learn only when he visited home. Later she had three years of close training.\n\n## The voice\nIt was low, strong and unhurried. She sang *khayal*, the main form of Hindustani classical singing, and let a raga unfold slowly.\n\n## Honours\nPadma Vibhushan in 2002. When she died in 2009, the state declared two days of mourning.\n\n## Why Dharwad?\nThe region sat on the border of two musical worlds: Carnatic to the south, Hindustani to the north through Maharashtra.\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -2872,7 +3325,9 @@
     }
    ],
    "body": "Ruled by Portugal for about 450 years until Indian forces took it in 1961 (Operation Vijay); India's smallest state by area.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
-   "linked_from": []
+   "linked_from": [
+    "konkani"
+   ]
   },
   {
    "id": "karnataka-government",
@@ -3345,7 +3800,8 @@
    ],
    "body": "Hindustani music shares the ideas of raga and tala with [[carnatic-music]] but developed differently in the courts of the [[delhi-sultanate]] and [[mughal-empire]], blending Indian and Persian influences. **Amir Khusrau** (13th–14th century) is traditionally linked with *khayal* and *qawwali*; **Tansen** sang at Akbar's court. Forms include *dhrupad*, *khayal*, *thumri*; instruments include sitar, sarod, tabla and *bansuri*. Musical knowledge passes through **gharanas** — lineages of teachers and students.\n",
    "linked_from": [
-    "carnatic-music"
+    "carnatic-music",
+    "gangubai-hangal"
    ]
   },
   {
@@ -3467,6 +3923,55 @@
    ]
   },
   {
+   "id": "hoysala-kingdom",
+   "path": "content/history/dynasties-and-empires/karnataka/hoysala-kingdom.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Hoysala Kingdom",
+   "type": "dynasty-or-empire",
+   "summary": "Hill chiefs of the Malnad who built the star-shaped temples of Belur, Halebidu and Somanathapura.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "temples"
+   ],
+   "related": [
+    "kalyani-chalukyas",
+    "vijayanagara-empire",
+    "jainism",
+    "karnataka-history"
+   ],
+   "start": 1026,
+   "end": 1343,
+   "facts": {
+    "Period": "11th–14th century",
+    "Capital": "Belur, then Halebidu (Hassan district)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hoysala Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Hoysala_Kingdom"
+    },
+    {
+     "title": "UNESCO — Sacred Ensembles of the Hoysalas (listed 2023; page not machine-readable, listing seen via Wikipedia)",
+     "url": "https://whc.unesco.org/en/list/1670"
+    }
+   ],
+   "body": "Their inscriptions call the founders \"lords of the hills\". They began as vassals of the [[kalyani-chalukyas]].\n\n## Sala and the tiger\nThe royal emblem shows a young man, **Sala**, fighting a tiger. In the legend his teacher shouts \"*Hoy, Sala!*\" (\"Strike, Sala!\"), giving the dynasty its name. Historians suspect the story grew after **Vishnuvardhana** beat the Cholas at Talakadu in 1116, since the tiger was the Chola emblem.\n\n## One family, two faiths\nVishnuvardhana took up Vaishnavism under the influence of the philosopher Ramanuja. His queen **Shantala**, famous for dance and music, stayed a Jain. She ended her life in 1131 by *sallekhana*, the Jain vow of fasting to death.\n\n## Why the temples look like lace\n- **Soapstone** is soft to carve, so sculptors could cut jewellery and drapery in fine detail.\n- The base is often **star-shaped**, and its folds run all the way up the tower.\n- Over 100 temples survive. Those at **Belur, Halebidu and Somanathapura** became a UNESCO World Heritage Site in 2023.\n\n## The end\nArmies of the Delhi Sultanate sacked Halebidu in 1311 and again in 1327. Ballala III held out for nearly three decades and was killed at Madurai in 1343. His lands passed to Harihara I, founder of the [[vijayanagara-empire]].\n",
+   "linked_from": [
+    "kalyani-chalukyas",
+    "karnataka",
+    "karnataka-history",
+    "vijayanagara-empire",
+    "western-ganga-dynasty"
+   ]
+  },
+  {
    "id": "ilkal-saree",
    "path": "content/traditions/textiles-and-clothing/ilkal-saree.md",
    "theme": "traditions",
@@ -3551,6 +4056,7 @@
    "linked_from": [
     "british-raj",
     "freedom-struggle",
+    "kamaladevi-chattopadhyay",
     "sardar-vallabhbhai-patel"
    ]
   },
@@ -3687,6 +4193,7 @@
     "indian-air-force",
     "indian-navy",
     "indo-pakistani-war-1965",
+    "k-m-cariappa",
     "kargil-war",
     "operation-sindoor",
     "sino-indian-war-1962"
@@ -4092,7 +4599,11 @@
    "linked_from": [
     "caste",
     "diwali",
-    "mahamastakabhisheka"
+    "hoysala-kingdom",
+    "mahamastakabhisheka",
+    "pampa",
+    "rashtrakuta-empire",
+    "western-ganga-dynasty"
    ]
   },
   {
@@ -4215,7 +4726,8 @@
    ],
    "body": "A leader of the Congress and of the [[freedom-struggle]], Nehru was Prime Minister for 17 years. He favoured parliamentary democracy, secularism, state-led industrialisation through five-year plans, and science (founding the IITs and supporting atomic and space research — see [[homi-bhabha]]). He co-founded the **Non-Aligned Movement**. The defeat in the [[sino-indian-war-1962]] badly damaged his standing. His legacy is central to today's political debates.\n",
    "linked_from": [
-    "indian-national-congress"
+    "indian-national-congress",
+    "k-m-cariappa"
    ]
   },
   {
@@ -4314,6 +4826,49 @@
    ]
   },
   {
+   "id": "k-m-cariappa",
+   "path": "content/people/karnataka/k-m-cariappa.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "K.M. Cariappa",
+   "type": "person",
+   "summary": "The first Indian to command the Indian Army; Army Day marks the date.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "soldier",
+    "Kodagu"
+   ],
+   "related": [
+    "indian-army",
+    "kodava-dress",
+    "subhas-chandra-bose"
+   ],
+   "start": 1899,
+   "end": 1993,
+   "facts": {
+    "Lived": "1899–1993",
+    "Field": "Soldier",
+    "Known as": "Field Marshal; \"Kipper\"",
+    "Region": "Kodagu, [[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. M. Cariappa",
+     "url": "https://en.wikipedia.org/wiki/K._M._Cariappa"
+    }
+   ],
+   "body": "Kodandera Madappa Cariappa was born in Madikeri, in Kodagu, a district with a long tradition of army service. He joined soon after the First World War.\n\n## 15 January 1949\nOn this day he took over from General Roy Bucher as Commander-in-Chief, the first Indian in the post. It is now celebrated each year as **Army Day**.\n\n## What he did\n- Commanded on the western front in the [[first-kashmir-war|1947–48 war]].\n- Helped set up the Territorial Army.\n- Kept the army out of politics. He refused to take back men of [[subhas-chandra-bose|Bose]]'s Indian National Army, against pressure from [[jawaharlal-nehru|Nehru]], but adopted its greeting, *Jai Hind*.\n\n## Debated\nHe also turned down reserved posts in the army for Scheduled Castes and Tribes. Supporters say this protected its unity. Critics see a missed chance to open it to everyone.\n\nHe is one of only two Indian Army officers to become **Field Marshal**; the other is Sam Manekshaw. See [[indian-army]].\n",
+   "linked_from": [
+    "karnataka"
+   ]
+  },
+  {
    "id": "kadalekai-parishe",
    "path": "content/traditions/festivals/karnataka/kadalekai-parishe.md",
    "theme": "traditions",
@@ -4358,6 +4913,55 @@
    "body": "*Kadalekai* is groundnut and *parishe* is a fair. For about two days the streets around the Bull Temple fill with heaps of nuts: raw, roasted and boiled. Farmers come from Karnataka and neighbouring states to sell directly.\n\n## The legend\nWhen Basavanagudi was farmland, a bull kept raiding the groundnut fields. The farmers prayed to Basava, the bull [[shiva|Shiva]] rides, and promised him the first of each crop. The raids stopped, and [[kempegowda]] is said to have built the temple there in the 16th century.\n\n## What it represents\nA bargain between farmers and the god, kept every year. It is also one of the few days when the farming villages that Bengaluru grew over are visible again in the middle of the city.\n\nThe fair is often called 400 or 500 years old. We have not found an early record, so treat that as tradition.\n",
    "linked_from": [
     "karnataka-festivals"
+   ]
+  },
+  {
+   "id": "kadamba-dynasty",
+   "path": "content/history/dynasties-and-empires/karnataka/kadamba-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Kadambas of Banavasi",
+   "type": "dynasty-or-empire",
+   "summary": "The first home-grown kingdom of Karnataka, and the first to use Kannada in running a state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Kannada"
+   ],
+   "related": [
+    "kannada",
+    "western-ganga-dynasty",
+    "badami-chalukyas",
+    "karnataka-history"
+   ],
+   "start": 345,
+   "end": 540,
+   "facts": {
+    "Period": "From about 345; vassals of larger empires from the mid-6th century",
+    "Capital": "Banavasi (Uttara Kannada)",
+    "Founder": "Mayurasharma"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kadamba dynasty",
+     "url": "https://en.wikipedia.org/wiki/Kadamba_dynasty"
+    },
+    {
+     "title": "Wikipedia — Halmidi inscription",
+     "url": "https://en.wikipedia.org/wiki/Halmidi_inscription"
+    }
+   ],
+   "body": "Before the Kadambas, the powers that controlled this region, such as the Mauryas and Satavahanas, had their centres elsewhere. That is why histories of [[karnataka]] often begin here.\n\n## The student who became a king\nA stone pillar at Talagunda, carved about a century later, tells the story. Mayurasharma went to Kanchi with his grandfather to study. After a quarrel with a guard he felt humiliated, gave up his studies and took up arms against the Pallava kings. The poem on the pillar pictures the hand used to holding ritual grass now holding a sword.\n\nThis is the family's own account. Historians point out what it leaves out: the Pallavas may already have been weakened by the northern emperor Samudragupta's southern campaign. Scholars also disagree on whether the family was Brahmin or from a local tribe.\n\n## What they did\n- Reached their height under **Kakusthavarma**, whose daughters married into leading royal families, including the Guptas.\n- Left early inscriptions in which the formal text is in Sanskrit and the practical part, such as the boundaries of a gift of land, is in [[kannada]].\n- Lived on as smaller branches at Goa, Halasi and Hangal for some five hundred years.\n\n## Why it matters\nKannada entered government because ordinary people needed to know where a field began and ended.\n",
+   "linked_from": [
+    "badami-chalukyas",
+    "karnataka",
+    "karnataka-history",
+    "western-ganga-dynasty"
    ]
   },
   {
@@ -4410,7 +5014,106 @@
    "linked_from": [
     "karnataka-festivals",
     "kodava-dress",
-    "kodava-food"
+    "kodava-food",
+    "kodava-takk"
+   ]
+  },
+  {
+   "id": "kalyana-karnataka",
+   "path": "content/land-and-people/regions/karnataka/kalyana-karnataka.md",
+   "theme": "land-and-people",
+   "folder": "regions/karnataka",
+   "title": "Kalyana Karnataka",
+   "type": "region",
+   "summary": "The north-east of the state, once under the Nizam: seat of old empires, and today's test of fair development.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "region",
+    "development"
+   ],
+   "related": [
+    "karnataka-ekikarana",
+    "rashtrakuta-empire",
+    "kalyani-chalukyas",
+    "basavanna"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "States": "[[karnataka]]: Bidar, Kalaburagi, Yadgir, Raichur, Koppal, Ballari and Vijayanagara districts"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kalyana-Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Kalyana-Karnataka"
+    },
+    {
+     "title": "Wikipedia — Article 371J of the Constitution of India",
+     "url": "https://en.wikipedia.org/wiki/Article_371J_of_the_Constitution_of_India"
+    },
+    {
+     "title": "PRS — The Constitution (98th Amendment) Act, 2012 (found by search, not read in full)",
+     "url": "https://prsindia.org/files/bills_acts/acts_parliament/2012/the-constitution-(98th-amendment)-act,-2012.pdf"
+    },
+    {
+     "title": "Deccan Herald — Remembering Hyderabad-Karnataka",
+     "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fremembering-hyderabad-karnataka-1145293.html"
+    }
+   ],
+   "body": "The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from \"Hyderabad-Karnataka\" in 2019, recalls that city.\n\n## A different path to freedom\nMost of the region was part of the Nizam's Hyderabad. It joined India on **17 September 1948**, thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.\n\n## Why it has special status\nIt is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:\n- a separate development board, which reports to the state Assembly each year\n- fair shares of development money\n- reserved places in education and government jobs for local people\n\n## The argument\nSupporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. We have not yet added figures on incomes or schooling.\n",
+   "linked_from": [
+    "karnataka-ekikarana",
+    "karnataka-freedom-struggle"
+   ]
+  },
+  {
+   "id": "kamaladevi-chattopadhyay",
+   "path": "content/people/karnataka/kamaladevi-chattopadhyay.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Kamaladevi Chattopadhyay",
+   "type": "person",
+   "summary": "The Mangaluru-born freedom fighter who helped save India's crafts.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "women",
+    "freedom fighter",
+    "crafts"
+   ],
+   "related": [
+    "khadi",
+    "karnataka-clothing",
+    "mahatma-gandhi",
+    "partition-of-india"
+   ],
+   "start": 1903,
+   "end": 1988,
+   "facts": {
+    "Lived": "1903–1988",
+    "Field": "Freedom fighter, crafts and theatre organiser",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kamaladevi Chattopadhyay",
+     "url": "https://en.wikipedia.org/wiki/Kamaladevi_Chattopadhyay"
+    }
+   ],
+   "body": "If you own a handloom saree or a craft from a government emporium, you have probably benefited from her work.\n\n## Breaking rules early\nBorn in Mangaluru, she was married at 14 and widowed two years later. At 20 she married again, by choice, which many people around her opposed.\n\nIn 1926 she stood for the Madras legislature, the first woman in India to run for such a seat. She lost by just 55 votes.\n\n## Salt and freedom\nIn the 1930 Salt Satyagraha she was one of only two women in the seven-member team that led the salt-making on the Bombay seafront. She then walked into the High Court and offered to sell it to a magistrate.\n\nIn 1941, on a train in the segregated American South, she refused to leave a whites-only carriage, saying she was \"a colored woman\".\n\n## After 1947\n- Organised a cooperative that helped settle over 50,000 Partition refugees at Faridabad.\n- Worked for decades to give weavers and craftspeople a market, and helped build national institutions for theatre and crafts.\n\nSee [[karnataka-clothing]], [[khadi]] and [[partition-of-india]].\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -4472,7 +5175,65 @@
     "daiva-kola",
     "karnataka",
     "karnataka-festivals",
-    "mangalorean-food"
+    "mangalorean-food",
+    "tulu"
+   ]
+  },
+  {
+   "id": "kanaka-dasa",
+   "path": "content/people/karnataka/kanaka-dasa.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Kanaka Dasa",
+   "type": "person",
+   "summary": "Warrior, poet and Haridasa who questioned caste in song and in story.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "poet",
+    "bhakti",
+    "caste"
+   ],
+   "related": [
+    "purandara-dasa",
+    "ragi-mudde",
+    "udupi-cuisine",
+    "caste",
+    "bhakti-movement"
+   ],
+   "start": 1509,
+   "end": 1606,
+   "facts": {
+    "Lived": "1509–1606 (traditional)",
+    "Field": "Poet, saint",
+    "Known as": "Kanakadasa",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kanaka Dasa",
+     "url": "https://en.wikipedia.org/wiki/Kanaka_Dasa"
+    },
+    {
+     "title": "Wikipedia — Kanakana kindi",
+     "url": "https://en.wikipedia.org/wiki/Kanakana_kindi"
+    },
+    {
+     "title": "Kamat — Kanakadasa, poet among saints (found by search)",
+     "url": "https://kamat.com/indica/faiths/bhakti/kanakadasa.htm"
+    }
+   ],
+   "body": "Born into a **Kuruba** (shepherd community) family at Baada, near Bankapura, he was a warrior at the fort there. After being badly wounded in battle, he turned to devotion.\n\n## The window at Udupi\nIn the best-loved story, priests at the Krishna temple in Udupi would not let him in because of his caste. He stood outside and sang. A wall cracked, and the image of Krishna turned to face him. Visitors today still look at Krishna through a small window called ***Kanakana kindi***.\n\nAnother version says the head of the matha, Vadiraja, had the crack widened into a window. This is a story of faith, and his visit to Udupi is not documented. But it openly names caste exclusion, and it says which side God was on.\n\n## Rice against ragi\nIn his poem ***Ramadhanya Charite***, rice and ragi argue over who is better, and Rama puts them both in prison to test them. It is read as a poem about class, with rice as the food of the rich and **ragi** as the food of the poor. Read it next to [[ragi-mudde]].\n\n## Remembered\nHis songs end with *Kagineleya Adikeshava*, his god at Kaginele. His birthday is a state holiday.\n",
+   "linked_from": [
+    "kannada",
+    "karnataka",
+    "purandara-dasa",
+    "rajkumar"
    ]
   },
   {
@@ -4494,7 +5255,9 @@
     "classical language"
    ],
    "related": [
-    "eighth-schedule-languages"
+    "eighth-schedule-languages",
+    "karnataka-languages",
+    "karnataka-ekikarana"
    ],
    "start": null,
    "end": null,
@@ -4518,13 +5281,27 @@
      "url": "https://en.wikipedia.org/wiki/Halmidi_inscription"
     }
    ],
-   "body": "Kannada belongs to the **Dravidian** family, alongside [[tamil]], Telugu and Malayalam. The Halmidi inscription (about 450 CE) is often cited as the earliest full Kannada inscription; the *Kavirajamarga* (9th century) is the oldest surviving work on poetics.\n\n**Literary landmarks:** Pampa, Ranna and Ponna (the 'three gems' of the 10th century); the 12th-century [[vachana-sahitya]] of [[basavanna]] and Akka Mahadevi; the Haridasa songs of Purandara Dasa and Kanaka Dasa; and modern writers such as [[kuvempu]]. Kannada writers have won eight Jnanpith Awards — among the most for any Indian language.\n\nIt was declared a **classical language** by the Government of India in 2008.\n",
+   "body": "Kannada belongs to the **Dravidian** family, alongside [[tamil]], Telugu and Malayalam. The Halmidi inscription (about 450 CE) is often cited as the earliest full Kannada inscription; the *Kavirajamarga* (9th century) is the oldest surviving work on poetics.\n\n**Literary landmarks:** [[pampa]], Ranna and Ponna (the 'three gems' of the 10th century); the 12th-century [[vachana-sahitya]] of [[basavanna]] and [[akka-mahadevi]]; the Haridasa songs of [[purandara-dasa]] and [[kanaka-dasa]]; and modern writers such as [[kuvempu]]. Kannada writers have won eight Jnanpith Awards — among the most for any Indian language.\n\nIt was declared a **classical language** by the Government of India in 2008.\n",
    "linked_from": [
+    "akka-mahadevi",
+    "banu-mushtaq",
     "basavanna",
+    "d-r-bendre",
     "eighth-schedule-languages",
+    "kadamba-dynasty",
     "kannada-rajyotsava",
     "karnataka",
+    "karnataka-ekikarana",
+    "karnataka-history",
+    "karnataka-languages",
+    "kodava-takk",
     "kuvempu",
+    "pampa",
+    "purandara-dasa",
+    "rajkumar",
+    "rashtrakuta-empire",
+    "shivaram-karanth",
+    "tulu",
     "vachana-sahitya",
     "yakshagana"
    ]
@@ -4577,7 +5354,9 @@
    ],
    "body": "On this day in 1956, Kannada-speaking areas of Bombay, Madras and Hyderabad were joined with Mysore. The state took the name Karnataka on 1 November 1973.\n\n## How it is kept\nThe red and yellow Kannada flag, designed by Ma. Ramamurthy in the 1960s, goes up on streets, vehicles and offices. The Chief Minister speaks, processions carry images of the goddess Bhuvaneshwari, and the state announces the **Rajyotsava Awards** for achievement in many fields.\n\n## The people behind it\nAluru Venkata Rao argued for one Kannada land from the early 1900s. Writers including [[kuvempu]] and K. Shivaram Karanth gave the movement its voice.\n\n## Why the name mattered\nAt first the whole state was called Mysore. Many in the north felt that described only the old princely state, and 'Karnataka' was chosen as a name for everyone.\n\n## What it represents\nBeing Kannadiga through [[kannada|language]], whatever one's religion or caste. It is also when debates about Kannada in schools, jobs and shop signs grow loudest.\n",
    "linked_from": [
-    "karnataka-festivals"
+    "karnataka-ekikarana",
+    "karnataka-festivals",
+    "rajkumar"
    ]
   },
   {
@@ -4626,7 +5405,7 @@
    "type": "state",
    "summary": "Capital: Bengaluru. The Kannada-speaking Deccan state of Hampi, Mysuru Dasara, coffee, sandalwood and India's tech capital.",
    "status": "secondary",
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "region": "South",
    "states": [],
    "tags": [
@@ -4670,16 +5449,24 @@
      "url": "https://thewire.in/politics/karnataka-dks-govt-expands-cabinet-with-19-new-ministers-no-woman-included"
     }
    ],
-   "body": "Karnataka brings together lands once ruled by the Kadambas, the Chalukyas of Badami, the Rashtrakutas, the Hoysalas, the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with Tulu, Konkani, Kodava, Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The **Ekikarana** (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.\n\n## Explore\n- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]\n- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]\n- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]\n- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[basavanna]] and the [[vachana-sahitya]], [[kuvempu]], Purandara Dasa\n- **Fighters and builders:** [[kittur-chennamma]], [[kempegowda]], [[m-visvesvaraya]]\n- **Cities and economy:** [[bengaluru]], [[it-services]]\n",
+   "body": "Karnataka brings together lands once ruled by the [[kadamba-dynasty|Kadambas]], the [[badami-chalukyas|Chalukyas of Badami]], the [[rashtrakuta-empire|Rashtrakutas]], the [[hoysala-kingdom|Hoysalas]], the [[vijayanagara-empire]] and the Wodeyars of Mysuru. Its people speak [[kannada]], one of India's classical languages, along with [[tulu]], [[konkani]], [[kodava-takk|Kodava]], Urdu and many others.\n\n## How the state was made\nKannada speakers were split across the Bombay and Madras presidencies, the Nizam's Hyderabad, Kodagu and the princely state of Mysore. The [[karnataka-ekikarana|Ekikarana]] (unification) movement campaigned for one Kannada state. It was formed on 1 Nov 1956 as Mysore State and renamed Karnataka on 1 Nov 1973. 1 November is celebrated as Kannada Rajyotsava.\n\n## Government now (as of Dec 2026)\n- **Chief Minister: D.K. Shivakumar** (Congress), sworn in in June 2026, succeeding Siddaramaiah (CM from May 2023). See [[karnataka-government]].\n- He kept Finance and the Bengaluru planning bodies (BDA, BMRDA).\n- The cabinet reached its full 34 members on 3 Aug 2026; critics pointed out that almost no women were included.\n\n## Explore\n- **Food:** start with [[karnataka-food|the food map]], then [[ragi-mudde]], [[jolada-rotti-oota]], [[udupi-cuisine]], [[mangalorean-food]], [[kodava-food]]\n- **Clothing:** [[karnataka-clothing|what people wear and what it says]], [[ilkal-saree]], [[kasuti]], [[mysore-silk]], [[kodava-dress]], [[lambani-dress]]\n- **Festivals:** [[karnataka-festivals|the festival year]], [[mysuru-dasara]], [[gowri-ganesha]], [[bengaluru-karaga]], [[daiva-kola]], [[kambala]]\n- **History:** [[karnataka-history|ruler by ruler]], [[badami-chalukyas]], [[hoysala-kingdom]], [[vijayanagara-empire]], [[mysore-kingdom]], [[karnataka-freedom-struggle]], [[karnataka-ekikarana]]\n- **Languages:** [[karnataka-languages|who speaks what]], [[kannada]], [[tulu]], [[konkani]], [[kodava-takk]]\n- **Arts and practices:** [[yakshagana]], [[carnatic-music]], [[keres-tank-cascades]]\n- **Thinkers and poets:** [[pampa]], [[basavanna]], [[akka-mahadevi]] and the [[vachana-sahitya]], [[purandara-dasa]], [[kanaka-dasa]], [[d-r-bendre]], [[kuvempu]], [[shivaram-karanth]], [[banu-mushtaq]]\n- **Rulers and fighters:** [[krishnadevaraya]], [[rani-abbakka]], [[tipu-sultan]], [[kittur-chennamma]], [[sangolli-rayanna]], [[k-m-cariappa]]\n- **Builders and reformers:** [[kempegowda]], [[krishnaraja-wadiyar-iv]], [[m-visvesvaraya]], [[kamaladevi-chattopadhyay]], [[saalumarada-thimmakka]]\n- **Music and cinema:** [[gangubai-hangal]], [[rajkumar]]\n- **Cities and economy:** [[bengaluru]], [[it-services]]\n",
    "linked_from": [
     "adi-shankaracharya",
+    "akka-mahadevi",
+    "anglo-mysore-wars",
+    "badami-chalukyas",
+    "banu-mushtaq",
     "basavanna",
     "bengaluru",
     "bengaluru-karaga",
+    "bijapur-sultanate",
     "bisi-bele-bath",
+    "d-r-bendre",
     "daiva-kola",
+    "gangubai-hangal",
     "gowri-ganesha",
     "how-government-is-layered",
+    "hoysala-kingdom",
     "ilkal-saree",
     "indian-army",
     "indian-national-congress",
@@ -4687,21 +5474,36 @@
     "jainism",
     "janata-dal-secular",
     "jolada-rotti-oota",
+    "k-m-cariappa",
     "kadalekai-parishe",
+    "kadamba-dynasty",
+    "kalyana-karnataka",
+    "kalyani-chalukyas",
+    "kamaladevi-chattopadhyay",
     "kambala",
+    "kanaka-dasa",
     "kannada",
     "kannada-rajyotsava",
     "karnataka-clothing",
+    "karnataka-ekikarana",
     "karnataka-festivals",
     "karnataka-food",
+    "karnataka-freedom-struggle",
     "karnataka-government",
+    "karnataka-history",
+    "karnataka-languages",
     "kasuti",
+    "keladi-nayakas",
     "kempegowda",
     "keres-tank-cascades",
     "kittur-chennamma",
     "kodava-dress",
     "kodava-festivals",
     "kodava-food",
+    "kodava-takk",
+    "konkani",
+    "krishnadevaraya",
+    "krishnaraja-wadiyar-iv",
     "kuvempu",
     "lambani-dress",
     "m-visvesvaraya",
@@ -4709,18 +5511,80 @@
     "makar-sankranti",
     "mangalorean-food",
     "molakalmuru-saree",
+    "mysore-kingdom",
     "mysore-pak",
     "mysore-peta",
     "mysore-silk",
     "mysuru-dasara",
+    "pampa",
+    "purandara-dasa",
     "ragi-mudde",
+    "rajkumar",
+    "rani-abbakka",
+    "rashtrakuta-empire",
+    "saalumarada-thimmakka",
+    "sangolli-rayanna",
     "sankranti-in-karnataka",
+    "shivaram-karanth",
+    "tipu-sultan",
+    "tulu",
     "udupi-cuisine",
     "ugadi",
     "vachana-sahitya",
     "vedanta",
+    "vidurashwatha-1938",
     "vijayanagara-empire",
+    "western-ganga-dynasty",
     "yakshagana"
+   ]
+  },
+  {
+   "id": "karnataka-ekikarana",
+   "path": "content/history/movements/karnataka/karnataka-ekikarana.md",
+   "theme": "history",
+   "folder": "movements/karnataka",
+   "title": "Karnataka Ekikarana: the unification movement",
+   "type": "movement",
+   "summary": "The long campaign, led by writers as much as politicians, to bring Kannada speakers into one state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Kannada",
+    "states"
+   ],
+   "related": [
+    "kannada-rajyotsava",
+    "kannada",
+    "kuvempu",
+    "d-r-bendre",
+    "kalyana-karnataka"
+   ],
+   "start": 1890,
+   "end": 1973,
+   "facts": {
+    "Period": "1890–1973",
+    "Leaders": "Aluru Venkata Rao, Gudleppa Hallikeri, Siddappa Kambli, S. Nijalingappa, Kengal Hanumanthaiah"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Unification of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Karnataka"
+    }
+   ],
+   "body": "Under British rule, today's [[karnataka]] was split among as many as 20 administrations. About two-thirds of it lay outside Mysore. Kannada speakers in the Bombay Presidency dealt with offices that worked in Marathi, and those under the Nizam with offices in Urdu.\n\n## It began with a language\n- **1890:** the Karnataka Vidyavardhaka Sangha was founded at Dharwad to support [[kannada]].\n- **Early 1900s:** **Aluru Venkata Rao** called for all Kannada regions to be joined. His book *Karnataka Gatha Vaibhava* retold the region's past to give people pride in it.\n- **1915:** the Kannada Sahitya Parishat was founded in Bengaluru.\n- **1924:** at the Belagavi Congress, Huilgol Narayana Rao's song *Udayavagali namma cheluva Kannada nadu* (\"Let our lovely Kannada land dawn\") was first sung.\n\n## Not everyone agreed\nSome politicians in Mysore were against it. They argued that their state was more developed and would have to carry the poorer, drier north. That worry about north and south has not fully gone; see [[kalyana-karnataka]].\n\n## After 1947\nIndependence did not bring the state at once, and early committees recommended waiting. In 1953 A.J. Doddameti gave up his Assembly seat and went on hunger strike, and there were riots in Hubballi. The government then set up the States Reorganisation Commission.\n\n- **1 November 1956:** the enlarged Mysore State was formed.\n- **1 November 1973:** it was renamed **Karnataka** under Chief Minister Devaraj Urs.\n\nThe date is celebrated as [[kannada-rajyotsava]]. Kasaragod, a centre of the movement, went to [[kerala]], which some still regret.\n",
+   "linked_from": [
+    "d-r-bendre",
+    "kalyana-karnataka",
+    "kannada",
+    "karnataka",
+    "karnataka-freedom-struggle",
+    "karnataka-history",
+    "rajkumar"
    ]
   },
   {
@@ -4850,6 +5714,68 @@
     "mysore-pak",
     "ragi-mudde",
     "udupi-cuisine"
+   ]
+  },
+  {
+   "id": "karnataka-history",
+   "path": "content/history/dynasties-and-empires/karnataka/karnataka-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Karnataka's history, ruler by ruler",
+   "type": "era",
+   "summary": "From the first Kannada-using kingdom at Banavasi to the state of 1956: who ruled, from where, and what is still standing.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview"
+   ],
+   "related": [
+    "kadamba-dynasty",
+    "badami-chalukyas",
+    "hoysala-kingdom",
+    "vijayanagara-empire",
+    "mysore-kingdom",
+    "karnataka-ekikarana"
+   ],
+   "start": 345,
+   "end": 1973,
+   "facts": {
+    "Period": "About 345 CE to 1973"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Karnataka"
+    },
+    {
+     "title": "Wikipedia — Kadamba dynasty",
+     "url": "https://en.wikipedia.org/wiki/Kadamba_dynasty"
+    },
+    {
+     "title": "Wikipedia — Chalukya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Hoysala Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Hoysala_Kingdom"
+    },
+    {
+     "title": "Wikipedia — Unification of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Karnataka"
+    }
+   ],
+   "body": "Power in Karnataka kept moving: from the forests of Banavasi to the red cliffs of Badami, then to the northern plains, the temple towns of Hassan, Hampi, Bijapur and finally Mysuru. Each capital left something you can still visit.\n\n## In order\n| Rulers | Roughly when | Seat | What to look for today |\n|---|---|---|---|\n| [[kadamba-dynasty|Kadambas]] | from about 345 | Banavasi | Among the earliest official use of [[kannada]] |\n| [[western-ganga-dynasty|Western Gangas]] | about 350–1004 | Kolar, then Talakadu | The great Bahubali of Shravanabelagola |\n| [[badami-chalukyas|Chalukyas of Badami]] | 6th–8th century | Badami | Cave temples; Aihole; Pattadakal |\n| [[rashtrakuta-empire|Rashtrakutas]] | 753–973 | Manyakheta | *Kavirajamarga*; the Kailasa temple at Ellora |\n| [[kalyani-chalukyas|Chalukyas of Kalyani]] | 973–1189 | Kalyani (Basavakalyan) | Lakkundi and Itagi temples; the age of the [[vachana-sahitya]] |\n| [[hoysala-kingdom|Hoysalas]] | 11th–14th century | Belur, then Halebidu | Star-shaped soapstone temples |\n| [[vijayanagara-empire]] | 1336–1646 | Hampi | A ruined imperial city |\n| [[bijapur-sultanate|Adil Shahis of Bijapur]] | 1490–1686 | Bijapur (Vijayapura) | Gol Gumbaz, Ibrahim Rauza |\n| [[keladi-nayakas|Nayakas of Keladi]] | 1500–1763 | Keladi, Ikkeri, Bednur | Temples of the Malnad |\n| [[mysore-kingdom|Mysore]] | about 1399–1950 | Mysuru, Srirangapatna | Palaces, dams, the [[mysuru-dasara]] |\n\nThe dates overlap because kingdoms did: a \"vassal\" family often ruled its own land for centuries under a bigger power.\n\n## Three threads to follow\n- **Language.** Kannada moves from boundary notes on land grants to court poetry, then to the plain speech of the vachanas.\n- **Many faiths, one patron.** The same dynasties often supported Jain, Shaiva and Vaishnava institutions.\n- **The frontier.** The land between the Krishna and Tungabhadra rivers was fought over again and again, by the Chalukyas and Pallavas in one age and Vijayanagara and Bijapur in another.\n\n## The modern chapter\nThe [[anglo-mysore-wars]] ended Mysore's independence in 1799. The [[karnataka-freedom-struggle]] and the [[karnataka-ekikarana|unification movement]] then ran side by side until one Kannada state was made in 1956.\n",
+   "linked_from": [
+    "hoysala-kingdom",
+    "kadamba-dynasty",
+    "karnataka",
+    "tipu-sultan",
+    "vijayanagara-empire"
    ]
   },
   {
@@ -4995,7 +5921,9 @@
     "assembly-elections-2026",
     "cpi-m",
     "indian-national-congress",
+    "karnataka-ekikarana",
     "onam",
+    "tulu",
     "vikram-sarabhai"
    ]
   },
@@ -5042,7 +5970,8 @@
    "linked_from": [
     "bengaluru",
     "karnataka",
-    "kempegowda"
+    "kempegowda",
+    "saalumarada-thimmakka"
    ]
   },
   {
@@ -5085,8 +6014,66 @@
    "body": "Under British rule, Indian handloom was undercut by machine-made cloth from Lancashire. [[mahatma-gandhi]] urged Indians to spin their own yarn on the **charkha** and wear khadi, making it a boycott of foreign cloth (*swadeshi*) and a daily act of self-reliance. The spinning wheel appeared on the Congress flag; the [[freedom-struggle]] burned foreign cloth in public bonfires.\n\nAfter independence, the **Khadi and Village Industries Commission** (1956) was set up to support it.\n",
    "linked_from": [
     "freedom-struggle",
+    "kamaladevi-chattopadhyay",
     "mahatma-gandhi",
     "saree"
+   ]
+  },
+  {
+   "id": "mysore-kingdom",
+   "path": "content/history/dynasties-and-empires/karnataka/mysore-kingdom.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Kingdom of Mysore",
+   "type": "dynasty-or-empire",
+   "summary": "From a small chiefdom of 1399 to a sultanate, then a princely state praised for good government.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Mysuru"
+   ],
+   "related": [
+    "krishnaraja-wadiyar-iv",
+    "tipu-sultan",
+    "anglo-mysore-wars",
+    "mysuru-dasara",
+    "m-visvesvaraya"
+   ],
+   "start": 1399,
+   "end": 1950,
+   "facts": {
+    "Period": "About 1399–1950",
+    "Capital": "Mysuru; Srirangapatna",
+    "Founder": "Yaduraya, by tradition"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kingdom of Mysore",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore"
+    },
+    {
+     "title": "Wikipedia — Krishna Raja Wadiyar IV",
+     "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"
+    },
+    {
+     "title": "Deccan Herald (2022) — Mysore's distinct path to independence",
+     "url": "https://www.deccanherald.com/india/karnataka/mysores-distinct-path-to-independence-1137144.html"
+    }
+   ],
+   "body": "Tradition says two brothers, Yaduraya and Krishnaraya, founded the kingdom around 1399. Their origin is legend and still debated. The first clear mention of the Wodeyars comes in the 16th century.\n\n## Five stages\n1. **Vassals** of the [[vijayanagara-empire]], growing stronger as it weakened.\n2. **An expanding kingdom** in the 17th century. **Chikka Devaraja** (1672–1704) steered between the Marathas and the Mughals and still gained land.\n3. **Hyder Ali and [[tipu-sultan]]** (1761–1799). The Wodeyars stayed on in name while the army commander Hyder Ali, and then his son, held power. The [[anglo-mysore-wars]] ended it.\n4. **Under the British** (1799–1881). The Company put a Wodeyar child on the throne of a smaller Mysore, then took over direct rule in 1831 after a revolt. In 1876–77 a famine killed an estimated 700,000 to 1,100,000 people, nearly a fifth of the population.\n5. **The \"model state\"** (1881–1947). Rule was handed back. A Representative Assembly met from 1881, power came from Shivanasamudra on the Kaveri, and [[krishnaraja-wadiyar-iv]] and his Diwans built dams, colleges and industry.\n\n## Praise and its limits\nGandhi admired the Maharaja. But the government answered to the ruler rather than to an elected legislature, and people campaigned for \"responsible government\". In 1938 police shot villagers at [[vidurashwatha-1938|Vidurashwatha]], and a final campaign, *Mysore Chalo*, came after Independence in September 1947.\n\nMysore joined India in 1947, and became the core around which today's [[karnataka]] was formed.\n",
+   "linked_from": [
+    "anglo-mysore-wars",
+    "karnataka",
+    "karnataka-history",
+    "keladi-nayakas",
+    "krishnaraja-wadiyar-iv",
+    "tipu-sultan",
+    "vidurashwatha-1938"
    ]
   },
   {
@@ -5109,7 +6096,9 @@
     "women"
    ],
    "related": [
-    "freedom-struggle"
+    "freedom-struggle",
+    "sangolli-rayanna",
+    "karnataka-freedom-struggle"
    ],
    "start": 1778,
    "end": 1829,
@@ -5125,9 +6114,13 @@
      "url": "https://en.wikipedia.org/wiki/Kittur_Chennamma"
     }
    ],
-   "body": "When the Company refused to recognise her adopted son and tried to annex Kittur under its rules on succession, Chennamma resisted. In October 1824 her forces defeated a Company army and killed the collector, St John Thackeray. A second, larger force captured her; she died in prison at Bailhongal in 1829. Her lieutenant **Sangolli Rayanna** continued guerrilla resistance until he was hanged in 1831. She is one of the earliest women rulers to take up arms against British rule.\n",
+   "body": "When the Company refused to recognise her adopted son and tried to annex Kittur under its rules on succession, Chennamma resisted. In October 1824 her forces defeated a Company army and killed the collector, St John Thackeray. A second, larger force captured her; she died in prison at Bailhongal in 1829. Her lieutenant [[sangolli-rayanna]] continued guerrilla resistance until he was hanged in 1831. She is one of the earliest women rulers to take up arms against British rule.\n",
    "linked_from": [
-    "karnataka"
+    "karnataka",
+    "karnataka-freedom-struggle",
+    "keladi-nayakas",
+    "rani-abbakka",
+    "sangolli-rayanna"
    ]
   },
   {
@@ -5176,10 +6169,12 @@
    ],
    "body": "Few communities in India have a dress so instantly their own. It is worn today at weddings, festivals and temple events.\n\n## Men\n- **Kupya:** a knee-length, half-sleeved wraparound coat, usually black.\n- **Chele:** a red and gold silk sash at the waist. It was once a much longer working cloth.\n- **Peeche kathi:** an ornamental dagger tucked into the sash.\n- **Odi kathi:** a broad, curved blade worn at the back on major occasions.\n- **Turban**, to complete the dress.\n\n**Black and white.** White is for the bridegroom, the temple or village head, and the dead. The Kodava historian Bacharaniyanda Appanna says coats were white until the British, who came in 1834, objected that they looked like priests' robes; black serge then became usual. This is one historian's account.\n\n## Women\nThe saree is pleated **at the back**, with the loose end brought round and secured at the front.\n- **The story:** when the river goddess Kaveri rushed away from the sage Agastya, her force pushed the women's pleats to the back.\n- **The practical reason given:** it left women free to work in the fields and climb.\n\nA married woman's **pathak**, a pendant with a cobra hood, is tied by her mother at the wedding for protection.\n\n## What it represents\nThe weapons recall a people who were soldiers as well as farmers, and they are honoured at [[kodava-festivals|Kailpodh]]. The river in the saree's story is the community's goddess.\n",
    "linked_from": [
+    "k-m-cariappa",
     "karnataka",
     "karnataka-clothing",
     "kodava-festivals",
-    "kodava-food"
+    "kodava-food",
+    "kodava-takk"
    ]
   },
   {
@@ -5232,7 +6227,233 @@
     "karnataka",
     "karnataka-food",
     "kodava-dress",
-    "kodava-festivals"
+    "kodava-festivals",
+    "kodava-takk"
+   ]
+  },
+  {
+   "id": "kodava-takk",
+   "path": "content/land-and-people/languages/karnataka/kodava-takk.md",
+   "theme": "land-and-people",
+   "folder": "languages/karnataka",
+   "title": "Kodava takk",
+   "type": "language",
+   "summary": "The endangered language of Kodagu, with a little over a lakh speakers.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Dravidian",
+    "Kodagu",
+    "endangered"
+   ],
+   "related": [
+    "karnataka-languages",
+    "kodava-festivals",
+    "kodava-dress",
+    "kodava-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian (southern)",
+    "Script(s)": "Mostly Kannada",
+    "Spoken mainly in": "Kodagu, [[karnataka]]",
+    "Classical status": "None",
+    "Speakers": "About 113,900 (Census 2011, Kodava and Coorgi/Kodagu together)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kodava language",
+     "url": "https://en.wikipedia.org/wiki/Kodava_language"
+    },
+    {
+     "title": "News Karnataka (23 Sep 2026) — Tulu status sparks Urdu, Kodava language demands",
+     "url": "https://newskarnataka.com/udupi/tulu-status-sparks-urdu-kodava-language-demands/23092026/"
+    },
+    {
+     "title": "Wikipedia — Nadikerianda Chinnappa (Pattole Palame, 1924)",
+     "url": "https://en.wikipedia.org/wiki/Nadikerianda_Chinnappa"
+    },
+    {
+     "title": "Wikipedia — Endangered language (UNESCO scale)",
+     "url": "https://en.wikipedia.org/wiki/Endangered_language"
+    }
+   ],
+   "body": "*Takk* means \"speech\". For a long time outsiders took it for a kind of old [[kannada]]. Linguists now treat it as a language of its own, closer to Malayalam, Tamil and [[tulu]].\n\n## Not only the Kodavas'\nAbout 21 communities of Kodagu once spoke it as a first language. That is now about 17, because some have shifted to Malayalam or Kannada.\n\n## Why it is at risk\nUNESCO's atlas lists it as **definitely endangered**. In that scale it means children are no longer learning it at home as their first language.\n\n## Where it lives\n- In songs sung at **Puthari** and other [[kodava-festivals]], and in family gatherings at the ancestral house.\n- In the *Pattole Palame*, the collection of Kodava songs and customs compiled by Nadikerianda Chinnappa and published in 1924.\n\n## Writing it\nKannada letters are the usual choice. Several scripts have been suggested, and two old temple inscriptions may show an earlier one, though that is still being studied.\n\nKodava groups want official recognition and a place in the [[eighth-schedule-languages|Eighth Schedule]]. The demand grew louder after [[tulu]] gained its new status in September 2026.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-languages"
+   ]
+  },
+  {
+   "id": "konkani",
+   "path": "content/land-and-people/languages/karnataka/konkani.md",
+   "theme": "land-and-people",
+   "folder": "languages/karnataka",
+   "title": "Konkani",
+   "type": "language",
+   "summary": "An Indo-Aryan language of the west coast, official in Goa and carried down to Karnataka by centuries of migration.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "goa"
+   ],
+   "tags": [
+    "Karnataka",
+    "Indo-Aryan"
+   ],
+   "related": [
+    "karnataka-languages",
+    "tulu",
+    "mangalorean-food",
+    "goa",
+    "eighth-schedule-languages"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Indo-Aryan (southern)",
+    "Script(s)": "Devanagari, Kannada, Roman, Malayalam and Persian-Arabic",
+    "Spoken mainly in": "[[goa]], coastal [[karnataka]], Maharashtra, Kerala",
+    "Classical status": "None; in the Eighth Schedule"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Konkani language",
+     "url": "https://en.wikipedia.org/wiki/Konkani_language"
+    },
+    {
+     "title": "Wikipedia — Ethnic groups in Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_groups_in_Karnataka"
+    },
+    {
+     "title": "Wikipedia — Siddi",
+     "url": "https://en.wikipedia.org/wiki/Siddi"
+    }
+   ],
+   "body": "Konkani is one of the few Indian languages regularly written in five scripts. Which one you use says a lot about where your family went.\n\n## How it came to Karnataka\nWars and upheaval in Goa, including under Portuguese rule, pushed many families south to Canara and Kerala. They kept Konkani at home and learned Kannada, [[tulu]] or Malayalam outside. Over time the languages mixed: many in Karnataka say the Kannada *bagil* for \"door\" where other speakers say *dar*.\n\n## Many communities, one language\n- Gaud Saraswat Brahmins and other Hindu groups\n- Mangalorean Catholics, whose food is in [[mangalorean-food]]\n- Konkani-speaking Muslims\n- Many **Siddis** of Uttara Kannada, whose ancestors were brought from Africa, many of them as slaves\n\nThese forms can differ enough that speakers do not always follow each other easily.\n\n## How old is it?\nSome short early inscriptions are claimed for Konkani, including one at Shravanabelagola. Others read the same lines as old Marathi. The question is tied up with pride on both sides, so treat \"first inscription\" claims with care.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-languages",
+    "tulu"
+   ]
+  },
+  {
+   "id": "krishnadevaraya",
+   "path": "content/people/karnataka/krishnadevaraya.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Krishnadevaraya",
+   "type": "person",
+   "summary": "The poet-king under whom Vijayanagara was at its height.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Karnataka",
+    "ruler",
+    "poet"
+   ],
+   "related": [
+    "vijayanagara-empire",
+    "bijapur-sultanate"
+   ],
+   "start": 1471,
+   "end": 1529,
+   "facts": {
+    "Lived": "1471–1529; ruled 1509–1529",
+    "Field": "Ruler, poet",
+    "Known as": "Andhra Bhoja; Kannada Rajya Rama Ramana",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Krishnadevaraya",
+     "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+    },
+    {
+     "title": "Wikipedia — Amuktamalyada",
+     "url": "https://en.wikipedia.org/wiki/Amuktamalyada"
+    }
+   ],
+   "body": "He ruled the [[vijayanagara-empire]] for only twenty years, but they are the years people remember.\n\n## In war\nHe took the Raichur land between the rivers, defeated the Gajapati kings of Odisha, and won a major battle against [[bijapur-sultanate|Bijapur]] in 1520. The Portuguese visitor Domingo Paes described a ruler who led from the front and looked after the wounded. The Mughal emperor Babur thought him the most powerful king in India.\n\n## In letters\nHe wrote ***Amuktamalyada***, a long poem in **Telugu**, about the poet-saint Andal. Eight celebrated Telugu poets, the Ashtadiggajas, are linked with his court. He also supported Kannada, Sanskrit and Tamil.\n\n## Whose king?\nHe held titles from both sides, as \"Bhoja of Andhra\" and \"lord of the Kannada kingdom\". [[andhra-pradesh]], [[telangana]] and [[karnataka]] all claim him with some reason. His empire did not have the language borders we have now.\n\n## Stories\nThe jester-poet Tenali Rama appears beside him in countless tales. Enjoy them as folklore.\n",
+   "linked_from": [
+    "karnataka",
+    "rajkumar",
+    "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "krishnaraja-wadiyar-iv",
+   "path": "content/people/karnataka/krishnaraja-wadiyar-iv.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Krishnaraja Wadiyar IV",
+   "type": "person",
+   "summary": "The Maharaja under whom Mysore became known as a model state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "ruler",
+    "reformer"
+   ],
+   "related": [
+    "mysore-kingdom",
+    "m-visvesvaraya",
+    "reservation",
+    "vidurashwatha-1938",
+    "mysuru-dasara"
+   ],
+   "start": 1884,
+   "end": 1940,
+   "facts": {
+    "Lived": "1884–1940; ruled 1902–1940",
+    "Field": "Ruler, reformer",
+    "Known as": "Nalvadi; Rajarshi (saintly king)",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Krishna Raja Wadiyar IV",
+     "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"
+    },
+    {
+     "title": "Wikipedia — Leslie Creery Miller",
+     "url": "https://en.wikipedia.org/wiki/Leslie_Creery_Miller"
+    },
+    {
+     "title": "Wikipedia — Society of the Kingdom of Mysore",
+     "url": "https://en.wikipedia.org/wiki/Society_of_the_Kingdom_of_Mysore"
+    },
+    {
+     "title": "Deccan Herald — A conqueror of hearts",
+     "url": "https://www.deccanherald.com/india/karnataka/a-conquerer-hearts-2337759"
+    },
+    {
+     "title": "The Quint — book excerpt, Abhinav Chandrachud, These Seats Are Reserved",
+     "url": "https://www.thequint.com/lifestyle/books/book-excerpt-these-seats-are-reserved-abhinav-chandrachud-india-affirmative-action-reservations-policy"
+    }
+   ],
+   "body": "He became Maharaja in 1895, while still a boy, and his mother ruled for him until 1902. *Nalvadi* means \"the fourth\". Gandhi called him a *Rajarshi*, a saintly king.\n\n## What changed in his time\n- **Power and water:** electric street lights in Bengaluru in 1905, and the Krishna Raja Sagara dam, with [[m-visvesvaraya]].\n- **Learning:** the University of Mysore, founded in 1916.\n- **Women and girls:** the *devadasi* system in temples was ended in 1909. Marriage of girls under eight was banned, and widows were offered scholarships.\n- **Assembly:** a second house, the Legislative Council, from 1907.\n\n## Reservation, early\nBrahmins held most government posts. Lingayat, Vokkaliga and other leaders protested, and in **1918** he set up a committee under Justice Leslie Miller. It proposed keeping up to two-thirds of lower posts and half of higher ones for non-Brahmins. The Maharaja accepted, and orders followed in 1921. It is one of India's early [[reservation]] policies. His Diwan, Visvesvaraya, disagreed and resigned.\n\n## A fair reading\nThe praise is well earned. He was also an unelected ruler and one of the richest men in the world, and the [[vidurashwatha-1938|1938 police firing]] happened in his reign.\n",
+   "linked_from": [
+    "karnataka",
+    "mysore-kingdom"
    ]
   },
   {
@@ -5272,9 +6493,12 @@
    ],
    "body": "K.V. Puttappa, writing as Kuvempu, was the first Kannada writer to win the **Jnanpith Award** (1967), for *Sri Ramayana Darshanam*. His ideal of *vishwa manava* ('universal human') rejected caste and religious divisions; his novels *Kanuru Heggaditi* and *Malegalalli Madumagalu* portray Malnad life. He wrote *Jaya Bharata Jananiya Tanujate*, [[karnataka]]'s state song. He was also Vice-Chancellor of the University of Mysore.\n",
    "linked_from": [
+    "d-r-bendre",
     "kannada",
     "kannada-rajyotsava",
-    "karnataka"
+    "karnataka",
+    "karnataka-ekikarana",
+    "shivaram-karanth"
    ]
   },
   {
@@ -5410,7 +6634,8 @@
    "body": "The Lambanis, also called Banjaras or Lambadis, were carriers who moved grain and salt across India with their cattle. Many now live in settlements called *tandas* in Karnataka, Telangana, Andhra Pradesh and Maharashtra.\n\n## The dress\n- **Phetiya:** a full, gathered skirt.\n- **Kanchali:** an embroidered, open-backed blouse.\n- **Head-cloth:** a long veil with a heavily worked border.\n\nReds and blues dominate, covered in geometric stitching and small mirrors.\n\n## What the pieces mean\nIn the accounts we found, **cowrie shells** stand for Lakshmi, goddess of prosperity, and **coins** are believed to ward off evil. Embroidered clothes and bags also formed part of a bride's trousseau. We have not found a reliable source for what the mirrors mean, so that is left open.\n\n## The craft\nAbout 14 kinds of stitch are used, along with patchwork. Women learn from older women, often sewing in groups. In Sandur, the Sandur Kushala Kala Kendra helps them sell their work, which earned a Geographical Indication in 2010.\n\n## A note on history\nWhere the community came from, and when it reached the Deccan, is debated. Accounts mention Rajasthan, and supply work for Mughal or Maratha armies.\n",
    "linked_from": [
     "karnataka",
-    "karnataka-clothing"
+    "karnataka-clothing",
+    "karnataka-languages"
    ]
   },
   {
@@ -5502,7 +6727,8 @@
    ],
    "body": "The name means 'great anointing of the head'. Priests and devotees climb a scaffold behind the statue and pour water, milk, sugarcane juice, saffron and other offerings over it.\n\n## Who Bahubali is\nIn [[jainism|Jain]] tradition Bahubali was a prince who defeated his brother Bharata in a contest for the kingdom. At the moment of victory he saw how empty it was, gave everything up, and stood in meditation so long that vines climbed his legs. The statue shows those vines.\n\n## The statue\nIt is cut from a single block of granite, 57 feet (17 m) high. It was commissioned by **Chavundaraya**, a minister and general of the Western Ganga kings. Dates given range from 981 to 983 CE.\n\n## What it represents\nA conqueror who chose to conquer himself: non-violence, letting go of possessions, and inner stillness. The figure is unclothed because he has given up everything.\n\n## The twelve-year cycle\nThe 2018 ceremony was described as the 88th since 981. Firm records of a regular cycle begin only in the late medieval period, so the earlier count is tradition.\n",
    "linked_from": [
-    "karnataka-festivals"
+    "karnataka-festivals",
+    "western-ganga-dynasty"
    ]
   },
   {
@@ -5548,6 +6774,7 @@
     "chhatrapati-shivaji-maharaj",
     "general-election-2024",
     "maratha-empire",
+    "rashtrakuta-empire",
     "savitribai-phule"
    ]
   },
@@ -5592,6 +6819,7 @@
     "gujarat",
     "indian-national-congress",
     "jainism",
+    "kamaladevi-chattopadhyay",
     "khadi"
    ]
   },
@@ -5686,6 +6914,7 @@
     "kambala",
     "karnataka",
     "karnataka-food",
+    "konkani",
     "udupi-cuisine"
    ]
   },
@@ -5763,6 +6992,7 @@
    ],
    "body": "[[chhatrapati-shivaji-maharaj]] was crowned in 1674 at Raigad. After long wars with Aurangzeb, the Marathas expanded across India under the **Peshwas** (chief ministers) of Pune, reaching Attock (now in Pakistan) in 1758. Defeat by Ahmad Shah Abdali at the **Third Battle of Panipat** (1761) checked their advance. The Marathas then operated as a confederacy and were finally defeated by the British in 1818.\n",
    "linked_from": [
+    "bijapur-sultanate",
     "chhatrapati-shivaji-maharaj"
    ]
   },
@@ -6125,7 +7355,8 @@
     "kasuti",
     "molakalmuru-saree",
     "mysore-peta",
-    "saree"
+    "saree",
+    "tipu-sultan"
    ]
   },
   {
@@ -6177,6 +7408,9 @@
    "linked_from": [
     "karnataka",
     "karnataka-festivals",
+    "karnataka-history",
+    "krishnaraja-wadiyar-iv",
+    "mysore-kingdom",
     "mysore-pak",
     "mysore-peta",
     "vijayanagara-empire"
@@ -6319,6 +7553,46 @@
     "trinamool-congress",
     "tvk",
     "union-government"
+   ]
+  },
+  {
+   "id": "keladi-nayakas",
+   "path": "content/history/dynasties-and-empires/karnataka/keladi-nayakas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Nayakas of Keladi",
+   "type": "dynasty-or-empire",
+   "summary": "Rulers of the Malnad and the coast after Vijayanagara, known for Shivappa Nayaka and Queen Chennamma.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Malnad"
+   ],
+   "related": [
+    "vijayanagara-empire",
+    "mysore-kingdom",
+    "kittur-chennamma"
+   ],
+   "start": 1500,
+   "end": 1763,
+   "facts": {
+    "Period": "1500–1763",
+    "Capital": "Keladi, then Ikkeri, then Bednur (Shivamogga district)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nayakas of Keladi",
+     "url": "https://en.wikipedia.org/wiki/Nayakas_of_Keladi"
+    }
+   ],
+   "body": "The Nayakas began as vassals of the [[vijayanagara-empire]] and became independent after its defeat in 1565. They held the hills *and* the ports below them, so they controlled the pepper trade.\n\n## People to know\n- **Shivappa Nayaka** (1645–1660) took the throne from his nephew, extended the kingdom to its widest, and reformed the land tax. Later British officials praised his system.\n- **Keladi Chennamma** (1672–1697) ruled as queen in a dangerous time. When Rajaram, Shivaji's son, was fleeing the Mughal emperor Aurangzeb's army, she sheltered him. She is still remembered in local stories. She is a different person from [[kittur-chennamma]], who lived more than a century later.\n\n## Trade and faith\nThe kingdom traded with the Portuguese, Dutch and English, and also fought the Portuguese. The Nayakas were Veerashaivas by faith.\n\n## What to see\nThe **Aghoreshwara temple at Ikkeri** and the **Rameshwara temple at Keladi**, in granite, mix Hoysala, Vijayanagara and local styles.\n\n## The end\nHyder Ali defeated them in 1763 and joined their land to the [[mysore-kingdom|Mysore kingdom]]. Another line, the Haleri rajas of Kodagu, was founded by a member of the Keladi family and lasted until 1834.\n",
+   "linked_from": [
+    "karnataka-history"
    ]
   },
   {
@@ -6476,6 +7750,56 @@
    "body": "On 22 April 2025, terrorists killed 26 people, mostly tourists, at **Pahalgam** in [[jammu-and-kashmir]]. On 7 May India struck nine sites in Pakistan and Pakistan-administered Kashmir that it said were linked to Lashkar-e-Taiba and Jaish-e-Mohammed. Pakistan responded with drones and shelling; India struck several Pakistani air bases. A ceasefire was agreed on 10 May.\n\nThe two governments' claims about damage and aircraft losses differ, and independent verification is limited — so this entry needs careful sourcing over time. ⚠\n",
    "linked_from": [
     "indian-air-force"
+   ]
+  },
+  {
+   "id": "pampa",
+   "path": "content/people/karnataka/pampa.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Pampa",
+   "type": "person",
+   "summary": "The 10th-century Jain poet who retold the Mahabharata with his own king as Arjuna.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "poet",
+    "Kannada",
+    "Jain"
+   ],
+   "related": [
+    "kannada",
+    "rashtrakuta-empire",
+    "jainism"
+   ],
+   "start": 902,
+   "end": 955,
+   "facts": {
+    "Lived": "902–955 (traditional)",
+    "Field": "Poet",
+    "Known as": "Adikavi, the first poet of Kannada",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Adikavi Pampa",
+     "url": "https://en.wikipedia.org/wiki/Adikavi_Pampa"
+    },
+    {
+     "title": "Deccan Herald — In the gardens of Banavasi (seen as a search summary)",
+     "url": "https://www.deccanherald.com/content/596311/in-gardens-banavasi.html"
+    }
+   ],
+   "body": "Pampa was a court poet of Arikesari II, a Chalukya chief of Vemulavada who served the [[rashtrakuta-empire]]. With Ponna and Ranna he is one of the \"three gems\" of classical [[kannada]].\n\n## Two books, two worlds\nBoth were written around 939 in *champu*, a mix of verse and prose.\n- **Adipurana:** the life of the first Jain Tirthankara. This was his religious work.\n- **Vikramarjuna Vijaya**, or *Pampa Bharata*: the Mahabharata, with Arjuna as its hero and his patron Arikesari compared to him throughout.\n\nSo the same poet wrote one book about giving up the world and another about winning it.\n\n## Why he still matters\nLater poets took his style as the model. His love for the land around Banavasi, where he says he would gladly be reborn even as a bee or a cuckoo, is among the best-known passages in Kannada.\n",
+   "linked_from": [
+    "banu-mushtaq",
+    "kannada",
+    "karnataka"
    ]
   },
   {
@@ -6656,6 +7980,52 @@
    ]
   },
   {
+   "id": "purandara-dasa",
+   "path": "content/people/karnataka/purandara-dasa.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Purandara Dasa",
+   "type": "person",
+   "summary": "The merchant turned singer who gave Carnatic music its first lessons.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "composer",
+    "bhakti"
+   ],
+   "related": [
+    "carnatic-music",
+    "kanaka-dasa",
+    "vijayanagara-empire",
+    "bhakti-movement"
+   ],
+   "start": 1484,
+   "end": 1564,
+   "facts": {
+    "Lived": "About 1484–1564 (birth year disputed)",
+    "Field": "Composer, saint",
+    "Known as": "Pitamaha (grandfather) of Carnatic music",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Purandara Dasa",
+     "url": "https://en.wikipedia.org/wiki/Purandara_Dasa"
+    }
+   ],
+   "body": "Every beginner in [[carnatic-music]] still starts with the graded exercises credited to him, the *saralis* and *alankaras*. He is remembered for setting out that order of learning.\n\n## The story\nHe was a rich dealer in gold, silver and jewels who gave everything away. He became a **Haridasa**, a singing servant of Vishnu, under the teacher Vyasatirtha at Hampi, in the time of the [[vijayanagara-empire]].\n\n## What he did\n- Put difficult ideas from Sanskrit texts into simple, singable [[kannada]].\n- Followed the **Dvaita** school of Madhvacharya, which holds that God and the soul are distinct.\n\n## What is uncertain\nHis son recorded his death in 1564. His birth is given as anywhere from about 1470 to 1494. He is credited with thousands of songs. We have not found a source that says how many can be shown to be his.\n",
+   "linked_from": [
+    "kanaka-dasa",
+    "kannada",
+    "karnataka"
+   ]
+  },
+  {
    "id": "rabindranath-tagore",
    "path": "content/people/rabindranath-tagore.md",
    "theme": "people",
@@ -6691,7 +8061,9 @@
     }
    ],
    "body": "Tagore wrote poems, novels, plays and over 2,000 songs (*Rabindra Sangeet*). *Gitanjali* won the **Nobel Prize in Literature in 1913**. He wrote *Jana Gana Mana* (India's national anthem) and *Amar Shonar Bangla* (Bangladesh's). He founded Visva-Bharati at Santiniketan, and returned his knighthood in protest after the Jallianwala Bagh massacre (1919). He was critical of narrow nationalism.\n",
-   "linked_from": []
+   "linked_from": [
+    "shivaram-karanth"
+   ]
   },
   {
    "id": "ragi-mudde",
@@ -6731,6 +8103,7 @@
    "body": "Ragi flour is stirred into boiling water until it forms a stiff dough, rolled into balls and eaten with *bassaru* or *soppu saaru* (greens curry). Traditionally the ball is not chewed but swallowed in pieces. It is filling, cheap and slow to digest — food for farm work. A Kannada saying: *ragi tinda manushya rogi aagolla* — 'one who eats ragi doesn't fall ill'.\n",
    "linked_from": [
     "jolada-rotti-oota",
+    "kanaka-dasa",
     "karnataka",
     "karnataka-food",
     "millets"
@@ -6818,6 +8191,66 @@
    ]
   },
   {
+   "id": "rani-abbakka",
+   "path": "content/people/karnataka/rani-abbakka.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Rani Abbakka of Ullal",
+   "type": "person",
+   "summary": "The Jain queen, or queens, of a small port who fought the Portuguese for decades.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "women",
+    "warrior",
+    "Jain",
+    "Tulu Nadu"
+   ],
+   "related": [
+    "kittur-chennamma",
+    "tulu",
+    "yakshagana",
+    "karnataka-freedom-struggle"
+   ],
+   "start": 1525,
+   "end": 1570,
+   "facts": {
+    "Lived": "16th century; dates disputed",
+    "Field": "Ruler",
+    "Known as": "Abhaya Rani, the fearless queen",
+    "Region": "Ullal, coastal [[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Abbakka Chowta",
+     "url": "https://en.wikipedia.org/wiki/Abbakka_Chowta"
+    },
+    {
+     "title": "Wikipedia — Ullal–Portuguese conflicts",
+     "url": "https://en.wikipedia.org/wiki/Ullal%E2%80%93Portuguese_conflicts"
+    },
+    {
+     "title": "Deccan Herald (2022) — The warrior queen of coast who terrified the Portuguese",
+     "url": "https://www.deccanherald.com/state/the-warrior-queen-of-coast-who-terrified-the-portuguese-1134367.html"
+    },
+    {
+     "title": "Swarajya (2015) — The admiral queen",
+     "url": "https://swarajyamag.com/magazine/the-admiral-queen"
+    }
+   ],
+   "body": "Ullal, near Mangaluru, was a small port that grew rich on pepper and cloth. The Portuguese wanted tribute from it. Abbakka, of the Chowta family, refused.\n\n## What is recorded\n- Portuguese expeditions against Ullal from the **1550s**. In 1568 they entered the town, and the general João Peixoto was killed in a counter-attack.\n- Alliances with the Zamorin of Calicut and with Deccan sultans.\n- An army and navy drawn from many communities, including Jains, Hindus and Muslims.\n\nSome accounts say her husband, from whom she had separated, helped the Portuguese, and that she died a prisoner, still resisting.\n\n## One queen or several?\nThe usual story gives one Abbakka a very long career. But the Italian traveller **Pietro della Valle** met a queen of Ullal in 1623, long after the first battles. Many writers therefore think there were **two or three queens** of the same name, whose deeds became one legend.\n\n## Remembered\nIn [[yakshagana]], in folk song and in [[daiva-kola]]. She is often called India's first woman freedom fighter. That is a tribute in today's language; she was defending her own port and its trade.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-freedom-struggle",
+    "tulu"
+   ]
+  },
+  {
    "id": "rani-lakshmibai",
    "path": "content/people/rani-lakshmibai.md",
    "theme": "people",
@@ -6854,6 +8287,55 @@
    "body": "After the British annexed Jhansi under the 'doctrine of lapse', Lakshmibai joined the [[revolt-of-1857]]. She defended Jhansi against Sir Hugh Rose's siege in 1858, escaped, helped capture Gwalior, and died fighting at Kotah-ki-Serai near Gwalior on 18 June 1858. The British commander himself called her the most dangerous of the rebel leaders.\n",
    "linked_from": [
     "revolt-of-1857"
+   ]
+  },
+  {
+   "id": "rashtrakuta-empire",
+   "path": "content/history/dynasties-and-empires/karnataka/rashtrakuta-empire.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Rashtrakuta Empire",
+   "type": "dynasty-or-empire",
+   "summary": "The Deccan power that fought for Kannauj, carved the Kailasa temple at Ellora and gave Kannada its oldest surviving book of poetics.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "maharashtra"
+   ],
+   "tags": [
+    "Karnataka",
+    "empire",
+    "Jain"
+   ],
+   "related": [
+    "badami-chalukyas",
+    "kalyani-chalukyas",
+    "kannada",
+    "jainism"
+   ],
+   "start": 753,
+   "end": 973,
+   "facts": {
+    "Period": "753–973",
+    "Capital": "Manyakheta (Malkhed, Kalaburagi district)",
+    "Founder": "Dantidurga"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rashtrakuta Empire",
+     "url": "https://en.wikipedia.org/wiki/Rashtrakuta_Empire"
+    }
+   ],
+   "body": "For two centuries, one of the strongest states in India was run from what is now Kalaburagi district, an area often left out of the story today.\n\n## The three-way fight\nThe Rashtrakutas, the Pratiharas of the north-west and the Palas of Bengal all wanted **Kannauj**, the key to the Ganga plain. Dhruva and his son Govinda III marched north and won, though they did not stay. An Arabic text of 851 counted the Rashtrakutas among the four main empires of the world.\n\n## The king who preferred books\n**Amoghavarsha I** came to the throne in 814 and made Manyakheta the capital. After putting down early revolts, he chose marriage alliances over campaigns. The *Kavirajamarga*, the oldest surviving [[kannada]] work on poetics, comes from his court and is linked with his name. He was a disciple of the Jain teacher Jinasena, and the mathematician Mahavira praised his rule.\n\n## Carved downwards\nThe **Kailasa temple at Ellora** (now in [[maharashtra]]) is a full temple cut out of a single hill, from the top down.\n\n## Faith\nHow Jain the dynasty was is debated: some historians see it only in the later kings, others all along. In practice the family supported both Jain and Hindu institutions.\n\n## The end\nA raid by the Paramaras of Malwa on Manyakheta broke the empire's standing. In 973 a vassal, Tailapa II, took over and founded the [[kalyani-chalukyas|later Chalukya line]].\n",
+   "linked_from": [
+    "badami-chalukyas",
+    "kalyana-karnataka",
+    "karnataka",
+    "karnataka-history",
+    "pampa",
+    "western-ganga-dynasty"
    ]
   },
   {
@@ -6898,7 +8380,58 @@
     "b-r-ambedkar",
     "caste",
     "census-2027",
-    "constitution-of-india"
+    "constitution-of-india",
+    "krishnaraja-wadiyar-iv"
+   ]
+  },
+  {
+   "id": "saalumarada-thimmakka",
+   "path": "content/people/karnataka/saalumarada-thimmakka.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Saalumarada Thimmakka",
+   "type": "person",
+   "summary": "The quarry worker who raised a road of banyan trees.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "environment",
+    "women"
+   ],
+   "related": [
+    "keres-tank-cascades",
+    "karnataka"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Lived": "Died 14 November 2025, at a stated age of 114",
+    "Field": "Environmentalist",
+    "Known as": "Vrukshamathe, mother of trees",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Saalumarada Thimmakka",
+     "url": "https://en.wikipedia.org/wiki/Saalumarada_Thimmakka"
+    },
+    {
+     "title": "The News Minute (Nov 2025) — Padma Shri environmentalist Saalumarada Thimmakka passes away at 114",
+     "url": "https://www.thenewsminute.com/news/padma-shri-environmentalist-saalumarada-thimmakka-passes-away-at-114"
+    },
+    {
+     "title": "The Tribune (Nov 2025) — Thimmakka dies at 114",
+     "url": "https://www.tribuneindia.com/news/india/padma-shri-awardee-saalumarada-thimmakka-dies-at-114"
+    }
+   ],
+   "body": "*Saalumarada* means \"row of trees\". The row is real: 385 banyans along about 4.5 km of road between **Hulikal and Kudur** in Ramanagara district.\n\n## How it began\nThimmakka never went to school and worked in a quarry. She and her husband Chikkaiah had no children, and she is said to have begun planting trees in place of them.\n\nThey grafted saplings from banyans near the village: ten in the first year, fifteen in the next, twenty in the third. They carried water to them in pails over several kilometres, and fenced them with thorns against cattle. Planting in the monsoon helped the young trees take hold.\n\n## Recognition\nThe National Citizen's Award in 1995 and the Padma Shri in 2019. The state now looks after the trees. When a road-widening plan threatened them in 2019, she asked the government to save them.\n\n## About her age\n114 is the age widely reported. Some sources put her birth around 1928, which would make her about 97. The trees do not depend on it.\n\nFor another tradition of looking after shared land and water, see [[keres-tank-cascades]].\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -6940,6 +8473,55 @@
    "linked_from": [
     "general-election-2024",
     "india-bloc"
+   ]
+  },
+  {
+   "id": "sangolli-rayanna",
+   "path": "content/people/karnataka/sangolli-rayanna.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Sangolli Rayanna",
+   "type": "person",
+   "summary": "The Kittur commander who kept fighting after his queen was captured.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "freedom fighter",
+    "warrior"
+   ],
+   "related": [
+    "kittur-chennamma",
+    "karnataka-freedom-struggle",
+    "freedom-struggle"
+   ],
+   "start": 1798,
+   "end": 1831,
+   "facts": {
+    "Lived": "1798–1831",
+    "Field": "Soldier, freedom fighter",
+    "Known as": "Krantiveera (heroic revolutionary)",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sangolli Rayanna",
+     "url": "https://en.wikipedia.org/wiki/Sangolli_Rayanna"
+    },
+    {
+     "title": "Wikipedia — KSR Bengaluru railway station",
+     "url": "https://en.wikipedia.org/wiki/KSR_Bengaluru_railway_station"
+    }
+   ],
+   "body": "Rayanna, from a Kuruba family of Sangolli village in Belagavi district, served in the army of [[kittur-chennamma]]. He was arrested after the 1824 rising and later released.\n\n## Why he fought again\nThe Company took most of his land as punishment and taxed the rest heavily. Many farmers around him were angry for the same reasons.\n\n## How\nIn **1829** he raised a force from the villages. They struck Company offices and treasuries, then moved on before a larger army could arrive. The aim was to put **Shivalingappa**, Chennamma's adopted son, on the throne of Kittur.\n\nHe was captured in April 1830 and hanged on **26 January 1831**, at the age of 32.\n\n## Remembered\n- There is a memorial to him in Sangolli, and the main railway station in Bengaluru carries his name.\n- By chance, his birthday, 15 August, and the date of his death, 26 January, are now India's two national days.\n- His life has been told in ballads and in two Kannada films (1967 and 2012).\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-freedom-struggle",
+    "kittur-chennamma"
    ]
   },
   {
@@ -7079,7 +8661,8 @@
    "linked_from": [
     "gujarat",
     "indian-national-congress",
-    "partition-of-india"
+    "partition-of-india",
+    "vidurashwatha-1938"
    ]
   },
   {
@@ -7203,6 +8786,62 @@
     "gowri-ganesha",
     "hinduism",
     "kadalekai-parishe"
+   ]
+  },
+  {
+   "id": "shivaram-karanth",
+   "path": "content/people/karnataka/shivaram-karanth.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Shivaram Karanth",
+   "type": "person",
+   "summary": "Novelist, Yakshagana reformer and environmentalist from the coast.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "writer",
+    "Kannada",
+    "environment"
+   ],
+   "related": [
+    "yakshagana",
+    "kuvempu",
+    "the-emergency",
+    "kannada"
+   ],
+   "start": 1902,
+   "end": 1997,
+   "facts": {
+    "Lived": "1902–1997",
+    "Field": "Writer, artist, environmentalist",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Shivaram Karanth",
+     "url": "https://en.wikipedia.org/wiki/Shivaram_Karanth"
+    },
+    {
+     "title": "Wikipedia — Chomana Dudi",
+     "url": "https://en.wikipedia.org/wiki/Chomana_Dudi"
+    },
+    {
+     "title": "Wikipedia — Marali Mannige",
+     "url": "https://en.wikipedia.org/wiki/Marali_Mannige"
+    },
+    {
+     "title": "Wikipedia — Mookajjiya Kanasugalu (film)",
+     "url": "https://en.wikipedia.org/wiki/Mookajjiya_Kanasugalu_(film)"
+    }
+   ],
+   "body": "Karanth wrote 47 novels, 31 plays, books on art, and encyclopaedias, and still found time to dance, travel and argue with governments.\n\n## Start here\n- ***Chomana Dudi*** (\"Choma's Drum\"): an \"untouchable\" farm worker's one wish is to farm his own land, and society will not let him. The 1975 film of it won him a National Award for best story.\n- ***Marali Mannige*** (\"Return to the Soil\"): three generations of a coastal family.\n- ***Mookajjiya Kanasugalu*** (\"Mookajji's Visions\"): a grandmother who sees the past and questions belief itself. It won the **Jnanpith Award**.\n\n## Yakshagana\nHe studied [[yakshagana]] closely, wrote two books on it, and worked to renew it as an art for the modern stage.\n\n## Conscience\nHe returned his Padma Bhushan in protest at [[the-emergency]]. In later life he campaigned for the environment. The historian Ramachandra Guha compared him to [[rabindranath-tagore|Tagore]].\n\nHis home at Puttur is now a museum and park, *Balavana*.\n",
+   "linked_from": [
+    "karnataka"
    ]
   },
   {
@@ -7362,7 +9001,9 @@
    ],
    "body": "Mokshagundam Visvesvaraya designed automatic flood gates and flood protection for Hyderabad, and as chief engineer and then **Diwan of Mysore** (1912–1918) built the **Krishna Raja Sagara (KRS) dam**, and founded or helped found the Mysore Iron and Steel Works at Bhadravati, the University of Mysore and the State Bank of Mysore. He was awarded the Bharat Ratna in 1955. His birthday, 15 September, is Engineers' Day in India.\n",
    "linked_from": [
-    "karnataka"
+    "karnataka",
+    "krishnaraja-wadiyar-iv",
+    "mysore-kingdom"
    ]
   },
   {
@@ -7446,7 +9087,8 @@
    ],
    "body": "Bose was twice Congress president (1938, 1939) but resigned after differences with Gandhi. He escaped house arrest in 1941, sought help from Germany and then Japan, and in 1943 took command of the **Indian National Army (Azad Hind Fauj)** in South-East Asia, with the slogan 'Delhi Chalo'. The INA fought alongside Japan in Burma and north-east India. The 1945–46 trials of INA officers at the Red Fort caused nationwide protest.\n\nOfficial inquiries concluded he died after a plane crash in Taiwan in August 1945; some Indians still dispute this. His birthday, 23 January, is *Parakram Divas*.\n",
    "linked_from": [
-    "freedom-struggle"
+    "freedom-struggle",
+    "k-m-cariappa"
    ]
   },
   {
@@ -7575,7 +9217,8 @@
     "eighth-schedule-languages",
     "kannada",
     "tamil-nadu",
-    "thirukkural"
+    "thirukkural",
+    "tulu"
    ]
   },
   {
@@ -7714,6 +9357,7 @@
    "linked_from": [
     "andhra-pradesh",
     "indian-national-congress",
+    "krishnadevaraya",
     "ugadi"
    ]
   },
@@ -7759,8 +9403,12 @@
    "linked_from": [
     "hindi",
     "kannada",
+    "karnataka-languages",
+    "kodava-takk",
+    "konkani",
     "sanskrit",
-    "tamil"
+    "tamil",
+    "tulu"
    ]
   },
   {
@@ -7796,7 +9444,8 @@
    "body": "On 25 June 1975, after the Allahabad High Court voided Indira Gandhi's election and amid a mass movement led by **Jayaprakash Narayan**, a national emergency was declared under Article 352. Elections were postponed, opposition leaders jailed, the press censored, and a forced sterilisation drive carried out. In the March 1977 election the Congress was defeated and the Janata Party formed India's first non-Congress government. The 44th Amendment (1978) made it much harder to declare an emergency again.\n",
    "linked_from": [
     "indian-national-congress",
-    "republic-of-india"
+    "republic-of-india",
+    "shivaram-karanth"
    ]
   },
   {
@@ -7840,12 +9489,147 @@
     "ganesha",
     "indian-national-congress",
     "jawaharlal-nehru",
+    "karnataka-freedom-struggle",
     "khadi",
     "kittur-chennamma",
     "mahatma-gandhi",
     "partition-of-india",
     "rabindranath-tagore",
-    "subhas-chandra-bose"
+    "sangolli-rayanna",
+    "subhas-chandra-bose",
+    "vidurashwatha-1938"
+   ]
+  },
+  {
+   "id": "karnataka-freedom-struggle",
+   "path": "content/history/movements/karnataka/karnataka-freedom-struggle.md",
+   "theme": "history",
+   "folder": "movements/karnataka",
+   "title": "The freedom struggle in Karnataka",
+   "type": "movement",
+   "summary": "From Kittur in 1824 to Mysore Chalo in 1947: battles against the Company, and later against police rule in a princely state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "freedom struggle"
+   ],
+   "related": [
+    "freedom-struggle",
+    "kittur-chennamma",
+    "sangolli-rayanna",
+    "vidurashwatha-1938",
+    "karnataka-ekikarana"
+   ],
+   "start": 1824,
+   "end": 1948,
+   "facts": {
+    "Period": "1824–1948",
+    "Leaders": "[[kittur-chennamma]], [[sangolli-rayanna]], T. Siddalingaiah, K.C. Reddy and many villagers"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald (2022) — Mysore's distinct path to independence",
+     "url": "https://www.deccanherald.com/india/karnataka/mysores-distinct-path-to-independence-1137144.html"
+    },
+    {
+     "title": "The Federal (2024) — The forgotten villages of Karnataka that fought, and died, for freedom",
+     "url": "https://thefederal.com/category/features/the-forgotten-villages-of-karnataka-that-fought-and-died-for-freedom-138537"
+    },
+    {
+     "title": "The Federal (2023) — Issuru uprising",
+     "url": "https://thefederal.com/category/features/issuru-uprising-how-a-karnataka-village-declared-independence-from-the-british-raj-in-1942-94150"
+    },
+    {
+     "title": "Wikipedia — Unification of Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Karnataka"
+    }
+   ],
+   "body": "There was no single \"Karnataka\" then. People lived under Bombay, Madras, Kodagu, the Nizam or the Maharaja of Mysore, so the struggle was different in each place.\n\n## Early risings\n- **Coast, 16th century:** [[rani-abbakka]] of Ullal against the Portuguese.\n- **Kittur, 1824–1831:** [[kittur-chennamma]], then [[sangolli-rayanna]].\n\n## With the Congress\n**Belagavi, 1924:** Gandhi presided over the Congress session here. The first conference for [[karnataka-ekikarana|uniting Karnataka]] met at the same place.\n\n## In Mysore: the flag\nCongress policy had been to stay out of princely states, and Gandhi respected the Maharaja. That changed in 1938.\n- **Shivapura, April 1938:** Congress workers raised the flag near Maddur in spite of a ban. The flag post was a tall areca palm, carried in on bullock carts so that it would not touch the ground. Women sat around it to guard it.\n- **[[vidurashwatha-1938|Vidurashwatha]], 25 April 1938:** police fired on a crowd that had gathered to do the same.\n\n## A village declares independence\nDuring Quit India in 1942, **Issuru** in Shivamogga district refused to pay revenue and announced its own government. Accounts say teenagers held its offices. A clash with officials followed, and five men were hanged in March 1943.\n\n## Freedom came in parts\n- **15 August 1947:** British-ruled districts.\n- **September 1947:** *Mysore Chalo*, a campaign for an elected government in Mysore.\n- **17 September 1948:** Bidar, Kalaburagi and Raichur, when Indian forces ended the Nizam's rule. The day is still marked there. See [[kalyana-karnataka]].\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-history",
+    "kittur-chennamma",
+    "rani-abbakka",
+    "sangolli-rayanna",
+    "vidurashwatha-1938"
+   ]
+  },
+  {
+   "id": "karnataka-languages",
+   "path": "content/land-and-people/languages/karnataka/karnataka-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/karnataka",
+   "title": "The languages of Karnataka",
+   "type": "language",
+   "summary": "Two in three people speak Kannada at home. The rest speak Urdu, Telugu, Tamil, Marathi, Tulu, Konkani, Kodava and many more.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "overview"
+   ],
+   "related": [
+    "kannada",
+    "tulu",
+    "konkani",
+    "kodava-takk",
+    "eighth-schedule-languages"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Mostly Dravidian; Urdu, Marathi, Konkani and Lambani are Indo-Aryan",
+    "Script(s)": "Mainly Kannada",
+    "Spoken mainly in": "[[karnataka]]",
+    "Classical status": "[[kannada]], 2008"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ethnic groups in Karnataka (2011 Census figures)",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_groups_in_Karnataka"
+    },
+    {
+     "title": "Wikipedia — Karnataka",
+     "url": "https://en.wikipedia.org/wiki/Karnataka"
+    },
+    {
+     "title": "Wikipedia — Deccani language",
+     "url": "https://en.wikipedia.org/wiki/Deccani_language"
+    },
+    {
+     "title": "Wikipedia — Beary dialect",
+     "url": "https://en.wikipedia.org/wiki/Beary_Bashe"
+    },
+    {
+     "title": "The News Minute (18 Sep 2026) — Karnataka cabinet approves Tulu as an additional official language",
+     "url": "https://www.thenewsminute.com/karnataka/celebrations-as-karnataka-cabinet-approves-tulu-as-an-additional-official-language"
+    },
+    {
+     "title": "News Karnataka (23 Sep 2026) — Tulu status sparks Urdu, Kodava language demands",
+     "url": "https://newskarnataka.com/udupi/tulu-status-sparks-urdu-kodava-language-demands/23092026/"
+    },
+    {
+     "title": "Wikipedia — Lambadi",
+     "url": "https://en.wikipedia.org/wiki/Lambadi"
+    }
+   ],
+   "body": "Borders were drawn around languages in 1956, but people never fit neatly inside them.\n\n## Mother tongues, 2011 Census\n| Language | Share of the state | Where you hear it |\n|---|---|---|\n| [[kannada]] | about 66.5% | Everywhere, in very different regional forms |\n| Urdu, often as Deccani | about 10.8% | The north, Bengaluru and most towns |\n| Telugu | about 5.8% | The eastern border and Bengaluru |\n| Tamil | about 3.5% | Bengaluru and the south-east |\n| Marathi | about 3.4% | Belagavi and the northern border |\n| [[tulu]] | about 2.6% | Dakshina Kannada and Udupi |\n| [[konkani]] | about 1.3% | The coast |\n| [[kodava-takk]] | under 0.2% | Kodagu |\n\nThe figures are from summaries of the census, not the official tables, and are 15 years old. [[census-2027]] will replace them.\n\n## Smaller languages worth knowing\n- **Beary (Byari)**, spoken by the Muslim community of the same name on the coast, is close to Malayalam with a strong Tulu influence. The state set up a Beary academy in 2007.\n- **Lambani**, spoken by the community in [[lambani-dress]], is related to the languages of Rajasthan.\n- **Deccani** grew under the [[bijapur-sultanate|Deccan sultanates]] and shaped early Urdu literature.\n\n## A living argument\nOn 18 September 2026 the state cabinet made [[tulu]] an additional administrative language in two coastal districts. Speakers of Urdu, Kodava and Lambani then asked for more recognition too. Kannada stays the state's main official language.\n",
+   "linked_from": [
+    "bijapur-sultanate",
+    "kannada",
+    "karnataka",
+    "kodava-takk",
+    "konkani",
+    "tulu"
    ]
   },
   {
@@ -7962,6 +9746,76 @@
    ]
   },
   {
+   "id": "tipu-sultan",
+   "path": "content/people/karnataka/tipu-sultan.md",
+   "theme": "people",
+   "folder": "karnataka",
+   "title": "Tipu Sultan",
+   "type": "person",
+   "summary": "Ruler of Mysore who died fighting the British, and the most argued-over figure in Karnataka's history.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "ruler",
+    "contested history"
+   ],
+   "related": [
+    "anglo-mysore-wars",
+    "mysore-kingdom",
+    "mysore-silk",
+    "karnataka-history"
+   ],
+   "start": 1751,
+   "end": 1799,
+   "facts": {
+    "Lived": "1751–1799; ruled 1782–1799",
+    "Field": "Ruler, military commander",
+    "Known as": "Tiger of Mysore",
+    "Region": "[[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tipu Sultan",
+     "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+    },
+    {
+     "title": "Deccan Herald — Tipu's legacy: politics, misreading",
+     "url": "https://www.deccanherald.com/opinion/tipus-legacy-politics-misreading-2031343"
+    },
+    {
+     "title": "The Asian Age (2017) — Unfair to call Tipu a tyrant, says Irfan Habib",
+     "url": "https://www.pressreader.com/india/the-asian-age/20171030/282359744968043"
+    },
+    {
+     "title": "Business Standard (2015) — Tipu Sultan: religious zealot or nationalist hero?",
+     "url": "https://www.business-standard.com/article/current-affairs/tipu-sultan-religious-zealot-or-nationalist-hero-115111300357_1.html"
+    },
+    {
+     "title": "The Wire — excerpt from Kate Brittlebank, Tiger: The Life of Tipu Sultan (seen as a search summary)",
+     "url": "https://thewire.in/books/tipu-sultan-kate-brittlebank-excerpt"
+    },
+    {
+     "title": "Business Standard (2016) — Tipu Sultan in the 21st century (review; seen as a search summary)",
+     "url": "https://www.business-standard.com/article/beyond-business/tipu-sultan-in-the-21st-century-116091501297_1.html"
+    },
+    {
+     "title": "Wikipedia — Captivity of Mangalorean Catholics at Seringapatam",
+     "url": "https://en.wikipedia.org/wiki/Captivity_of_Mangalorean_Catholics_at_Seringapatam"
+    }
+   ],
+   "body": "Few people here are seen so differently by different communities. This page sets out the record and the disagreement.\n\n## Broadly agreed\n- He fought the East India Company in three of the four [[anglo-mysore-wars]] and was killed defending Srirangapatna on 4 May 1799.\n- He developed iron-cased rockets, and brought in new coins, a calendar and a land revenue system. The [[mysore-silk]] industry is traced to his time.\n- Hindus held high office under him, including Purnaiya.\n- His campaigns in **Kodagu** and Malabar were harsh, and included mass captivity and conversions. **Catholics of Mangaluru** were also marched to Srirangapatna as captives. Estimates run from 30,000 to 80,000, and many did not survive.\n\n## The evidence people point to\n| Seen as tolerant | Seen as a persecutor |\n|---|---|\n| 34 deeds of gifts to temples, and silver still kept at Nanjangud and Melkote | Kodava memory of families killed, captured and converted |\n| About 30 letters in Kannada with the Sringeri matha, which he helped after a Maratha raid in 1791 | His own letter claiming 40,000 Kodava prisoners \"raised to the honour of Islam\" |\n| | At Melkote, Iyengars are said not to celebrate Deepavali, in mourning for killings blamed on him |\n\n## Where historians differ\n- **Irfan Habib and Mohibbul Hasan** warn that the harshest accounts were written by British officers who had fought him. Hasan doubts the numbers for Kodagu.\n- **Others** answer that his own letters and community memory cannot be put down to British propaganda.\n- **Kate Brittlebank**, his biographer, says his gifts to temples, dargahs and mosques are well documented. She reads the punishment of Kodavas, Nairs and Christians as political: he saw them as siding with his enemies. That explains the violence; it does not make it less.\n\n## In politics now\nThe Congress government began an official *Tipu Jayanti* in 2015. There were violent protests, with deaths, in Kodagu that year. The BJP government ended it in 2019. Each side accuses the other of using him for votes.\n",
+   "linked_from": [
+    "anglo-mysore-wars",
+    "karnataka",
+    "mysore-kingdom"
+   ]
+  },
+  {
    "id": "tripura",
    "path": "content/land-and-people/states/tripura.md",
    "theme": "land-and-people",
@@ -8002,6 +9856,73 @@
    "body": "A former princely kingdom almost surrounded by Bangladesh.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "cpi-m"
+   ]
+  },
+  {
+   "id": "tulu",
+   "path": "content/land-and-people/languages/karnataka/tulu.md",
+   "theme": "land-and-people",
+   "folder": "languages/karnataka",
+   "title": "Tulu",
+   "type": "language",
+   "summary": "The Dravidian language of the coast around Mangaluru and Udupi, made an additional administrative language there in September 2026.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka",
+    "kerala"
+   ],
+   "tags": [
+    "Karnataka",
+    "Dravidian",
+    "Tulu Nadu"
+   ],
+   "related": [
+    "karnataka-languages",
+    "daiva-kola",
+    "kambala",
+    "yakshagana",
+    "rani-abbakka"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian (southern)",
+    "Script(s)": "Kannada today; Tigalari historically",
+    "Spoken mainly in": "Dakshina Kannada and Udupi ([[karnataka]]), Kasaragod ([[kerala]])",
+    "Classical status": "None; not in the Eighth Schedule (as of Dec 2026)",
+    "Speakers": "About 1.85 million (Census 2011)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tulu language",
+     "url": "https://en.wikipedia.org/wiki/Tulu_language"
+    },
+    {
+     "title": "The News Minute (18 Sep 2026) — Karnataka cabinet approves Tulu as an additional official language",
+     "url": "https://www.thenewsminute.com/karnataka/celebrations-as-karnataka-cabinet-approves-tulu-as-an-additional-official-language"
+    },
+    {
+     "title": "News Karnataka (23 Sep 2026) — Tulu status sparks Urdu, Kodava language demands",
+     "url": "https://newskarnataka.com/udupi/tulu-status-sparks-urdu-kodava-language-demands/23092026/"
+    },
+    {
+     "title": "Udayavani (20 Sep 2026) — Tulu gets official status",
+     "url": "https://udayavani.com/karnataka/tulu-gets-official-status-paving-way-for-eighth-schedule-inclusion-725810?lang=en"
+    },
+    {
+     "title": "Wikipedia — Paddana",
+     "url": "https://en.wikipedia.org/wiki/Paddanas"
+    }
+   ],
+   "body": "Tulu branched off early from its Dravidian relatives. It has tenses that [[kannada]] and [[tamil]] do not, such as a one-word \"had done\". Some linguists place the split nearly 2,500 years ago.\n\n## A literature you hear\nMuch of Tulu's great literature is sung, not written. **Paddanas** are long story-songs about heroes and spirits, such as the twins **Koti and Chennayya** and the woman **Siri**. They are sung during [[daiva-kola]] and at work in the fields.\n\nIt was written too. The **Tigalari** script appears in old inscriptions and in two 17th-century epics. Most people now write Tulu in Kannada letters, and there is an effort to teach the older script again.\n\n## One region, many tongues\nIn **Tulu Nadu**, a person may speak Tulu, [[konkani]] or Beary at home, Kannada at school and English at work.\n\n## Official at last, in two districts\n- **18 September 2026:** the state cabinet approved Tulu as Karnataka's second additional language for administration, in **Dakshina Kannada and Udupi only**, with ₹82 lakh a year for translation and training.\n- The proposal had support across parties. The previous BJP government set up the expert committee under Mohan Alva; the Congress government acted on it.\n- **Next demand:** a place in the Constitution's [[eighth-schedule-languages|Eighth Schedule]]. Only the Union government can take that forward.\n",
+   "linked_from": [
+    "karnataka",
+    "karnataka-languages",
+    "kodava-takk",
+    "konkani",
+    "rani-abbakka"
    ]
   },
   {
@@ -8052,6 +9973,7 @@
    "body": "Udupi cooking grew around the Sri Krishna Matha, founded by the philosopher Madhvacharya in the 13th century. Shivalli Brahmin cooks prepared food to offer to Krishna, and then to feed pilgrims.\n\n## Food as offering\n- What is cooked is first offered to the deity, then eaten as *prasada*.\n- During **Chaturmasya**, a four-month vow, certain ingredients are given up in turn. Cooking around those limits may be one reason the cuisine is so inventive.\n- In the traditional full meal, dishes are served in a set order, each on its own spot on a plantain leaf. Everyone starts and finishes together, calling out \"Govinda\", a name of [[vishnu]].\n\n## Was the dosa born here?\nOften claimed, not settled. The masala dosa is believed to have come from adding a potato filling to feed large numbers of pilgrims, and the writer P. Thankappan Nair places the dosa's origin in Udupi. Others trace it elsewhere in the south.\n\n## From temple to restaurant\nCooks trained in this tradition opened small vegetarian \"Udupi hotels\" in other cities. That is how idli, dosa and vada became everyday food far beyond the south.\n\nNot all food in the Udupi area is vegetarian: for the fish and chicken dishes next door, see [[mangalorean-food]].\n",
    "linked_from": [
     "bisi-bele-bath",
+    "kanaka-dasa",
     "karnataka",
     "karnataka-food",
     "mangalorean-food"
@@ -8316,10 +10238,14 @@
    ],
    "body": "The *vachanas* ('sayings') were written by the **sharanas** — saints of the Lingayat/Virashaiva movement around [[basavanna]] in Kalyana (north Karnataka). They used everyday [[kannada]], not Sanskrit, and spoke for direct devotion to Shiva, the dignity of work (*kayakave kailasa* — 'work is worship'), and against caste and gender hierarchy. Many authors were artisans, and many were women, such as **Akka Mahadevi**. The *Anubhava Mantapa* is remembered as a hall where sharanas of all backgrounds debated.\n",
    "linked_from": [
+    "akka-mahadevi",
+    "banu-mushtaq",
     "basavanna",
     "bhakti-movement",
+    "kalyani-chalukyas",
     "kannada",
-    "karnataka"
+    "karnataka",
+    "karnataka-history"
    ]
   },
   {
@@ -8403,6 +10329,56 @@
    ]
   },
   {
+   "id": "vidurashwatha-1938",
+   "path": "content/history/events/karnataka/vidurashwatha-1938.md",
+   "theme": "history",
+   "folder": "events/karnataka",
+   "title": "Vidurashwatha firing",
+   "type": "event",
+   "summary": "On 25 April 1938 police in princely Mysore fired on villagers gathered to raise the Congress flag.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "freedom struggle"
+   ],
+   "related": [
+    "karnataka-freedom-struggle",
+    "mysore-kingdom",
+    "freedom-struggle"
+   ],
+   "start": 1938,
+   "end": null,
+   "facts": {
+    "Date": "25 April 1938",
+    "Where": "Vidurashwatha, near Gauribidanur (Chikkaballapur district)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vidurashwatha massacre",
+     "url": "https://en.wikipedia.org/wiki/Vidurashwatha_massacre"
+    },
+    {
+     "title": "The Federal (2024) — The forgotten villages of Karnataka that fought, and died, for freedom",
+     "url": "https://thefederal.com/category/features/the-forgotten-villages-of-karnataka-that-fought-and-died-for-freedom-138537"
+    },
+    {
+     "title": "ETV Bharat (2021) — The tale of Vidurashwatha firing and flag satyagraha",
+     "url": "https://etvbharat.com/english/bharat/the-tale-of-vidurashwatha-firing-and-flag-satyagraha-in-karnataka/na20210815060547097"
+    }
+   ],
+   "body": "Two weeks after the flag was raised at Shivapura, people from nearby villages came to do the same at Vidurashwatha. Gatherings had been banned. Police charged with sticks, some in the crowd threw stones, and the police opened fire. The place was enclosed with a narrow way out, so people could not escape.\n\n## How many died?\nThis is still disputed, so it is worth stating both figures:\n- **About 10**, according to the government of the time.\n- **32 or 33**, according to local records and later accounts.\n\nReports put the shots fired at 90 or more.\n\n## What changed\n- Vallabhbhai Patel and J.B. Kripalani were sent to look into it.\n- An agreement between [[sardar-vallabhbhai-patel|Patel]] and the Diwan, Mirza Ismail, allowed the Congress flag to be flown in Mysore.\n- A historian quoted by ETV Bharat says it also changed Gandhi's mind about keeping the struggle out of the princely states.\n\nIt is often called the Jallianwala Bagh of the South. A memorial and museum stand at the site.\n",
+   "linked_from": [
+    "karnataka-freedom-struggle",
+    "krishnaraja-wadiyar-iv",
+    "mysore-kingdom"
+   ]
+  },
+  {
    "id": "vijayanagara-empire",
    "path": "content/history/dynasties-and-empires/vijayanagara-empire.md",
    "theme": "history",
@@ -8420,7 +10396,12 @@
    "tags": [
     "empire"
    ],
-   "related": [],
+   "related": [
+    "krishnadevaraya",
+    "bijapur-sultanate",
+    "hoysala-kingdom",
+    "karnataka-history"
+   ],
    "start": 1336,
    "end": 1646,
    "facts": {
@@ -8434,13 +10415,20 @@
      "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
     }
    ],
-   "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under **Krishnadevaraya** (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
+   "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under [[krishnadevaraya]] (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
    "linked_from": [
+    "bijapur-sultanate",
     "carnatic-music",
+    "hoysala-kingdom",
     "karnataka",
+    "karnataka-history",
+    "keladi-nayakas",
     "kempegowda",
+    "krishnadevaraya",
+    "mysore-kingdom",
     "mysore-silk",
-    "mysuru-dasara"
+    "mysuru-dasara",
+    "purandara-dasa"
    ]
   },
   {
@@ -8571,6 +10559,48 @@
    ]
   },
   {
+   "id": "western-ganga-dynasty",
+   "path": "content/history/dynasties-and-empires/karnataka/western-ganga-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/karnataka",
+   "title": "Western Gangas",
+   "type": "dynasty-or-empire",
+   "summary": "Rulers of south Karnataka for some 650 years, remembered for Jain patronage and the great statue at Shravanabelagola.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "karnataka"
+   ],
+   "tags": [
+    "Karnataka",
+    "Jain"
+   ],
+   "related": [
+    "jainism",
+    "mahamastakabhisheka",
+    "kadamba-dynasty",
+    "rashtrakuta-empire"
+   ],
+   "start": 350,
+   "end": 1004,
+   "facts": {
+    "Period": "About 350–1004",
+    "Capital": "Kolar, then Talakadu on the Kaveri"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Western Ganga dynasty",
+     "url": "https://en.wikipedia.org/wiki/Western_Ganga_dynasty"
+    }
+   ],
+   "body": "The Gangas were independent for about two centuries. After that they survived by choosing the right overlord: first the [[badami-chalukyas]], then the [[rashtrakuta-empire|Rashtrakutas]], whom they had resisted for a century. They are called \"Western\" to tell them apart from the Eastern Gangas of Odisha.\n\n## What they left\n- **Bahubali at Shravanabelagola.** The statue, cut from a single rock, is credited to **Chavundaraya**, a minister and commander. It is still the centre of the [[mahamastakabhisheka]].\n- **Early Kannada prose.** Chavundaraya also wrote the *Chavundaraya Purana* (978).\n- **A lost book on elephants.** King Shivamara II is said to have written a Kannada work on managing them, around 800. War elephants were a serious branch of the state, with their own commander.\n- **Hero stones.** Fallen fighters were remembered with carved stones, and their families were given support to look after them.\n\n## Faith\nThe Gangas supported several faiths but are best known as patrons of [[jainism]].\n\n## The end\nThe Cholas defeated them around 1000. The south then became a borderland until the [[hoysala-kingdom|Hoysalas]] pushed the Cholas back.\n",
+   "linked_from": [
+    "kadamba-dynasty",
+    "karnataka-history"
+   ]
+  },
+  {
    "id": "karnataka-clothing",
    "path": "content/traditions/textiles-and-clothing/karnataka/karnataka-clothing.md",
    "theme": "traditions",
@@ -8621,6 +10651,7 @@
    "body": "Traditional dress in Karnataka can tell you where someone is from, what work their community did, and what the occasion is.\n\n## By region\n| Where | What | What it carries |\n|---|---|---|\n| North (Bagalkot, Dharwad) | [[ilkal-saree]] with [[kasuti]] | Temples, chariots and the tulsi plant, stitched and woven by hand |\n| Chitradurga | [[molakalmuru-saree]] | Silk with temple-edged borders |\n| Mysuru | [[mysore-silk]], [[mysore-peta]] | The court: plain richness and honour |\n| Kodagu | [[kodava-dress]] | A farming and warrior people |\n| Ballari and the *tandas* | [[lambani-dress]] | A travelling community's wealth and protection, worn on the body |\n| Udupi coast | Udupi cotton saree | Light checked cotton for a humid coast; GI tag in 2016 |\n\n## Common threads\n- **Marriage.** Certain pieces belong to weddings: the black *Chandrakali* saree with kasuti, the bridal *Giri Kumkum* red of Ilkal, and the Kodava *pathak* pendant.\n- **Work.** The Kodava saree's pleats sit at the back, which is said to make field work easier.\n- **Honour.** Placing a shawl and a [[mysore-peta|peta]] on a guest is a formal mark of respect.\n\n## The people who make it\nThe state's handloom department counted about 40,000 handlooms, as reported in 2024. Many weaving families combine old designs with ones that sell better, so what is called traditional keeps changing.\n",
    "linked_from": [
     "ilkal-saree",
+    "kamaladevi-chattopadhyay",
     "karnataka",
     "kasuti",
     "kodava-dress",
@@ -8666,7 +10697,10 @@
    "body": "Yakshagana combines music, dance, improvised dialogue and spectacular costume to tell stories from the Ramayana, Mahabharata and Puranas. The **Bhagavata** (singer-director) leads with songs, accompanied by the *chende* and *maddale* drums; actors improvise speeches in [[kannada]] (and Tulu). Performances traditionally ran from dusk to dawn in the open, during the dry season, by troupes (*melas*) attached to temples. There are two main styles: *Tenkutittu* (southern) and *Badagutittu* (northern).\n",
    "linked_from": [
     "daiva-kola",
-    "karnataka"
+    "karnataka",
+    "rani-abbakka",
+    "shivaram-karanth",
+    "tulu"
    ]
   },
   {

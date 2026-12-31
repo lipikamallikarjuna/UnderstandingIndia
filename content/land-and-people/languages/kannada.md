@@ -5,7 +5,7 @@ summary: The Dravidian language of Karnataka, with inscriptions from about the 5
 status: secondary
 updated: 2026-12-18
 tags: [Dravidian, classical language]
-related: [eighth-schedule-languages]
+related: [eighth-schedule-languages, karnataka-languages, karnataka-ekikarana]
 states: [karnataka]
 facts:
   Family: Dravidian
@@ -20,6 +20,6 @@ sources:
 
 Kannada belongs to the **Dravidian** family, alongside [[tamil]], Telugu and Malayalam. The Halmidi inscription (about 450 CE) is often cited as the earliest full Kannada inscription; the *Kavirajamarga* (9th century) is the oldest surviving work on poetics.
 
-**Literary landmarks:** Pampa, Ranna and Ponna (the 'three gems' of the 10th century); the 12th-century [[vachana-sahitya]] of [[basavanna]] and Akka Mahadevi; the Haridasa songs of Purandara Dasa and Kanaka Dasa; and modern writers such as [[kuvempu]]. Kannada writers have won eight Jnanpith Awards — among the most for any Indian language.
+**Literary landmarks:** [[pampa]], Ranna and Ponna (the 'three gems' of the 10th century); the 12th-century [[vachana-sahitya]] of [[basavanna]] and [[akka-mahadevi]]; the Haridasa songs of [[purandara-dasa]] and [[kanaka-dasa]]; and modern writers such as [[kuvempu]]. Kannada writers have won eight Jnanpith Awards — among the most for any Indian language.
 
 It was declared a **classical language** by the Government of India in 2008.
