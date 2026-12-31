@@ -1,7 +1,7 @@
 // A small Markdown renderer: headings, paragraphs, lists, tables, quotes,
 // bold/italic/code, links, and [[entry-id]] / [[entry-id|text]] links between entries.
 (function () {
-  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function inline(s, titles) {
     s = esc(s);
     s = s.replace(/`([^`]+)`/g, "<code>$1</code>");

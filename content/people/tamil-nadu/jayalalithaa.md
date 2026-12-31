@@ -1,7 +1,7 @@
 ---
 title: J. Jayalalithaa
 type: person
-summary: An actress who fought her way through a hostile Assembly to become *Amma*, six times sworn in.
+summary: An actress who fought her way through a hostile Assembly to become "Amma", six times sworn in.
 status: secondary
 updated: 2026-12-31
 region: South

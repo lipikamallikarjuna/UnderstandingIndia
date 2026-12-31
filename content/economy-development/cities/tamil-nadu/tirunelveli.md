@@ -13,7 +13,7 @@ facts:
   Known for: Tirunelveli halwa, Nellaiappar temple, the Thamirabarani river
 sources:
   - Wikipedia — Tirunelveli — https://en.wikipedia.org/wiki/Tirunelveli
-  - Wikipedia — Pattamadai — https://en.wikipedia.org/wiki/Pattamadai
+  - Wikipedia — Pattamadai Mat — https://en.wikipedia.org/wiki/Pattamadai_Mat
 ---
 
 The town grew up on the **Thamirabarani**, one of the few rivers that begins and ends within the state and runs most of the year. The [[pandya-dynasty|Pandyas]] endowed its Nellaiappar temple, where stone pillars give out musical notes when tapped.
