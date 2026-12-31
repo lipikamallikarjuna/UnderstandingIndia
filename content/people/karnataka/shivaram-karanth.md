@@ -24,9 +24,9 @@ sources:
 Karanth wrote 47 novels, 31 plays, books on art, and encyclopaedias, and still found time to dance, travel and argue with governments.
 
 ## Start here
-- ***Chomana Dudi*** ("Choma's Drum"): an "untouchable" farm worker's one wish is to farm his own land, and society will not let him. The 1975 film of it won him a National Award for best story.
-- ***Marali Mannige*** ("Return to the Soil"): three generations of a coastal family.
-- ***Mookajjiya Kanasugalu*** ("Mookajji's Visions"): a grandmother who sees the past and questions belief itself. It won the **Jnanpith Award**.
+- **Chomana Dudi** ("Choma's Drum"): an "untouchable" farm worker's one wish is to farm his own land, and society will not let him. The 1975 film of it won him a National Award for best story.
+- **Marali Mannige** ("Return to the Soil"): three generations of a coastal family.
+- **Mookajjiya Kanasugalu** ("Mookajji's Visions"): a grandmother who sees the past and questions belief itself. It won the **Jnanpith Award**.
 
 ## Yakshagana
 He studied [[yakshagana]] closely, wrote two books on it, and worked to renew it as an art for the modern stage.

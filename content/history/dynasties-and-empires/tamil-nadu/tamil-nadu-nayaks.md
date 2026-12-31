@@ -22,7 +22,7 @@ sources:
 The [[vijayanagara-empire]] sent military governors south. After its defeat in 1565 they were kings in all but name.
 
 ## Madurai
-- **Viswanatha Nayak** (from 1529) and his minister Ariyanatha divided the land into **72 *palayams***, estates held by chiefs who owed soldiers and tax. Those chiefs later fought the British: see [[palaiyakkarar-wars]].
+- **Viswanatha Nayak** (from 1529) and his minister Ariyanatha divided the land into **72** *palayams*, estates held by chiefs who owed soldiers and tax. Those chiefs later fought the British: see [[palaiyakkarar-wars]].
 - **Tirumala Nayak** (1623–1659) brought the capital back to Madurai, enlarged the Meenakshi temple and built a palace mixing Indian and Islamic styles. Only part of it survives.
 - **Rani Mangammal** (1689–1704) ruled for her grandson and kept the state alive by paying the Mughals rather than fighting them.
 - **Queen Meenakshi** was the last. A quarrel over the succession let in Chanda Sahib, acting for the Nawab of Arcot, and the line ended in 1736.

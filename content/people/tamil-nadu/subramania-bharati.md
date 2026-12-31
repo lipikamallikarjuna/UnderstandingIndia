@@ -23,9 +23,9 @@ He was given the name *Bharati* as a boy at the court of **Ettayapuram** for his
 
 ## Exile
 He edited the weekly *India* in Madras. In 1908, facing arrest, he slipped into French-ruled **Pondicherry** and stayed for ten years. His greatest work was written there, much of it in 1912:
-- ***Panchali Sabatham*:** Draupadi's vow, with the insulted queen standing for the nation.
-- ***Kuyil Pattu*:** the song of the cuckoo.
-- ***Kannan Pattu*:** Krishna as friend, child, servant and beloved.
+- **Panchali Sabatham:** Draupadi's vow, with the insulted queen standing for the nation.
+- **Kuyil Pattu:** the song of the cuckoo.
+- **Kannan Pattu:** Krishna as friend, child, servant and beloved.
 
 ## What he changed
 He wrote in plain, quick Tamil that anyone could sing. He called for an end to caste and child marriage and for the freedom of women.

@@ -20,7 +20,7 @@ sources:
 
 Born in **Pannaipuram**, a village in today's Theni district. At 14 he joined his elder brother's travelling troupe and played across the south for ten years. He came to Madras with his brothers and ₹400 their mother had raised by selling the radio.
 
-His first film, ***Annakili*** (1976), put village tunes into the cinema with new sounds around them. He went on to score nearly **1,500 films** in nine languages. He was among the first in Indian film to write out Western harmony for strings, and to join it to folk rhythm and [[carnatic-music]].
+His first film, **Annakili** (1976), put village tunes into the cinema with new sounds around them. He went on to score nearly **1,500 films** in nine languages. He was among the first in Indian film to write out Western harmony for strings, and to join it to folk rhythm and [[carnatic-music]].
 
 - **2018:** the Padma Vibhushan.
 - **2022:** nominated to the Rajya Sabha.

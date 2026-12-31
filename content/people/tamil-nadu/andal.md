@@ -22,8 +22,8 @@ sources:
 By tradition the temple poet Periyalvar found a baby under a tulasi plant at **Srivilliputhur** and raised her. She used to try on the flower garland meant for Vishnu to see if it would please him. When her father found out he was horrified. The god, the story says, preferred it that way.
 
 ## Two works
-- ***Tiruppavai*:** thirty verses in which girls wake one another before dawn to go and find Krishna. They are sung through the month of [[margazhi]] in homes and temples.
-- ***Nachiyar Tirumozhi*:** longing for the god as a lover, in words so frank that they are recited less often.
+- **Tiruppavai:** thirty verses in which girls wake one another before dawn to go and find Krishna. They are sung through the month of [[margazhi]] in homes and temples.
+- **Nachiyar Tirumozhi:** longing for the god as a lover, in words so frank that they are recited less often.
 
 The story ends with her walking into the shrine at Srirangam as Vishnu's bride and vanishing.
 

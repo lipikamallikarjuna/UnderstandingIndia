@@ -26,7 +26,7 @@ He ruled the [[vijayanagara-empire]] for only twenty years, but they are the yea
 He took the Raichur land between the rivers, defeated the Gajapati kings of Odisha, and won a major battle against [[bijapur-sultanate|Bijapur]] in 1520. The Portuguese visitor Domingo Paes described a ruler who led from the front and looked after the wounded. The Mughal emperor Babur thought him the most powerful king in India.
 
 ## In letters
-He wrote ***Amuktamalyada***, a long poem in **Telugu**, about the poet-saint Andal. Eight celebrated Telugu poets, the Ashtadiggajas, are linked with his court. He also supported Kannada, Sanskrit and Tamil.
+He wrote **Amuktamalyada**, a long poem in **Telugu**, about the poet-saint Andal. Eight celebrated Telugu poets, the Ashtadiggajas, are linked with his court. He also supported Kannada, Sanskrit and Tamil.
 
 ## Whose king?
 He held titles from both sides, as "Bhoja of Andhra" and "lord of the Kannada kingdom". [[andhra-pradesh]], [[telangana]] and [[karnataka]] all claim him with some reason. His empire did not have the language borders we have now.

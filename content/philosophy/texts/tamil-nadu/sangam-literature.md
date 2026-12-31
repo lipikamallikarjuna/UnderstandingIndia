@@ -25,8 +25,8 @@ sources:
 Two great sets survive: the **Eight Anthologies** and the **Ten Songs**. Unusually for ancient India, most of it is not about gods. It is about people.
 
 ## Inside and outside
-- ***Akam*, "inside".** Love. No one is ever named, because it could be anyone. About three-quarters of the poems.
-- ***Puram*, "outside".** War, kings, gifts, grief and how to live. Here names are given.
+- **Akam, "inside".** Love. No one is ever named, because it could be anyone. About three-quarters of the poems.
+- **Puram, "outside".** War, kings, gifts, grief and how to live. Here names are given.
 
 ## The five landscapes
 Each stage of love has its own country, flower and hour. Say "jasmine" and the reader knows someone is waiting.

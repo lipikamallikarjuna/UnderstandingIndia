@@ -24,7 +24,7 @@ sources:
 Singanalluru Puttaswamaiah Muthuraj joined Gubbi Veeranna's travelling drama company at the age of eight. His first lead role came in *Bedara Kannappa* (1954), and more than 200 films followed.
 
 ## Why he meant so much
-He played the people Kannadigas grew up hearing about: [[kanaka-dasa]], [[krishnadevaraya]], Pulakeshin, the Kadamba king Mayura. For many, that is still how those figures look. ***Bangaarada Manushya*** ("Man of Gold"), about an educated man who goes back to farm, ran for about two years in one Bengaluru cinema.
+He played the people Kannadigas grew up hearing about: [[kanaka-dasa]], [[krishnadevaraya]], Pulakeshin, the Kadamba king Mayura. For many, that is still how those figures look. **Bangaarada Manushya** ("Man of Gold"), about an educated man who goes back to farm, ran for about two years in one Bengaluru cinema.
 
 He also sang, and won a National Award for it.
 

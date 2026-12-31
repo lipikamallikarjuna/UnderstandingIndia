@@ -25,7 +25,7 @@ Born in Hassan in a Muslim family, she was sent to a [[kannada]] school at eight
 ## The stories
 She has worked as a reporter and a lawyer, and her fiction comes from the lives she saw there: Muslim women in southern India dealing with husbands, families, clerics and money, often with dark humour.
 
-***Heart Lamp*** collects 12 stories written between 1990 and 2023, translated by **Deepa Bhasthi**. In May 2025 it won the International Booker Prize. It was the first book from Kannada to win, and the first collection of short stories.
+**Heart Lamp** collects 12 stories written between 1990 and 2023, translated by **Deepa Bhasthi**. In May 2025 it won the International Booker Prize. It was the first book from Kannada to win, and the first collection of short stories.
 
 ## The cost of speaking
 In 2000 she argued that Muslim women have the right to enter mosques. A three-month social boycott was declared against her family, and a man tried to stab her.
