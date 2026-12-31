@@ -26,10 +26,13 @@
 - [ ] Bengaluru city elections: were the March 2027 dates confirmed at the 18 January hearing?
 - [ ] Five guarantees: independent studies of what changed for women, food and schooling.
 - [ ] Pavagada: how did life change for people who worked on the leased land but did not own it?
-- [ ] Mangaluru and the coast: a careful, balanced account of religious tension since the 1990s.
+- [x] Mangaluru and the coast: first account written. Still needed: what happened in 2026, and court outcomes.
 - [ ] Belagavi: accounts from Marathi- and Kannada-speaking families on the border.
 - [ ] Coffee: the Coffee Board's final 2025-26 crop figure.
-- [ ] Cities still to write: Davanagere, Hassan, Tumakuru, Udupi-Manipal, Raichur, Bidar.
+- [x] Cities: Davanagere, Hassan, Tumakuru, Udupi-Manipal, Raichur, Bidar.
+- [ ] Dharmasthala: what did the Belthangady court decide on the July 2026 final report?
+- [ ] Honour-violence law: has Karnataka notified the date it starts?
+- [ ] Devadasi law of 2025: has the President given assent?
 
 ## Tamil Nadu: gaps found while writing
 - [ ] Karur crowd crush: was the CBI charge sheet expected on 7 December 2026 filed, and who is named?
@@ -49,8 +52,10 @@
 - [ ] Chennai's second airport: which site replaces Parandur?
 - [ ] Tiruppur exports 2025-26: exporters' association (₹42,544 crore, down 5%) or the later figure (₹46,000 crore, up 3%)?
 - [ ] Electronics and vehicle figures: replace news and state agency numbers with Commerce Ministry and SIAM data.
-- [ ] Caste conflict in the southern districts: a careful, well-sourced page.
-- [ ] Cities still to write: Erode, Hosur, Nagercoil, Kanchipuram, Rameswaram, Ooty, Karur, Dindigul.
+- [x] Caste conflict: first page written. Still needed: yearly figures by district.
+- [ ] Thiruparankundram: outcome of the Supreme Court hearing on 11 January 2027.
+- [ ] Basha Commission on honour killings: report due by April 2027.
+- [ ] Cities still to write: Nagercoil, Karur, Dindigul, Tiruppur, Nagapattinam.
 
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?

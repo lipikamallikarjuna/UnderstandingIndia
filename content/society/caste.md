@@ -5,7 +5,7 @@ summary: A system of birth-based social groups that has shaped Indian society fo
 status: secondary
 updated: 2026-12-18
 tags: [caste, inequality]
-related: [reservation, b-r-ambedkar, census-2027]
+related: [honour-killings, caste-conflict-tamil-nadu, reservation, b-r-ambedkar, census-2027]
 sources:
   - Wikipedia — Caste system in India — https://en.wikipedia.org/wiki/Caste_system_in_India
   - Census of India 2011 — https://censusindia.gov.in/

@@ -15,15 +15,15 @@ The website opens on a **map of India**: click any state or union territory to s
 
 | Theme | Folder | Examples so far |
 |---|---|---|
-| Land & people | `content/land-and-people/` | all 28 states and 8 UTs; Kannada, Tamil, Tulu, Konkani, Kodava, Sanskrit, Hindi; the languages and old regions of Tamil Nadu; Brahmi script |
+| Land & people | `content/land-and-people/` | all 28 states and 8 UTs; Kannada, Tamil, Tulu, Konkani, Kodava, Sanskrit, Hindi; the communities of Karnataka and Tamil Nadu; Brahmi script |
 | Traditions & culture | `content/traditions/` | Diwali, Holi, Sankranti, Pongal, Onam, Navaratri, Durga Puja, Mysuru Dasara, Bihu, Ugadi, Eid, Christmas, Gurpurab; saree, Mysore and Kanchipuram silk, Ilkal, Toda embroidery, khadi; Bharatanatyam, Yakshagana, Carnatic and Hindustani music; millets, ragi mudde, idli and dosa, Chettinad food; keres, yoga; Shiva, Vishnu, Ganesha, Durga; six religious traditions |
 | Philosophy & knowledge | `content/philosophy/` | Vedanta, Bhagavad Gita, Thirukkural, Vachanas, Arthashastra, Indian mathematics, Ayurveda |
 | History | `content/history/` | Indus Valley to the Republic; Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara, Mughals, Marathas; Karnataka and Tamil Nadu ruler by ruler; the Dravidian movement; Alexander, Ghazni, Plassey, 1857, Partition, the Emergency, 1991 |
 | People | `content/people/` | Ashoka, Aryabhata, Shankaracharya, Basavanna, Kempegowda, Shivaji, Kittur Chennamma, Lakshmibai, Birsa Munda, Gandhi, Ambedkar, Nehru, Patel, Bose, Bhagat Singh, Tagore, Kuvempu, Akka Mahadevi, Rani Abbakka, Tipu Sultan, Andal, Rajaraja Chola, Velu Nachiyar, Bharati, Periyar, Iyothee Thass, Kamaraj, Ramanujan, Raman, M.S. Subbulakshmi, Savitribai Phule, Visvesvaraya, Bhabha, Sarabhai, Kalam |
 | Polity & politics | `content/polity/` | Constitution, how government is layered, Parliament, Election Commission, Supreme Court, NDA and INDIA bloc, eleven parties, 2024 and 2026 elections, the Union, Karnataka and Tamil Nadu governments, the politics, legislatures and leaders of both states |
 | Defence & security | `content/defence/` | Army, Navy, Air Force; 1947–48, 1962, 1965, 1971, Kargil, Operation Sindoor; Pokhran; missile programme |
-| Economy & development | `content/economy-development/` | the economies of Karnataka and Tamil Nadu, eighteen cities, and industries from coffee and gold to cars, knitwear and fireworks; IT services, Green Revolution, Operation Flood, ISRO, UPI |
-| Society | `content/society/` | caste, reservation, Census 2027, the 2026 delimitation law; Karnataka's caste survey, the Cauvery and Belagavi disputes, fishermen in the Palk Strait |
+| Economy & development | `content/economy-development/` | the economies of Karnataka and Tamil Nadu, twenty-nine cities, and industries from coffee and gold to cars, knitwear and fireworks; IT services, Green Revolution, Operation Flood, ISRO, UPI |
+| Society | `content/society/` | caste, reservation, Census 2027, the 2026 delimitation law; Karnataka's caste survey, the Cauvery and Belagavi disputes, fishermen in the Palk Strait, honour killings, religious tension on the Karnataka coast, Sri Lankan Tamil refugees |
 | Current affairs | `content/current-affairs/` | monthly logs, starting with December 2026 |
 
 ## How reliable is it?

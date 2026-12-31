@@ -28,4 +28,4 @@ In 1865 a tile factory of the Swiss **Basel Mission** began making interlocking 
 ## The city today
 New Mangalore Port, Karnataka's only major port, was declared in 1974 and formally opened in 1975. It handles about three-quarters of India's coffee and cashew exports. There is a large oil refinery and many colleges.
 
-The coast has also seen religious tension and violence in recent decades. This page does not yet cover that properly; it needs careful, well-sourced work.
+The coast has also seen religious tension and killings in recent decades. See [[coastal-karnataka-tension]].

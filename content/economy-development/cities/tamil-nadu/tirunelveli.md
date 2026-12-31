@@ -24,6 +24,6 @@ The town grew up on the **Thamirabarani**, one of the few rivers that begins and
 - **Schools.** With Palayamkottai across the river, it was an early centre of mission schools. Over 90% of its people could read in 2011.
 - **Its speech.** Nellai Tamil is quick, musical and often imitated in films.
 
-This is the country of [[subramania-bharati]] and [[v-o-chidambaram-pillai]], and of the chiefs in [[palaiyakkarar-wars]]. It has also known hard caste conflict, which this page does not yet cover properly.
+This is the country of [[subramania-bharati]] and [[v-o-chidambaram-pillai]], and of the chiefs in [[palaiyakkarar-wars]]. It has also known hard caste conflict: see [[caste-conflict-tamil-nadu]] and [[honour-killings]].
 
 Around it stand the windmills: see [[tamil-nadu-energy]].

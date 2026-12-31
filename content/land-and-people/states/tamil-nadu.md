@@ -31,12 +31,17 @@ Home of one of the world's oldest living literary languages, [[tamil]], and of t
 - **People, long ago:** [[andal]], [[rajaraja-chola]], [[kambar]], [[velu-nachiyar]]
 - **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]
 - **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]
-- **Arts:** [[carnatic-music]], [[bharatanatyam]]
+- **Sacred places:** [[tamil-nadu-sacred-places]], [[meenakshi-temple]], [[srirangam]], [[chidambaram]], [[tiruvannamalai]], [[rameswaram]], [[murugan-six-abodes]]
+- **Great buildings:** [[mamallapuram]], [[brihadisvara-temple]]
+- **Arts:** [[carnatic-music]], [[bharatanatyam]], [[tamil-folk-arts]]
+- **Crafts:** [[tamil-nadu-crafts]], [[swamimalai-bronzes]], [[thanjavur-painting]]
+- **Communities:** [[tamil-nadu-communities]], [[nadars]], [[nagarathars]], [[tamil-fishing-coast]], [[nilgiri-peoples]]
+- **Hard questions:** [[caste-conflict-tamil-nadu]], [[honour-killings]], [[sri-lankan-tamil-refugees]], [[thiruparankundram-dispute]]
 - **Politics today:** [[tamil-nadu-politics]], [[tamil-nadu-government]], [[tamil-nadu-legislature]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]]
 - **Chief Ministers:** [[k-kamaraj]], [[c-n-annadurai]], [[m-karunanidhi]], [[m-g-ramachandran]], [[jayalalithaa]], [[m-k-stalin]], [[joseph-vijay]]
 - **Live questions:** [[delimitation-2026]], [[palk-strait-fishermen]], [[cauvery-dispute]], [[thoothukudi-2018]]
 - **Work and money:** [[tamil-nadu-economy]], [[tamil-nadu-welfare]], [[tamil-nadu-cars]], [[tamil-nadu-electronics]], [[tiruppur-knitwear]], [[sivakasi-fireworks]], [[tamil-nadu-leather]], [[tamil-nadu-energy]], [[tamil-cinema]]
-- **Cities:** [[chennai]], [[coimbatore]], [[madurai]], [[tiruchirappalli]], [[salem]], [[thanjavur]], [[tirunelveli]], [[thoothukudi]], [[vellore]]
+- **Cities:** [[chennai]], [[coimbatore]], [[madurai]], [[tiruchirappalli]], [[salem]], [[thanjavur]], [[tirunelveli]], [[thoothukudi]], [[vellore]], [[kanchipuram]], [[erode]], [[hosur]], [[ooty]], [[kanyakumari]]
 
 ## Still to write
-Communities, including Dalits, the Nadars, the Todas and the fishing coast; sacred places and temples; caste conflict today; Sri Lankan Tamil refugees; crafts.
+Tamil Muslims and Christians in depth; Dalit writers and leaders; the monsoon and farming; more towns.
