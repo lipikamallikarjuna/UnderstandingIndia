@@ -21,13 +21,13 @@ sources:
   - Wikipedia — 2026 Tamil Nadu Legislative Assembly election — https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election
 ---
 
-The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.
+The film star [[m-g-ramachandran]] (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.
 
 ## Two leaders larger than the party
 - **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.
-- **J. Jayalalithaa**, *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.
+- [[jayalalithaa]], *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.
 
 ## Since then
 Rivals fought over the party for years. **Edappadi K. Palaniswami**, Chief Minister until 2021, came out on top. In 2026, allied with the [[bjp]], it won 47 seats and came third.
 
-On 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK.
+On 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK. Two of them won their seats back for the TVK in October by-elections.

@@ -9,7 +9,7 @@ tags: [affirmative action, caste]
 related: [caste, constitution-of-india]
 sources:
   - Wikipedia — Reservation in India — https://en.wikipedia.org/wiki/Reservation_in_India
-  - Wikipedia — Indra Sawhney v. Union of India — https://en.wikipedia.org/wiki/Indra_Sawhney_v._Union_of_India
+  - Wikipedia — Indra Sawhney v. Union of India — https://en.wikipedia.org/wiki/Indra_Sawhney_and_Others_v._Union_of_India
   - Constitution of India (Legislative Department) — https://legislative.gov.in/constitution-of-india/
 ---
 
@@ -22,6 +22,6 @@ sources:
 
 Seats in the Lok Sabha and assemblies are reserved for SCs and STs. In *Indra Sawhney* (1992) the [[supreme-court-of-india]] capped caste-based reservation at **50%** and excluded the OBC 'creamy layer'. States set their own quotas (Tamil Nadu's total is 69%, protected by the Ninth Schedule).
 
-The **Women's Reservation Act** (106th Amendment, 2023) reserves a third of seats in the Lok Sabha and assemblies for women, to take effect after the next census and delimitation.
+The **Women's Reservation Act** (106th Amendment, 2023) reserves a third of seats in the Lok Sabha and assemblies for women, at first only after the next census. A new law in **December 2026** removed that wait: it will apply once constituencies are redrawn. See [[delimitation-2026]].
 
 Debates: whether benefits reach the poorest within each group, sub-categorisation (allowed by the Supreme Court in 2024), and demands from new groups.

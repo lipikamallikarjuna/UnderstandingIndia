@@ -19,12 +19,12 @@ sources:
   - NewsX — 2026 party-wise results — https://www.newsx.com/elections/assembly-election-final-results-of-tamil-nadu-west-bengal-kerala-assam-puducherry-check-party-wise-seat-tally-across-states-212005/
 ---
 
-Film star **Vijay** (C. Joseph Vijay, born 1974) launched the TVK in **February 2024**. It grew out of his fan clubs, which had been an organised body since 2009 and had won local council seats in 2021.
+Film star [[joseph-vijay|Vijay]] (C. Joseph Vijay, born 1974) launched the TVK in **February 2024**. It grew out of his fan clubs, which had been an organised body since 2009 and had won local council seats in 2021.
 
-In its first Assembly election, in [[tamil-nadu-assembly-election-2026|April 2026]], it won 108 of 234 seats, and Vijay became Chief Minister. See [[tamil-nadu-government]]. In October 2026 it joined the [[india-bloc]] in the state; its part in the national bloc is still taking shape.
+In its first Assembly election, in [[tamil-nadu-assembly-election-2026|April 2026]], it won 108 of 234 seats, and Vijay became Chief Minister. Two by-election wins in October brought it to 109 (Vijay had given up one of the two seats he won). See [[tamil-nadu-government]]. In October 2026 it joined the [[india-bloc]] in the state; its part in the national bloc is still taking shape.
 
 ## What it says it stands for
-Social justice, secularism, equality, democracy, and Tamil and English as the state's two languages, without compulsory [[hindi]]. It names [[b-r-ambedkar|Ambedkar]], Periyar and Kamaraj among its guides. It called the [[bjp]] its ideological opponent and the [[dmk]] its political one.
+Social justice, secularism, equality, democracy, and Tamil and English as the state's two languages, without compulsory [[hindi]]. It names [[b-r-ambedkar|Ambedkar]], [[periyar]] and [[k-kamaraj|Kamaraj]] among its guides. It called the [[bjp]] its ideological opponent and the [[dmk]] its political one.
 
 ## Questions it faces
 - **Safety and responsibility:** 41 people died in a crowd crush at its Karur rally in September 2025.

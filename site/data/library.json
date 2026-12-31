@@ -865,15 +865,22 @@
      "url": "https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election"
     }
    ],
-   "body": "The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.\n\n## Two leaders larger than the party\n- **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.\n- **J. Jayalalithaa**, *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.\n\n## Since then\nRivals fought over the party for years. **Edappadi K. Palaniswami**, Chief Minister until 2021, came out on top. In 2026, allied with the [[bjp]], it won 47 seats and came third.\n\nOn 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK.\n",
+   "body": "The film star [[m-g-ramachandran]] (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.\n\n## Two leaders larger than the party\n- **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.\n- [[jayalalithaa]], *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.\n\n## Since then\nRivals fought over the party for years. **Edappadi K. Palaniswami**, Chief Minister until 2021, came out on top. In 2026, allied with the [[bjp]], it won 47 seats and came third.\n\nOn 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK. Two of them won their seats back for the TVK in October by-elections.\n",
    "linked_from": [
+    "2026-12",
     "assembly-elections-2026",
     "c-n-annadurai",
     "dmk",
     "dravidian-movement",
+    "jayalalithaa",
+    "joseph-vijay",
+    "m-g-ramachandran",
+    "salem",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
     "tvk"
    ]
   },
@@ -965,6 +972,7 @@
    "linked_from": [
     "tamil-nadu",
     "tamil-nadu-food",
+    "tamil-nadu-leather",
     "tamil-nadu-regions"
    ]
   },
@@ -1014,7 +1022,8 @@
    "body": "By tradition the temple poet Periyalvar found a baby under a tulasi plant at **Srivilliputhur** and raised her. She used to try on the flower garland meant for Vishnu to see if it would please him. When her father found out he was horrified. The god, the story says, preferred it that way.\n\n## Two works\n- **Tiruppavai:** thirty verses in which girls wake one another before dawn to go and find Krishna. They are sung through the month of [[margazhi]] in homes and temples.\n- **Nachiyar Tirumozhi:** longing for the god as a lover, in words so frank that they are recited less often.\n\nThe story ends with her walking into the shrine at Srirangam as Vishnu's bride and vanishing.\n\n## Why she matters\nIn a tradition run by men, the voice that rules the holiest month is a woman's, and she speaks of her own desire. See [[bhakti-movement]] and, in Karnataka, [[akka-mahadevi]].\n",
    "linked_from": [
     "bhakti-movement",
-    "tamil-nadu"
+    "tamil-nadu",
+    "tiruchirappalli"
    ]
   },
   {
@@ -2189,6 +2198,7 @@
     "muthulakshmi-reddy",
     "t-balasaraswati",
     "tamil-nadu",
+    "thanjavur",
     "thanjavur-marathas"
    ]
   },
@@ -2232,11 +2242,13 @@
     "aiadmk",
     "assembly-elections-2026",
     "b-s-yediyurappa",
+    "dmk",
     "general-election-2024",
     "karnataka-assembly-election-2023",
     "karnataka-politics",
     "nda",
     "tamil-nadu-assembly-election-2026",
+    "tamil-nadu-politics",
     "trinamool-congress",
     "tvk"
    ]
@@ -2527,6 +2539,76 @@
    ]
   },
   {
+   "id": "joseph-vijay",
+   "path": "content/people/tamil-nadu/joseph-vijay.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "C. Joseph Vijay",
+   "type": "person",
+   "summary": "The film star who founded a party in 2024 and was Chief Minister two years later.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "Chief Minister",
+    "actor"
+   ],
+   "related": [
+    "tvk",
+    "tamil-nadu-government",
+    "tamil-nadu-assembly-election-2026",
+    "tamil-cinema"
+   ],
+   "start": 1974,
+   "end": null,
+   "facts": {
+    "Lived": "Born 22 June 1974",
+    "Field": "Cinema, politics",
+    "Known as": "*Thalapathy* (commander); Chief Minister since 10 May 2026",
+    "Region": "[[chennai]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. Joseph Vijay",
+     "url": "https://en.wikipedia.org/wiki/C._Joseph_Vijay"
+    },
+    {
+     "title": "Wikipedia — 2026 Tamil Nadu Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Tamil Nadu by-elections since 2026",
+     "url": "https://en.wikipedia.org/wiki/2026-2031_Tamil_Nadu_Legislative_Assembly_By-Polls"
+    },
+    {
+     "title": "Wikipedia — 2025 Karur crowd crush",
+     "url": "https://en.wikipedia.org/wiki/2025_Karur_crowd_crush"
+    },
+    {
+     "title": "DT Next — CBI completes Karur probe (December 2026)",
+     "url": "https://www.dtnext.in/news/tamilnadu/karur-stampede-case-cbi-completes-probe-to-file-chargesheet-soon"
+    },
+    {
+     "title": "ETV Bharat — Parandur airport dropped (August 2026)",
+     "url": "https://www.etvbharat.com/en/state/tamil-nadu-govt-drops-parandur-airport-plan-cm-vijay-says-new-airport-at-alternative-site-chennai-airport-to-be-expanded-enn26082401708"
+    }
+   ],
+   "body": "*As of 31 December 2026.*\n\nHis father, from a Christian family, is a film director; his mother, a Hindu, is a singer. He acted as a child, played his first lead in 1992, and became one of India's highest-paid actors.\n\n## From fans to voters\nIn 2009 he turned his fan clubs into a welfare body. His later heroes fought corrupt officials and politicians, which brought trouble with governments of the day. In February 2024 he founded the [[tvk]].\n\nIn [[tamil-nadu-assembly-election-2026|April 2026]] it won 108 seats. He won two himself, kept Perambur and gave up Tiruchirappalli East. The Governor at first asked for proof of a majority. With smaller parties behind him he was sworn in on **10 May**: the first Chief Minister since 1967 from outside the [[dmk]] and [[aiadmk]].\n\n## So far\n- A first budget full of new gifts: see [[tamil-nadu-government]]\n- The planned **Parandur airport** near Chennai dropped in August, as he had promised its farmers. Stalin called that an \"irreversible setback\"\n- The higher monthly grant for women promised, not yet begun\n- Letters to Delhi about [[palk-strait-fishermen|arrested fishermen]]\n\n## The Karur question\n**41 people died** in a crowd crush at his rally on 27 September 2025. The CBI has questioned him and was reported in December 2026 to be close to filing charges. We do not know who will be named.\n\n## Star or statesman?\nSupporters see a clean break from two old parties. Critics see an untested leader, large promises and a party that is one man. Eight months is too short to judge.\n",
+   "linked_from": [
+    "m-k-stalin",
+    "palk-strait-fishermen",
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-politics",
+    "tvk"
+   ]
+  },
+  {
    "id": "c-n-annadurai",
    "path": "content/people/tamil-nadu/c-n-annadurai.md",
    "theme": "people",
@@ -2577,9 +2659,12 @@
     "dravidian-movement",
     "k-kamaraj",
     "kambar",
+    "m-karunanidhi",
     "periyar",
+    "tamil-cinema",
     "tamil-nadu",
-    "tamil-nadu-freedom-struggle"
+    "tamil-nadu-freedom-struggle",
+    "tamil-nadu-politics"
    ]
   },
   {
@@ -2676,8 +2761,85 @@
     "purandara-dasa",
     "tamil-nadu",
     "tamil-nadu-nayaks",
+    "thanjavur",
     "thanjavur-marathas",
     "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "tamil-nadu-cars",
+   "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-cars.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Cars and motorcycles: Chennai's motor belt",
+   "type": "industry",
+   "summary": "A quarter of India's cars and over a third of its two-wheelers come from one state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "cars",
+    "factories"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "chennai",
+    "tamil-nadu-electronics"
+   ],
+   "start": 1955,
+   "end": null,
+   "facts": {
+    "Main centres": "[[chennai]] (Oragadam, Sriperumbudur, Maraimalai Nagar), Hosur, Ranipet, [[thoothukudi]]"
+   },
+   "sources": [
+    {
+     "title": "Tribune — VinFast opens its Thoothukudi plant (August 2025)",
+     "url": "https://www.tribuneindia.com/news/business/vinfast-inaugurates-electric-vehicle-assembly-plant-in-tamil-nadu-india/amp"
+    },
+    {
+     "title": "Guidance Tamil Nadu (state investment agency) — Automobiles and EVs",
+     "url": "https://www.investingintamilnadu.com/sectors/automobile-auto-components-ev"
+    },
+    {
+     "title": "Whalesbook — Tamil Nadu exports reach $58 billion in 2025–26",
+     "url": "https://www.whalesbook.com/news/English/economy/Tamil-Nadu-Exports-Hit-dollar58-Billion-In-FY26-Led-By-Electronics/6a5f946dfe1c9287f479b5c7"
+    },
+    {
+     "title": "Wikipedia — Automotive industry in Chennai",
+     "url": "https://en.wikipedia.org/wiki/Automotive_industry_in_Chennai"
+    },
+    {
+     "title": "Wikipedia — Hyundai Motor India",
+     "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_India"
+    },
+    {
+     "title": "Wikipedia — Royal Enfield",
+     "url": "https://en.wikipedia.org/wiki/Royal_Enfield"
+    },
+    {
+     "title": "Wikipedia — TVS Motor Company",
+     "url": "https://en.wikipedia.org/wiki/TVS_Motor_Company"
+    },
+    {
+     "title": "Wikipedia — Ford India",
+     "url": "https://en.wikipedia.org/wiki/Ford_India"
+    },
+    {
+     "title": "South News — Tata–JLR plant opened at Ranipet (February 2026)",
+     "url": "https://southnews.in/politics/tamil-nadu-declared-indias-automobile-manufacturing-hub-as-mk-stalin-inaugurates-tata-jlr-plant/12326/"
+    }
+   ],
+   "body": "The state's investment agency says Tamil Nadu makes about **25% of India's four-wheelers, 36% of its two-wheelers and nearly 60% of its electric two-wheelers**. These are a promoter's figures, so read them as rough. News reports put vehicle exports at $3.7 billion in 2025–26, a third of India's.\n\n## How it grew\n- **1955:** Madras Motors starts assembling the **Royal Enfield** Bullet. The bike is still made here, long after the English company closed.\n- **1955:** the Integral Coach Factory rolls out its first railway coach. It now builds the Vande Bharat trains.\n- **1980:** **TVS** makes India's first two-seat moped at Hosur.\n- **1996–98:** **Hyundai** builds a plant near Sriperumbudur and launches the Santro. Suppliers gather round it.\n- **Later:** Ford, BMW, Renault–Nissan, Daimler and others.\n- **February 2026:** Tata's Jaguar Land Rover plant opens at Ranipet.\n- **August 2025:** the Vietnamese firm **VinFast** opens an electric car plant at Thoothukudi.\n\n## When a factory leaves\nIn 2021 **Ford** stopped making cars in India, ending work at its Chennai plant. It has since announced plans to return to make engines. A single decision abroad can empty a town's shifts.\n\n## Why here\nPorts close by, engineering colleges, suppliers a short drive away, and governments of both old parties that courted investors.\n",
+   "linked_from": [
+    "chennai",
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tamil-nadu-electronics",
+    "thoothukudi"
    ]
   },
   {
@@ -2741,7 +2903,7 @@
    "type": "issue",
    "summary": "India's first census since 2011 — delayed by the pandemic — will be digital and will count caste for the first time since 1931.",
    "status": "to-verify",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -2757,6 +2919,10 @@
    "facts": {},
    "sources": [
     {
+     "title": "PIB — Backgrounder: Delimitation and Women Reservation (December 2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833"
+    },
+    {
      "title": "Census of India (Office of the Registrar General)",
      "url": "https://censusindia.gov.in/"
     },
@@ -2765,10 +2931,11 @@
      "url": "https://en.wikipedia.org/wiki/2027_census_of_India"
     }
    ],
-   "body": "The census due in 2021 was postponed. The government announced in 2025 that it will be held in two phases: house-listing (2026) and population count with **reference date 1 March 2027** (1 October 2026 for snow-bound areas of the Himalaya). It is planned to be largely digital and to include **caste enumeration**. Its results will drive the delimitation of constituencies, the start of women's reservation (see [[reservation]]), and how central money is shared between states — politically sensitive questions, especially for southern states with slower population growth.\n\nStatus and dates to be checked against the Office of the Registrar General. ⚠\n",
+   "body": "The census due in 2021 was postponed. The government announced in 2025 that it will be held in two phases: house-listing (2026) and population count with **reference date 1 March 2027** (1 October 2026 for snow-bound areas of the Himalaya). It is planned to be largely digital and to include **caste enumeration**. Its results matter for how central money is shared between states and for the debate on [[caste]] and [[reservation]].\n\nIt was also expected to decide how many seats in Parliament each state gets, a worry for southern states with slower population growth, and when women's reservation would start. A law passed in December 2026 cut that link: states keep their present share until 2051, and new boundaries will use the 2011 census. See [[delimitation-2026]].\n\nStatus and dates to be checked against the Office of the Registrar General. ⚠\n",
    "linked_from": [
     "2026-12",
     "caste",
+    "delimitation-2026",
     "karnataka-caste-survey",
     "karnataka-languages",
     "tamil-nadu-languages"
@@ -2959,6 +3126,75 @@
    ]
   },
   {
+   "id": "chennai",
+   "path": "content/economy-development/cities/tamil-nadu/chennai.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Chennai",
+   "type": "city",
+   "summary": "The old Madras: a fort, a long beach, a city of music, cars and too much or too little water.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "port",
+    "capital"
+   ],
+   "related": [
+    "madras-presidency",
+    "tamil-nadu-economy",
+    "tamil-cinema",
+    "margazhi"
+   ],
+   "start": 1639,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Port, cars, software, [[tamil-cinema|film]], [[carnatic-music]], Marina Beach",
+    "Older name": "Madras (until 1996)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chennai",
+     "url": "https://en.wikipedia.org/wiki/Chennai"
+    },
+    {
+     "title": "Wikipedia — 2015 South India floods",
+     "url": "https://en.wikipedia.org/wiki/2015_South_India_floods"
+    },
+    {
+     "title": "Wikipedia — 2019 Chennai water crisis",
+     "url": "https://en.wikipedia.org/wiki/2019_Chennai_water_crisis"
+    },
+    {
+     "title": "Wikipedia — Chennai Metro",
+     "url": "https://en.wikipedia.org/wiki/Chennai_Metro"
+    },
+    {
+     "title": "Wikipedia — Integral Coach Factory",
+     "url": "https://en.wikipedia.org/wiki/Integral_Coach_Factory"
+    },
+    {
+     "title": "ETV Bharat — Parandur airport dropped (August 2026)",
+     "url": "https://www.etvbharat.com/en/state/tamil-nadu-govt-drops-parandur-airport-plan-cm-vijay-says-new-airport-at-alternative-site-chennai-airport-to-be-expanded-enn26082401708"
+    }
+   ],
+   "body": "In August 1639 the East India Company was granted a strip of beach near a fishing village. It built **Fort St. George**. Temple towns far older than the fort, Mylapore and Triplicane among them, were later folded into the city. See [[madras-presidency]].\n\nIts city corporation, set up in 1688, is the oldest in India. The state government still sits in the fort.\n\n## What it lives by\n- [[tamil-nadu-cars|Cars]] and [[tamil-nadu-electronics|electronics]] on its western and southern edge\n- [[it-services|Software]] along the old coast road\n- Hospitals that draw patients from across India and abroad\n- The Integral Coach Factory, the world's largest maker of railway coaches, where the Vande Bharat trains are built\n- Two large ports\n\n## A cultural capital\nIn December the city fills with [[margazhi|music and dance]]. It is also the home of [[tamil-cinema]], of the street songs called *gaana*, and of [[filter-coffee]].\n\n## Too much water, then none\n- **December 2004:** the tsunami killed 206 people here.\n- **2015:** the worst floods in living memory. India's auditor called them a man-made disaster.\n- **June 2019:** all four main reservoirs ran dry, and the city queued for tankers.\n\nBoth have one cause among others: marshes and lakes that once held the rain were built over. The two problems are really one.\n\n## Now\nThe metro runs 69 km, with about 93 km more being built. A second airport planned at Parandur was dropped in August 2026 because it would have displaced farming villages. The government says it will add to the present airport and look for another site.\n",
+   "linked_from": [
+    "m-k-stalin",
+    "tamil-nadu",
+    "tamil-nadu-cars",
+    "tamil-nadu-economy",
+    "tamil-nadu-electronics",
+    "tamil-nadu-government"
+   ]
+  },
+  {
    "id": "chettinad-food",
    "path": "content/traditions/food/tamil-nadu/chettinad-food.md",
    "theme": "traditions",
@@ -3146,6 +3382,7 @@
    ],
    "body": "## The story\n**Meenakshi** was born to a Pandya king and ruled Madurai herself. She set out to conquer the world, met **Shiva**, and knew him as her husband. In Madurai they marry each year, as Meenakshi and Sundareswarar, and are drawn through the streets in great chariots.\n\nHer brother **Alagar** (Vishnu) sets out from his hill 20 km away with gifts for the wedding, dressed as a robber to be safe on the road. When he reaches the **Vaigai**, he hears that it has already taken place. He enters the river and turns back.\n\n## Two festivals joined\nTemple tradition gives a separate reason for the river visit: Alagar comes to free a sage who had been turned into a frog. Most accounts say the two celebrations were once held in different months, and that **Thirumalai Nayak**, king in the 17th century, brought them together. That joined Shaiva and Vaishnava worshippers, and town and countryside, in one crowd. His exact reasons are told in different ways.\n\n## What to notice\n- The queen is the centre. The husband comes to her city.\n- People watch for the colour of Alagar's silk as he enters the river. Green is read as a promise of a good year.\n- The streets around the temple are named after Tamil months in which processions passed.\n",
    "linked_from": [
+    "madurai",
     "madurai-sungudi",
     "pandya-dynasty",
     "tamil-nadu",
@@ -3216,7 +3453,9 @@
     "shiva",
     "tamil-nadu",
     "tamil-nadu-history",
-    "tamil-nadu-regions"
+    "tamil-nadu-regions",
+    "thanjavur",
+    "tiruchirappalli"
    ]
   },
   {
@@ -3347,6 +3586,54 @@
    ]
   },
   {
+   "id": "coimbatore",
+   "path": "content/economy-development/cities/tamil-nadu/coimbatore.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Coimbatore",
+   "type": "city",
+   "summary": "Mills, pumps and self-made engineers at the foot of the Western Ghats.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "textiles",
+    "engineering"
+   ],
+   "related": [
+    "tiruppur-knitwear",
+    "tamil-nadu-regions",
+    "tamil-nadu-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Textile mills, pumps and motors, wet grinders, colleges and hospitals"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Coimbatore",
+     "url": "https://en.wikipedia.org/wiki/Coimbatore"
+    },
+    {
+     "title": "Wikipedia — 1998 Coimbatore bombings",
+     "url": "https://en.wikipedia.org/wiki/1998_Coimbatore_bombings"
+    }
+   ],
+   "body": "The second city of the state and the chief town of Kongu Nadu: see [[tamil-nadu-regions]]. A gap in the mountains here lets cooler air through from Kerala.\n\n## \"The Manchester of South India\"\nRobert Stanes opened the first mills in the late 19th century. In the 1920s and 30s, with cotton all around and cheap electricity from the hills, mills multiplied. Workshops that mended the machines began to make their own.\n\nSo a cotton town became an engineering town. **G.D. Naidu** developed India's first home-made electric motor in 1937. The city now makes about half of India's motors and pumps, and three-quarters of its wet grinders: the machine behind [[idli-dosa|idli batter]] across the south.\n\nIt has more than 25,000 firms, large and small.\n\n## A wound\nOn **14 February 1998** bombs set by the Islamist group Al-Umma killed 58 people across the city. They followed riots in November and December 1997, after a police constable's murder, in which 18 Muslims were killed. More violence followed the bombs. The city's communities have had to rebuild trust since.\n\n## Water and air\nIt drinks from the Siruvani and Pilloor in the hills. The small Noyyal, its own river, is badly polluted by the time it reaches [[tiruppur-knitwear|Tiruppur]].\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tiruppur-knitwear"
+   ]
+  },
+  {
    "id": "cpi-m",
    "path": "content/polity/parties/cpi-m.md",
    "theme": "polity",
@@ -3428,6 +3715,7 @@
    "linked_from": [
     "anti-hindi-agitations",
     "b-r-ambedkar",
+    "delimitation-2026",
     "hindi",
     "how-government-is-layered",
     "parliament-of-india",
@@ -3707,7 +3995,7 @@
    "folder": "",
    "title": "December 2026",
    "type": "month-log",
-   "summary": "Parliament's short Winter Session, a still-unclear Union cabinet line-up, and the new governments formed after 2026's state elections.",
+   "summary": "A law to enlarge Parliament and reserve seats for women, a short Winter Session, a still-unclear Union cabinet line-up, and the new governments formed after 2026's state elections.",
    "status": "secondary",
    "updated": "2026-12-31",
    "region": "",
@@ -3716,6 +4004,7 @@
     "current affairs"
    ],
    "related": [
+    "delimitation-2026",
     "union-government",
     "assembly-elections-2026",
     "karnataka-government"
@@ -3724,6 +4013,14 @@
    "end": null,
    "facts": {},
    "sources": [
+    {
+     "title": "PIB — Backgrounder: Delimitation and Women Reservation",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833"
+    },
+    {
+     "title": "Deccan Herald — 59 fishermen arrested in December",
+     "url": "https://www.deccanherald.com/india/tamil-nadu/59-tamil-nadu-fishermen-arrested-by-sri-lanka-in-december-cm-vijay-to-centre-4273749"
+    },
     {
      "title": "Udayavani — Karnataka session ends",
      "url": "https://udayavani.com/karnataka/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-belagavi-winter-session-941242?lang=en"
@@ -3745,7 +4042,7 @@
      "url": "https://master-cabsec.digifootprint.gov.in/cabinet-secretariat/our-division/details/list-of-council-of-ministers-with-portfolios-gjMxkTMtQWa"
     }
    ],
-   "body": "*First snapshot, 18 Dec 2026; Karnataka updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan (Kerala, reported); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
+   "body": "*First snapshot, 18 Dec 2026; Karnataka updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan (Kerala, reported); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
    "linked_from": []
   },
   {
@@ -3834,6 +4131,82 @@
    ]
   },
   {
+   "id": "delimitation-2026",
+   "path": "content/society/delimitation-2026.md",
+   "theme": "society",
+   "folder": "",
+   "title": "Delimitation and women's seats: the 2026 law",
+   "type": "issue",
+   "summary": "A constitutional change that will make the Lok Sabha half as big again and reserve a third of it for women.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "",
+   "states": [],
+   "tags": [
+    "delimitation",
+    "women",
+    "Parliament"
+   ],
+   "related": [
+    "parliament-of-india",
+    "reservation",
+    "census-2027",
+    "tamil-nadu-politics",
+    "constitution-of-india"
+   ],
+   "start": 2026,
+   "end": null,
+   "facts": {
+    "Law": "Constitution (107th Amendment) Act, 2026",
+    "In force": "12 December 2026",
+    "Lok Sabha limit": "850 members (was 550)"
+   },
+   "sources": [
+    {
+     "title": "PIB — Backgrounder: Delimitation and Women Reservation (December 2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833"
+    },
+    {
+     "title": "PRS — The Constitution (132nd Amendment) Bill, 2026",
+     "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    },
+    {
+     "title": "Business Today — passed in the Rajya Sabha, 177 to 65",
+     "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03"
+    },
+    {
+     "title": "Wikipedia — One Hundred and Seventh Amendment",
+     "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"
+    },
+    {
+     "title": "The News Mill — Udhayanidhi Stalin on the Delimitation Bill (December 2026)",
+     "url": "https://thenewsmill.com/2026/12/udhayanidhi-stalin-rules-out-trust-in-bjp-cites-tamil-nadu-gains/"
+    },
+    {
+     "title": "Telugu Rise — how Tamil Nadu politics changed the vote",
+     "url": "https://telugurise.com/en/delimitation-bill-tamil-nadu-politics"
+    },
+    {
+     "title": "Deccan Chronicle — TVK and Congress oppose the April bill",
+     "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/tvk-tncc-opposes-delimitation-bill-1950638"
+    }
+   ],
+   "body": "**Delimitation** means redrawing constituencies and deciding how many each state gets.\n\n## Why it was frozen\nThe Constitution says seats should follow population. But states that slowed their population growth, mostly in the south, would then have lost seats to those that did not. So from 1976 each state's share was frozen at the 1971 census. That freeze was due to end with the first census after 2026: see [[census-2027]].\n\n## What the new law does\n- **Every state gets 50% more Lok Sabha seats**, and every assembly grows by half.\n- **Each state's share stays about the same until 2051.**\n- **One-third of seats are reserved for women**, once the new boundaries are drawn. The 2023 law had tied this to the next census.\n- **Boundaries inside each state** will be redrawn using the latest census published when the law began, which is 2011.\n- A **Delimitation Commission** led by a serving or retired Supreme Court judge will do the work. Existing houses are not affected until they are dissolved.\n\n| State | Lok Sabha seats now | After (our sum: +50%, rounded) |\n|---|---|---|\n| Uttar Pradesh | 80 | 120 |\n| Tamil Nadu | 39 | 59 |\n| Karnataka | 28 | 42 |\n| Kerala | 20 | 30 |\n\n## How it passed\nA first attempt failed in the Lok Sabha on 17 April 2026, by 298 to 230: it needed two-thirds. It had not written a guaranteed equal rise for each state into the text. The new version passed the Lok Sabha on **1 December** (363 to 166) and the Rajya Sabha on **3 December** (177 to 65). At least half the states approved it, and the President signed on **12 December**.\n\n## The arguments\n- **For.** The government says no state loses its share, and women need not wait for another census. The [[dmk]], which had fought the April bill, supported this one: Tamil Nadu's share is protected, it says, and its seats rise from 39 to 59.\n- **Against.** The Congress, the Samajwadi Party, the Trinamool Congress and the CPI(M) voted no. The [[tvk]] opposed it too. One concern is that the Rajya Sabha, where states are represented, does not grow, so it counts for less beside a larger Lok Sabha.\n- **The gap in numbers.** Shares stay level, but the *difference* widens. Uttar Pradesh has 41 more seats than Tamil Nadu today; it would have 61 more.\n- **The postponed question.** By 2051 the freeze will be 75 years old. An MP in the north already speaks for many more people than one in the south. Some see fairness to states here, others unfairness to voters.\n\n## Watch next\nWho chairs the Commission, its draft maps, and whether they are ready for the 2029 election.\n",
+   "linked_from": [
+    "2026-12",
+    "census-2027",
+    "dmk",
+    "india-bloc",
+    "m-k-stalin",
+    "parliament-of-india",
+    "reservation",
+    "tamil-nadu",
+    "tamil-nadu-government",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics"
+   ]
+  },
+  {
    "id": "diwali",
    "path": "content/traditions/festivals/diwali.md",
    "theme": "traditions",
@@ -3870,6 +4243,7 @@
    "linked_from": [
     "karnataka-festivals",
     "karthigai-deepam",
+    "sivakasi-fireworks",
     "tamil-nadu-festivals"
    ]
   },
@@ -3958,6 +4332,10 @@
    },
    "sources": [
     {
+     "title": "The News Mill — Udhayanidhi Stalin on the Delimitation Bill (December 2026)",
+     "url": "https://thenewsmill.com/2026/12/udhayanidhi-stalin-rules-out-trust-in-bjp-cites-tamil-nadu-gains/"
+    },
+    {
      "title": "Siasat — Not part of INDIA bloc, says DMK (June 2026)",
      "url": "https://www.siasat.com/not-part-of-india-bloc-to-form-anti-bjp-alliance-in-future-dmk-3485160/amp/"
     },
@@ -3970,21 +4348,28 @@
      "url": "https://en.wikipedia.org/wiki/Dravida_Munnetra_Kazhagam"
     }
    ],
-   "body": "The DMK split from [[periyar]]'s **Dravidar Kazhagam** in 1949 under [[c-n-annadurai|C.N. Annadurai]], and in 1967 became the first non-Congress party to win a state on its own. Led for decades by **M. Karunanidhi** and since 2018 by **M.K. Stalin**, it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]] (see [[anti-hindi-agitations]] and [[dravidian-movement]]). Its old rival is the [[aiadmk]], founded in 1972 by M.G. Ramachandran.\n\nIn the [[tamil-nadu-assembly-election-2026|2026 election]] it lost power to the newcomer [[tvk]], winning 59 seats to its 108. The [[indian-national-congress|Congress]] and several smaller allies then moved to support the new government. The DMK called this a betrayal and said by June that it was no longer part of the [[india-bloc]]. It is now the main opposition in the Assembly.\n",
+   "body": "The DMK split from [[periyar]]'s **Dravidar Kazhagam** in 1949 under [[c-n-annadurai|C.N. Annadurai]], and in 1967 became the first non-Congress party to win a state on its own. Led for decades by [[m-karunanidhi]] and since 2018 by [[m-k-stalin]], it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]] (see [[anti-hindi-agitations]] and [[dravidian-movement]]). Its old rival is the [[aiadmk]], founded in 1972 by [[m-g-ramachandran]].\n\nIn the [[tamil-nadu-assembly-election-2026|2026 election]] it lost power to the newcomer [[tvk]], winning 59 seats to its 108. The [[indian-national-congress|Congress]] and several smaller allies then moved to support the new government. The DMK called this a betrayal and said by June that it was no longer part of the [[india-bloc]]. It is now the main opposition in the Assembly, led there by Stalin's son Udhayanidhi, because Stalin lost his own seat.\n\nIn December 2026 its votes in Parliament helped pass the Centre's [[delimitation-2026|delimitation law]]. It says this protects Tamil Nadu's share, and that it still trusts neither the [[bjp]] nor the Congress.\n",
    "linked_from": [
     "aiadmk",
     "anti-hindi-agitations",
     "assembly-elections-2026",
     "c-n-annadurai",
+    "delimitation-2026",
     "dravidian-movement",
     "general-election-2024",
     "india-bloc",
+    "joseph-vijay",
     "k-kamaraj",
+    "m-g-ramachandran",
+    "m-k-stalin",
+    "m-karunanidhi",
     "periyar",
     "puthandu",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
     "tvk"
    ]
   },
@@ -4220,6 +4605,7 @@
    ],
    "body": "*Kaapi* begins the evening before or at dawn, when hot water drips slowly through ground coffee in a two-part metal filter. A little of this thick brew, called the decoction, is mixed with hot milk and sugar.\n\nThe powder is often 80–90% coffee and 10–20% **chicory**, a roasted root that adds body and a slight bitterness.\n\n## The pour\nIt is served in a metal **tumbler** standing in a small bowl, the **dabarah**. Pouring it from one to the other cools it and raises the froth.\n\nThe beans come mostly from the southern hills. See [[karnataka-coffee]] for where they grow and the story of the seven smuggled beans.\n",
    "linked_from": [
+    "chennai",
     "tamil-nadu",
     "tamil-nadu-food"
    ]
@@ -4261,6 +4647,56 @@
     "jammu-and-kashmir",
     "k-m-cariappa",
     "partition-of-india"
+   ]
+  },
+  {
+   "id": "palk-strait-fishermen",
+   "path": "content/society/tamil-nadu/palk-strait-fishermen.md",
+   "theme": "society",
+   "folder": "tamil-nadu",
+   "title": "Fishermen in the Palk Strait",
+   "type": "issue",
+   "summary": "Arrests, seized boats, a small island and an emptying sea between Tamil Nadu and Sri Lanka.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "fishing",
+    "Sri Lanka",
+    "border"
+   ],
+   "related": [
+    "tamil-nadu-politics",
+    "tamil-nadu-government",
+    "tamil-nadu-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Palk Strait and Palk Bay, between Tamil Nadu and northern Sri Lanka",
+    "In custody": "68 Tamil Nadu fishermen in Sri Lanka (31 December 2026, Chief Minister's figure)"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald — 59 fishermen arrested in December (31 Dec 2026)",
+     "url": "https://www.deccanherald.com/india/tamil-nadu/59-tamil-nadu-fishermen-arrested-by-sri-lanka-in-december-cm-vijay-to-centre-4273749"
+    },
+    {
+     "title": "Wikipedia — Katchatheevu",
+     "url": "https://en.wikipedia.org/wiki/Katchatheevu"
+    }
+   ],
+   "body": "At its narrowest, the sea between India and Sri Lanka is a short boat ride. Tamil fishermen on both sides share a language and, for generations, shared the water. A border now runs through it.\n\n## What keeps happening\nBoats from Rameswaram, Nagapattinam, Pudukkottai and Thanjavur cross the line because there is more fish on the other side. The Sri Lankan Navy arrests the crews. The men usually come home after talks; the boats often do not, and a boat can be all a family has.\n\nIn **December 2026 alone 59 were arrested** in six incidents. On 31 December [[joseph-vijay]] asked the Union government to act. A parliamentary report that month counted 272 boats held in Sri Lanka.\n\n## Two Tamil sides\nFishermen in Sri Lanka's north, also Tamil and recovering from a long civil war, say Indian **bottom trawlers** scrape the seabed bare and ruin their nets and their future. A witness told the parliamentary committee that ending bottom trawling would solve more than half the problem.\n\n## Katchatheevu\nThis small uninhabited island once belonged to the Ramnad estate. India recognised it as Sri Lanka's in **1974**; a 1976 agreement ended fishing in each other's waters.\n- Tamil Nadu's parties say the state was never properly asked, and the Assembly voted in 2025 to get it back.\n- Sri Lanka says the matter was settled long ago. A case is still before India's Supreme Court.\n- Every year pilgrims from both countries meet there for St. Anthony's festival.\n\nGetting the island back would not by itself settle the quarrel over trawling.\n\n## Next\nTalks between fishermen, and between the two governments, are expected in January 2027.\n",
+   "linked_from": [
+    "2026-12",
+    "joseph-vijay",
+    "tamil-nadu",
+    "tamil-nadu-government",
+    "tamil-nadu-politics"
    ]
   },
   {
@@ -4548,11 +4984,19 @@
    "start": 2026,
    "end": null,
    "facts": {
-    "Head": "Chief Minister C. Joseph Vijay ([[tvk]])",
+    "Head": "Chief Minister [[joseph-vijay|C. Joseph Vijay]] ([[tvk]])",
     "Since": "10 May 2026",
     "Support": "[[indian-national-congress|Congress]], VCK and IUML in the cabinet; CPI and CPI(M) from outside"
    },
    "sources": [
+    {
+     "title": "ETV Bharat — Parandur airport dropped (August 2026)",
+     "url": "https://www.etvbharat.com/en/state/tamil-nadu-govt-drops-parandur-airport-plan-cm-vijay-says-new-airport-at-alternative-site-chennai-airport-to-be-expanded-enn26082401708"
+    },
+    {
+     "title": "TNMLA — by-election results (October 2026)",
+     "url": "https://tnmla.in/blogs/tamil-nadu-2026-by-election-seats/"
+    },
     {
      "title": "Wikipedia — Joseph Vijay ministry",
      "url": "https://en.wikipedia.org/wiki/Joseph_Vijay_ministry"
@@ -4582,13 +5026,18 @@
      "url": "https://en.wikipedia.org/wiki/17th_Tamil_Nadu_Assembly"
     }
    ],
-   "body": "*As of 31 December 2026.*\n\n## How it was formed\nThe [[tamil-nadu-assembly-election-2026|April 2026 election]] gave no one a majority. Vijay's TVK had 108 of 234 seats; 118 were needed. The [[indian-national-congress|Congress]] broke with the [[dmk]] and joined him. Four smaller parties that had also stood with the DMK gave their support. He was sworn in on **10 May 2026**. Congress, the VCK and the IUML later took cabinet posts; the two communist parties support him from outside.\n\n## The first budget, August 2026\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹40.67 lakh crore |\n| Spending, without debt repayment | ₹4.73 lakh crore |\n| Fiscal deficit | 3% of the economy |\n\nFinance Minister N. Marie Wilson announced, among other things:\n- laptops for college students (₹2,000 crore)\n- an eight-gram gold coin and a silk saree for eligible brides (₹812 crore)\n- a gold ring for babies born in government hospitals (₹560 crore)\n- free school breakfasts extended to classes 6–8 (₹710 crore)\n- goats or sheep for widows, deserted women, transgender people and people with disabilities in villages\n\nFurther promises followed, many on power and roads. The opposition says they will deepen a debt already near ₹11 lakh crore. The government has asked a panel under the economist Montek Singh Ahluwalia to find more revenue.\n\n## The Karur case\nOn 27 September 2025, **41 people died** in a crowd crush at a Vijay rally in Karur; he arrived nearly seven hours late. The police blamed the organisers. The Supreme Court gave the case to the CBI, which has questioned him. In early December 2026 the CBI was reported to have finished and to be about to file charges. We have found no report of who, if anyone, has been charged.\n\n## Watch next\nThe [[cauvery-dispute]], debt, and whether the coalition holds.\n",
+   "body": "*As of 31 December 2026.*\n\n## How it was formed\nThe [[tamil-nadu-assembly-election-2026|April 2026 election]] gave no one a majority. Vijay's TVK had 108 of 234 seats; 118 were needed. The [[indian-national-congress|Congress]] broke with the [[dmk]] and joined him. Four smaller parties that had also stood with the DMK gave their support. He was sworn in on **10 May 2026**. Congress, the VCK and the IUML later took cabinet posts; the two communist parties support him from outside.\n\n## The first budget, August 2026\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹40.67 lakh crore |\n| Spending, without debt repayment | ₹4.73 lakh crore |\n| Fiscal deficit | 3% of the economy |\n\nFinance Minister N. Marie Wilson announced, among other things:\n- laptops for college students (₹2,000 crore)\n- an eight-gram gold coin and a silk saree for eligible brides (₹812 crore)\n- a gold ring for babies born in government hospitals (₹560 crore)\n- free school breakfasts extended to classes 6–8 (₹710 crore)\n- goats or sheep for widows, deserted women, transgender people and people with disabilities in villages\n\nFurther promises followed, many on power and roads. The opposition says they will deepen a debt already near ₹11 lakh crore. The government has asked a panel under the economist Montek Singh Ahluwalia to find more revenue.\n\n## The Karur case\nOn 27 September 2025, **41 people died** in a crowd crush at a Vijay rally in Karur; he arrived nearly seven hours late. The police blamed the organisers. The Supreme Court gave the case to the CBI, which has questioned him. In early December 2026 the CBI was reported to have finished and to be about to file charges. We have found no report of who, if anyone, has been charged.\n\n## Other decisions so far\n- **Airport:** the planned second Chennai airport at Parandur was dropped in August 2026. See [[chennai]].\n- **By-elections:** the TVK won both held in October, taking it to 109 seats.\n- **Women's grant:** still ₹1,000 a month; the promised ₹2,500 has no date. See [[tamil-nadu-welfare]].\n- **[[delimitation-2026|Delimitation law]]:** the TVK and Congress opposed it; the DMK supported it.\n\n## Watch next\nThe [[cauvery-dispute]], [[palk-strait-fishermen|arrested fishermen]], debt, delayed local elections, and whether the coalition holds.\n",
    "linked_from": [
     "2026-12",
     "anti-hindi-agitations",
     "c-n-annadurai",
+    "joseph-vijay",
+    "palk-strait-fishermen",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare",
     "tvk"
    ]
   },
@@ -5377,6 +5826,7 @@
    ],
    "body": "One batter makes two dishes. Steamed, it becomes a soft white **idli**. Spread on a hot pan, it becomes a **dosa**. Leaving it overnight lets natural yeasts and bacteria raise it, and makes it easier to digest.\n\n## Whose is it?\nBoth Tamil Nadu and [[karnataka]] claim them. What the books show:\n- A word like idli, *iddalige*, appears in a **Kannada** work of about **920 CE**, but that dish was made from black gram alone.\n- The food historian K.T. Achaya noted that the modern method, with rice, long fermenting and steaming, is recorded only after about 1250. He guessed that it came from Indonesia. That is a theory, not a settled fact.\n- For dosa, Achaya pointed to Tamil **Sangam** poems, nearly 2,000 years old. Another historian places its birth in Udupi.\n\nThe Tamil dosa was traditionally soft and thick. The thin, crisp one now eaten everywhere was first made in what is now Karnataka.\n\n## At the table\nWith coconut chutney, [[sambar]], or *milagai podi*, a dry chilli-and-lentil powder mixed with oil.\n",
    "linked_from": [
+    "coimbatore",
     "sambar",
     "tamil-nadu",
     "tamil-nadu-food"
@@ -5421,6 +5871,7 @@
    ],
    "body": "Born in **Pannaipuram**, a village in today's Theni district. At 14 he joined his elder brother's travelling troupe and played across the south for ten years. He came to Madras with his brothers and ₹400 their mother had raised by selling the radio.\n\nHis first film, **Annakili** (1976), put village tunes into the cinema with new sounds around them. He went on to score nearly **1,500 films** in nine languages. He was among the first in Indian film to write out Western harmony for strings, and to join it to folk rhythm and [[carnatic-music]].\n\n- **2018:** the Padma Vibhushan.\n- **2022:** nominated to the Rajya Sabha.\n- **2025:** his symphony *Valiant* is performed in London. He was the first Indian film composer to do this.\n\nIn 2022 he compared Prime Minister Modi with [[b-r-ambedkar]] in the foreword to a book. Anti-caste activists criticised him for it.\n",
    "linked_from": [
+    "tamil-cinema",
     "tamil-nadu"
    ]
   },
@@ -5555,7 +6006,7 @@
      "url": "https://www.eci.gov.in/"
     }
    ],
-   "body": "Opposition parties met in Patna in June 2023 and adopted the name **INDIA** at their meeting in **Bengaluru on 18 July 2023**. Members have included the [[indian-national-congress]], [[samajwadi-party]], [[trinamool-congress]], [[dmk]], the Left parties, RJD, Shiv Sena (UBT), NCP (Sharad Pawar) and others; membership has shifted, and the [[aap]] and others have contested against Congress in some states. In the [[general-election-2024]] the bloc won 234 seats. Rahul Gandhi became **Leader of the Opposition** in the Lok Sabha — a post vacant since 2014.\n\n## Changes in 2026\nAfter the [[tamil-nadu-assembly-election-2026|Tamil Nadu election]], the Congress backed the [[tvk]] to form the government there. The [[dmk]], the Congress's ally of many years, said it was no longer part of the bloc. In October the TVK joined in Tamil Nadu.\n",
+   "body": "Opposition parties met in Patna in June 2023 and adopted the name **INDIA** at their meeting in **Bengaluru on 18 July 2023**. Members have included the [[indian-national-congress]], [[samajwadi-party]], [[trinamool-congress]], [[dmk]], the Left parties, RJD, Shiv Sena (UBT), NCP (Sharad Pawar) and others; membership has shifted, and the [[aap]] and others have contested against Congress in some states. In the [[general-election-2024]] the bloc won 234 seats. Rahul Gandhi became **Leader of the Opposition** in the Lok Sabha — a post vacant since 2014.\n\n## Changes in 2026\nAfter the [[tamil-nadu-assembly-election-2026|Tamil Nadu election]], the Congress backed the [[tvk]] to form the government there. The [[dmk]], the Congress's ally of many years, said it was no longer part of the bloc. In October the TVK joined in Tamil Nadu. In December the DMK voted with the government on the [[delimitation-2026|delimitation law]], which most of the bloc opposed.\n",
    "linked_from": [
     "aap",
     "bahujan-samaj-party",
@@ -5754,6 +6205,7 @@
     "siddaramaiah",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
+    "tamil-nadu-politics",
     "the-emergency"
    ]
   },
@@ -6042,6 +6494,7 @@
    "linked_from": [
     "bengaluru",
     "bengaluru-aerospace",
+    "chennai",
     "economic-liberalisation-1991",
     "karnataka",
     "karnataka-economy",
@@ -6101,6 +6554,74 @@
     "periyar",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle"
+   ]
+  },
+  {
+   "id": "jayalalithaa",
+   "path": "content/people/tamil-nadu/jayalalithaa.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "J. Jayalalithaa",
+   "type": "person",
+   "summary": "An actress who fought her way through a hostile Assembly to become *Amma*, six times sworn in.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "Chief Minister",
+    "actor",
+    "women"
+   ],
+   "related": [
+    "aiadmk",
+    "m-g-ramachandran",
+    "m-karunanidhi",
+    "tamil-nadu-welfare"
+   ],
+   "start": 1948,
+   "end": 2016,
+   "facts": {
+    "Lived": "24 February 1948 – 5 December 2016",
+    "Field": "Cinema, politics",
+    "Known as": "*Amma* (mother)",
+    "Region": "Born in Melukote, now in [[karnataka]]"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — March 1989 and the start of vendetta politics",
+     "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/dravidian-chronicles-march-1989-beginning-tamil-nadus-vendetta-politics-43286"
+    },
+    {
+     "title": "ThePrint — the 1989 dispute, both sides",
+     "url": "https://theprint.in/india/89-jayalalithaa-assault-stalin-questions-nirmala-sitharaman-palaniswami-asserts-attack-happened/1712921"
+    },
+    {
+     "title": "Wikipedia — J. Jayalalithaa",
+     "url": "https://en.wikipedia.org/wiki/J._Jayalalithaa"
+    },
+    {
+     "title": "Wikipedia — Disproportionate assets case against Jayalalithaa",
+     "url": "https://en.wikipedia.org/wiki/Disproportionate_assets_case_against_Jayalalithaa"
+    },
+    {
+     "title": "Wikipedia — V. K. Sasikala",
+     "url": "https://en.wikipedia.org/wiki/V._K._Sasikala"
+    }
+   ],
+   "body": "Born to a Tamil Brahmin family in Mysore State, she was a gifted student and a trained dancer. She became a leading film star, often opposite [[m-g-ramachandran|MGR]], who brought her into politics.\n\n## Taking the party\nWhen MGR died she stood by his body for some 21 hours over two days, while rivals tried to push her aside. The party split; she won it. On **25 March 1989** a fight broke out in the Assembly. She left with her saree torn, saying DMK members had attacked her. The DMK has always disputed that; Stalin later called it a drama she staged. She vowed to return only as Chief Minister. In 1991 she did.\n\n## In office\nShe governed for more than fourteen years between 1991 and 2016.\n- 30% of police jobs for women, and 57 all-women police stations\n- Cheap *Amma* canteens, water, salt and cement\n- Quick, strong orders. In 2003 she sacked over 1.5 lakh striking government staff; the courts had them taken back\n- In 2016 she became the first since MGR to win twice running\n\nShe held near-total control and expected complete loyalty.\n\n## The cases\n| Year | What happened |\n|---|---|\n| 1996 | Voted out; many corruption cases follow |\n| 2001 | Becomes Chief Minister though barred from standing after a conviction. The Supreme Court removes her; she is acquitted and returns |\n| 2014 | Convicted of wealth of ₹66.65 crore beyond her known income. She must step down |\n| 2015 | The Karnataka High Court acquits her |\n| 2017 | After her death, the Supreme Court restores the conviction of her three co-accused, including her close friend V.K. Sasikala. Her own case had ended with her death |\n\n## How she is remembered\nAs a woman who beat men at their own game and fed the poor; and as a ruler who allowed no dissent, with a grave corruption case. She died in office after 75 days in hospital, and her party has fought over her place ever since. See [[aiadmk]].\n",
+   "linked_from": [
+    "aiadmk",
+    "m-g-ramachandran",
+    "m-karunanidhi",
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare"
    ]
   },
   {
@@ -6485,7 +7006,11 @@
    "body": "Born in **Virudhunagar** to a Nadar family, a community then kept out of many temples. His father died when he was six, and he went to work in a cloth shop at 12. He was jailed several times by the British, the last time for three years after Quit India.\n\n## Chief Minister\n- He withdrew his predecessor Rajaji's scheme under which children would spend half the day at their family's trade. Critics had called it caste education.\n- He reopened about 6,000 schools and added 12,000, so that none should be more than 3 km away.\n- He spread the **free midday meal** to all schools, and gave out uniforms so that no one's clothes showed their caste.\n\nLiteracy rose from about 18% in 1951 to 36% in 1961.\n\n## Kingmaker\nIn 1963 he gave up office to rebuild the Congress and led senior ministers to do the same: the **Kamaraj Plan**. As party president he steered the choice of two Prime Ministers, Lal Bahadur Shastri and Indira Gandhi. He could have tried for the post himself.\n\nIn 1967 the [[dmk]] swept the state, and he lost his own seat. He broke with Indira Gandhi in 1969.\n\nHe never married and died owning no property. The [[indian-national-congress|Congress]] has not led the state since his time.\n",
    "linked_from": [
     "tamil-nadu",
-    "tamil-nadu-freedom-struggle"
+    "tamil-nadu-economy",
+    "tamil-nadu-freedom-struggle",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare",
+    "tvk"
    ]
   },
   {
@@ -7728,7 +8253,8 @@
     "karnataka-silk",
     "kolar-gold-fields",
     "mysore-sandal-soap",
-    "pavagada-solar-park"
+    "pavagada-solar-park",
+    "tamil-nadu-economy"
    ]
   },
   {
@@ -8084,6 +8610,7 @@
    ],
    "body": "*As of 31 December 2026.*\n\nIn 2015 a team from the Archaeological Survey of India (ASI) began digging in farmland beside the Vaigai river. They found a settlement with brick structures, thousands of objects, and potsherds with names scratched in Tamil-Brahmi. The state's own archaeologists have carried on the work.\n\n## Why it matters\nThe [[sangam-age]] had been known mainly from poems. Here were the streets behind them. One sample from the state's dig was dated to about **580 BCE**, earlier than many expected for town life and writing this far south.\n\n## What is argued about\n| Question | One view | The other |\n|---|---|---|\n| How old is it? | K. Amarnath Ramakrishna, who led the first two seasons, starts it in the 8th century BCE | The ASI says that date needs more proof and asked for revisions |\n| How old is the writing? | The excavators link it to the oldest layer | Some scholars say the reports do not show that the inscribed pots came from the dated level |\n| A link to the Indus script? | The state has pointed to similar scratched signs | Not established; the Indus script is still unread |\n\n## How it became a political fight\nThe ASI moved Ramakrishna away in 2017, which it called routine. His 982-page report went in later. In May 2025 the ASI asked him to rework it, and he refused. Tamil parties accused the Centre of hiding Tamil antiquity. The Union culture minister said the report had been written under political pressure. Around 20 December 2026 an ASI team inspected the site. Its head praised the way the finds are displayed, but we found no word yet on what the team concluded about the dates. The report has **not been published**, as far as we could find.\n\n## The iron question\nIn January 2025 the state announced that iron objects at **Sivagalai** came from levels dated as early as **3345 BCE**. If confirmed, that would be among the oldest worked iron anywhere. The authors themselves say they await further evidence, and other archaeologists want more digs before the story is rewritten.\n",
    "linked_from": [
+    "madurai",
     "sangam-age",
     "tamil-nadu",
     "tamil-nadu-history"
@@ -9009,6 +9536,123 @@
    ]
   },
   {
+   "id": "tamil-nadu-leather",
+   "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-leather.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Leather and shoes of the Palar valley",
+   "type": "industry",
+   "summary": "Ambur, Vaniyambadi, Ranipet and Vellore turn hides into shoes for Europe, and poisoned a river doing it.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "leather",
+    "pollution",
+    "exports"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "vellore",
+    "ambur-biryani"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Ambur, Vaniyambadi, Ranipet, [[vellore]]; [[chennai]]",
+    "Exports": "$1.59 billion in 2025–26, about 37% of India's"
+   },
+   "sources": [
+    {
+     "title": "Portwings — Tamil Nadu leads leather exports in 2025–26",
+     "url": "https://portwings.in/tamil-nadu-emerges-as-leading-exporting-state-of-leather-non-leather-products-in-2025-26/"
+    },
+    {
+     "title": "LiveLaw — tanneries caused irreversible damage: Supreme Court (January 2025)",
+     "url": "https://www.livelaw.in/amp/top-stories/tanneries-caused-irreversible-damage-supreme-court-passes-directions-to-compensate-ecological-damage-in-tns-vellore-district-282431"
+    },
+    {
+     "title": "Scroll — the tanneries and local life",
+     "url": "https://scroll.in/article/1085085/tamil-nadus-tanneries-export-to-the-world-but-their-effluents-have-destroyed-local-life"
+    },
+    {
+     "title": "Wikipedia — Vellore",
+     "url": "https://en.wikipedia.org/wiki/Vellore"
+    }
+   ],
+   "body": "The valley of the dry **Palar** river, home to many Tamil Muslim trading families, makes finished leather and shoes for well-known foreign brands. Women are over 40% of the workers. The same towns gave us [[ambur-biryani]].\n\n## The river\nTanning uses salt, chromium and a great deal of water. For decades the waste ran into the Palar and the soil. Wells turned salty and fields died.\n\n- **1996:** in a case brought by Vellore citizens, the Supreme Court made two ideas part of Indian law: **the polluter pays**, and act with care even before the harm is fully proved.\n- **30 January 2025:** the Court found the damage could not be undone. It told the state to pay families still owed money, recover it from the tanneries, and make a plan to revive the river.\n\nShared treatment plants now clean much of the waste. Local people say the harm goes on.\n\n## The balance\nLeather is one of the few industries that brings steady wages to these small towns, and many to women. New factories make more shoes without leather, which pollute less.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "vellore"
+   ]
+  },
+  {
+   "id": "m-karunanidhi",
+   "path": "content/people/tamil-nadu/m-karunanidhi.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "M. Karunanidhi",
+   "type": "person",
+   "summary": "Scriptwriter, orator and five-time Chief Minister who led the DMK for nearly fifty years.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "Chief Minister",
+    "writer"
+   ],
+   "related": [
+    "dmk",
+    "c-n-annadurai",
+    "m-g-ramachandran",
+    "m-k-stalin",
+    "tamil-cinema"
+   ],
+   "start": 1924,
+   "end": 2018,
+   "facts": {
+    "Lived": "3 June 1924 – 7 August 2018",
+    "Field": "Politics, literature, cinema",
+    "Known as": "*Kalaignar* (the artist)",
+    "Region": "Thirukkuvalai, in the Kaveri delta"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. Karunanidhi",
+     "url": "https://en.wikipedia.org/wiki/M._Karunanidhi"
+    },
+    {
+     "title": "Wikipedia — 2G spectrum case",
+     "url": "https://en.wikipedia.org/wiki/2G_spectrum_case"
+    },
+    {
+     "title": "Wikipedia — List of chief ministers of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Tamil_Nadu"
+    }
+   ],
+   "body": "He came from a community of temple musicians. As a boy he had to bare his chest and leave off his slippers at music lessons, as a mark of lower rank. He joined the anti-Hindi protests as a teenager.\n\n## The writer\nHe wrote the dialogue for *Parasakthi* (1952), whose courtroom speech attacked cruelty done in the name of religion. It made his name and that of its star, Sivaji Ganesan. He kept writing plays, poems, novels and letters to his party all his life.\n\n## Chief Minister five times, 1969–2011\n- Land ceilings lowered; slum clearance board (1970)\n- Equal property rights for daughters, and 30% of government jobs for women (1989)\n- *Samathuvapuram*, villages where castes live side by side (1998)\n- *Uzhavar Sandhai*, markets where farmers sell directly (1999)\n- The 133-foot Thiruvalluvar statue at Kanyakumari, and classical status for [[tamil]]\n\nHe was the state's longest-serving Chief Minister, with nearly nineteen years in all. Delhi dismissed him twice: in 1976, after he resisted the [[the-emergency|Emergency]], and in 1991, over alleged links with the Tamil Tigers.\n\n## The criticism\n- **Corruption.** The Sarkaria Commission of 1976 found evidence against him convincing. No charge was ever proved.\n- **Family.** He was accused of building a dynasty: his son [[m-k-stalin]], daughter Kanimozhi and others all rose in the party.\n- **2G.** His party's minister A. Raja, and Kanimozhi, were tried over telecom licences. A court acquitted everyone in 2017.\n- **The feud.** In 2001 [[jayalalithaa]]'s police arrested him at night. The case was later dropped.\n\nAdmirers see the man who gave the lowly a voice and Tamil its pride. Both views have truth in them.\n",
+   "linked_from": [
+    "dmk",
+    "jayalalithaa",
+    "m-g-ramachandran",
+    "m-k-stalin",
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare"
+   ]
+  },
+  {
    "id": "m-s-subbulakshmi",
    "path": "content/people/tamil-nadu/m-s-subbulakshmi.md",
    "theme": "people",
@@ -9108,6 +9752,130 @@
    ]
   },
   {
+   "id": "m-g-ramachandran",
+   "path": "content/people/tamil-nadu/m-g-ramachandran.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "M.G. Ramachandran (MGR)",
+   "type": "person",
+   "summary": "The film hero who became Chief Minister, and never lost a state election while he lived.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "Chief Minister",
+    "actor"
+   ],
+   "related": [
+    "aiadmk",
+    "m-karunanidhi",
+    "jayalalithaa",
+    "tamil-cinema",
+    "tamil-nadu-welfare"
+   ],
+   "start": 1917,
+   "end": 1987,
+   "facts": {
+    "Lived": "17 January 1917 – 24 December 1987",
+    "Field": "Cinema, politics",
+    "Known as": "MGR, *Puratchi Thalaivar* (revolutionary leader)",
+    "Region": "Born near Kandy, Sri Lanka; family from Palakkad, Kerala"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. G. Ramachandran",
+     "url": "https://en.wikipedia.org/wiki/M._G._Ramachandran"
+    },
+    {
+     "title": "Wikipedia — Midday Meal Scheme",
+     "url": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme"
+    }
+   ],
+   "body": "He was born in Ceylon to a Malayalam-speaking family, lost his father early, and joined a drama troupe to help feed the household. He went on to act in more than 135 films, mostly in Tamil.\n\n## The hero\nOn screen he defended the poor, respected his mother and did not drink. The songs carried [[dravidian-movement|Dravidian]] ideas to people who never read a pamphlet. In 1967 a fellow actor, M.R. Radha, shot him near the ear. His voice never recovered, and he went on acting with it.\n\n## The break\nHe helped [[m-karunanidhi]] become Chief Minister in 1969. Three years later he accused the [[dmk]] of corruption and asked its ministers to declare their wealth. He was expelled in October 1972 and founded the [[aiadmk]].\n\n## In power, 1977–1987\n- He enlarged the **school meal scheme** in 1982: his best-remembered act. See [[tamil-nadu-welfare]].\n- He raised backward-class reservation to 50% after first trying, and dropping, an income limit.\n- He opened engineering education to private colleges.\n- In 1984 he won an election from a hospital bed in New York.\n\nHe was awarded the Bharat Ratna after his death. Violence during his funeral left 129 people dead.\n\n## How he is judged\nMillions loved him as family, and many poor homes still keep his picture. Critics point to press censorship, police force and a party built around one man. He was also said to have quietly backed the Tamil Tigers in Sri Lanka. [[jayalalithaa]], his co-star, inherited his party after a bitter fight.\n",
+   "linked_from": [
+    "aiadmk",
+    "dmk",
+    "jayalalithaa",
+    "m-karunanidhi",
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare"
+   ]
+  },
+  {
+   "id": "m-k-stalin",
+   "path": "content/people/tamil-nadu/m-k-stalin.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "M.K. Stalin",
+   "type": "person",
+   "summary": "DMK president and Chief Minister 2021–26, who lost both his government and his own seat.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "Chief Minister"
+   ],
+   "related": [
+    "dmk",
+    "m-karunanidhi",
+    "tamil-nadu-welfare",
+    "joseph-vijay",
+    "delimitation-2026"
+   ],
+   "start": 1953,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1 March 1953",
+    "Field": "Politics",
+    "Known as": "*Thalapathi* (commander); Chief Minister 2021–26",
+    "Region": "[[chennai]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. K. Stalin",
+     "url": "https://en.wikipedia.org/wiki/M._K._Stalin"
+    },
+    {
+     "title": "Wikipedia — Udhayanidhi Stalin",
+     "url": "https://en.wikipedia.org/wiki/Udhayanidhi_Stalin"
+    },
+    {
+     "title": "Wikipedia — Tamil Nadu by-elections since 2026",
+     "url": "https://en.wikipedia.org/wiki/2026-2031_Tamil_Nadu_Legislative_Assembly_By-Polls"
+    },
+    {
+     "title": "The News Mill — Udhayanidhi Stalin on the Delimitation Bill (December 2026)",
+     "url": "https://thenewsmill.com/2026/12/udhayanidhi-stalin-rules-out-trust-in-bjp-cites-tamil-nadu-gains/"
+    },
+    {
+     "title": "ETV Bharat — Stalin on the dropped airport (August 2026)",
+     "url": "https://www.etvbharat.com/en/state/tamil-nadu-govt-drops-parandur-airport-plan-cm-vijay-says-new-airport-at-alternative-site-chennai-airport-to-be-expanded-enn26082401708"
+    }
+   ],
+   "body": "[[m-karunanidhi]]'s son was named after the Soviet leader, who died days after his birth. Unlike his father he is known as an organiser more than an orator.\n\n## The long wait\nHe was jailed without trial for about a year in the [[the-emergency|Emergency]], and beaten there; a fellow prisoner died. He ran the party's youth wing for over thirty years, was Mayor of [[chennai]] from 1996, and became the state's first Deputy Chief Minister in 2009. He took over the [[dmk]] in 2018, aged 65.\n\n## Chief Minister, 2021–2026\n- Free bus travel for women, school breakfasts, ₹1,000 a month for women in poorer families, and ₹1,000 a month for girls from state schools who go to college. See [[tamil-nadu-welfare]]\n- A push for factories: electronics exports rose fast. See [[tamil-nadu-electronics]]\n- Repeated clashes with the Governor and the Union government over Bills, Hindi and funds\n- He called it the \"Dravidian model\": growth and social justice together\n\nCritics spoke of family rule, above all when his son **Udhayanidhi** became Deputy Chief Minister in 2024.\n\n## 2026\nIn April the DMK fell to 59 seats, and he lost Kolathur, which he had held since 2011, to the [[tvk]]. Udhayanidhi now leads the opposition in the Assembly while Stalin remains party president. In December he backed the Centre's revised [[delimitation-2026|delimitation law]], saying Tamil Nadu comes first.\n",
+   "linked_from": [
+    "dmk",
+    "m-karunanidhi",
+    "tamil-nadu",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare"
+   ]
+  },
+  {
    "id": "madhya-pradesh",
    "path": "content/land-and-people/states/madhya-pradesh.md",
    "theme": "land-and-people",
@@ -9191,8 +9959,57 @@
    ],
    "body": "In 1639 an English trader obtained a grant to build at **Madraspatnam**, a village on an open beach. **Fort St George** went up there. Europeans lived inside the walls in \"White Town\", and Indians outside in \"Black Town\", later renamed George Town.\n\n## How it grew\nWars with the French, with Mysore ([[anglo-mysore-wars]]) and with local chiefs ([[palaiyakkarar-wars]]) gave the Company the south. In 1801 it took over the Carnatic, most of today's Tamil Nadu, from the Nawab of Arcot. At its largest the Presidency held all of today's Tamil Nadu and Andhra Pradesh and parts of Kerala, Karnataka, Odisha and Telangana.\n\n## The cost\nIn the **Great Famine of 1876–78** and the deaths and migration around it, the Presidency's population fell, from 31.2 million in 1871 to 30.8 million in 1881. Many Tamils left to work on plantations and in ports overseas.\n\n## New politics\nIn **1920** the Presidency's first direct elections were won not by nationalists, who stayed away, but by the **Justice Party**. It spoke for non-Brahmins and introduced reserved shares in government jobs. That is the start of the story told in [[dravidian-movement]].\n\nAfter Independence the Presidency was cut along language lines: Andhra left in 1953, and the rest was redrawn in 1956.\n",
    "linked_from": [
+    "chennai",
     "tamil-nadu",
-    "tamil-nadu-history"
+    "tamil-nadu-history",
+    "tamil-nadu-legislature"
+   ]
+  },
+  {
+   "id": "madurai",
+   "path": "content/economy-development/cities/tamil-nadu/madurai.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Madurai",
+   "type": "city",
+   "summary": "The city that never sleeps, laid out in squares around its goddess.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "temple"
+   ],
+   "related": [
+    "pandya-dynasty",
+    "tamil-nadu-nayaks",
+    "chithirai-festival",
+    "keeladi"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Meenakshi temple, jasmine, [[chithirai-festival]], Tamil learning, late-night food"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Madurai",
+     "url": "https://en.wikipedia.org/wiki/Madurai"
+    },
+    {
+     "title": "Wikipedia — Meenakshi Temple",
+     "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+    }
+   ],
+   "body": "A Greek envoy to the Mauryan court wrote of it in the 3rd century BCE. By tradition the last great [[sangam-age|Sangam]] of Tamil poets met here under the [[pandya-dynasty|Pandyas]]. It has been a city ever since.\n\n## A plan like a lotus\nStreets run in squares, one inside another, around the temple of **Meenakshi**, the fish-eyed goddess who was also the city's queen. Viswanatha Nayak redrew it this way in the 16th century: see [[tamil-nadu-nayaks]]. The streets are still named after Tamil months, for the processions held in them.\n\n## The temple door\nIn 1939 A. Vaidyanatha Iyer led Dalits and others long kept out into the Meenakshi temple. It was one of the great moments of the temple-entry movement.\n\n## A day in the city\nJasmine is sold before dawn and food stalls are busy past midnight: hence *Thoonga Nagaram*, the city that does not sleep. Try *jigarthanda*, a cold milk drink. [[madurai-sungudi]] is tied and dyed here, mostly by the Saurashtra community.\n\n## The other side\nIt has fewer big industries than Chennai or Coimbatore, and many young people leave for work. The national cleanliness survey of 2025 ranked it the dirtiest of India's cities with over ten lakh people. The digs at [[keeladi]] and a new museum there are bringing visitors.\n",
+   "linked_from": [
+    "sivakasi-fireworks",
+    "tamil-nadu"
    ]
   },
   {
@@ -9235,6 +10052,7 @@
    "body": "Pinches of cloth are tied tightly with thread and dyed. When the knots are opened, each leaves a small ring of undyed cloth. One saree can hold thousands.\n\n## A migrant craft\nIt is the work of the **Saurashtrians**, whose ancestors came south from Gujarat over several centuries. King **Thirumalai Nayak** encouraged them to settle in Madurai in the 17th century. They still have their own language. Their craft is a cousin of Gujarat's *bandhani*.\n\n## Now\nTying by hand is slow. Much \"sungudi\" today is printed with blocks, wax or screens. It is light and cheap, which suits the climate, but it is not the same skill.\n",
    "linked_from": [
     "chithirai-festival",
+    "madurai",
     "tamil-nadu",
     "tamil-nadu-clothing",
     "tamil-nadu-languages"
@@ -9669,7 +10487,8 @@
     "t-balasaraswati",
     "tamil-nadu",
     "tamil-nadu-history",
-    "tamil-nadu-nayaks"
+    "tamil-nadu-nayaks",
+    "thanjavur"
    ]
   },
   {
@@ -9724,6 +10543,7 @@
    "body": "## Before sunrise\nTemples open early and people sing the *Tiruppavai*, thirty songs by **Andal**, a woman poet-saint. In them, girls wake one another to go and find Krishna. See [[bhakti-movement]].\n\n## Kolam\nWomen sweep and wet the ground and draw a **kolam**: loops around a grid of dots, in dry rice flour, from memory. By evening it has been walked away. Coarse rice flour also feeds ants and birds, so the day starts with a gift. In Margazhi the designs grow large, and streets quietly compete.\n\nMathematicians and computer scientists have studied kolams, because one unbroken line can follow strict rules.\n\n## The season\nIn 1927 a music conference was held in Madras beside the Congress session. The Music Academy grew from it, and from 1928 it held concerts each December. Today the season has hundreds of performances of [[carnatic-music]] and [[bharatanatyam]], and the halls' canteens are part of the fun.\n\nIt is also criticised. The singer **T.M. Krishna** has long argued that caste privilege dominates this stage, and stopped singing in the season in 2015. When the Music Academy honoured him in 2024, some musicians withdrew in protest. They and others say his charge is unfair, and point to great musicians who were not Brahmin.\n",
    "linked_from": [
     "andal",
+    "chennai",
     "m-s-subbulakshmi",
     "tamil-nadu",
     "tamil-nadu-festivals"
@@ -10788,12 +11608,15 @@
    "body": "Megasthenes, a Greek envoy, heard of a southern land ruled by a queen. [[ashoka]]'s edicts name the Pandyas. The poets of the [[sangam-age]] sang of them. In much reduced form they were still there in the 1500s.\n\n## Two high points\n- **6th–10th century.** After the Kalabhras they took back Madurai and shared the Tamil country with the [[pallava-dynasty|Pallavas]], until the [[chola-dynasty|Cholas]] overcame both.\n- **13th century.** They returned the favour. Jatavarman Sundara Pandyan I (from about 1251) pushed north to Nellore and into Sri Lanka. In 1279 the last Chola emperor was defeated.\n\nMarco Polo visited in this second age and left a vivid account of the country. Pearls from the gulf had been their wealth since the earliest poems.\n\n## The fall\nTwo princes, Sundara and Vira, fought over the throne just as the [[delhi-sultanate]] was raiding south. **Malik Kafur** reached Madurai in 1311, and more expeditions followed. In 1335 a governor broke away from Delhi and set up the **Madurai Sultanate**. The [[vijayanagara-empire]] ended it in 1378.\n\nThe family withdrew to the far south and ruled a small territory from **Tenkasi**. Madurai passed to the [[tamil-nadu-nayaks|Nayaks]].\n\n## Still present\nIn the [[silappatikaram]] a Pandya king dies of shame after an unjust sentence. In Madurai the goddess Meenakshi is herself a Pandya princess, crowned each year at the [[chithirai-festival]].\n",
    "linked_from": [
     "chola-dynasty",
+    "madurai",
     "pallava-dynasty",
     "sangam-age",
     "silappatikaram",
     "tamil-nadu",
     "tamil-nadu-history",
-    "tamil-nadu-nayaks"
+    "tamil-nadu-nayaks",
+    "thoothukudi",
+    "tirunelveli"
    ]
   },
   {
@@ -10812,6 +11635,7 @@
     "legislature"
    ],
    "related": [
+    "delimitation-2026",
     "how-government-is-layered",
     "constitution-of-india"
    ],
@@ -10834,10 +11658,12 @@
      "url": "https://sansad.in/"
     }
    ],
-   "body": "- **Lok Sabha** (House of the People): 543 members elected from single-member constituencies by first-past-the-post, for five years. The party or coalition with a majority (272) forms the government.\n- **Rajya Sabha** (Council of States): up to 250 members — 238 elected by state and UT legislators, 12 nominated by the President for their work in arts, science, literature or social service. One-third retire every two years.\n\nParliament makes Union laws, approves the budget and holds the government to account through questions and debates. It usually meets in three sessions: Budget (Feb–May), Monsoon (Jul–Aug) and Winter (Nov–Dec). A new Parliament building was inaugurated on 28 May 2023. PRS Legislative Research tracks bills and sittings.\n",
+   "body": "- **Lok Sabha** (House of the People): 543 members elected from single-member constituencies by first-past-the-post, for five years. The party or coalition with a majority (272) forms the government.\n- **Rajya Sabha** (Council of States): up to 250 members — 238 elected by state and UT legislators, 12 nominated by the President for their work in arts, science, literature or social service. One-third retire every two years.\n\nParliament makes Union laws, approves the budget and holds the government to account through questions and debates. It usually meets in three sessions: Budget (Feb–May), Monsoon (Jul–Aug) and Winter (Nov–Dec). A law passed in December 2026 will enlarge the Lok Sabha by half and reserve a third of its seats for women, once constituencies are redrawn: see [[delimitation-2026]].\n\nA new Parliament building was inaugurated on 28 May 2023. PRS Legislative Research tracks bills and sittings.\n",
    "linked_from": [
+    "delimitation-2026",
     "how-government-is-layered",
     "karnataka-legislature",
+    "tamil-nadu-legislature",
     "uttar-pradesh"
    ]
   },
@@ -10881,7 +11707,8 @@
    "body": "Pavagada has been declared drought-hit 54 times in about 60 years, and many families had left for [[bengaluru]]. Land that is poor for crops, under a clear sky, is good for solar power.\n\n## Renting, not selling\nFarmers did not want to part with their land, so the state **leases** it. Owners were offered ₹21,000 an acre each year for 25 to 35 years. They keep the title.\n\n## What to ask\nA steady rent helps those who own land. People who only worked on it have no lease and fewer farm jobs. We would like to add studies or accounts from the five villages on how life has changed.\n",
    "linked_from": [
     "karnataka",
-    "karnataka-economy"
+    "karnataka-economy",
+    "tamil-nadu-energy"
    ]
   },
   {
@@ -10951,7 +11778,66 @@
     "dravidian-movement",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle",
-    "thirukkural"
+    "tamil-nadu-politics",
+    "thirukkural",
+    "tvk"
+   ]
+  },
+  {
+   "id": "tamil-nadu-electronics",
+   "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-electronics.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Phones and electronics",
+   "type": "industry",
+   "summary": "Two-fifths of India's electronics exports leave from here, most visibly the iPhone.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "electronics",
+    "factories",
+    "women"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "tamil-nadu-cars",
+    "chennai"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Sriperumbudur and around [[chennai]]; Hosur"
+   },
+   "sources": [
+    {
+     "title": "Deccan Herald — Foxconn plant resumes after food poisoning protests (January 2022)",
+     "url": "https://www.deccanherald.com/business/foxconn-s-tamil-nadu-plant-resumes-operations-1070670.html"
+    },
+    {
+     "title": "Whalesbook — Tamil Nadu exports reach $58 billion in 2025–26",
+     "url": "https://www.whalesbook.com/news/English/economy/Tamil-Nadu-Exports-Hit-dollar58-Billion-In-FY26-Led-By-Electronics/6a5f946dfe1c9287f479b5c7"
+    },
+    {
+     "title": "Business Standard — Tamil Nadu tops electronics exports, up 53% in 2024–25",
+     "url": "https://www.business-standard.com/economy/news/tamil-nadu-tops-electronics-exports-driven-by-apple-up-53-in-fy25-125042301428_1.html"
+    },
+    {
+     "title": "India Seatrade News — $20 billion of electronics exports in 2025–26",
+     "url": "https://indiaseatradenews.com/tamil-nadu-contributes-20-billion-to-indias-electronics-exports-in-fy26/"
+    }
+   ],
+   "body": "| Year | Electronics exports | Share of India's |\n|---|---|---|\n| 2024–25 | $14.65 billion | 41% |\n| 2025–26 | $19.9 billion | about 42% |\n\n*As reported in the news; to be checked against Commerce Ministry data.*\n\nFoxconn, Pegatron and Tata Electronics assemble phones here, many of them for Apple.\n\n## The people on the line\nMuch of the work is done by young women from small towns who live in company hostels. For many it is a first wage and a first taste of independence. It is also tiring, closely watched and often short-term. In December 2021 more than 250 Foxconn workers fell ill from hostel food, and large protests followed. The plant shut for over three weeks, and the company promised better hostels.\n\n## How deep does it go?\nPutting a phone together adds only a small part of its value; the costly chips and screens are mostly imported. The next step is to make more of the parts here. That is what the state, and Delhi, are now paying companies to do.\n\nIt also leans heavily on one buyer. That is a strength while Apple is growing here, and a risk if it is not.\n",
+   "linked_from": [
+    "chennai",
+    "m-k-stalin",
+    "tamil-nadu",
+    "tamil-nadu-cars",
+    "tamil-nadu-economy"
    ]
   },
   {
@@ -11062,6 +11948,77 @@
     "karnataka-economy",
     "karnataka-government",
     "karnataka-legislature"
+   ]
+  },
+  {
+   "id": "tamil-nadu-politics",
+   "path": "content/polity/concepts/tamil-nadu/tamil-nadu-politics.md",
+   "theme": "polity",
+   "folder": "concepts/tamil-nadu",
+   "title": "Politics in Tamil Nadu",
+   "type": "concept",
+   "summary": "How film, language, caste reform and welfare shaped a state that voted for two parties for half a century, then stopped.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "overview",
+    "politics"
+   ],
+   "related": [
+    "tamil-nadu-government",
+    "tamil-nadu-legislature",
+    "tamil-nadu-welfare",
+    "dravidian-movement",
+    "delimitation-2026"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "Wikipedia — List of chief ministers of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Tamil_Nadu"
+    },
+    {
+     "title": "Wikipedia — 2026 Tamil Nadu Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Tamil Nadu by-elections since 2026",
+     "url": "https://en.wikipedia.org/wiki/2026-2031_Tamil_Nadu_Legislative_Assembly_By-Polls"
+    },
+    {
+     "title": "Wikipedia — President's rule",
+     "url": "https://en.wikipedia.org/wiki/President%27s_rule"
+    },
+    {
+     "title": "Wikipedia — 1991 Tamil Nadu Assembly election",
+     "url": "https://en.wikipedia.org/wiki/1991_Tamil_Nadu_Legislative_Assembly_election"
+    },
+    {
+     "title": "The News Mill — Udhayanidhi Stalin on the Delimitation Bill (December 2026)",
+     "url": "https://thenewsmill.com/2026/12/udhayanidhi-stalin-rules-out-trust-in-bjp-cites-tamil-nadu-gains/"
+    },
+    {
+     "title": "DT Next — local body polls may wait up to two years",
+     "url": "https://www.dtnext.in/news/tamilnadu/delimitation-delay-local-body-polls-may-wait-up-to-two-years"
+    }
+   ],
+   "body": "In December 2026 the new [[tvk]] governs, with [[joseph-vijay]] as Chief Minister. The [[dmk]] leads the opposition and the [[aiadmk]] comes third.\n\n## How power moved\n| When | What changed |\n|---|---|\n| 1952–1967 | The [[indian-national-congress|Congress]] governs. [[k-kamaraj]] is Chief Minister for more than nine years |\n| 1967 | The DMK wins under [[c-n-annadurai]] |\n| 1969 | He dies; [[m-karunanidhi]] takes over |\n| 1972 | [[m-g-ramachandran]] (MGR) is expelled from the DMK and founds the AIADMK |\n| 1976 | Delhi dismisses the DMK government during the [[the-emergency|Emergency]] |\n| 1977–1987 | MGR governs until his death, but for a few months in 1980 |\n| 1989 | The DMK returns after 13 years |\n| 1991 | Delhi dismisses it again. [[jayalalithaa]] wins; the DMK keeps 2 seats |\n| 1996–2011 | The two parties take turns at every election |\n| 2016 | Jayalalithaa is the first since MGR to be re-elected. She dies that December |\n| 2021 | [[m-k-stalin]] brings the DMK back |\n| 2026 | [[tamil-nadu-assembly-election-2026|The TVK breaks the pattern]] |\n\n## What shapes a vote\n- **The Dravidian idea.** Self-respect, reservation for backward classes, and Tamil. Both old parties, and now the TVK, claim [[periyar]] and Annadurai. See [[dravidian-movement]].\n- **Cinema.** Six chief ministers came from films or wrote for them. See [[tamil-cinema]].\n- **Welfare.** Meals, buses, cash and gifts are expected of every government. See [[tamil-nadu-welfare]].\n- **Community.** Parties such as the PMK (Vanniyars) and the VCK (Dalits) speak for groups that felt the big two overlooked them. No community votes as one.\n- **Delhi.** Language, money and the powers of the Governor. Standing up to the Union government wins respect across parties.\n\n## Live questions\n- **[[delimitation-2026|Parliament's new map]].** In December 2026 the DMK voted *for* the Centre's law and the TVK's side opposed it: a reversal few would have guessed.\n- **Who is the alternative?** The DMK says it will trust neither the [[bjp]] nor the Congress.\n- **Local elections.** City councils' terms end in early February 2027. Officials say polls may wait a year or two while boundaries are redrawn, with appointed officers in charge meanwhile.\n- **[[palk-strait-fishermen|Fishermen]]** and the [[cauvery-dispute]].\n",
+   "linked_from": [
+    "delimitation-2026",
+    "palk-strait-fishermen",
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tamil-nadu-legislature",
+    "tamil-nadu-welfare",
+    "thoothukudi-2018"
    ]
   },
   {
@@ -11470,7 +12427,8 @@
    "body": "Born Arulmozhi Varman, he came to the throne in 985 after his elder brother had been killed in circumstances never explained, and after the reign of a cousin who had a claim.\n\n## What he did\n- **Conquest.** The Pandya and Chera countries, southern Karnataka, northern Sri Lanka and part of the Maldives. The Sri Lankan campaign sacked the old capital, Anuradhapura.\n- **Counting.** From about 1000 he had the land surveyed and taxed by measure, and put officials where local lords had been.\n- **Building.** The **Brihadisvara temple** at Thanjavur, finished in 1010, is granite throughout. Its walls carry long inscriptions of gifts and duties.\n- **Hymns.** He is credited with recovering the songs of the Shaiva saints and having them sung in temples.\n\nHe was a devotee of [[shiva]] who also gave to Vishnu temples, and he supported a Buddhist monastery at Nagapattinam built by the king of Srivijaya.\n\n## After him\nHis son **Rajendra** went further, to the Ganga and by sea to South-East Asia. See [[chola-dynasty]].\n\n## Then and now\nKalki's novel *Ponniyin Selvan*, and the films made from it, have made him a hero of popular culture. The grandeur is real. So were the wars that paid for it, and the ranks of caste and labour that built it.\n",
    "linked_from": [
     "chola-dynasty",
-    "tamil-nadu"
+    "tamil-nadu",
+    "thanjavur"
    ]
   },
   {
@@ -11697,19 +12655,20 @@
     },
     {
      "title": "Wikipedia — Indra Sawhney v. Union of India",
-     "url": "https://en.wikipedia.org/wiki/Indra_Sawhney_v._Union_of_India"
+     "url": "https://en.wikipedia.org/wiki/Indra_Sawhney_and_Others_v._Union_of_India"
     },
     {
      "title": "Constitution of India (Legislative Department)",
      "url": "https://legislative.gov.in/constitution-of-india/"
     }
    ],
-   "body": "| Group | Share in central jobs and education | Since |\n|---|---|---|\n| Scheduled Castes (SC) | 15% | 1950 |\n| Scheduled Tribes (ST) | 7.5% | 1950 |\n| Other Backward Classes (OBC) | 27% | 1990 (Mandal Commission; upheld 1992) |\n| Economically Weaker Sections (EWS) | 10% | 2019 (103rd Amendment) |\n\nSeats in the Lok Sabha and assemblies are reserved for SCs and STs. In *Indra Sawhney* (1992) the [[supreme-court-of-india]] capped caste-based reservation at **50%** and excluded the OBC 'creamy layer'. States set their own quotas (Tamil Nadu's total is 69%, protected by the Ninth Schedule).\n\nThe **Women's Reservation Act** (106th Amendment, 2023) reserves a third of seats in the Lok Sabha and assemblies for women, to take effect after the next census and delimitation.\n\nDebates: whether benefits reach the poorest within each group, sub-categorisation (allowed by the Supreme Court in 2024), and demands from new groups.\n",
+   "body": "| Group | Share in central jobs and education | Since |\n|---|---|---|\n| Scheduled Castes (SC) | 15% | 1950 |\n| Scheduled Tribes (ST) | 7.5% | 1950 |\n| Other Backward Classes (OBC) | 27% | 1990 (Mandal Commission; upheld 1992) |\n| Economically Weaker Sections (EWS) | 10% | 2019 (103rd Amendment) |\n\nSeats in the Lok Sabha and assemblies are reserved for SCs and STs. In *Indra Sawhney* (1992) the [[supreme-court-of-india]] capped caste-based reservation at **50%** and excluded the OBC 'creamy layer'. States set their own quotas (Tamil Nadu's total is 69%, protected by the Ninth Schedule).\n\nThe **Women's Reservation Act** (106th Amendment, 2023) reserves a third of seats in the Lok Sabha and assemblies for women, at first only after the next census. A new law in **December 2026** removed that wait: it will apply once constituencies are redrawn. See [[delimitation-2026]].\n\nDebates: whether benefits reach the poorest within each group, sub-categorisation (allowed by the Supreme Court in 2024), and demands from new groups.\n",
    "linked_from": [
     "b-r-ambedkar",
     "caste",
     "census-2027",
     "constitution-of-india",
+    "delimitation-2026",
     "devaraj-urs",
     "dravidian-movement",
     "karnataka-caste-survey",
@@ -11764,6 +12723,52 @@
    "body": "*Saalumarada* means \"row of trees\". The row is real: 385 banyans along about 4.5 km of road between **Hulikal and Kudur** in Ramanagara district.\n\n## How it began\nThimmakka never went to school and worked in a quarry. She and her husband Chikkaiah had no children, and she is said to have begun planting trees in place of them.\n\nThey grafted saplings from banyans near the village: ten in the first year, fifteen in the next, twenty in the third. They carried water to them in pails over several kilometres, and fenced them with thorns against cattle. Planting in the monsoon helped the young trees take hold.\n\n## Recognition\nThe National Citizen's Award in 1995 and the Padma Shri in 2019. The state now looks after the trees. When a road-widening plan threatened them in 2019, she asked the government to save them.\n\n## About her age\n114 is the age widely reported. Some sources put her birth around 1928, which would make her about 97. The trees do not depend on it.\n\nFor another tradition of looking after shared land and water, see [[keres-tank-cascades]].\n",
    "linked_from": [
     "karnataka"
+   ]
+  },
+  {
+   "id": "salem",
+   "path": "content/economy-development/cities/tamil-nadu/salem.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Salem",
+   "type": "city",
+   "summary": "Steel, sago, mangoes and a film studio in a ring of hills.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "steel"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "tamil-cinema"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Salem steel, sago, mangoes"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Salem",
+     "url": "https://en.wikipedia.org/wiki/Salem,_Tamil_Nadu"
+    },
+    {
+     "title": "Wikipedia — Modern Theatres",
+     "url": "https://en.wikipedia.org/wiki/Modern_Theatres"
+    }
+   ],
+   "body": "Salem lies in a bowl of hills, with the cool hill town of Yercaud 20 km up the slope.\n\n- **Steel.** The public Salem Steel Plant, opened in 1981, makes stainless steel. If your plate says \"Salem\", this is why.\n- **Sago.** More than 650 small factories turn cassava root into the white pearls used in *payasam* and fasting food. The region meets nearly 80% of India's demand.\n- **Mangoes.** Several well-loved kinds grow around the town.\n- **Film.** Modern Theatres, founded in 1935, made more than 150 films here: see [[tamil-cinema]].\n\nSalem's *thattu vadai set*, crisp discs with beetroot, carrot and chutney, is its own street food.\n\nIt is also the home district of Edappadi K. Palaniswami, leader of the [[aiadmk]].\n",
+   "linked_from": [
+    "tamil-cinema",
+    "tamil-nadu",
+    "tamil-nadu-economy"
    ]
   },
   {
@@ -12731,6 +13736,57 @@
    ]
   },
   {
+   "id": "sivakasi-fireworks",
+   "path": "content/economy-development/industries/tamil-nadu/sivakasi-fireworks.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Sivakasi: fireworks, matches and printing",
+   "type": "industry",
+   "summary": "A dry town that lights India's Diwali, at a terrible cost to its workers.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "fireworks",
+    "safety",
+    "labour"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "diwali",
+    "madurai"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Sivakasi and Virudhunagar district",
+    "Known for": "Most of India's fireworks; matches; calendars and diaries"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sivakasi",
+     "url": "https://en.wikipedia.org/wiki/Sivakasi"
+    },
+    {
+     "title": "Down To Earth — inside Virudhunagar's fireworks economy (2026)",
+     "url": "https://www.downtoearth.org.in/governance/built-to-explode-inside-virudhunagars-fireworks-economy-of-routine-death"
+    },
+    {
+     "title": "Deccan Herald — Supreme Court allows joined green crackers (30 Sep 2026)",
+     "url": "https://www.deccanherald.com/amp/story/india/tn-fireworks-manufacturers-association-hails-supreme-court-order-on-manufacture-of-next-gen-joined-green-crackers-4165166"
+    }
+   ],
+   "body": "Little rain falls here and farming is hard. Dry air is good for drying matches and gunpowder. In the 20th century Sivakasi turned that into three trades: matches, fireworks and colour printing. It makes most of India's fireworks, up to 90% by one estimate, worth about ₹6,000 crore a year, and about 30% of its diaries.\n\n## The cost\n- **19 April 2026:** an explosion at a licensed unit near Sivakasi killed 25 people, most of them women.\n- Since 2022 at least **134 workers have died** in the district's match and fireworks factories, by figures placed before the National Green Tribunal.\n- Of 89 accidents counted up to mid-2025, 78 were in units licensed by the central explosives agency. So the danger is not only in illegal sheds.\n\nThe same faults come up again and again: too many workers in a room, hours beyond the limit, and units quietly rented out to others.\n\n## Children\nIn the 1980s thousands of children, mostly girls, worked in the match factories. Law, schools and campaigns brought that down greatly.\n\n## Clean air\nSince 2018 the Supreme Court has allowed only less polluting \"green\" crackers and banned some chemicals. The town says this cost it work. In September 2026 the Court allowed a new kind of **joined** green cracker, with conditions.\n\n## A question for the festival\nFireworks give joy, livelihood and smoke, and they kill people who make them. Nobody needs to choose between tradition and safety: enforcing the rules already written would save many lives. See [[diwali]].\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy"
+   ]
+  },
+  {
    "id": "srinivasa-ramanujan",
    "path": "content/people/tamil-nadu/srinivasa-ramanujan.md",
    "theme": "people",
@@ -12903,6 +13959,7 @@
     "tamil",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle",
+    "tirunelveli",
     "v-o-chidambaram-pillai"
    ]
   },
@@ -13099,6 +14156,7 @@
     "kambar",
     "kannada",
     "keeladi",
+    "m-karunanidhi",
     "pallava-dynasty",
     "sangam-age",
     "sangam-literature",
@@ -13110,6 +14168,63 @@
     "thirukkural",
     "tulu",
     "u-v-swaminatha-iyer"
+   ]
+  },
+  {
+   "id": "tamil-cinema",
+   "path": "content/economy-development/industries/tamil-nadu/tamil-cinema.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Tamil cinema",
+   "type": "industry",
+   "summary": "The studios of Kodambakkam, which gave the state its songs, its heroes and several of its rulers.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "cinema",
+    "culture"
+   ],
+   "related": [
+    "tamil-nadu-politics",
+    "ilaiyaraaja",
+    "m-g-ramachandran",
+    "joseph-vijay"
+   ],
+   "start": 1918,
+   "end": null,
+   "facts": {
+    "Where": "Kodambakkam, [[chennai]]: hence \"Kollywood\"",
+    "Known for": "Films in Tamil since 1918, music, and politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tamil cinema",
+     "url": "https://en.wikipedia.org/wiki/Tamil_cinema"
+    },
+    {
+     "title": "Wikipedia — Modern Theatres",
+     "url": "https://en.wikipedia.org/wiki/Modern_Theatres"
+    },
+    {
+     "title": "Wikipedia — List of chief ministers of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Tamil_Nadu"
+    }
+   ],
+   "body": "- **1897:** films shown in Madras for the first time\n- **1918:** *Keechaka Vadham*, the first Tamil silent film\n- **1931:** *Kalidas*, the first Tamil talkie, months after India's first\n- **1935:** Modern Theatres opens in [[salem]]; it made more than 150 films\n- **1948:** *Chandralekha*, the first Madras film to be shown right across India\n\n## Why film became politics here\nThe [[dravidian-movement]] saw early that a film could reach people who could not read. [[c-n-annadurai]] and [[m-karunanidhi]] wrote scripts in which priests, landlords and caste were put on trial. [[m-g-ramachandran]] played the hero who set things right.\n\nThen the hero stood for election. The Chief Ministers who came from this world are Annadurai, Karunanidhi, MGR, his wife V.N. Janaki, [[jayalalithaa]] and [[joseph-vijay]]. Fan clubs did the work of party branches.\n\nIt is not automatic: other stars tried and failed. Film brings a crowd; organisation and timing turn it into votes.\n\n## Beyond politics\nThe music of [[ilaiyaraaja]] and A.R. Rahman, and directors such as Mani Ratnam, are known far outside the state. More recent films look closely at caste, from the side of those who suffer it.\n",
+   "linked_from": [
+    "chennai",
+    "joseph-vijay",
+    "m-g-ramachandran",
+    "m-karunanidhi",
+    "salem",
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tamil-nadu-politics"
    ]
   },
   {
@@ -13188,7 +14303,7 @@
    "start": 1956,
    "end": null,
    "facts": {
-    "Capital": "Chennai",
+    "Capital": "[[chennai]]",
     "Formed": "1 Nov 1956 as Madras State; renamed Tamil Nadu on 14 Jan 1969",
     "Official language(s)": "Tamil",
     "Known for": "Dravidian temple architecture, [[bharatanatyam]], [[makar-sankranti]] (Pongal), Sangam literature, car manufacturing"
@@ -13207,7 +14322,7 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. From 1967 to 2026 every government was led by one of two Dravidian parties; in May 2026 a new party, the [[tvk]], took office.\n\n## Start here\n- **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]\n- **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]\n- **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]\n- **History:** [[tamil-nadu-history]], [[sangam-age]], [[keeladi]], [[pallava-dynasty]], [[pandya-dynasty]], [[chola-dynasty]], [[tamil-nadu-nayaks]], [[thanjavur-marathas]], [[madras-presidency]], [[palaiyakkarar-wars]], [[vellore-mutiny-1806]], [[tamil-nadu-freedom-struggle]], [[dravidian-movement]], [[anti-hindi-agitations]], [[kilvenmani-1968]]\n- **Languages and literature:** [[tamil-nadu-languages]], [[tamil]], [[sangam-literature]], [[silappatikaram]], [[thirukkural]]\n- **Regions:** [[tamil-nadu-regions]]\n- **People, long ago:** [[andal]], [[rajaraja-chola]], [[kambar]], [[velu-nachiyar]]\n- **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]\n- **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]\n- **Arts:** [[carnatic-music]], [[bharatanatyam]]\n- **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]\n\n## Still to write\nM.G. Ramachandran, Karunanidhi, Jayalalithaa, Stalin and Vijay; how the state is governed; industries and cities; communities; sacred places.\n",
+   "body": "Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. From 1967 to 2026 every government was led by one of two Dravidian parties; in May 2026 a new party, the [[tvk]], took office.\n\n## Start here\n- **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]\n- **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]\n- **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]\n- **History:** [[tamil-nadu-history]], [[sangam-age]], [[keeladi]], [[pallava-dynasty]], [[pandya-dynasty]], [[chola-dynasty]], [[tamil-nadu-nayaks]], [[thanjavur-marathas]], [[madras-presidency]], [[palaiyakkarar-wars]], [[vellore-mutiny-1806]], [[tamil-nadu-freedom-struggle]], [[dravidian-movement]], [[anti-hindi-agitations]], [[kilvenmani-1968]]\n- **Languages and literature:** [[tamil-nadu-languages]], [[tamil]], [[sangam-literature]], [[silappatikaram]], [[thirukkural]]\n- **Regions:** [[tamil-nadu-regions]]\n- **People, long ago:** [[andal]], [[rajaraja-chola]], [[kambar]], [[velu-nachiyar]]\n- **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]\n- **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]\n- **Arts:** [[carnatic-music]], [[bharatanatyam]]\n- **Politics today:** [[tamil-nadu-politics]], [[tamil-nadu-government]], [[tamil-nadu-legislature]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]]\n- **Chief Ministers:** [[k-kamaraj]], [[c-n-annadurai]], [[m-karunanidhi]], [[m-g-ramachandran]], [[jayalalithaa]], [[m-k-stalin]], [[joseph-vijay]]\n- **Live questions:** [[delimitation-2026]], [[palk-strait-fishermen]], [[cauvery-dispute]], [[thoothukudi-2018]]\n- **Work and money:** [[tamil-nadu-economy]], [[tamil-nadu-welfare]], [[tamil-nadu-cars]], [[tamil-nadu-electronics]], [[tiruppur-knitwear]], [[sivakasi-fireworks]], [[tamil-nadu-leather]], [[tamil-nadu-energy]], [[tamil-cinema]]\n- **Cities:** [[chennai]], [[coimbatore]], [[madurai]], [[tiruchirappalli]], [[salem]], [[thanjavur]], [[tirunelveli]], [[thoothukudi]], [[vellore]]\n\n## Still to write\nCommunities, including Dalits, the Nadars, the Todas and the fishing coast; sacred places and temples; caste conflict today; Sri Lankan Tamil refugees; crafts.\n",
    "linked_from": [
     "aadi-perukku",
     "aiadmk",
@@ -13220,15 +14335,19 @@
     "c-n-annadurai",
     "c-v-raman",
     "cauvery-dispute",
+    "chennai",
     "chettinad-food",
     "chithirai-festival",
     "chola-dynasty",
+    "coimbatore",
     "dravidian-movement",
     "filter-coffee",
     "idli-dosa",
     "ilaiyaraaja",
     "iyothee-thass",
     "jallikattu",
+    "jayalalithaa",
+    "joseph-vijay",
     "k-kamaraj",
     "kambar",
     "kanchipuram-silk",
@@ -13236,46 +14355,69 @@
     "karthigai-deepam",
     "keeladi",
     "kilvenmani-1968",
+    "m-g-ramachandran",
+    "m-k-stalin",
+    "m-karunanidhi",
     "m-s-subbulakshmi",
     "m-s-swaminathan",
     "madras-presidency",
+    "madurai",
     "madurai-sungudi",
     "makar-sankranti",
     "margazhi",
     "muthulakshmi-reddy",
     "navaratri",
     "palaiyakkarar-wars",
+    "palk-strait-fishermen",
     "pallava-dynasty",
     "pandya-dynasty",
     "periyar",
     "pongal",
     "puthandu",
     "rajaraja-chola",
+    "salem",
     "sambar",
     "sangam-age",
     "sangam-literature",
     "silappatikaram",
+    "sivakasi-fireworks",
     "srinivasa-ramanujan",
     "subramania-bharati",
     "t-balasaraswati",
     "tamil",
+    "tamil-cinema",
     "tamil-nadu-assembly-election-2026",
+    "tamil-nadu-cars",
     "tamil-nadu-clothing",
+    "tamil-nadu-economy",
+    "tamil-nadu-electronics",
+    "tamil-nadu-energy",
     "tamil-nadu-festivals",
     "tamil-nadu-food",
     "tamil-nadu-freedom-struggle",
     "tamil-nadu-government",
     "tamil-nadu-history",
     "tamil-nadu-languages",
+    "tamil-nadu-leather",
+    "tamil-nadu-legislature",
     "tamil-nadu-nayaks",
+    "tamil-nadu-politics",
     "tamil-nadu-regions",
+    "tamil-nadu-welfare",
     "thaipusam",
+    "thanjavur",
     "thanjavur-marathas",
     "thirukkural",
+    "thoothukudi",
+    "thoothukudi-2018",
+    "tiruchirappalli",
+    "tirunelveli",
+    "tiruppur-knitwear",
     "toda-embroidery",
     "u-v-swaminatha-iyer",
     "v-o-chidambaram-pillai",
     "velankanni-and-nagore",
+    "vellore",
     "vellore-mutiny-1806",
     "velu-nachiyar",
     "veshti",
@@ -13339,9 +14481,128 @@
     "assembly-elections-2026",
     "dmk",
     "india-bloc",
+    "joseph-vijay",
     "tamil-nadu",
     "tamil-nadu-government",
+    "tamil-nadu-politics",
     "tvk"
+   ]
+  },
+  {
+   "id": "tamil-nadu-legislature",
+   "path": "content/polity/institutions/tamil-nadu/tamil-nadu-legislature.md",
+   "theme": "polity",
+   "folder": "institutions/tamil-nadu",
+   "title": "Tamil Nadu Legislative Assembly",
+   "type": "institution",
+   "summary": "One house of 234 members, meeting inside a British fort.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "legislature"
+   ],
+   "related": [
+    "tamil-nadu-politics",
+    "tamil-nadu-government",
+    "parliament-of-india"
+   ],
+   "start": 1937,
+   "end": null,
+   "facts": {
+    "Members": "234 (one house)",
+    "Meets at": "Fort St. George, [[chennai]]",
+    "Second house": "Abolished on 1 November 1986"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tamil Nadu Legislative Assembly",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Nadu_Legislative_Assembly"
+    },
+    {
+     "title": "Wikipedia — Tamil Nadu Legislative Council",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Nadu_Legislative_Council"
+    },
+    {
+     "title": "Wikipedia — 17th Tamil Nadu Assembly",
+     "url": "https://en.wikipedia.org/wiki/17th_Tamil_Nadu_Assembly"
+    },
+    {
+     "title": "Wikipedia — Tamil Nadu by-elections since 2026",
+     "url": "https://en.wikipedia.org/wiki/2026-2031_Tamil_Nadu_Legislative_Assembly_By-Polls"
+    },
+    {
+     "title": "TNMLA — TVK wins both by-elections; five seats still vacant",
+     "url": "https://tnmla.in/blogs/tamil-nadu-2026-by-election-seats/"
+    }
+   ],
+   "body": "The Assembly meets in **Fort St. George**, the East India Company's first fortress in India, begun around 1640. Few state houses sit in a place so tied to the empire the state once fought. See [[madras-presidency]].\n\n## How it grew\n- **1920:** first elections to a council for the Madras Presidency, with a limited vote.\n- **1937:** two houses, an Assembly and a Council.\n- **1952:** the first Assembly chosen by all adults.\n- **1965:** 234 seats, the number today.\n- **1986:** [[m-g-ramachandran|MGR]]'s government abolished the Council. The DMK tried to bring it back in 1989, 1996 and 2010, without success.\n\nUnder the [[delimitation-2026|2026 delimitation law]] every state assembly is to grow by half. For Tamil Nadu that works out at 351 seats.\n\n## The present house\nThe 17th Assembly was elected in April 2026. **Udhayanidhi Stalin** of the [[dmk]] is Leader of the Opposition, because his father [[m-k-stalin]] lost his own seat.\n\nSeveral members have changed sides or resigned since. In October 2026 the [[tvk]] won both by-elections held, at Dharapuram and Madurantakam, with candidates who had left the [[aiadmk]]. That took it to 109. Five seats were still reported vacant.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-politics"
+   ]
+  },
+  {
+   "id": "tamil-nadu-economy",
+   "path": "content/economy-development/concepts/tamil-nadu/tamil-nadu-economy.md",
+   "theme": "economy-development",
+   "folder": "concepts/tamil-nadu",
+   "title": "Tamil Nadu's economy",
+   "type": "concept",
+   "summary": "A state of many factory towns, where industry earns a third of the income.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "overview",
+    "economy"
+   ],
+   "related": [
+    "tamil-nadu-welfare",
+    "tamil-nadu-politics",
+    "chennai",
+    "coimbatore"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "PRS — Tamil Nadu Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2026-27"
+    },
+    {
+     "title": "Whalesbook — Tamil Nadu exports reach $58 billion in 2025–26",
+     "url": "https://www.whalesbook.com/news/English/economy/Tamil-Nadu-Exports-Hit-dollar58-Billion-In-FY26-Led-By-Electronics/6a5f946dfe1c9287f479b5c7"
+    },
+    {
+     "title": "Wikipedia — Economy of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Tamil_Nadu"
+    }
+   ],
+   "body": "## Where the money comes from\n| | Share of the economy (2025–26) |\n|---|---|\n| Services | 54% |\n| Industry and manufacturing | 34% |\n| Farming | 13% |\n\n*(Estimates; they are rounded, so they add to 101.)*\n\nIn [[karnataka-economy|Karnataka]] industry earns only about 19%. That is the big difference between the two neighbours: Tamil Nadu makes things.\n\n- **Income per person:** about ₹4.56 lakh in 2025–26, against ₹2.44 lakh for India.\n- **Growth:** about 11% in 2025–26 after inflation, against 8% for India. These are estimates and may be revised.\n- **Exports:** goods worth $58 billion, about 13% of India's total. Electronics and engineering goods led; leather fell and textiles stood still.\n\n## Not one city but many\nWork is spread out more than in most states.\n- **[[chennai]]:** [[tamil-nadu-cars|cars]], [[tamil-nadu-electronics|phones]], software, [[tamil-cinema|film]], ports\n- **[[coimbatore]]:** pumps, motors, textile mills\n- **[[tiruppur-knitwear|Tiruppur]]:** T-shirts for the world\n- **[[salem]]:** steel, sago, mangoes\n- **[[vellore]] and around:** [[tamil-nadu-leather|leather and shoes]]\n- **Sivakasi:** [[sivakasi-fireworks|fireworks, matches and printing]]\n- **Hosur:** motorcycles, watches, electronics, roses\n- **[[tiruchirappalli]]:** boilers for power stations\n- **[[thoothukudi]]:** port, salt, and now electric cars\n- **[[thanjavur]] and the delta:** rice\n\n## How it was built\nCotton mills came under the British. In the 1950s and 60s [[k-kamaraj]]'s government opened industrial estates and schools, and Delhi placed big public factories here. From the 1990s foreign carmakers came, then electronics. Decades of schooling and [[tamil-nadu-welfare|welfare]] gave the factories healthy workers who can read.\n\n## The weak spots\n- **Debt.** The state still spends more on running costs than it earns.\n- **Water.** Factories, cities and farms compete for little of it. See [[cauvery-dispute]].\n- **Safety and pay** at the bottom of the chain, from fireworks sheds to spinning mills.\n- **An older population.** Families are small, and many workers now come from northern and eastern India.\n",
+   "linked_from": [
+    "chennai",
+    "coimbatore",
+    "salem",
+    "sivakasi-fireworks",
+    "tamil-nadu",
+    "tamil-nadu-cars",
+    "tamil-nadu-electronics",
+    "tamil-nadu-energy",
+    "tamil-nadu-leather",
+    "tamil-nadu-welfare",
+    "thoothukudi-2018",
+    "tiruchirappalli",
+    "tiruppur-knitwear"
    ]
   },
   {
@@ -13521,15 +14782,21 @@
      "url": "https://www.newsx.com/elections/assembly-election-final-results-of-tamil-nadu-west-bengal-kerala-assam-puducherry-check-party-wise-seat-tally-across-states-212005/"
     }
    ],
-   "body": "Film star **Vijay** (C. Joseph Vijay, born 1974) launched the TVK in **February 2024**. It grew out of his fan clubs, which had been an organised body since 2009 and had won local council seats in 2021.\n\nIn its first Assembly election, in [[tamil-nadu-assembly-election-2026|April 2026]], it won 108 of 234 seats, and Vijay became Chief Minister. See [[tamil-nadu-government]]. In October 2026 it joined the [[india-bloc]] in the state; its part in the national bloc is still taking shape.\n\n## What it says it stands for\nSocial justice, secularism, equality, democracy, and Tamil and English as the state's two languages, without compulsory [[hindi]]. It names [[b-r-ambedkar|Ambedkar]], Periyar and Kamaraj among its guides. It called the [[bjp]] its ideological opponent and the [[dmk]] its political one.\n\n## Questions it faces\n- **Safety and responsibility:** 41 people died in a crowd crush at its Karur rally in September 2025.\n- **Money:** its opponents ask how its gifts and projects will be paid for.\n- **Beyond one man:** much of its appeal is Vijay himself. A party needs more than that to last.\n",
+   "body": "Film star [[joseph-vijay|Vijay]] (C. Joseph Vijay, born 1974) launched the TVK in **February 2024**. It grew out of his fan clubs, which had been an organised body since 2009 and had won local council seats in 2021.\n\nIn its first Assembly election, in [[tamil-nadu-assembly-election-2026|April 2026]], it won 108 of 234 seats, and Vijay became Chief Minister. Two by-election wins in October brought it to 109 (Vijay had given up one of the two seats he won). See [[tamil-nadu-government]]. In October 2026 it joined the [[india-bloc]] in the state; its part in the national bloc is still taking shape.\n\n## What it says it stands for\nSocial justice, secularism, equality, democracy, and Tamil and English as the state's two languages, without compulsory [[hindi]]. It names [[b-r-ambedkar|Ambedkar]], [[periyar]] and [[k-kamaraj|Kamaraj]] among its guides. It called the [[bjp]] its ideological opponent and the [[dmk]] its political one.\n\n## Questions it faces\n- **Safety and responsibility:** 41 people died in a crowd crush at its Karur rally in September 2025.\n- **Money:** its opponents ask how its gifts and projects will be paid for.\n- **Beyond one man:** much of its appeal is Vijay himself. A party needs more than that to last.\n",
    "linked_from": [
     "aiadmk",
     "assembly-elections-2026",
+    "delimitation-2026",
     "dmk",
     "india-bloc",
+    "joseph-vijay",
+    "m-k-stalin",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
-    "tamil-nadu-government"
+    "tamil-nadu-government",
+    "tamil-nadu-legislature",
+    "tamil-nadu-politics",
+    "tamil-nadu-welfare"
    ]
   },
   {
@@ -13620,6 +14887,54 @@
     "karthigai-deepam",
     "tamil-nadu",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "thanjavur",
+   "path": "content/economy-development/cities/tamil-nadu/thanjavur.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Thanjavur",
+   "type": "city",
+   "summary": "The Chola capital, still the centre of Tamil rice, music and painting.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "temple",
+    "rice"
+   ],
+   "related": [
+    "chola-dynasty",
+    "thanjavur-marathas",
+    "bharatanatyam",
+    "carnatic-music"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "The Big Temple, Thanjavur painting, the veena, dancing dolls, rice"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thanjavur",
+     "url": "https://en.wikipedia.org/wiki/Thanjavur"
+    },
+    {
+     "title": "Wikipedia — Kaveri Delta",
+     "url": "https://en.wikipedia.org/wiki/Cauvery_Delta"
+    }
+   ],
+   "body": "[[rajaraja-chola]]'s great temple to Shiva, finished around 1010, still stands over the town. It is a World Heritage Site and a place of daily worship. See [[chola-dynasty]].\n\n## Layers of rulers\nThe [[tamil-nadu-nayaks|Nayaks]] built the palace and the [[thanjavur-marathas|Marathas]] filled it. Their **Saraswathi Mahal Library** holds over 30,000 manuscripts on palm leaf and paper.\n\n## Things made here\n- **Thanjavur paintings**, with gold leaf and raised work\n- The **veena**, carved from jackwood\n- *Thalaiyatti bommai*, dolls that nod and sway\n\n[[bharatanatyam]] took much of its present form at this court, and the three great composers of [[carnatic-music]] were born in the delta.\n\n## The rice bowl\nThe flat, green land around lives by the Kaveri. In a year when little water comes, the crop, and the mood of the whole delta, suffer: see [[cauvery-dispute]]. Since 2020 the delta has been a protected farming zone, where new oil and gas drilling is restricted.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy"
    ]
   },
   {
@@ -13856,9 +15171,12 @@
     "karnataka-politics",
     "kolar-gold-fields",
     "tamil-nadu",
+    "tamil-nadu-economy",
     "tamil-nadu-government",
     "tamil-nadu-history",
-    "tamil-nadu-regions"
+    "tamil-nadu-politics",
+    "tamil-nadu-regions",
+    "thanjavur"
    ]
   },
   {
@@ -13927,12 +15245,15 @@
     "iyothee-thass",
     "kambar",
     "kilvenmani-1968",
+    "m-g-ramachandran",
     "madras-presidency",
     "periyar",
     "tamil",
+    "tamil-cinema",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle",
-    "tamil-nadu-history"
+    "tamil-nadu-history",
+    "tamil-nadu-politics"
    ]
   },
   {
@@ -13969,8 +15290,11 @@
    "linked_from": [
     "b-s-yediyurappa",
     "indian-national-congress",
+    "m-k-stalin",
+    "m-karunanidhi",
     "republic-of-india",
-    "shivaram-karanth"
+    "shivaram-karanth",
+    "tamil-nadu-politics"
    ]
   },
   {
@@ -14029,7 +15353,8 @@
     "karnataka-economy",
     "karnataka-government",
     "karnataka-politics",
-    "siddaramaiah"
+    "siddaramaiah",
+    "tamil-nadu-welfare"
    ]
   },
   {
@@ -14402,11 +15727,13 @@
    ],
    "body": "The [[vijayanagara-empire]] sent military governors south. After its defeat in 1565 they were kings in all but name.\n\n## Madurai\n- **Viswanatha Nayak** (from 1529) and his minister Ariyanatha divided the land into **72** *palayams*, estates held by chiefs who owed soldiers and tax. Those chiefs later fought the British: see [[palaiyakkarar-wars]].\n- **Tirumala Nayak** (1623–1659) brought the capital back to Madurai, enlarged the Meenakshi temple and built a palace mixing Indian and Islamic styles. Only part of it survives.\n- **Rani Mangammal** (1689–1704) ruled for her grandson and kept the state alive by paying the Mughals rather than fighting them.\n- **Queen Meenakshi** was the last. A quarrel over the succession let in Chanda Sahib, acting for the Nawab of Arcot, and the line ended in 1736.\n\n## Thanjavur\nSmaller and richer, and devoted to the arts. **Raghunatha Nayak** (1600–1634) wrote poetry in Telugu and Sanskrit. The court wrote in Tamil too, and helped shape what became [[carnatic-music]]. It fell in 1673, and the [[thanjavur-marathas]] followed.\n\n## Why it matters\nTamil Nadu has had rulers who spoke Telugu, Marathi and Urdu at home. Telugu is still its second language: see [[tamil-nadu-languages]].\n",
    "linked_from": [
+    "madurai",
     "palaiyakkarar-wars",
     "pandya-dynasty",
     "tamil-nadu",
     "tamil-nadu-history",
     "tamil-nadu-languages",
+    "thanjavur",
     "thanjavur-marathas"
    ]
   },
@@ -14464,6 +15791,8 @@
    ],
    "body": "Districts are new. People still place each other by *nadu*, \"country\".\n\n| Region | Today's districts, roughly | Known for |\n|---|---|---|\n| **Tondai Nadu**, the north | Chennai, Kanchipuram, Vellore, Tiruvannamalai, Villupuram | [[pallava-dynasty|Pallava]] temples, [[kanchipuram-silk]], [[ambur-biryani]], the capital |\n| **Chola Nadu**, the delta | Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai, Tiruchirappalli | Rice, the [[chola-dynasty|Chola]] temples, music |\n| **Pandya Nadu**, the south | Madurai, Sivaganga, Ramanathapuram, Virudhunagar, Tirunelveli, Thoothukudi | [[chithirai-festival|Madurai]], [[jallikattu]], [[chettinad-food]], old ports |\n| **Kongu Nadu**, the west | Coimbatore, Tiruppur, Erode, Salem, Namakkal, Karur | Textiles and engineering, turmeric, cattle fairs |\n\nThe **Nilgiri hills** sit apart, with their own peoples: see [[toda-embroidery]]. **Kanyakumari**, at the tip, was part of Travancore until 1956 and still feels half Malayali.\n\n## Why it helps to know\n- **Water.** The delta lives by the Kaveri. The south and west depend on tanks, wells and the north-east monsoon.\n- **Caste and politics.** Different communities lead in each region, so parties choose candidates and allies region by region. In Kongu Nadu the gap between Dalits and landed castes is noted as especially wide, and there have been \"honour\" killings.\n",
    "linked_from": [
+    "coimbatore",
+    "palk-strait-fishermen",
     "tamil-nadu",
     "tamil-nadu-languages"
    ]
@@ -14531,6 +15860,7 @@
     "tamil-nadu-freedom-struggle",
     "tamil-nadu-history",
     "tamil-nadu-nayaks",
+    "tirunelveli",
     "vellore-mutiny-1806",
     "velu-nachiyar"
    ]
@@ -14661,10 +15991,75 @@
    "linked_from": [
     "chola-dynasty",
     "keeladi",
+    "madurai",
     "pandya-dynasty",
     "sangam-literature",
     "tamil-nadu",
     "tamil-nadu-history"
+   ]
+  },
+  {
+   "id": "thoothukudi-2018",
+   "path": "content/history/events/tamil-nadu/thoothukudi-2018.md",
+   "theme": "history",
+   "folder": "events/tamil-nadu",
+   "title": "The Thoothukudi shooting and the copper plant",
+   "type": "event",
+   "summary": "Thirteen people protesting against a smelter were shot dead by police in May 2018.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "environment",
+    "police",
+    "protest"
+   ],
+   "related": [
+    "thoothukudi",
+    "tamil-nadu-economy",
+    "tamil-nadu-politics"
+   ],
+   "start": 2018,
+   "end": null,
+   "facts": {
+    "Date": "22–23 May 2018",
+    "Place": "[[thoothukudi]]",
+    "Dead": "13 in the police firing"
+   },
+   "sources": [
+    {
+     "title": "Scroll — Supreme Court rejects plea to reopen (February 2024)",
+     "url": "https://scroll.in/latest/1064529/supreme-court-rejects-vedantas-plea-to-reopen-thoothukudi-smelting-plant"
+    },
+    {
+     "title": "Wikipedia — 2018 Thoothukudi violence",
+     "url": "https://en.wikipedia.org/wiki/Thoothukudi_violence"
+    },
+    {
+     "title": "Wikipedia — Sterlite Copper",
+     "url": "https://en.wikipedia.org/wiki/Sterlite_Copper"
+    },
+    {
+     "title": "Scroll — panel recommends action against police and collector (October 2022)",
+     "url": "https://scroll.in/latest/1035347/firing-on-anti-sterlite-protestors-panel-recommends-action-against-police-officials-collector"
+    },
+    {
+     "title": "The News Minute — no criminal action against senior officers",
+     "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/thoothukudi-firing-no-criminal-or-departmental-action-against-ips-officers-yet"
+    },
+    {
+     "title": "The News Minute — Vedanta goes back to the High Court (February 2026)",
+     "url": "https://www.thenewsminute.com/tamil-nadu/sterlite-copper-vedanta-moves-madras-high-court-against-tnpcb-refusal"
+    }
+   ],
+   "body": "The Sterlite smelter, owned by Vedanta, ran from 1996 and was India's largest copper smelter. People living nearby blamed it for breathing trouble, bad water and a gas leak in 2013. The company denied harming them. In 2013 the Supreme Court fined it ₹100 crore for pollution but let it run.\n\n## What happened\nIn early 2018 plans to expand it brought months of protest. On **22 May**, the hundredth day, about 20,000 people marched towards the Collector's office despite an order against gatherings. Stones were thrown and vehicles burned. Police opened fire, killing 12 that day and one the next. About a hundred were hurt. The plant was ordered shut on **28 May**.\n\n## Who answered for it\n- An inquiry under retired judge **Aruna Jagadeesan** found the firing unprovoked. It named senior police officers and the then Collector among those to be held responsible.\n- The CBI's case was reported to charge 71 protesters and one policeman. Families rejected it.\n- In November 2023 the state told the High Court that it had begun department action against 11 of the 17 police named, and against the former Collector, but had asked the most senior officers only for an explanation. We have found no report of any of them being tried.\n\n## The plant now\nThe Madras High Court upheld the closure in 2020 and the Supreme Court in February 2024, for repeated breaches of pollution rules. In 2026 Vedanta proposed a \"green copper\" plant using part recycled metal; the state pollution board refused, and the company went back to the Madras High Court. We found no final ruling.\n\n## Two losses\nFamilies lost people, and the town lost jobs. From 2018–19 India, until then a net seller of copper, became a net buyer. Some people have campaigned to reopen the plant, and others to keep it shut.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "thoothukudi"
    ]
   },
   {
@@ -14708,7 +16103,8 @@
     "palaiyakkarar-wars",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle",
-    "tamil-nadu-history"
+    "tamil-nadu-history",
+    "vellore"
    ]
   },
   {
@@ -14755,6 +16151,57 @@
     "tamil-nadu",
     "v-o-chidambaram-pillai",
     "virundhu"
+   ]
+  },
+  {
+   "id": "thoothukudi",
+   "path": "content/economy-development/cities/tamil-nadu/thoothukudi.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Thoothukudi (Tuticorin)",
+   "type": "city",
+   "summary": "The pearl city: divers, salt pans, a rebel shipping company and a closed copper plant.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "port",
+    "salt"
+   ],
+   "related": [
+    "v-o-chidambaram-pillai",
+    "thoothukudi-2018",
+    "pandya-dynasty",
+    "tamil-nadu-cars"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Port, salt, pearls once, macaroons",
+    "Older name": "Tuticorin"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thoothukudi",
+     "url": "https://en.wikipedia.org/wiki/Thoothukudi"
+    },
+    {
+     "title": "Wikipedia — V. O. Chidambaranar Port",
+     "url": "https://en.wikipedia.org/wiki/V._O._Chidambaranar_Port"
+    }
+   ],
+   "body": "Pearls from this coast were known to Greeks and Romans. The old port was Korkai, now inland; the [[pandya-dynasty|Pandyas]] grew rich on it. In the 16th century the Portuguese came, and the **Paravar** divers became Catholics. Their church of Our Lady of Snows still holds a great feast each August. The Dutch and then the British followed.\n\n## The ship that defied an empire\nIn 1906 [[v-o-chidambaram-pillai]] started an Indian shipping line from here against the British one, and was jailed. The port now carries his name. It is one of India's 13 major ports.\n\n## What people do\nWork in the port, in the salt pans, at sea, and in a power station. Salt work is hard, hot labour under fierce glare.\n\n## 2018\nThirteen people were shot dead while protesting against a copper smelter. See [[thoothukudi-2018]].\n\n## Now\nAn electric car plant by the Vietnamese firm VinFast opened in August 2025: see [[tamil-nadu-cars]].\n\nAlso taste the *macaroon*, made with egg white and cashew: a sweet said to go back to the Portuguese.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "thoothukudi-2018",
+    "tirunelveli"
    ]
   },
   {
@@ -14827,7 +16274,152 @@
     "karnataka",
     "karnataka-politics",
     "mysore-kingdom",
+    "vellore",
     "vellore-mutiny-1806"
+   ]
+  },
+  {
+   "id": "tiruchirappalli",
+   "path": "content/economy-development/cities/tamil-nadu/tiruchirappalli.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Tiruchirappalli (Trichy)",
+   "type": "city",
+   "summary": "A rock, an island temple and a boiler factory at the middle of the state.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "temple",
+    "engineering"
+   ],
+   "related": [
+    "chola-dynasty",
+    "andal",
+    "tamil-nadu-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Rockfort, Srirangam, BHEL, colleges"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tiruchirappalli",
+     "url": "https://en.wikipedia.org/wiki/Tiruchirappalli"
+    },
+    {
+     "title": "Wikipedia — BHEL",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Heavy_Electricals_Limited"
+    }
+   ],
+   "body": "Uraiyur, now a neighbourhood known for its cotton sarees, was the capital of the early [[chola-dynasty|Cholas]].\n\n## Rock and island\n- **Rockfort:** a bare rock rising from the streets, with cave temples cut under the Pallavas and Pandyas and a small Ganesha temple on top.\n- **Srirangam:** an island in the Kaveri with the temple of Ranganatha, Vishnu asleep. It is one of the largest working temples in the world, a town within walls. [[andal]]'s poems lead here.\n- **Thiruvanaikaval:** a great Shiva temple on the same island, where a spring rises at the shrine.\n- The city also has old churches and the shrine of the Sufi Nathar Vali.\n\nIt was fought over by the French and British in the 18th century, when to hold Trichy was to hold the south.\n\n## Work\n**Bharat Heavy Electricals** opened here in the 1960s to build boilers for power stations, and hundreds of small workshops grew up to supply it. There are also ordnance factories and a railway workshop. Flights link it to Singapore, Malaysia and the Gulf, where many of its families work.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy"
+   ]
+  },
+  {
+   "id": "tirunelveli",
+   "path": "content/economy-development/cities/tamil-nadu/tirunelveli.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Tirunelveli",
+   "type": "city",
+   "summary": "A southern river town of halwa, rice fields and strong Tamil.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "river"
+   ],
+   "related": [
+    "pandya-dynasty",
+    "tamil-nadu-energy",
+    "thoothukudi"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Tirunelveli halwa, Nellaiappar temple, the Thamirabarani river"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tirunelveli",
+     "url": "https://en.wikipedia.org/wiki/Tirunelveli"
+    },
+    {
+     "title": "Wikipedia — Pattamadai",
+     "url": "https://en.wikipedia.org/wiki/Pattamadai"
+    }
+   ],
+   "body": "The town grew up on the **Thamirabarani**, one of the few rivers that begins and ends within the state and runs most of the year. The [[pandya-dynasty|Pandyas]] endowed its Nellaiappar temple, where stone pillars give out musical notes when tapped.\n\n## Known for\n- **Halwa** of wheat, sugar and ghee. The most famous shop, *Iruttu Kadai* (\"dark shop\"), is said to have got its name from selling by the light of a single bulb.\n- **Pattamadai mats**, woven from river grass so finely that they fold like cloth.\n- **Schools.** With Palayamkottai across the river, it was an early centre of mission schools. Over 90% of its people could read in 2011.\n- **Its speech.** Nellai Tamil is quick, musical and often imitated in films.\n\nThis is the country of [[subramania-bharati]] and [[v-o-chidambaram-pillai]], and of the chiefs in [[palaiyakkarar-wars]]. It has also known hard caste conflict, which this page does not yet cover properly.\n\nAround it stand the windmills: see [[tamil-nadu-energy]].\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-energy"
+   ]
+  },
+  {
+   "id": "tiruppur-knitwear",
+   "path": "content/economy-development/industries/tamil-nadu/tiruppur-knitwear.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Tiruppur: the T-shirt town",
+   "type": "industry",
+   "summary": "Thousands of small units that knit, dye and stitch clothes for shops around the world.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "textiles",
+    "exports"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "coimbatore",
+    "tamil-nadu-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Tiruppur, on the Noyyal river",
+    "Exports": "₹42,544 crore in 2025–26 (exporters' association)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tiruppur",
+     "url": "https://en.wikipedia.org/wiki/Tiruppur"
+    },
+    {
+     "title": "Textile Times — exports fall 4.9% in 2025–26",
+     "url": "https://textiletimes.net/tiruppur-garment-exports-decline-4-9-in-fy26-amid-global-trade-challenges/"
+    },
+    {
+     "title": "Deccan Herald — US tariffs stall Tiruppur's goods (2025)",
+     "url": "https://www.deccanherald.com/business/tiruppur-knitwear-teeter-towards-layoffs-as-us-tariffs-stall-goods-worth-up-to-rs-2000-crore-3770505"
+    }
+   ],
+   "body": "If you own a cotton T-shirt made in India, it may well have come from here. Tiruppur makes nearly 90% of India's cotton knitwear exports and gives work to over six lakh people.\n\n## How it works\nFew firms do everything. One knits, another dyes, others cut, stitch, print and pack. An order moves through the town. This lets a small workshop, sometimes begun by a former worker, take part in world trade.\n\n## The river's price\nDyeing once turned the **Noyyal** into a coloured drain and spoiled farmers' wells. The courts ordered that factories release **no liquid waste**: water must be cleaned and used again. It is costly, and many now do it. Illegal dumping still happens, often at night or in the rain.\n\n## 2025–26: a shock from abroad\nA 50% American tariff in 2025 hit the town hard; reports put America's share of its orders at a third or more. Exports for the year slipped about 5%, less than many feared. (One later report gives a higher total and a small rise; it may count different goods.) Trade deals with Britain, the European Union and the United States are the town's hope now.\n\n## Who does the work\nMany workers have come from Bihar, Odisha, Jharkhand and other states. Tiruppur is a good place to see how the north and south of India depend on each other.\n\nIt is also the town of **Tiruppur Kumaran**, who died in 1932 holding the national flag.\n",
+   "linked_from": [
+    "coimbatore",
+    "tamil-nadu",
+    "tamil-nadu-economy"
    ]
   },
   {
@@ -15361,7 +16953,9 @@
    "linked_from": [
     "subramania-bharati",
     "tamil-nadu",
-    "tamil-nadu-freedom-struggle"
+    "tamil-nadu-freedom-struggle",
+    "thoothukudi",
+    "tirunelveli"
    ]
   },
   {
@@ -15541,6 +17135,53 @@
    "linked_from": [
     "tamil-nadu",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "vellore",
+   "path": "content/economy-development/cities/tamil-nadu/vellore.md",
+   "theme": "economy-development",
+   "folder": "cities/tamil-nadu",
+   "title": "Vellore",
+   "type": "city",
+   "summary": "A moated fort, a famous hospital and the leather towns around it.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "city",
+    "fort",
+    "hospital"
+   ],
+   "related": [
+    "vellore-mutiny-1806",
+    "tamil-nadu-leather"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[tamil-nadu]]",
+    "Known for": "Vellore Fort, Christian Medical College, leather"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ida S. Scudder",
+     "url": "https://en.wikipedia.org/wiki/Ida_S._Scudder"
+    },
+    {
+     "title": "Wikipedia — Vellore",
+     "url": "https://en.wikipedia.org/wiki/Vellore"
+    }
+   ],
+   "body": "## The fort\nIts 16th-century granite fort has a wide moat and, inside, a temple with some of the finest carved stone of the Vijayanagara age. The British kept captives here: the family of [[tipu-sultan]], and the last king of Kandy in Sri Lanka, who died here. In 1806 Indian soldiers rose within its walls, half a century before 1857. See [[vellore-mutiny-1806]].\n\n## The hospital\nIn 1900 an American, **Ida Scudder**, opened a small clinic for women. She had resolved to become a doctor after seeing three women die in childbirth in a single night. Her clinic is now the **Christian Medical College**, one of India's most respected hospitals. Patients come from as far as Bengal and Bangladesh.\n\n## Leather\nHundreds of tanneries work in and near the town: see [[tamil-nadu-leather]].\n\nA newer sight is the gold-covered temple at Sripuram.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tamil-nadu-leather"
    ]
   },
   {
@@ -15970,6 +17611,73 @@
    ]
   },
   {
+   "id": "tamil-nadu-welfare",
+   "path": "content/economy-development/programmes/tamil-nadu/tamil-nadu-welfare.md",
+   "theme": "economy-development",
+   "folder": "programmes/tamil-nadu",
+   "title": "Welfare in Tamil Nadu: meals, buses and gold",
+   "type": "programme",
+   "summary": "From school lunches in 1920 to gold rings in 2026: what the state gives, and the argument about it.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "welfare",
+    "school meals"
+   ],
+   "related": [
+    "tamil-nadu-politics",
+    "tamil-nadu-economy",
+    "k-kamaraj",
+    "karnataka-guarantees"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Known for": "School meals, free bus travel for women, monthly cash for women"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Midday Meal Scheme",
+     "url": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme"
+    },
+    {
+     "title": "Wikipedia — M. G. Ramachandran",
+     "url": "https://en.wikipedia.org/wiki/M._G._Ramachandran"
+    },
+    {
+     "title": "Wikipedia — M. K. Stalin",
+     "url": "https://en.wikipedia.org/wiki/M._K._Stalin"
+    },
+    {
+     "title": "Wikipedia — Amma Unavagam",
+     "url": "https://en.wikipedia.org/wiki/Amma_Unavagam"
+    },
+    {
+     "title": "PRS — Tamil Nadu Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2026-27"
+    },
+    {
+     "title": "Haqdaar — is the women's grant ₹1,000 or ₹2,500? (December 2026)",
+     "url": "https://haqdaar.in/magalir-urimai-thogai-tamil-nadu-2026/"
+    }
+   ],
+   "body": "## A school lunch that spread across India\n- **1920:** the Justice Party government served meals at a corporation school in Thousand Lights, Madras.\n- **1950s:** [[k-kamaraj]] took free lunches to schools across the state.\n- **1982:** [[m-g-ramachandran|MGR]] turned them into a much bigger nutritious meal scheme, aimed at about 68 lakh underfed children.\n- **2022:** [[m-k-stalin]] added breakfast.\n- **2026:** the new government extends breakfast to classes 6–8.\n\nIndia's national school meal programme followed the same idea.\n\n## Other landmarks\n- **1989:** [[m-karunanidhi]]'s law gave daughters equal rights in family property. The state reserved 30% of government jobs for women.\n- **2006 onwards:** free colour televisions, then under [[jayalalithaa]] cheap *Amma* canteens selling an idli for ₹1.\n- **2021:** free travel for women on ordinary city buses.\n- **2023:** ₹1,000 a month for women who head poorer families, now about 1.3 crore women.\n\n## What the present government has added\nIts first budget promises gold for brides and newborns and laptops for college students: see [[tamil-nadu-government]]. The [[tvk]] also promised to raise the women's grant to **₹2,500 a month**. By December 2026 it was still ₹1,000, and we found no start date for the higher amount.\n\n## The argument\n- **For:** it keeps children in school, gives women money of their own, and buys goods from local shops. Tamil Nadu is both generous and one of India's richest large states.\n- **Against:** gifts win votes while debt grows. The state plans to borrow about 3% of the size of its economy in 2026–27.\n\nThe two kinds are worth keeping apart. A school meal builds a child's health; a television does not. Both get called \"freebies\".\n",
+   "linked_from": [
+    "jayalalithaa",
+    "m-g-ramachandran",
+    "m-k-stalin",
+    "tamil-nadu",
+    "tamil-nadu-economy",
+    "tamil-nadu-government",
+    "tamil-nadu-politics"
+   ]
+  },
+  {
    "id": "west-bengal",
    "path": "content/land-and-people/states/west-bengal.md",
    "theme": "land-and-people",
@@ -16178,8 +17886,59 @@
     "kandangi-saree",
     "madurai-sungudi",
     "tamil-nadu",
+    "tiruppur-knitwear",
     "toda-embroidery",
     "veshti"
+   ]
+  },
+  {
+   "id": "tamil-nadu-energy",
+   "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-energy.md",
+   "theme": "economy-development",
+   "folder": "industries/tamil-nadu",
+   "title": "Wind, coal and the atom: Tamil Nadu's power",
+   "type": "industry",
+   "summary": "Windmills at the mountain passes, brown coal at Neyveli and India's largest nuclear plant at Kudankulam.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "energy",
+    "wind",
+    "nuclear"
+   ],
+   "related": [
+    "tamil-nadu-economy",
+    "tirunelveli",
+    "pavagada-solar-park"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Muppandal, Neyveli, Kudankulam"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Wind power in India",
+     "url": "https://en.wikipedia.org/wiki/Wind_power_in_India"
+    },
+    {
+     "title": "Wikipedia — Kudankulam Nuclear Power Plant",
+     "url": "https://en.wikipedia.org/wiki/Kudankulam_Nuclear_Power_Plant"
+    },
+    {
+     "title": "Wikipedia — NLC India",
+     "url": "https://en.wikipedia.org/wiki/Neyveli_Lignite_Corporation"
+    }
+   ],
+   "body": "## Wind\nGaps in the Western Ghats funnel the monsoon wind across the plains near [[tirunelveli]] and Kanyakumari. Test windmills went up in the mid-1980s, and Tamil Nadu led India for decades. Gujarat has since passed it. In February 2026 it was second, with about 22% of India's wind capacity.\n\n## Brown coal\nIn 1934 a landowner at **Neyveli**, T.M. Jambulingam Mudaliar, saw a brown substance come up with the water from his well. It was lignite, a soft coal. He gave up much of his land for the search. A public company was formed in 1956, and a town grew round the mines. Villages nearby have long objected to losing farmland to them.\n\n## The atom\n**Kudankulam**, built with Russian help, has two reactors of 1,000 megawatts running since 2013 and 2016. Four more are being built.\n\nAfter Japan's Fukushima disaster in 2011, thousands from the fishing villages nearby protested, fearing an accident and harm to the sea. Police brought sedition cases against thousands of them. Others in the state rallied *for* the plant, which came at a time of long power cuts. The Supreme Court let it run.\n\n## What it shows\nEvery kind of power here has a cost that someone living next to it pays. The fair question is who gets the electricity, and who bears the risk.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tirunelveli"
    ]
   },
   {

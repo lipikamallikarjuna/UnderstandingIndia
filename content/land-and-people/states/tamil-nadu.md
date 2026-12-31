@@ -9,7 +9,7 @@ start: 1956
 tags: [South]
 related: []
 facts:
-  Capital: Chennai
+  Capital: [[chennai]]
   Formed: 1 Nov 1956 as Madras State; renamed Tamil Nadu on 14 Jan 1969
   Official language(s): Tamil
   Known for: Dravidian temple architecture, [[bharatanatyam]], [[makar-sankranti]] (Pongal), Sangam literature, car manufacturing
@@ -32,7 +32,11 @@ Home of one of the world's oldest living literary languages, [[tamil]], and of t
 - **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]
 - **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]
 - **Arts:** [[carnatic-music]], [[bharatanatyam]]
-- **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]
+- **Politics today:** [[tamil-nadu-politics]], [[tamil-nadu-government]], [[tamil-nadu-legislature]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]]
+- **Chief Ministers:** [[k-kamaraj]], [[c-n-annadurai]], [[m-karunanidhi]], [[m-g-ramachandran]], [[jayalalithaa]], [[m-k-stalin]], [[joseph-vijay]]
+- **Live questions:** [[delimitation-2026]], [[palk-strait-fishermen]], [[cauvery-dispute]], [[thoothukudi-2018]]
+- **Work and money:** [[tamil-nadu-economy]], [[tamil-nadu-welfare]], [[tamil-nadu-cars]], [[tamil-nadu-electronics]], [[tiruppur-knitwear]], [[sivakasi-fireworks]], [[tamil-nadu-leather]], [[tamil-nadu-energy]], [[tamil-cinema]]
+- **Cities:** [[chennai]], [[coimbatore]], [[madurai]], [[tiruchirappalli]], [[salem]], [[thanjavur]], [[tirunelveli]], [[thoothukudi]], [[vellore]]
 
 ## Still to write
-M.G. Ramachandran, Karunanidhi, Jayalalithaa, Stalin and Vijay; how the state is governed; industries and cities; communities; sacred places.
+Communities, including Dalits, the Nadars, the Todas and the fishing coast; sacred places and temples; caste conflict today; Sri Lankan Tamil refugees; crafts.

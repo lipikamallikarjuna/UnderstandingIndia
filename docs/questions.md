@@ -34,7 +34,7 @@
 ## Tamil Nadu: gaps found while writing
 - [ ] Karur crowd crush: was the CBI charge sheet expected on 7 December 2026 filed, and who is named?
 - [ ] AIADMK: outcome of the court challenge to its leadership.
-- [ ] Party seats after resignations and by-elections since May 2026.
+- [ ] Assembly vacancies: when will the seats still empty after the October 2026 by-elections be filled?
 - [ ] Food of Kongu Nadu, Nanjil Nadu and Tamil Muslim kitchens: needs better sources and pages of their own.
 - [ ] Does the TVK take part in national INDIA bloc meetings, or only in the state?
 - [ ] Keeladi: what did the ASI team that visited around 20 December 2026 conclude, and when will the 982-page report be published?
@@ -42,3 +42,16 @@
 - [ ] Samagra Shiksha funds: the Centre's own statement of its position, and any court case.
 - [ ] Velu Nachiyar and Kuyili: records from the time, beyond tradition and district websites.
 - [ ] History pages rest mostly on Wikipedia: replace with standard books (Nilakanta Sastri, Noboru Karashima, V. Geetha and S.V. Rajadurai).
+- [ ] Women's grant: when does ₹2,500 a month begin, and who will qualify?
+- [ ] Local elections: polling dates, or special officers in city councils from February 2027?
+- [ ] Palk Strait: what came of the January 2027 talks between fishermen and between the two governments?
+- [ ] Thoothukudi 2018: present state of the CBI case and the inquiries against officers; the High Court's decision on the "green copper" plan.
+- [ ] Chennai's second airport: which site replaces Parandur?
+- [ ] Tiruppur exports 2025-26: exporters' association (₹42,544 crore, down 5%) or the later figure (₹46,000 crore, up 3%)?
+- [ ] Electronics and vehicle figures: replace news and state agency numbers with Commerce Ministry and SIAM data.
+- [ ] Caste conflict in the southern districts: a careful, well-sourced page.
+- [ ] Cities still to write: Erode, Hosur, Nagercoil, Kanchipuram, Rameswaram, Ooty, Karur, Dindigul.
+
+## Parliament and delimitation
+- [ ] Who chairs the Delimitation Commission, and when are the draft maps due?
+- [ ] Will women's seats be ready for the 2029 Lok Sabha election?
