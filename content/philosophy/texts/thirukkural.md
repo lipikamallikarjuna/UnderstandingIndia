@@ -3,9 +3,9 @@ title: Thirukkural
 type: text
 summary: Thiruvalluvar's 1,330 two-line couplets on virtue, wealth and love — Tamil's most celebrated ethical work.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-31
 tags: [Tamil, ethics]
-related: [tamil]
+related: [tamil, sangam-literature, periyar]
 states: [tamil-nadu]
 facts:
   Language: [[tamil]]

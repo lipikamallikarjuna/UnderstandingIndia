@@ -37,3 +37,8 @@
 - [ ] Party seats after resignations and by-elections since May 2026.
 - [ ] Food of Kongu Nadu, Nanjil Nadu and Tamil Muslim kitchens: needs better sources and pages of their own.
 - [ ] Does the TVK take part in national INDIA bloc meetings, or only in the state?
+- [ ] Keeladi: what did the ASI team that visited around 20 December 2026 conclude, and when will the 982-page report be published?
+- [ ] Sivagalai iron dates (3345 BCE): any independent, peer-reviewed confirmation?
+- [ ] Samagra Shiksha funds: the Centre's own statement of its position, and any court case.
+- [ ] Velu Nachiyar and Kuyili: records from the time, beyond tradition and district websites.
+- [ ] History pages rest mostly on Wikipedia: replace with standard books (Nilakanta Sastri, Noboru Karashima, V. Geetha and S.V. Rajadurai).

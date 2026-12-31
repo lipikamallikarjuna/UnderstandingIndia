@@ -21,7 +21,7 @@ sources:
   - Wikipedia — 2026 Tamil Nadu Legislative Assembly election — https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election
 ---
 
-The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of C.N. Annadurai, whose name the party carries.
+The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.
 
 ## Two leaders larger than the party
 - **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.

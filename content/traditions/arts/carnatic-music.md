@@ -3,9 +3,9 @@ title: Carnatic music
 type: art-form
 summary: South India's classical music system, built on raga and tala and a vast body of devotional compositions.
 status: secondary
-updated: 2026-12-18
+updated: 2026-12-31
 tags: [music, classical]
-related: [hindustani-music, bharatanatyam]
+related: [hindustani-music, bharatanatyam, m-s-subbulakshmi, thanjavur-marathas]
 facts:
   Kind: Classical music
   Region: [[karnataka]], [[tamil-nadu]], [[andhra-pradesh]], [[telangana]], [[kerala]]

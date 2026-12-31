@@ -18,6 +18,6 @@ sources:
   - Wikipedia — Dravida Munnetra Kazhagam — https://en.wikipedia.org/wiki/Dravida_Munnetra_Kazhagam
 ---
 
-The DMK split from Periyar's **Dravidar Kazhagam** in 1949 under **C.N. Annadurai**, and in 1967 became the first non-Congress party to win a state on its own. Led for decades by **M. Karunanidhi** and since 2018 by **M.K. Stalin**, it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]]. Its old rival is the [[aiadmk]], founded in 1972 by M.G. Ramachandran.
+The DMK split from [[periyar]]'s **Dravidar Kazhagam** in 1949 under [[c-n-annadurai|C.N. Annadurai]], and in 1967 became the first non-Congress party to win a state on its own. Led for decades by **M. Karunanidhi** and since 2018 by **M.K. Stalin**, it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]] (see [[anti-hindi-agitations]] and [[dravidian-movement]]). Its old rival is the [[aiadmk]], founded in 1972 by M.G. Ramachandran.
 
 In the [[tamil-nadu-assembly-election-2026|2026 election]] it lost power to the newcomer [[tvk]], winning 59 seats to its 108. The [[indian-national-congress|Congress]] and several smaller allies then moved to support the new government. The DMK called this a betrayal and said by June that it was no longer part of the [[india-bloc]]. It is now the main opposition in the Assembly.

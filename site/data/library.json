@@ -491,7 +491,8 @@
    "linked_from": [
     "integrated-guided-missile-development-programme",
     "isro",
-    "pokhran-nuclear-tests"
+    "pokhran-nuclear-tests",
+    "tamil-nadu"
    ]
   },
   {
@@ -772,6 +773,7 @@
    ],
    "body": "She is one of the first women whose own voice we can still read in [[kannada]]. About 430 vachanas are credited to her, signed with the name of her god, **Chenna Mallikarjuna**. The poet A.K. Ramanujan translated it as \"lord white as jasmine\".\n\n## Her life, as it is told\nShe was born at Udutadi, near Shivamogga. A local ruler, Kaushika, wanted to marry her. Some accounts say she married him on conditions and left when he broke them; others say she refused. The early sources do not agree, so this part cannot be settled.\n\nShe walked away from everything, including clothes, covered only by her hair. She travelled to Kalyana, met [[basavanna]] and Allama Prabhu, and went on to Srisailam, where tradition says she became one with Shiva.\n\n## Her idea\nHer poems treat Shiva as her only real husband, and mortal husbands as things that decay. The gathering at Kalyana called her *Akka*, elder sister, although she was young. It was a mark of respect.\n\n## How to read her\nAs religious poetry first. Many readers today also find in her a woman claiming the right to choose how to live. Both readings start from her own words. See [[vachana-sahitya]].\n",
    "linked_from": [
+    "andal",
     "banu-mushtaq",
     "kalyani-chalukyas",
     "kannada",
@@ -863,10 +865,12 @@
      "url": "https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election"
     }
    ],
-   "body": "The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of C.N. Annadurai, whose name the party carries.\n\n## Two leaders larger than the party\n- **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.\n- **J. Jayalalithaa**, *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.\n\n## Since then\nRivals fought over the party for years. **Edappadi K. Palaniswami**, Chief Minister until 2021, came out on top. In 2026, allied with the [[bjp]], it won 47 seats and came third.\n\nOn 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK.\n",
+   "body": "The film star **M.G. Ramachandran** (MGR) founded it after the [[dmk]] expelled him. He claimed the legacy of [[c-n-annadurai|C.N. Annadurai]], whose name the party carries.\n\n## Two leaders larger than the party\n- **MGR** was loved for his films and his welfare schemes, and led the party until his death in 1987.\n- **J. Jayalalithaa**, *Amma* (mother), led it from the late 1980s until she died in December 2016. She was sworn in as Chief Minister six times. Admirers remember her as strong and generous to the poor; critics, as intolerant and dogged by corruption cases.\n\n## Since then\nRivals fought over the party for years. **Edappadi K. Palaniswami**, Chief Minister until 2021, came out on top. In 2026, allied with the [[bjp]], it won 47 seats and came third.\n\nOn 27 December 2026 its general council backed him again. Some senior leaders stayed away, and a court is still hearing challenges to how the party is run. Observers noticed that the council's resolutions did not attack the DMK, its oldest rival. In May some of its MLAs had already resigned and joined the TVK.\n",
    "linked_from": [
     "assembly-elections-2026",
+    "c-n-annadurai",
     "dmk",
+    "dravidian-movement",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
@@ -960,7 +964,57 @@
    "body": "Ambur and Vaniyambadi, on the road between Chennai and [[bengaluru]], have large Muslim communities. Their biryani is said to date from the **Nawabs of Arcot**, who once ruled the area.\n\nIt uses **seeraga samba**, a tiny grain named after cumin (*seeragam*) for its shape, in place of the long basmati of the north.\n\nDindigul, further south, is famous for another biryani.\n\n## Older than the Mughals?\nBiryani is usually linked to Persian cooking and Mughal kitchens. Some writers think that meat-and-rice dishes reached the south earlier by other routes. The question is open.\n",
    "linked_from": [
     "tamil-nadu",
-    "tamil-nadu-food"
+    "tamil-nadu-food",
+    "tamil-nadu-regions"
+   ]
+  },
+  {
+   "id": "andal",
+   "path": "content/people/tamil-nadu/andal.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Andal",
+   "type": "person",
+   "summary": "The one woman among the twelve Alvars: a teenager's voice, by tradition, still sung before dawn every winter.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "poet",
+    "saint"
+   ],
+   "related": [
+    "bhakti-movement",
+    "margazhi",
+    "vishnu",
+    "akka-mahadevi"
+   ],
+   "start": 785,
+   "end": null,
+   "facts": {
+    "Lived": "8th century CE (traditional and uncertain)",
+    "Field": "Poet-saint",
+    "Known as": "Kodhai, Nachiyar",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andal",
+     "url": "https://en.wikipedia.org/wiki/Andal"
+    },
+    {
+     "title": "Wikipedia — Bhakti movement",
+     "url": "https://en.wikipedia.org/wiki/Bhakti_movement"
+    }
+   ],
+   "body": "By tradition the temple poet Periyalvar found a baby under a tulasi plant at **Srivilliputhur** and raised her. She used to try on the flower garland meant for Vishnu to see if it would please him. When her father found out he was horrified. The god, the story says, preferred it that way.\n\n## Two works\n- ***Tiruppavai*:** thirty verses in which girls wake one another before dawn to go and find Krishna. They are sung through the month of [[margazhi]] in homes and temples.\n- ***Nachiyar Tirumozhi*:** longing for the god as a lover, in words so frank that they are recited less often.\n\nThe story ends with her walking into the shrine at Srirangam as Vishnu's bride and vanishing.\n\n## Why she matters\nIn a tradition run by men, the voice that rules the holiest month is a woman's, and she speaks of her own desire. See [[bhakti-movement]] and, in Karnataka, [[akka-mahadevi]].\n",
+   "linked_from": [
+    "bhakti-movement",
+    "tamil-nadu"
    ]
   },
   {
@@ -1093,6 +1147,7 @@
    "body": "For thirty years Mysore was one of the hardest opponents the East India Company met in India.\n\n| War | What happened | How it ended |\n|---|---|---|\n| First, 1767–69 | Hyder Ali fought his way towards Madras | The Company asked for peace |\n| Second, 1780–84 | [[tipu-sultan]] beat a British force at Pollilur. Hyder died in 1782 | Treaty of Mangalore: both sides went back to where they started |\n| Third, 1790–92 | Began after Tipu attacked Travancore, a British ally | Siege of Srirangapatna; Tipu gave up territory |\n| Fourth, 1799 | The Company, Hyderabad and the Marathas all attacked | Tipu was killed defending the city on 4 May 1799 |\n\n## Why Mysore lost\nIts neighbours were as wary of Mysore as of the British. The Nizam and the Marathas joined the Company against it in the last two wars. French help, which Tipu hoped for, was not enough.\n\n## Rockets\nMysore's rockets used iron tubes, which let them fly farther, up to about 2 km. The British took captured ones home, where they influenced the Congreve rocket used in the Napoleonic Wars.\n\n## What followed\nA smaller [[mysore-kingdom|Mysore]] went back to the Wodeyars under British supervision. The rest was divided among the winners.\n",
    "linked_from": [
     "karnataka-history",
+    "madras-presidency",
     "mysore-kingdom",
     "tipu-sultan"
    ]
@@ -1255,8 +1310,11 @@
    "linked_from": [
     "brahmi",
     "buddhism",
+    "chola-dynasty",
     "maurya-empire",
-    "odisha"
+    "odisha",
+    "pandya-dynasty",
+    "sangam-age"
    ]
   },
   {
@@ -1384,6 +1442,8 @@
     "caste",
     "constitution-of-india",
     "freedom-struggle",
+    "ilaiyaraaja",
+    "iyothee-thass",
     "mahatma-gandhi",
     "tamil-nadu-assembly-election-2026",
     "tvk"
@@ -1882,6 +1942,7 @@
     "ambur-biryani",
     "bengaluru-aerospace",
     "bengaluru-karaga",
+    "c-v-raman",
     "cauvery-dispute",
     "d-k-shivakumar",
     "greater-bengaluru-authority",
@@ -2046,7 +2107,7 @@
    "type": "movement",
    "summary": "A wave of devotional poetry and saints, from Tamil Nadu in the 6th century to all of India by the 17th, that stressed love of God over ritual and caste.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -2069,15 +2130,17 @@
      "url": "https://en.wikipedia.org/wiki/Bhakti_movement"
     }
    ],
-   "body": "It began with the Tamil **Alvars** (devotees of Vishnu) and **Nayanars** (devotees of Shiva), then spread north: [[basavanna]] and the sharanas in Karnataka; the Haridasas (Purandara Dasa, Kanaka Dasa); Jnaneshwar, Tukaram and the Varkaris in Maharashtra; Kabir, Ravidas, Mirabai, Surdas and Tulsidas in the north; Chaitanya in Bengal; Shankardev in Assam. Saints wrote in people's own languages rather than Sanskrit, which helped shape modern Indian languages. Many came from lower castes or were women.\n",
+   "body": "It began with the Tamil **Alvars** (devotees of Vishnu, among them [[andal]]) and **Nayanars** (devotees of Shiva), then spread north: [[basavanna]] and the sharanas in Karnataka; the Haridasas (Purandara Dasa, Kanaka Dasa); Jnaneshwar, Tukaram and the Varkaris in Maharashtra; Kabir, Ravidas, Mirabai, Surdas and Tulsidas in the north; Chaitanya in Bengal; Shankardev in Assam. Saints wrote in people's own languages rather than Sanskrit, which helped shape modern Indian languages. Many came from lower castes or were women.\n",
    "linked_from": [
     "akka-mahadevi",
+    "andal",
     "basavanna",
     "caste",
     "kanaka-dasa",
     "margazhi",
+    "pallava-dynasty",
     "purandara-dasa",
-    "tamil-nadu",
+    "tamil",
     "vachana-sahitya",
     "vishnu"
    ]
@@ -2091,7 +2154,7 @@
    "type": "art-form",
    "summary": "Tamil Nadu's classical dance of precise footwork, gesture and expression, rooted in temple traditions.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [
     "tamil-nadu"
@@ -2119,11 +2182,14 @@
      "url": "https://en.wikipedia.org/wiki/Devadasi"
     }
    ],
-   "body": "Bharatanatyam grew from *sadir*, the dance of the **devadasis** (women dedicated to temples) in Tamil Nadu, codified by the Thanjavur Quartet in the early 19th century. Under colonial-era reform campaigns the devadasi system was outlawed, and in the 1930s Rukmini Devi Arundale and others re-shaped the dance for the concert stage — a revival that is also debated, because it moved the art away from the hereditary community that had kept it alive.\n\nIt combines pure dance (*nritta*), expressive storytelling (*abhinaya*) and draws on the *Natya Shastra*. Music is [[carnatic-music]].\n",
+   "body": "Bharatanatyam grew from *sadir*, the dance of the **devadasis** (women dedicated to temples) in Tamil Nadu, codified by the Thanjavur Quartet in the early 19th century. Under colonial-era reform campaigns the devadasi system was outlawed, and in the 1930s Rukmini Devi Arundale and others (see [[t-balasaraswati]] for the argument between them) re-shaped the dance for the concert stage — a revival that is also debated, because it moved the art away from the hereditary community that had kept it alive.\n\nIt combines pure dance (*nritta*), expressive storytelling (*abhinaya*) and draws on the *Natya Shastra*. Music is [[carnatic-music]].\n",
    "linked_from": [
     "carnatic-music",
     "margazhi",
-    "tamil-nadu"
+    "muthulakshmi-reddy",
+    "t-balasaraswati",
+    "tamil-nadu",
+    "thanjavur-marathas"
    ]
   },
   {
@@ -2377,7 +2443,8 @@
    "body": "Brahmi is known from the 3rd century BCE, most famously in the edicts of [[ashoka]]. It was deciphered in 1837 by James Prinsep. Over centuries it branched into the northern scripts (Devanagari, Bengali, Gurmukhi, Gujarati, Odia) and the southern ones (Kannada, Telugu, Tamil, Malayalam), as well as Tibetan, Thai, Khmer and others.\n",
    "linked_from": [
     "ashoka",
-    "maurya-empire"
+    "maurya-empire",
+    "tamil"
    ]
   },
   {
@@ -2414,6 +2481,7 @@
    "body": "After the [[revolt-of-1857]], the British Crown took over from the East India Company. India was ruled by a Viceroy, with about two-fifths of its area left to **princely states** under British overlordship. The Raj built railways, telegraphs, universities and a unified administration — mainly to serve imperial trade and control.\n\nIt is also remembered for economic drain, the decline of Indian handicraft industries, and **famines** in which millions died (including the Bengal famine of 1943), as well as the Jallianwala Bagh massacre (1919). It ended with independence and [[partition-of-india]] in 1947. See [[freedom-struggle]].\n",
    "linked_from": [
     "battle-of-plassey",
+    "madras-presidency",
     "revolt-of-1857"
    ]
   },
@@ -2453,7 +2521,109 @@
    "linked_from": [
     "ashoka",
     "b-r-ambedkar",
-    "caste"
+    "caste",
+    "iyothee-thass",
+    "silappatikaram"
+   ]
+  },
+  {
+   "id": "c-n-annadurai",
+   "path": "content/people/tamil-nadu/c-n-annadurai.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "C. N. Annadurai",
+   "type": "person",
+   "summary": "The writer and orator who turned a social movement into a government.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "writer"
+   ],
+   "related": [
+    "dmk",
+    "periyar",
+    "dravidian-movement",
+    "anti-hindi-agitations"
+   ],
+   "start": 1909,
+   "end": 1969,
+   "facts": {
+    "Lived": "1909–1969",
+    "Field": "Politician, writer; Chief Minister 1967–69",
+    "Known as": "Anna, elder brother",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. N. Annadurai",
+     "url": "https://en.wikipedia.org/wiki/C._N._Annadurai"
+    },
+    {
+     "title": "The News Minute — EVR and Anna: a look back",
+     "url": "https://www.thenewsminute.com/article/evr-and-anna-look-back-guru-disciple-relationship-over-years-133080"
+    }
+   ],
+   "body": "A weaver's son from **Kanchipuram**, he was a brilliant speaker in Tamil and English, and wrote plays and films to carry his ideas. He was [[periyar]]'s closest follower until **1949**, when he left and founded the [[dmk]].\n\n## Where he differed from Periyar\n- He wanted to win elections, not stay outside them.\n- He welcomed Independence in 1947; Periyar did not.\n- He softened the attack on religion.\n\n## Giving up a country\nThe DMK had asked for a separate Dravidian nation, and he said so in Parliament. After the [[sino-indian-war-1962|war with China]], and as such demands were being banned, he dropped it in 1963. The party turned to more powers for the states within India.\n\n## In office, for less than two years\nHe won in **1967**, the first time a regional party had taken the state from the Congress. He gave legal standing to self-respect marriages, fixed the two-language policy and offered cheap rice. He renamed Madras State **Tamil Nadu**. He lived only weeks after the new name came into force.\n\nThe crowds at his funeral in February 1969 were among the largest ever seen. The [[aiadmk]] carries his name. In 2026 the Governor's first address for the new [[tamil-nadu-government]] opened by quoting him.\n",
+   "linked_from": [
+    "aiadmk",
+    "anti-hindi-agitations",
+    "dmk",
+    "dravidian-movement",
+    "k-kamaraj",
+    "kambar",
+    "periyar",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle"
+   ]
+  },
+  {
+   "id": "c-v-raman",
+   "path": "content/people/tamil-nadu/c-v-raman.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "C. V. Raman",
+   "type": "person",
+   "summary": "The physicist who asked why the sea is blue and won a Nobel Prize for the answer it led to.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "science",
+    "physics",
+    "Nobel"
+   ],
+   "related": [
+    "bengaluru",
+    "homi-bhabha",
+    "srinivasa-ramanujan"
+   ],
+   "start": 1888,
+   "end": 1970,
+   "facts": {
+    "Lived": "1888–1970",
+    "Field": "Physicist",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. V. Raman",
+     "url": "https://en.wikipedia.org/wiki/C._V._Raman"
+    }
+   ],
+   "body": "Born in **Tiruchirappalli**, he finished school at 13. There were few posts for Indian scientists, so he joined the government's finance service and did physics in his spare time in Calcutta. He studied violins and Indian drums before he turned to light.\n\nOn a ship home from England in 1921 he looked at the Mediterranean. The usual explanation was that the sea is blue because it reflects the sky. With a pocket instrument he showed that the water itself scatters the light.\n\nOn **28 February 1928**, he and his student **K.S. Krishnan** found that a little of the light passing through a material changes colour. This is the **Raman effect**. It lets us read what a thing is made of without touching it, and is used today from medicine to art.\n\nHe won the **Nobel Prize in 1930**, the first in science for anyone from Asia. 28 February is National Science Day.\n\nIn 1933 he moved to [[bengaluru]] to head the Indian Institute of Science, and later founded the Raman Research Institute there. His nephew Subrahmanyan Chandrasekhar also won the Nobel, in 1983.\n",
+   "linked_from": [
+    "srinivasa-ramanujan",
+    "tamil-nadu"
    ]
   },
   {
@@ -2465,7 +2635,7 @@
    "type": "art-form",
    "summary": "South India's classical music system, built on raga and tala and a vast body of devotional compositions.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [],
    "tags": [
@@ -2474,7 +2644,9 @@
    ],
    "related": [
     "hindustani-music",
-    "bharatanatyam"
+    "bharatanatyam",
+    "m-s-subbulakshmi",
+    "thanjavur-marathas"
    ],
    "start": null,
    "end": null,
@@ -2497,10 +2669,14 @@
     "bharatanatyam",
     "gangubai-hangal",
     "hindustani-music",
+    "ilaiyaraaja",
     "karnataka",
+    "m-s-subbulakshmi",
     "margazhi",
     "purandara-dasa",
     "tamil-nadu",
+    "tamil-nadu-nayaks",
+    "thanjavur-marathas",
     "vijayanagara-empire"
    ]
   },
@@ -2546,8 +2722,10 @@
    "linked_from": [
     "b-r-ambedkar",
     "census-2027",
+    "iyothee-thass",
     "kanaka-dasa",
     "karnataka-caste-survey",
+    "kilvenmani-1968",
     "reservation",
     "savitribai-phule",
     "vedic-period",
@@ -2592,7 +2770,8 @@
     "2026-12",
     "caste",
     "karnataka-caste-survey",
-    "karnataka-languages"
+    "karnataka-languages",
+    "tamil-nadu-languages"
    ]
   },
   {
@@ -2642,6 +2821,7 @@
     "kalyani-chalukyas",
     "karnataka",
     "karnataka-history",
+    "pallava-dynasty",
     "rashtrakuta-empire",
     "western-ganga-dynasty"
    ]
@@ -2687,6 +2867,7 @@
    "body": "They claimed descent from the [[badami-chalukyas]] and brought the name back after two centuries. Someshvara I moved the capital to **Kalyani** in about 1042.\n\n## A long war\nFor over a century they fought the [[chola-dynasty]] over Vengi, the rich delta land on the east coast. Both sides won and lost, and both were worn out by it.\n\n## Vikramaditya VI\nHis fifty-year reign, ending in 1126, was the high point. The poet **Bilhana** came from Kashmir and wrote the king's life in Sanskrit, including how he took the throne from his elder brother. As a court poet, he tells it from the winner's side.\n\n## Temples in between\nTheir builders worked mostly along the Tungabhadra, at places such as **Lakkundi, Itagi, Bagali and Kuruvatti**. Historians see the style as the bridge between early Chalukya work and the [[hoysala-kingdom|Hoysala]] temples.\n\n## The capital of a revolution\nAs the empire weakened, a vassal family, the Kalachuris, seized Kalyani. Under their king Bijjala, [[basavanna]], [[akka-mahadevi]] and Allama Prabhu led the movement that produced the [[vachana-sahitya]].\n\nBy 1189 the Seunas had driven out the last king. Former vassals, the Seunas and Hoysalas among them, divided the land.\n",
    "linked_from": [
     "badami-chalukyas",
+    "chola-dynasty",
     "hoysala-kingdom",
     "kalyana-karnataka",
     "karnataka-history",
@@ -2826,7 +3007,8 @@
     "ambur-biryani",
     "kandangi-saree",
     "tamil-nadu",
-    "tamil-nadu-food"
+    "tamil-nadu-food",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -2867,7 +3049,8 @@
    "body": "Shivaji built a kingdom in the Western Ghats from forts such as Torna, Rajgad and Raigad. He used fast, light cavalry and guerrilla warfare (*ganimi kava*), escaped from Aurangzeb's court at Agra in 1666, and built one of the first Indian navies to protect the Konkan coast. Crowned in 1674, he set up a council of ministers and promoted Marathi in administration. He is a central hero in [[maharashtra]]. See [[maratha-empire]].\n",
    "linked_from": [
     "indian-navy",
-    "maratha-empire"
+    "maratha-empire",
+    "thanjavur-marathas"
    ]
   },
   {
@@ -2964,8 +3147,11 @@
    "body": "## The story\n**Meenakshi** was born to a Pandya king and ruled Madurai herself. She set out to conquer the world, met **Shiva**, and knew him as her husband. In Madurai they marry each year, as Meenakshi and Sundareswarar, and are drawn through the streets in great chariots.\n\nHer brother **Alagar** (Vishnu) sets out from his hill 20 km away with gifts for the wedding, dressed as a robber to be safe on the road. When he reaches the **Vaigai**, he hears that it has already taken place. He enters the river and turns back.\n\n## Two festivals joined\nTemple tradition gives a separate reason for the river visit: Alagar comes to free a sage who had been turned into a frog. Most accounts say the two celebrations were once held in different months, and that **Thirumalai Nayak**, king in the 17th century, brought them together. That joined Shaiva and Vaishnava worshippers, and town and countryside, in one crowd. His exact reasons are told in different ways.\n\n## What to notice\n- The queen is the centre. The husband comes to her city.\n- People watch for the colour of Alagar's silk as he enters the river. Green is read as a promise of a good year.\n- The streets around the temple are named after Tamil months in which processions passed.\n",
    "linked_from": [
     "madurai-sungudi",
+    "pandya-dynasty",
     "tamil-nadu",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "tamil-nadu-nayaks",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -2977,7 +3163,7 @@
    "type": "dynasty-or-empire",
    "summary": "Tamil rulers whose navy reached Sri Lanka, the Maldives and South-East Asia; builders of the great Brihadeeswara temple.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [
     "tamil-nadu"
@@ -2985,7 +3171,14 @@
    "tags": [
     "empire"
    ],
-   "related": [],
+   "related": [
+    "rajaraja-chola",
+    "pallava-dynasty",
+    "pandya-dynasty",
+    "tamil-nadu-history",
+    "kambar",
+    "shiva"
+   ],
    "start": 850,
    "end": 1279,
    "facts": {
@@ -2997,15 +3190,33 @@
     {
      "title": "Wikipedia — Chola dynasty",
      "url": "https://en.wikipedia.org/wiki/Chola_dynasty"
+    },
+    {
+     "title": "Wikipedia — Chola Empire",
+     "url": "https://en.wikipedia.org/wiki/Chola_Empire"
+    },
+    {
+     "title": "Wikipedia — Uttiramerur",
+     "url": "https://en.wikipedia.org/wiki/Uttiramerur"
+    },
+    {
+     "title": "Wikipedia — Brihadisvara Temple, Thanjavur",
+     "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
     }
    ],
-   "body": "The Cholas appear in [[tamil]] Sangam literature, but their imperial phase began with Vijayalaya (about 850 CE). **Rajaraja I** built the Brihadeeswara temple at Thanjavur (1010) and **Rajendra I** led a naval expedition against Srivijaya in South-East Asia (1025). They had well-documented village self-government (the Uttaramerur inscriptions describe elections to village councils) and perfected bronze casting — including the Nataraja form of [[shiva]].\n",
+   "body": "The Cholas are named in [[ashoka]]'s edicts and sung of in the [[sangam-age|Sangam poems]]. Then they fade for centuries. Their imperial age began when **Vijayalaya** took Thanjavur, about 850. His son Aditya finished off the [[pallava-dynasty|Pallavas]].\n\n## Father and son\n- [[rajaraja-chola|Rajaraja I]] (985–1014) took most of the south and northern Sri Lanka, and built the great temple at **Thanjavur**, finished in 1010.\n- **Rajendra I** (1014–1044) sent an army to the Ganga and named his new capital, **Gangaikonda Cholapuram**, after it. In 1025 his fleet attacked the ports of **Srivijaya** in today's Indonesia and Malaysia.\n\n## How it worked\n- **Water.** Dams across the Kaveri, channels and huge tanks fed the rice that paid for everything.\n- **Temples as institutions.** They held land, lent money, fed people and employed musicians, dancers and accountants.\n- **Village councils.** Inscriptions at **Uttaramerur** describe choosing committee members by drawing named palm-leaf slips from a pot. Members served about a year, had to show their accounts and could be barred for wrongdoing. It is often called early democracy. It was real local self-rule, with limits: this council was for Brahmins who owned taxed land. A second assembly, the *Ur*, took in the other classes.\n\n## Art\nChola bronzes are among the finest ever cast. The dancing [[shiva]], **Nataraja**, took his classic form here. Three temples, at Thanjavur, Gangaikonda Cholapuram and Darasuram, are a World Heritage Site.\n\n## The other side\nConquest meant plunder: Anuradhapura in Sri Lanka was sacked, and Sri Lankan memory of the Cholas is not fond. Their neighbours the [[kalyani-chalukyas|Chalukyas]] fought them for generations.\n\n## The end\nFrom about 1215 the [[pandya-dynasty|Pandyas]] rose again. The last known Chola emperor, Rajendra III, was defeated in **1279**.\n",
    "linked_from": [
     "indian-navy",
     "kalyani-chalukyas",
+    "kambar",
+    "pallava-dynasty",
+    "pandya-dynasty",
     "pongal",
+    "rajaraja-chola",
     "shiva",
-    "tamil-nadu"
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -3171,7 +3382,8 @@
    ],
    "body": "The CPI(M) was formed in **1964** when the Communist Party of India split. It led the Left Front in [[west-bengal]] from 1977 to 2011 (Jyoti Basu, then Buddhadeb Bhattacharjee) — the longest-serving democratically elected communist government anywhere — and governed [[tripura]] and [[kerala]] for many terms. Its land reforms (Operation Barga in Bengal) and Kerala's social-development record are widely studied; its decline in Bengal followed the Singur and Nandigram land-acquisition protests (2006–07).\n\nWith the reported loss of Kerala in 2026, the Left leads no state government. 🔎\n",
    "linked_from": [
-    "assembly-elections-2026"
+    "assembly-elections-2026",
+    "kilvenmani-1968"
    ]
   },
   {
@@ -3214,6 +3426,7 @@
    ],
    "body": "The **Constituent Assembly** first met on 9 December 1946 and took almost three years to write the Constitution. [[b-r-ambedkar]] chaired the Drafting Committee; Rajendra Prasad presided over the Assembly. It came into force on **26 January 1950**, now Republic Day; 26 November is Constitution Day.\n\n**What it does**\n- Makes India a **sovereign, socialist, secular, democratic republic** ('socialist' and 'secular' were added by the 42nd Amendment in 1976).\n- Guarantees **Fundamental Rights** (equality, speech, religion, life and liberty) enforceable in court, and lists **Directive Principles** the state should follow.\n- Abolishes untouchability (Article 17) and allows special provisions for disadvantaged groups (see [[reservation]]).\n- Divides power between the Union and states (see [[how-government-is-layered]]).\n\nIt has been amended over 100 times. In *Kesavananda Bharati* (1973) the [[supreme-court-of-india]] ruled that Parliament cannot change its **basic structure**.\n",
    "linked_from": [
+    "anti-hindi-agitations",
     "b-r-ambedkar",
     "hindi",
     "how-government-is-layered",
@@ -3616,7 +3829,8 @@
     "delhi",
     "hindustani-music",
     "islam-in-india",
-    "mahmud-of-ghazni"
+    "mahmud-of-ghazni",
+    "pandya-dynasty"
    ]
   },
   {
@@ -3708,6 +3922,7 @@
    "body": "Singanalluru Puttaswamaiah Muthuraj joined Gubbi Veeranna's travelling drama company at the age of eight. His first lead role came in *Bedara Kannappa* (1954), and more than 200 films followed.\n\n## Why he meant so much\nHe played the people Kannadigas grew up hearing about: [[kanaka-dasa]], [[krishnadevaraya]], Pulakeshin, the Kadamba king Mayura. For many, that is still how those figures look. ***Bangaarada Manushya*** (\"Man of Gold\"), about an educated man who goes back to farm, ran for about two years in one Bengaluru cinema.\n\nHe also sang, and won a National Award for it.\n\n## The Gokak movement\nIn the early 1980s a report by the scholar V.K. Gokak asked for [[kannada]] to come first in schools. When Rajkumar joined the campaign, his rallies from Belagavi to Bengaluru drew huge crowds, and the government gave way.\n\n## The kidnapping\nOn 30 July 2000 the forest bandit Veerappan took him from his farmhouse. He was held for **108 days**.\n\nWhen he died in 2006, his eyes were donated, as he had wished.\n",
    "linked_from": [
     "bengaluru",
+    "ilaiyaraaja",
     "karnataka"
    ]
   },
@@ -3755,12 +3970,17 @@
      "url": "https://en.wikipedia.org/wiki/Dravida_Munnetra_Kazhagam"
     }
    ],
-   "body": "The DMK split from Periyar's **Dravidar Kazhagam** in 1949 under **C.N. Annadurai**, and in 1967 became the first non-Congress party to win a state on its own. Led for decades by **M. Karunanidhi** and since 2018 by **M.K. Stalin**, it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]]. Its old rival is the [[aiadmk]], founded in 1972 by M.G. Ramachandran.\n\nIn the [[tamil-nadu-assembly-election-2026|2026 election]] it lost power to the newcomer [[tvk]], winning 59 seats to its 108. The [[indian-national-congress|Congress]] and several smaller allies then moved to support the new government. The DMK called this a betrayal and said by June that it was no longer part of the [[india-bloc]]. It is now the main opposition in the Assembly.\n",
+   "body": "The DMK split from [[periyar]]'s **Dravidar Kazhagam** in 1949 under [[c-n-annadurai|C.N. Annadurai]], and in 1967 became the first non-Congress party to win a state on its own. Led for decades by **M. Karunanidhi** and since 2018 by **M.K. Stalin**, it stands for social justice, federalism, Tamil language rights and opposition to the imposition of [[hindi]] (see [[anti-hindi-agitations]] and [[dravidian-movement]]). Its old rival is the [[aiadmk]], founded in 1972 by M.G. Ramachandran.\n\nIn the [[tamil-nadu-assembly-election-2026|2026 election]] it lost power to the newcomer [[tvk]], winning 59 seats to its 108. The [[indian-national-congress|Congress]] and several smaller allies then moved to support the new government. The DMK called this a betrayal and said by June that it was no longer part of the [[india-bloc]]. It is now the main opposition in the Assembly.\n",
    "linked_from": [
     "aiadmk",
+    "anti-hindi-agitations",
     "assembly-elections-2026",
+    "c-n-annadurai",
+    "dravidian-movement",
     "general-election-2024",
     "india-bloc",
+    "k-kamaraj",
+    "periyar",
     "puthandu",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
@@ -4365,6 +4585,8 @@
    "body": "*As of 31 December 2026.*\n\n## How it was formed\nThe [[tamil-nadu-assembly-election-2026|April 2026 election]] gave no one a majority. Vijay's TVK had 108 of 234 seats; 118 were needed. The [[indian-national-congress|Congress]] broke with the [[dmk]] and joined him. Four smaller parties that had also stood with the DMK gave their support. He was sworn in on **10 May 2026**. Congress, the VCK and the IUML later took cabinet posts; the two communist parties support him from outside.\n\n## The first budget, August 2026\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹40.67 lakh crore |\n| Spending, without debt repayment | ₹4.73 lakh crore |\n| Fiscal deficit | 3% of the economy |\n\nFinance Minister N. Marie Wilson announced, among other things:\n- laptops for college students (₹2,000 crore)\n- an eight-gram gold coin and a silk saree for eligible brides (₹812 crore)\n- a gold ring for babies born in government hospitals (₹560 crore)\n- free school breakfasts extended to classes 6–8 (₹710 crore)\n- goats or sheep for widows, deserted women, transgender people and people with disabilities in villages\n\nFurther promises followed, many on power and roads. The opposition says they will deepen a debt already near ₹11 lakh crore. The government has asked a panel under the economist Montek Singh Ahluwalia to find more revenue.\n\n## The Karur case\nOn 27 September 2025, **41 people died** in a crowd crush at a Vijay rally in Karur; he arrived nearly seven hours late. The police blamed the organisers. The Supreme Court gave the case to the CBI, which has questioned him. In early December 2026 the CBI was reported to have finished and to be about to file charges. We have found no report of who, if anyone, has been charged.\n\n## Watch next\nThe [[cauvery-dispute]], debt, and whether the coalition holds.\n",
    "linked_from": [
     "2026-12",
+    "anti-hindi-agitations",
+    "c-n-annadurai",
     "tamil-nadu",
     "tamil-nadu-assembly-election-2026",
     "tvk"
@@ -4474,7 +4696,7 @@
    "type": "programme",
    "summary": "The 1960s shift to high-yielding wheat and rice, fertiliser and irrigation that ended India's dependence on food aid — at an environmental cost.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [
     "punjab",
@@ -4500,8 +4722,10 @@
      "url": "https://en.wikipedia.org/wiki/Green_Revolution_in_India"
     }
    ],
-   "body": "After the droughts of 1965–66, India imported high-yielding dwarf wheat varieties developed by **Norman Borlaug**, promoted by agricultural scientist **M.S. Swaminathan** and minister **C. Subramaniam**. With irrigation, fertiliser and guaranteed government purchase, wheat output soared in [[punjab]], [[haryana]] and western Uttar Pradesh, and India became self-sufficient in grain.\n\n**Costs:** falling groundwater, soil degradation, heavy pesticide use, the decline of [[millets]] and pulses, and gains concentrated in already-irrigated regions.\n",
+   "body": "After the droughts of 1965–66, India imported high-yielding dwarf wheat varieties developed by **Norman Borlaug**, promoted by agricultural scientist [[m-s-swaminathan|M.S. Swaminathan]] and minister **C. Subramaniam**. With irrigation, fertiliser and guaranteed government purchase, wheat output soared in [[punjab]], [[haryana]] and western Uttar Pradesh, and India became self-sufficient in grain.\n\n**Costs:** falling groundwater, soil degradation, heavy pesticide use, the decline of [[millets]] and pulses, and gains concentrated in already-irrigated regions.\n",
    "linked_from": [
+    "kilvenmani-1968",
+    "m-s-swaminathan",
     "millets",
     "operation-flood",
     "republic-of-india"
@@ -4799,8 +5023,10 @@
    ],
    "body": "Hindi is an **Indo-Aryan** language. Under **Article 343** of the [[constitution-of-india]], Hindi in Devanagari script is the official language of the Union, with English continuing for official purposes. There is no 'national language' in the Constitution.\n\nIn the 2011 Census about 44% of people reported Hindi (including many related languages and dialects grouped under it) as their mother tongue. Its relationship with Urdu, which shares much grammar and everyday vocabulary, and the debates over its spread in non-Hindi states (such as the anti-Hindi protests in Tamil Nadu in 1965), are central to India's language politics.\n",
    "linked_from": [
+    "anti-hindi-agitations",
     "dmk",
     "eighth-schedule-languages",
+    "tamil",
     "tvk"
    ]
   },
@@ -4954,6 +5180,7 @@
    ],
    "body": "Bhabha founded the Tata Institute of Fundamental Research (1945) and the Atomic Energy Establishment at Trombay (renamed BARC after him). He planned India's **three-stage nuclear power programme** to use its large thorium reserves. He died in an air crash on Mont Blanc in 1966.\n",
    "linked_from": [
+    "c-v-raman",
     "jawaharlal-nehru",
     "pokhran-nuclear-tests"
    ]
@@ -5153,6 +5380,48 @@
     "sambar",
     "tamil-nadu",
     "tamil-nadu-food"
+   ]
+  },
+  {
+   "id": "ilaiyaraaja",
+   "path": "content/people/tamil-nadu/ilaiyaraaja.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Ilaiyaraaja",
+   "type": "person",
+   "summary": "A village singer who brought the folk drum and the string orchestra into the same film song.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "music",
+    "cinema"
+   ],
+   "related": [
+    "carnatic-music",
+    "rajkumar"
+   ],
+   "start": 1943,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1943",
+    "Field": "Composer",
+    "Known as": "Isaignani, the wise man of music",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ilaiyaraaja",
+     "url": "https://en.wikipedia.org/wiki/Ilaiyaraaja"
+    }
+   ],
+   "body": "Born in **Pannaipuram**, a village in today's Theni district. At 14 he joined his elder brother's travelling troupe and played across the south for ten years. He came to Madras with his brothers and ₹400 their mother had raised by selling the radio.\n\nHis first film, ***Annakili*** (1976), put village tunes into the cinema with new sounds around them. He went on to score nearly **1,500 films** in nine languages. He was among the first in Indian film to write out Western harmony for strings, and to join it to folk rhythm and [[carnatic-music]].\n\n- **2018:** the Padma Vibhushan.\n- **2022:** nominated to the Rajya Sabha.\n- **2025:** his symphony *Valiant* is performed in London. He was the first Indian film composer to do this.\n\nIn 2022 he compared Prime Minister Modi with [[b-r-ambedkar]] in the foreword to a book. Anti-caste activists criticised him for it.\n",
+   "linked_from": [
+    "tamil-nadu"
    ]
   },
   {
@@ -5427,10 +5696,11 @@
      "url": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
     }
    ],
-   "body": "- **Place value and zero:** the decimal place-value system with a symbol for zero was developed in India; the Bakhshali manuscript and inscriptions show its use. **Brahmagupta** (628 CE) gave rules for calculating with zero and negative numbers.\n- **[[aryabhata]]** (499 CE) worked on astronomy, gave a value of pi to four decimals and a table of sines.\n- **Bhaskara II** (12th century) wrote the *Lilavati*.\n- The **Kerala school** (Madhava of Sangamagrama, 14th century) found infinite series for pi and trigonometric functions centuries before Europe.\n\nThese ideas reached Europe through Arab scholars — hence 'Arabic numerals'. In modern times: Srinivasa Ramanujan (1887–1920).\n",
+   "body": "- **Place value and zero:** the decimal place-value system with a symbol for zero was developed in India; the Bakhshali manuscript and inscriptions show its use. **Brahmagupta** (628 CE) gave rules for calculating with zero and negative numbers.\n- **[[aryabhata]]** (499 CE) worked on astronomy, gave a value of pi to four decimals and a table of sines.\n- **Bhaskara II** (12th century) wrote the *Lilavati*.\n- The **Kerala school** (Madhava of Sangamagrama, 14th century) found infinite series for pi and trigonometric functions centuries before Europe.\n\nThese ideas reached Europe through Arab scholars — hence 'Arabic numerals'. In modern times: [[srinivasa-ramanujan]] (1887–1920).\n",
    "linked_from": [
     "aryabhata",
-    "gupta-empire"
+    "gupta-empire",
+    "srinivasa-ramanujan"
    ]
   },
   {
@@ -5475,6 +5745,7 @@
     "general-election-2024",
     "india-bloc",
     "jawaharlal-nehru",
+    "k-kamaraj",
     "karnataka-assembly-election-2023",
     "karnataka-government",
     "karnataka-politics",
@@ -5597,6 +5868,7 @@
    ],
    "body": "At its height (about 2600–1900 BCE) the Harappan civilisation had cities such as Harappa, Mohenjo-daro, **Dholavira** and **Lothal** (both in [[gujarat]]) and **Rakhigarhi** ([[haryana]]). Streets were laid out on grids, houses had bathrooms connected to covered drains, and weights and brick sizes were standardised over a huge area. Their script, found on seals, has **not been deciphered**.\n\nThe cities declined after about 1900 BCE, probably due to climate change and shifting rivers. Who the Harappans were and how they relate to later Vedic culture is still actively researched and debated, including through ancient-DNA studies.\n",
    "linked_from": [
+    "keeladi",
     "vedic-period"
    ]
   },
@@ -5777,6 +6049,61 @@
    ]
   },
   {
+   "id": "iyothee-thass",
+   "path": "content/people/tamil-nadu/iyothee-thass.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Iyothee Thass",
+   "type": "person",
+   "summary": "The Dalit thinker who said \"we are not Hindus\" in 1886, decades before the Dravidian movement.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "Dalit",
+    "reformer",
+    "Buddhism"
+   ],
+   "related": [
+    "dravidian-movement",
+    "b-r-ambedkar",
+    "buddhism",
+    "caste"
+   ],
+   "start": 1845,
+   "end": 1914,
+   "facts": {
+    "Lived": "1845–1914",
+    "Field": "Anti-caste thinker, Siddha doctor, editor",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Iyothee Thass",
+     "url": "https://en.wikipedia.org/wiki/Iyothee_Thass"
+    },
+    {
+     "title": "The Wire — Iyodhee Thass Pandithar, a pioneer (seen as a search summary)",
+     "url": "https://thewire.in/history/iyodhee-thass-pandithar-a-pioneer-in-dalit-history-and-literature"
+    },
+    {
+     "title": "Wikipedia — Rettamalai Srinivasan",
+     "url": "https://en.wikipedia.org/wiki/Rettamalai_Srinivasan"
+    }
+   ],
+   "body": "He was born Kathavarayan in Madras, to a family who had worked for British officers, and learned Tamil, Siddha medicine and several languages.\n\n## His idea\nDalits, he argued, were not at the bottom of Hindu society but outside it. They had been **Buddhists**, and were pushed down for it. Historians treat this as a powerful claim more than a proven one. But it gave people an ancestry to be proud of.\n\n- **1886:** declares that Dalits are not Hindus.\n- **1891:** founds a *Dravida* association, and asks people to enter themselves in the census as \"casteless Dravidians\".\n- **1898:** becomes a Buddhist in Ceylon and founds a Buddhist society.\n- **1907:** starts a one-paisa weekly, later *Tamizhan*, and edits it until he dies.\n\n## A second name to know\n**Rettamalai Srinivasan** (about 1860–1945) founded the newspaper *Paraiyan* in 1893. He sat with [[b-r-ambedkar]] at the Round Table Conferences in London in 1930 and 1931.\n\n## Why he was forgotten\nThe story of the [[dravidian-movement]] is usually told from 1916. His writings were little known until Dalit publishers and scholars such as G. Aloysius brought them back in the late 1990s. He turned to Buddhism over half a century before Ambedkar.\n",
+   "linked_from": [
+    "dravidian-movement",
+    "periyar",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle"
+   ]
+  },
+  {
    "id": "jainism",
    "path": "content/traditions/faith/jainism.md",
    "theme": "traditions",
@@ -5816,6 +6143,7 @@
     "mahamastakabhisheka",
     "pampa",
     "rashtrakuta-empire",
+    "silappatikaram",
     "western-ganga-dynasty"
    ]
   },
@@ -5884,7 +6212,8 @@
    "linked_from": [
     "pongal",
     "tamil-nadu",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -6109,6 +6438,54 @@
     "karnataka-food",
     "ragi-mudde",
     "vijayapura"
+   ]
+  },
+  {
+   "id": "k-kamaraj",
+   "path": "content/people/tamil-nadu/k-kamaraj.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "K. Kamaraj",
+   "type": "person",
+   "summary": "The Chief Minister who left school at 12 and put a generation into it.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "politician",
+    "education"
+   ],
+   "related": [
+    "indian-national-congress",
+    "c-n-annadurai",
+    "tamil-nadu-freedom-struggle"
+   ],
+   "start": 1903,
+   "end": 1975,
+   "facts": {
+    "Lived": "1903–1975",
+    "Field": "Freedom fighter, politician; Chief Minister 1954–63",
+    "Known as": "Kalvi Thanthai, father of education",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. Kamaraj",
+     "url": "https://en.wikipedia.org/wiki/K._Kamaraj"
+    },
+    {
+     "title": "Wikipedia — Modified Scheme of Elementary Education 1953",
+     "url": "https://en.wikipedia.org/wiki/Modified_Scheme_of_Elementary_Education_1953"
+    }
+   ],
+   "body": "Born in **Virudhunagar** to a Nadar family, a community then kept out of many temples. His father died when he was six, and he went to work in a cloth shop at 12. He was jailed several times by the British, the last time for three years after Quit India.\n\n## Chief Minister\n- He withdrew his predecessor Rajaji's scheme under which children would spend half the day at their family's trade. Critics had called it caste education.\n- He reopened about 6,000 schools and added 12,000, so that none should be more than 3 km away.\n- He spread the **free midday meal** to all schools, and gave out uniforms so that no one's clothes showed their caste.\n\nLiteracy rose from about 18% in 1951 to 36% in 1961.\n\n## Kingmaker\nIn 1963 he gave up office to rebuild the Congress and led senior ministers to do the same: the **Kamaraj Plan**. As party president he steered the choice of two Prime Ministers, Lal Bahadur Shastri and Indira Gandhi. He could have tried for the post himself.\n\nIn 1967 the [[dmk]] swept the state, and he lost his own seat. He broke with Indira Gandhi in 1969.\n\nHe never married and died owning no property. The [[indian-national-congress|Congress]] has not led the state since his time.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle"
    ]
   },
   {
@@ -6533,6 +6910,59 @@
    ]
   },
   {
+   "id": "kambar",
+   "path": "content/people/tamil-nadu/kambar.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Kambar",
+   "type": "person",
+   "summary": "The poet who retold the Ramayana in Tamil and made it Tamil.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "poet",
+    "Ramayana"
+   ],
+   "related": [
+    "tamil",
+    "chola-dynasty",
+    "sangam-literature"
+   ],
+   "start": 1180,
+   "end": 1250,
+   "facts": {
+    "Lived": "About 1180–1250 (traditional)",
+    "Field": "Poet",
+    "Known as": "Kavichakravarti",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kambar (poet)",
+     "url": "https://en.wikipedia.org/wiki/Kambar_(poet)"
+    },
+    {
+     "title": "Wikipedia — Ramavataram",
+     "url": "https://en.wikipedia.org/wiki/Ramavataram"
+    },
+    {
+     "title": "Wikipedia — C. N. Annadurai",
+     "url": "https://en.wikipedia.org/wiki/C._N._Annadurai"
+    }
+   ],
+   "body": "Tradition places his birth at Therazhundur in the Kaveri delta, in the last great days of the [[chola-dynasty|Cholas]]. A chieftain, **Sadayappa Vallal**, fed and supported him. Kambar thanked him by name once in every thousand verses.\n\n## The Ramavataram\nKnown as the *Kamba Ramayanam*, it has more than 10,000 verses. It follows Valmiki's Sanskrit but is no translation: scenes, ideas and landscapes are changed, and Rama is more openly God. Tamils knew the story long before; there are hints of it in [[sangam-literature]].\n\n## Loved, and fought over\nHe was called *Kavichakravarti*, emperor of poets. In the 20th century some leaders of the [[dravidian-movement]] attacked the Ramayana as a tale of northern conquest. [[c-n-annadurai]] wrote a book against Kambar's version, while others went on holding yearly Kambar festivals. Both quarrels kept him read.\n",
+   "linked_from": [
+    "chola-dynasty",
+    "tamil",
+    "tamil-nadu"
+   ]
+  },
+  {
    "id": "kanaka-dasa",
    "path": "content/people/karnataka/kanaka-dasa.md",
    "theme": "people",
@@ -6634,8 +7064,10 @@
    ],
    "body": "Kanchipuram was the capital of the Pallavas and is still a city of temples and looms.\n\n## What makes it special\nThe body and the border are **woven as separate parts and locked together** on the loom, often in strongly contrasting colours. Two people work side by side, with three shuttles. The *mundhi* (the end that hangs from the shoulder) may be woven apart and joined too; look for the zigzag line. The join is said to be so firm that the cloth may tear before the border comes away.\n\nDesigns are often taken from temples: lines of peaks along the border, birds, leaves, checks.\n\n## What it means\nIt is the wedding saree across much of the south, kept for decades and handed down.\n\n## The weavers\nAbout 5,000 families were at work in 2008. The film *Kanchivaram* (2008) tells of a weaver who cannot afford silk for his own daughter's wedding. Power looms and cheap copies are the pressure now. The GI tag protects the name; it does not by itself raise a weaver's wage.\n\nThe silk often comes from [[karnataka-silk|Karnataka's farms]].\n",
    "linked_from": [
+    "pallava-dynasty",
     "tamil-nadu",
-    "tamil-nadu-clothing"
+    "tamil-nadu-clothing",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -6748,6 +7180,8 @@
     "rajkumar",
     "rashtrakuta-empire",
     "shivaram-karanth",
+    "tamil",
+    "tamil-nadu-languages",
     "tulu",
     "vachana-sahitya",
     "yakshagana"
@@ -7589,6 +8023,73 @@
    ]
   },
   {
+   "id": "keeladi",
+   "path": "content/history/eras/tamil-nadu/keeladi.md",
+   "theme": "history",
+   "folder": "eras/tamil-nadu",
+   "title": "Keeladi and the digs that became politics",
+   "type": "event",
+   "summary": "A riverside town near Madurai, dated to at least the 6th century BCE, and a report still held up in December 2026.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "archaeology",
+    "contested history"
+   ],
+   "related": [
+    "sangam-age",
+    "tamil",
+    "indus-valley-civilisation"
+   ],
+   "start": 2015,
+   "end": null,
+   "facts": {
+    "Date": "Excavated since 2015",
+    "Where": "Keeladi (Keezhadi), Sivaganga district, 12 km from Madurai"
+   },
+   "sources": [
+    {
+     "title": "ETV Bharat (19 Dec 2026) — ASI team to visit Keeladi amid row over report",
+     "url": "https://www.etvbharat.com/en/state/asi-high-level-asi-team-to-visit-keeladi-for-on-site-inspection-amid-row-over-excavation-report-enn26121900190"
+    },
+    {
+     "title": "ETV Bharat (20 Dec 2026) — ASI team conducts inspection of Keeladi sites",
+     "url": "https://www.etvbharat.com/en/bharat/asi-team-conducts-inspection-of-keeladi-sites-enn26122001510"
+    },
+    {
+     "title": "The News Minute — Keeladi archaeologist rejects ASI review",
+     "url": "https://www.thenewsminute.com/tamil-nadu/keeladi-archaeologist-rejects-asi-review-seeks-immediate-release-of-excavation-report"
+    },
+    {
+     "title": "Wikipedia — Keezhadi excavation site",
+     "url": "https://en.wikipedia.org/wiki/Keezhadi_excavation_site"
+    },
+    {
+     "title": "Deccan Herald (2025) — interview with K. Rajan on the iron dates",
+     "url": "https://www.deccanherald.com/amp/story/india%2Ftamil-nadu%2Ffresh-findings-on-iron-should-be-viewed-from-the-prism-of-south-india-3407954"
+    },
+    {
+     "title": "Archaeology Magazine (2025) — Where did the Iron Age begin?",
+     "url": "https://archaeology.org/news/2025/01/27/where-did-the-iron-age-begin/"
+    },
+    {
+     "title": "The Wire (2025) — Tamil Nadu's iron legacy (seen as a search summary)",
+     "url": "https://thewire.in/history/tamil-nadus-iron-legacy-dates-back-over-5000-years-suggest-archaeological-findings"
+    }
+   ],
+   "body": "*As of 31 December 2026.*\n\nIn 2015 a team from the Archaeological Survey of India (ASI) began digging in farmland beside the Vaigai river. They found a settlement with brick structures, thousands of objects, and potsherds with names scratched in Tamil-Brahmi. The state's own archaeologists have carried on the work.\n\n## Why it matters\nThe [[sangam-age]] had been known mainly from poems. Here were the streets behind them. One sample from the state's dig was dated to about **580 BCE**, earlier than many expected for town life and writing this far south.\n\n## What is argued about\n| Question | One view | The other |\n|---|---|---|\n| How old is it? | K. Amarnath Ramakrishna, who led the first two seasons, starts it in the 8th century BCE | The ASI says that date needs more proof and asked for revisions |\n| How old is the writing? | The excavators link it to the oldest layer | Some scholars say the reports do not show that the inscribed pots came from the dated level |\n| A link to the Indus script? | The state has pointed to similar scratched signs | Not established; the Indus script is still unread |\n\n## How it became a political fight\nThe ASI moved Ramakrishna away in 2017, which it called routine. His 982-page report went in later. In May 2025 the ASI asked him to rework it, and he refused. Tamil parties accused the Centre of hiding Tamil antiquity. The Union culture minister said the report had been written under political pressure. Around 20 December 2026 an ASI team inspected the site. Its head praised the way the finds are displayed, but we found no word yet on what the team concluded about the dates. The report has **not been published**, as far as we could find.\n\n## The iron question\nIn January 2025 the state announced that iron objects at **Sivagalai** came from levels dated as early as **3345 BCE**. If confirmed, that would be among the oldest worked iron anywhere. The authors themselves say they await further evidence, and other archaeologists want more digs before the story is rewritten.\n",
+   "linked_from": [
+    "sangam-age",
+    "tamil-nadu",
+    "tamil-nadu-history"
+   ]
+  },
+  {
    "id": "kempegowda",
    "path": "content/people/kempegowda.md",
    "theme": "people",
@@ -7681,6 +8182,7 @@
     "karnataka-ekikarana",
     "onam",
     "tamil-nadu-food",
+    "tamil-nadu-history",
     "tulu",
     "vikram-sarabhai"
    ]
@@ -7777,6 +8279,53 @@
     "mahatma-gandhi",
     "saree",
     "veshti"
+   ]
+  },
+  {
+   "id": "kilvenmani-1968",
+   "path": "content/history/events/tamil-nadu/kilvenmani-1968.md",
+   "theme": "history",
+   "folder": "events/tamil-nadu",
+   "title": "Kilvenmani",
+   "type": "event",
+   "summary": "Christmas night, 1968: 44 Dalit villagers burned to death over a wage dispute, and nobody finally held guilty.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "caste",
+    "land",
+    "justice"
+   ],
+   "related": [
+    "caste",
+    "dravidian-movement",
+    "green-revolution"
+   ],
+   "start": 1968,
+   "end": null,
+   "facts": {
+    "Date": "25 December 1968",
+    "Where": "Kilvenmani, then Thanjavur district (now Nagapattinam)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kilvenmani massacre",
+     "url": "https://en.wikipedia.org/wiki/Kilvenmani_massacre"
+    },
+    {
+     "title": "Outlook — The Inner Grammar of Dissent Lives",
+     "url": "https://www.outlookindia.com/society/the-inner-grammar-of-dissent-lives-news-298224"
+    }
+   ],
+   "body": "The Kaveri delta grew more rice each year with the [[green-revolution]]. The Dalit labourers who planted and cut it asked for a bigger share. With help from the [[cpi-m]] they formed a union. Landowners formed their own association.\n\nOn the night of **25 December 1968** a large group sent by landlords surrounded the workers' huts and opened fire. Many families ran into one small hut to hide. It was set alight. **44 people** died, many of them women and children.\n\n## In court\nTen landlords were sentenced to ten years in prison in 1970. In 1975 the Madras High Court **acquitted** the chief accused, Gopalakrishnan Naidu. He was later murdered in revenge.\n\n## Why it belongs in this library\nIt is the hardest question put to the state's story of social justice. The party of the [[dravidian-movement]] was in office. Caste, land and wages were one knot, and the law did not untie it. A memorial with 44 pillars stands in the village, and people gather there every December.\n",
+   "linked_from": [
+    "dravidian-movement",
+    "tamil-nadu"
    ]
   },
   {
@@ -7884,7 +8433,8 @@
     "karnataka-freedom-struggle",
     "keladi-nayakas",
     "rani-abbakka",
-    "sangolli-rayanna"
+    "sangolli-rayanna",
+    "velu-nachiyar"
    ]
   },
   {
@@ -8459,6 +9009,105 @@
    ]
   },
   {
+   "id": "m-s-subbulakshmi",
+   "path": "content/people/tamil-nadu/m-s-subbulakshmi.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "M. S. Subbulakshmi",
+   "type": "person",
+   "summary": "The voice that carried Carnatic music from Madurai to the United Nations.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "music",
+    "women"
+   ],
+   "related": [
+    "carnatic-music",
+    "margazhi",
+    "t-balasaraswati"
+   ],
+   "start": 1916,
+   "end": 2004,
+   "facts": {
+    "Lived": "1916–2004",
+    "Field": "Carnatic singer",
+    "Known as": "MS",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. S. Subbulakshmi",
+     "url": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi"
+    },
+    {
+     "title": "Wikipedia — Bharat Ratna",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+    },
+    {
+     "title": "The Caravan (2015) — T.M. Krishna, MS Understood (seen as a search summary)",
+     "url": "https://caravanmagazine.in/reportage/ms-understood-ms-subbulakshmi"
+    },
+    {
+     "title": "The News Minute — Disrespecting the Devadasis (seen as a search summary)",
+     "url": "https://www.thenewsminute.com/article/disrespecting-devadasis-what-ms-subbulakshmi-debate-has-exposed-74006"
+    }
+   ],
+   "body": "Born in **Madurai**. Her mother was a veena player from the *devadasi* community, and her grandmother a violinist. She recorded and performed from childhood.\n\n- **1945:** plays the saint-poet *Meera* on screen, which makes her known across India.\n- **1963:** records the *Venkateswara Suprabhatam*, still the first sound of the morning in countless homes.\n- **1966:** sings at the United Nations.\n- **1974:** the Ramon Magsaysay award.\n- **1998:** the **Bharat Ratna**, the first musician to receive it.\n\nMuch of what she earned went to charity.\n\n## The question behind the image\nHer husband, Sadasivam, guided her career closely. In 2015 the singer T.M. Krishna wrote that marriage and fame remade her in an upper-caste image and changed her music. Many admirers, her grandson among them, found this insulting, and it was raised against Krishna when he was given an award in her name in 2024. The dancer Swarnamalya Ganesh answered both sides: disagree with Krishna if you like, but do not be ashamed of her *devadasi* roots. With D.K. Pattammal and M.L. Vasanthakumari she made the concert stage a place for women.\n\nSee [[carnatic-music]] and [[margazhi]].\n",
+   "linked_from": [
+    "carnatic-music",
+    "muthulakshmi-reddy",
+    "tamil-nadu"
+   ]
+  },
+  {
+   "id": "m-s-swaminathan",
+   "path": "content/people/tamil-nadu/m-s-swaminathan.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "M. S. Swaminathan",
+   "type": "person",
+   "summary": "The plant scientist who helped end India's dependence on imported grain, then warned about the cost.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "science",
+    "farming"
+   ],
+   "related": [
+    "green-revolution",
+    "millets"
+   ],
+   "start": 1925,
+   "end": 2023,
+   "facts": {
+    "Lived": "1925–2023",
+    "Field": "Agricultural scientist",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. S. Swaminathan",
+     "url": "https://en.wikipedia.org/wiki/M._S._Swaminathan"
+    }
+   ],
+   "body": "Born in **Kumbakonam**, a surgeon's son who was meant to study medicine. The Bengal famine of 1943 changed his mind: he would work on food.\n\nIn the 1960s he saw what the short, strong wheats of **Norman Borlaug** could do, and bred them with Indian kinds. He then persuaded ministers and farmers to try them. Harvests jumped, and the imports that had fed the cities could stop. This was the [[green-revolution]].\n\n## Second thoughts\nHe knew early that heavy use of water and chemicals could not go on for ever. In 1990 he called for an **\"evergreen revolution\"**: more food without more harm. He set up a research foundation in Chennai that works with small farmers and on the coast. Critics say the damage to soil and groundwater was built into the first model.\n\nFrom 2004 he chaired the National Commission on Farmers. Farmers' unions still cite its report when they ask for better prices.\n\nHe received the **Bharat Ratna** in 2024, after his death.\n",
+   "linked_from": [
+    "green-revolution",
+    "tamil-nadu"
+   ]
+  },
+  {
    "id": "madhya-pradesh",
    "path": "content/land-and-people/states/madhya-pradesh.md",
    "theme": "land-and-people",
@@ -8502,6 +9151,51 @@
    ]
   },
   {
+   "id": "madras-presidency",
+   "path": "content/history/eras/tamil-nadu/madras-presidency.md",
+   "theme": "history",
+   "folder": "eras/tamil-nadu",
+   "title": "Madras: from fort to Presidency",
+   "type": "era",
+   "summary": "A strip of beach granted in 1639 that grew into the capital of most of south India.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "colonial",
+    "Chennai"
+   ],
+   "related": [
+    "tamil-nadu-freedom-struggle",
+    "dravidian-movement",
+    "british-raj"
+   ],
+   "start": 1639,
+   "end": 1947,
+   "facts": {
+    "Period": "1639–1947"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Madras Presidency",
+     "url": "https://en.wikipedia.org/wiki/Madras_Presidency"
+    },
+    {
+     "title": "Wikipedia — Justice Party",
+     "url": "https://en.wikipedia.org/wiki/Justice_Party_(India)"
+    }
+   ],
+   "body": "In 1639 an English trader obtained a grant to build at **Madraspatnam**, a village on an open beach. **Fort St George** went up there. Europeans lived inside the walls in \"White Town\", and Indians outside in \"Black Town\", later renamed George Town.\n\n## How it grew\nWars with the French, with Mysore ([[anglo-mysore-wars]]) and with local chiefs ([[palaiyakkarar-wars]]) gave the Company the south. In 1801 it took over the Carnatic, most of today's Tamil Nadu, from the Nawab of Arcot. At its largest the Presidency held all of today's Tamil Nadu and Andhra Pradesh and parts of Kerala, Karnataka, Odisha and Telangana.\n\n## The cost\nIn the **Great Famine of 1876–78** and the deaths and migration around it, the Presidency's population fell, from 31.2 million in 1871 to 30.8 million in 1881. Many Tamils left to work on plantations and in ports overseas.\n\n## New politics\nIn **1920** the Presidency's first direct elections were won not by nationalists, who stayed away, but by the **Justice Party**. It spoke for non-Brahmins and introduced reserved shares in government jobs. That is the start of the story told in [[dravidian-movement]].\n\nAfter Independence the Presidency was cut along language lines: Andhra left in 1953, and the rest was redrawn in 1956.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-history"
+   ]
+  },
+  {
    "id": "madurai-sungudi",
    "path": "content/traditions/textiles-and-clothing/tamil-nadu/madurai-sungudi.md",
    "theme": "traditions",
@@ -8542,7 +9236,8 @@
    "linked_from": [
     "chithirai-festival",
     "tamil-nadu",
-    "tamil-nadu-clothing"
+    "tamil-nadu-clothing",
+    "tamil-nadu-languages"
    ]
   },
   {
@@ -8913,7 +9608,68 @@
    "body": "[[chhatrapati-shivaji-maharaj]] was crowned in 1674 at Raigad. After long wars with Aurangzeb, the Marathas expanded across India under the **Peshwas** (chief ministers) of Pune, reaching Attock (now in Pakistan) in 1758. Defeat by Ahmad Shah Abdali at the **Third Battle of Panipat** (1761) checked their advance. The Marathas then operated as a confederacy and were finally defeated by the British in 1818.\n",
    "linked_from": [
     "bijapur-sultanate",
-    "chhatrapati-shivaji-maharaj"
+    "chhatrapati-shivaji-maharaj",
+    "thanjavur-marathas"
+   ]
+  },
+  {
+   "id": "thanjavur-marathas",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/thanjavur-marathas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "Marathas of Thanjavur",
+   "type": "dynasty-or-empire",
+   "summary": "A branch of Shivaji's family that lost its power and spent its energy on books, music and medicine.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "Thanjavur",
+    "arts"
+   ],
+   "related": [
+    "maratha-empire",
+    "tamil-nadu-nayaks",
+    "carnatic-music",
+    "bharatanatyam",
+    "sambar"
+   ],
+   "start": 1676,
+   "end": 1855,
+   "facts": {
+    "Period": "1676–1855",
+    "Capital": "Thanjavur",
+    "Founder": "Venkoji (Ekoji I)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thanjavur Maratha kingdom",
+     "url": "https://en.wikipedia.org/wiki/Thanjavur_Maratha_kingdom"
+    },
+    {
+     "title": "Wikipedia — Carnatic music",
+     "url": "https://en.wikipedia.org/wiki/Carnatic_music"
+    },
+    {
+     "title": "Wikipedia — Thanjavur Quartet",
+     "url": "https://en.wikipedia.org/wiki/Thanjavur_Quartet"
+    },
+    {
+     "title": "Wikipedia — Serfoji II",
+     "url": "https://en.wikipedia.org/wiki/Serfoji_II"
+    }
+   ],
+   "body": "In 1675 the Sultan of Bijapur sent **Venkoji**, half-brother of [[chhatrapati-shivaji-maharaj|Shivaji]], to put a Nayak prince back on the throne. He kept it for himself.\n\n- **Shahuji I** (1684–1712) held off the Mughals with tribute and filled the court with writers. The legend of [[sambar]] is set in his kitchen.\n- **Serfoji II** (1798–1832) had been taught by a missionary, C.F. Schwarz. In 1799 he signed away the government of his kingdom to the East India Company. He then built up the **Saraswathi Mahal Library**, with its palm-leaf manuscripts and European books, and set up a printing press in the palace in 1805.\n- In **1855** the last Raja died without a son. Lord Dalhousie refused to accept his adopted heir, and the British took over what was left.\n\n## What the court left behind\nThe \"Trinity\" of [[carnatic-music]] lived in the Kaveri delta in this period. Four brothers known as the **Thanjavur Quartet** gave the dance now called [[bharatanatyam]] the order of a recital. A kingdom without an army became the workshop of southern classical art.\n",
+   "linked_from": [
+    "carnatic-music",
+    "t-balasaraswati",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-nayaks"
    ]
   },
   {
@@ -8967,6 +9723,8 @@
    ],
    "body": "## Before sunrise\nTemples open early and people sing the *Tiruppavai*, thirty songs by **Andal**, a woman poet-saint. In them, girls wake one another to go and find Krishna. See [[bhakti-movement]].\n\n## Kolam\nWomen sweep and wet the ground and draw a **kolam**: loops around a grid of dots, in dry rice flour, from memory. By evening it has been walked away. Coarse rice flour also feeds ants and birds, so the day starts with a gift. In Margazhi the designs grow large, and streets quietly compete.\n\nMathematicians and computer scientists have studied kolams, because one unbroken line can follow strict rules.\n\n## The season\nIn 1927 a music conference was held in Madras beside the Congress session. The Music Academy grew from it, and from 1928 it held concerts each December. Today the season has hundreds of performances of [[carnatic-music]] and [[bharatanatyam]], and the halls' canteens are part of the fun.\n\nIt is also criticised. The singer **T.M. Krishna** has long argued that caste privilege dominates this stage, and stopped singing in the season in 2015. When the Music Academy honoured him in 2024, some musicians withdrew in protest. They and others say his charge is unfair, and point to great musicians who were not Brahmin.\n",
    "linked_from": [
+    "andal",
+    "m-s-subbulakshmi",
     "tamil-nadu",
     "tamil-nadu-festivals"
    ]
@@ -9095,6 +9853,7 @@
     "green-revolution",
     "jolada-rotti-oota",
     "karnataka-food",
+    "m-s-swaminathan",
     "ragi-mudde",
     "tamil-nadu-food"
    ]
@@ -9231,6 +9990,54 @@
     "delhi",
     "hindustani-music",
     "islam-in-india"
+   ]
+  },
+  {
+   "id": "muthulakshmi-reddy",
+   "path": "content/people/tamil-nadu/muthulakshmi-reddy.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Muthulakshmi Reddy",
+   "type": "person",
+   "summary": "Doctor, lawmaker and founder: a list of firsts, and one reform still argued over.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "doctor",
+    "women",
+    "reformer"
+   ],
+   "related": [
+    "bharatanatyam",
+    "t-balasaraswati",
+    "m-s-subbulakshmi"
+   ],
+   "start": 1886,
+   "end": 1968,
+   "facts": {
+    "Lived": "1886–1968",
+    "Field": "Doctor, legislator, social reformer",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muthulakshmi Reddy",
+     "url": "https://en.wikipedia.org/wiki/Muthulakshmi_Reddy"
+    },
+    {
+     "title": "The Swaddle — interview with Nrithya Pillai",
+     "url": "https://www.theswaddle.com/tell-me-more-talking-caste-dynamics-in-bharatanatyam-with-nrithya-pillai"
+    }
+   ],
+   "body": "She was born in **Pudukkottai**. Her mother came from a *devadasi* family, and her father, a college principal, was cast out by his relatives for marrying her. She was the first girl admitted to the men's college there, and entered Madras Medical College in 1907. She left it in 1912 with seven gold medals.\n\nIn 1926 she was named to the Madras Legislative Council, the first woman legislator in British India, and was elected its deputy president. She resigned in 1930 in support of Gandhi's civil disobedience.\n\n## What she built\n- **Avvai Home** in Chennai, for girls with nowhere to go.\n- The **Cancer Institute** at Adyar, opened in 1954. She had seen her own sister die of cancer.\n\n## The reform still argued over\nShe led the campaign to end the dedication of girls to temples. It became law in 1947. She saw a system that sold children. Some women from those families, then and now, say the law also shamed them out of their own art, while others took it to the stage. See [[t-balasaraswati]] and [[bharatanatyam]].\n",
+   "linked_from": [
+    "t-balasaraswati",
+    "tamil-nadu"
    ]
   },
   {
@@ -9835,6 +10642,60 @@
    ]
   },
   {
+   "id": "pallava-dynasty",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/pallava-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "Pallavas of Kanchipuram",
+   "type": "dynasty-or-empire",
+   "summary": "Kings who turned rock into temples at Mamallapuram, and whose script travelled to South-East Asia.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "temples"
+   ],
+   "related": [
+    "chola-dynasty",
+    "badami-chalukyas",
+    "pandya-dynasty",
+    "bhakti-movement"
+   ],
+   "start": 275,
+   "end": 897,
+   "facts": {
+    "Period": "About 275–897 CE; at their height from about 600",
+    "Capital": "Kanchipuram"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pallava dynasty",
+     "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+    },
+    {
+     "title": "Wikipedia — Narasimhavarman I",
+     "url": "https://en.wikipedia.org/wiki/Narasimhavarman_I"
+    },
+    {
+     "title": "Wikipedia — Tamil script",
+     "url": "https://en.wikipedia.org/wiki/Tamil_script"
+    }
+   ],
+   "body": "The Pallavas held the north of the Tamil country and part of today's Andhra from [[kanchipuram-silk|Kanchipuram]]. Where they came from is still debated: their earliest records are in Prakrit and point north, while others see local roots.\n\n## Three kings to know\n- **Mahendravarman I** (600–630) cut temples straight into rock.\n- **Narasimhavarman I** (630–668), called *Mamalla*, \"great wrestler\". **Mamallapuram** is named after him. In 642 he avenged his father by taking Badami from the [[badami-chalukyas|Chalukyas]].\n- **Narasimhavarman II** built the **Shore Temple** and the **Kailasanatha** temple at Kanchipuram.\n\n## From cave to tower\nYou can watch south Indian temple building being invented here: first caves, then whole shrines carved from single boulders (the *rathas*), then towers built of cut stone. The Cholas took it from there.\n\n## A script that crossed the sea\nPallava letters are the ancestor of many of the scripts of South-East Asia. At home, a new script for [[tamil]] made from Pallava and older letters in the 7th century grew into the one used today.\n\n## The end\nThey fought the Chalukyas to the north and the [[pandya-dynasty|Pandyas]] to the south for generations. In the late 9th century the Chola king Aditya I finished them. This was also the great age of the Tamil saints: see [[bhakti-movement]].\n",
+   "linked_from": [
+    "chola-dynasty",
+    "pandya-dynasty",
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-regions"
+   ]
+  },
+  {
    "id": "pampa",
    "path": "content/people/karnataka/pampa.md",
    "theme": "people",
@@ -9882,6 +10743,57 @@
     "banu-mushtaq",
     "kannada",
     "karnataka"
+   ]
+  },
+  {
+   "id": "pandya-dynasty",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/pandya-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "Pandyas of Madurai",
+   "type": "dynasty-or-empire",
+   "summary": "Pearls, poetry and the fish emblem: one of the longest-lived ruling names in the world.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "pearls"
+   ],
+   "related": [
+    "sangam-age",
+    "chola-dynasty",
+    "tamil-nadu-nayaks",
+    "silappatikaram"
+   ],
+   "start": -300,
+   "end": 1550,
+   "facts": {
+    "Period": "Before 300 BCE to the 16th century, with gaps",
+    "Capital": "Korkai and Madurai; finally Tenkasi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pandya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Pandya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Madurai Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Madurai_Sultanate"
+    }
+   ],
+   "body": "Megasthenes, a Greek envoy, heard of a southern land ruled by a queen. [[ashoka]]'s edicts name the Pandyas. The poets of the [[sangam-age]] sang of them. In much reduced form they were still there in the 1500s.\n\n## Two high points\n- **6th–10th century.** After the Kalabhras they took back Madurai and shared the Tamil country with the [[pallava-dynasty|Pallavas]], until the [[chola-dynasty|Cholas]] overcame both.\n- **13th century.** They returned the favour. Jatavarman Sundara Pandyan I (from about 1251) pushed north to Nellore and into Sri Lanka. In 1279 the last Chola emperor was defeated.\n\nMarco Polo visited in this second age and left a vivid account of the country. Pearls from the gulf had been their wealth since the earliest poems.\n\n## The fall\nTwo princes, Sundara and Vira, fought over the throne just as the [[delhi-sultanate]] was raiding south. **Malik Kafur** reached Madurai in 1311, and more expeditions followed. In 1335 a governor broke away from Delhi and set up the **Madurai Sultanate**. The [[vijayanagara-empire]] ended it in 1378.\n\nThe family withdrew to the far south and ruled a small territory from **Tenkasi**. Madurai passed to the [[tamil-nadu-nayaks|Nayaks]].\n\n## Still present\nIn the [[silappatikaram]] a Pandya king dies of shame after an unjust sentence. In Madurai the goddess Meenakshi is herself a Pandya princess, crowned each year at the [[chithirai-festival]].\n",
+   "linked_from": [
+    "chola-dynasty",
+    "pallava-dynasty",
+    "sangam-age",
+    "silappatikaram",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-nayaks"
    ]
   },
   {
@@ -9970,6 +10882,76 @@
    "linked_from": [
     "karnataka",
     "karnataka-economy"
+   ]
+  },
+  {
+   "id": "periyar",
+   "path": "content/people/tamil-nadu/periyar.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Periyar E. V. Ramasamy",
+   "type": "person",
+   "summary": "Rationalist, enemy of caste, champion of women: revered by millions, and resented by many.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "reformer",
+    "contested history"
+   ],
+   "related": [
+    "dravidian-movement",
+    "c-n-annadurai",
+    "anti-hindi-agitations",
+    "thirukkural",
+    "iyothee-thass"
+   ],
+   "start": 1879,
+   "end": 1973,
+   "facts": {
+    "Lived": "1879–1973",
+    "Field": "Social reformer, politician",
+    "Known as": "Thanthai Periyar",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Periyar",
+     "url": "https://en.wikipedia.org/wiki/Periyar"
+    },
+    {
+     "title": "Wikipedia — Self-Respect Movement",
+     "url": "https://en.wikipedia.org/wiki/Self-Respect_Movement"
+    },
+    {
+     "title": "Wikipedia — Dravidar Kazhagam",
+     "url": "https://en.wikipedia.org/wiki/Dravidar_Kazhagam"
+    },
+    {
+     "title": "The Wire — Questioning Periyar is necessary",
+     "url": "https://m.thewire.in/article/caste/periyar-anti-caste-politics/amp"
+    },
+    {
+     "title": "Outlook — The Inner Grammar of Dissent Lives",
+     "url": "https://www.outlookindia.com/society/the-inner-grammar-of-dissent-lives-news-298224"
+    },
+    {
+     "title": "The News Minute — EVR and Anna: a look back",
+     "url": "https://www.thenewsminute.com/article/evr-and-anna-look-back-guru-disciple-relationship-over-years-133080"
+    }
+   ],
+   "body": "*Periyar* means \"the great one\". This page sets out what he did and the disagreement about him.\n\n## His life in short\n- Born in **Erode** to a Kannada-speaking merchant family. Five years of school.\n- Joined the Congress in 1919. Went to jail twice at **Vaikom** in 1924, in the struggle to open temple roads to all castes.\n- Left the Congress in **1925**, saying it would not share power among castes, and led the **Self-Respect Movement**. In 1929 he dropped his caste name.\n- Went to prison in 1938 against compulsory Hindi: see [[anti-hindi-agitations]].\n- Turned the Justice Party into the **Dravidar Kazhagam** in 1944. He never let it fight elections.\n- In 1949 he married Maniammai, some 40 years younger. [[c-n-annadurai]] and many others left and founded the [[dmk]].\n\n## What he argued for\n- No caste, no priests, no belief without reason.\n- For **women**: education, property, divorce, birth control and choice in marriage. He said so in the 1920s and 30s, when few did.\n- A share of schools and jobs for those kept out.\n- He admired the [[thirukkural]] as an ethics without caste.\n\n## What is argued about\n| His admirers say | His critics say |\n|---|---|\n| He attacked Brahminism, a system, not people | In some speeches he spoke of violence against Brahmins. Critics call this a call to genocide; a defender calls it offensive rhetoric, not incitement |\n| Burning pictures of Rama was a protest against scripture used to justify caste | It wounded ordinary believers |\n| He fought untouchability all his life | Dalit writers say he did too little about violence by the middle castes who followed him |\n| He wanted dignity for the south | He asked for a separate country, and called Independence a day of mourning |\n\n## Now\nHis statues stand across the state, and quarrels break out over them. Almost every party here claims him, or has to explain why it does not.\n",
+   "linked_from": [
+    "c-n-annadurai",
+    "dmk",
+    "dravidian-movement",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle",
+    "thirukkural"
    ]
   },
   {
@@ -10171,6 +11153,7 @@
    "linked_from": [
     "assembly-elections-2026",
     "cauvery-dispute",
+    "subramania-bharati",
     "tamil"
    ]
   },
@@ -10439,6 +11422,58 @@
    ]
   },
   {
+   "id": "rajaraja-chola",
+   "path": "content/people/tamil-nadu/rajaraja-chola.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Rajaraja Chola I",
+   "type": "person",
+   "summary": "The king who turned a delta kingdom into an empire and wrote the accounts on a temple wall.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "ruler",
+    "Chola"
+   ],
+   "related": [
+    "chola-dynasty",
+    "tamil-nadu-history",
+    "shiva"
+   ],
+   "start": 947,
+   "end": 1014,
+   "facts": {
+    "Lived": "947–1014; ruled from 985",
+    "Field": "Ruler",
+    "Known as": "Rajaraja the Great",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rajaraja I",
+     "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+    },
+    {
+     "title": "Wikipedia — Brihadisvara Temple, Thanjavur",
+     "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+    },
+    {
+     "title": "Wikipedia — Chola Empire",
+     "url": "https://en.wikipedia.org/wiki/Chola_Empire"
+    }
+   ],
+   "body": "Born Arulmozhi Varman, he came to the throne in 985 after his elder brother had been killed in circumstances never explained, and after the reign of a cousin who had a claim.\n\n## What he did\n- **Conquest.** The Pandya and Chera countries, southern Karnataka, northern Sri Lanka and part of the Maldives. The Sri Lankan campaign sacked the old capital, Anuradhapura.\n- **Counting.** From about 1000 he had the land surveyed and taxed by measure, and put officials where local lords had been.\n- **Building.** The **Brihadisvara temple** at Thanjavur, finished in 1010, is granite throughout. Its walls carry long inscriptions of gifts and duties.\n- **Hymns.** He is credited with recovering the songs of the Shaiva saints and having them sung in temples.\n\nHe was a devotee of [[shiva]] who also gave to Vishnu temples, and he supported a Buddhist monastery at Nagapattinam built by the king of Srivijaya.\n\n## After him\nHis son **Rajendra** went further, to the Ganga and by sea to South-East Asia. See [[chola-dynasty]].\n\n## Then and now\nKalki's novel *Ponniyin Selvan*, and the films made from it, have made him a hero of popular culture. The grandeur is real. So were the wars that paid for it, and the ranks of caste and labour that built it.\n",
+   "linked_from": [
+    "chola-dynasty",
+    "tamil-nadu"
+   ]
+  },
+  {
    "id": "rajasthan",
    "path": "content/land-and-people/states/rajasthan.md",
    "theme": "land-and-people",
@@ -10579,7 +11614,8 @@
    ],
    "body": "After the British annexed Jhansi under the 'doctrine of lapse', Lakshmibai joined the [[revolt-of-1857]]. She defended Jhansi against Sir Hugh Rose's siege in 1858, escaped, helped capture Gwalior, and died fighting at Kotah-ki-Serai near Gwalior on 18 June 1858. The British commander himself called her the most dangerous of the rebel leaders.\n",
    "linked_from": [
-    "revolt-of-1857"
+    "revolt-of-1857",
+    "velu-nachiyar"
    ]
   },
   {
@@ -10675,6 +11711,7 @@
     "census-2027",
     "constitution-of-india",
     "devaraj-urs",
+    "dravidian-movement",
     "karnataka-caste-survey",
     "krishnaraja-wadiyar-iv"
    ]
@@ -10811,6 +11848,7 @@
     "idli-dosa",
     "tamil-nadu",
     "tamil-nadu-food",
+    "thanjavur-marathas",
     "virundhu"
    ]
   },
@@ -10856,6 +11894,72 @@
     "karnataka",
     "karnataka-economy",
     "mysuru"
+   ]
+  },
+  {
+   "id": "sangam-literature",
+   "path": "content/philosophy/texts/tamil-nadu/sangam-literature.md",
+   "theme": "philosophy",
+   "folder": "texts/tamil-nadu",
+   "title": "Sangam literature",
+   "type": "text",
+   "summary": "2,381 poems, nearly 2,000 years old, that map love onto landscape and tell kings how to behave.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "poetry",
+    "Sangam"
+   ],
+   "related": [
+    "tamil",
+    "sangam-age",
+    "silappatikaram",
+    "thirukkural",
+    "u-v-swaminatha-iyer"
+   ],
+   "start": -300,
+   "end": 300,
+   "facts": {
+    "Language": "Old [[tamil]]",
+    "Period": "Mostly about 300 BCE–300 CE (debated)",
+    "Author or tradition": "473 poets, 102 of them unnamed; at least 27 women"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sangam literature",
+     "url": "https://en.wikipedia.org/wiki/Sangam_literature"
+    },
+    {
+     "title": "Wikipedia — Sangam landscape",
+     "url": "https://en.wikipedia.org/wiki/Sangam_landscape"
+    },
+    {
+     "title": "Wikipedia — Tolkāppiyam",
+     "url": "https://en.wikipedia.org/wiki/Tolk%C4%81ppiyam"
+    },
+    {
+     "title": "Wikipedia — Avvaiyar (Sangam poet)",
+     "url": "https://en.wikipedia.org/wiki/Avvaiyar_(Sangam_poet)"
+    },
+    {
+     "title": "Wikipedia — Kaniyan Pungundranar",
+     "url": "https://en.wikipedia.org/wiki/Kaniyan_Pungundranar"
+    }
+   ],
+   "body": "Two great sets survive: the **Eight Anthologies** and the **Ten Songs**. Unusually for ancient India, most of it is not about gods. It is about people.\n\n## Inside and outside\n- ***Akam*, \"inside\".** Love. No one is ever named, because it could be anyone. About three-quarters of the poems.\n- ***Puram*, \"outside\".** War, kings, gifts, grief and how to live. Here names are given.\n\n## The five landscapes\nEach stage of love has its own country, flower and hour. Say \"jasmine\" and the reader knows someone is waiting.\n\n| Landscape | Named after | Stage of love |\n|---|---|---|\n| *Kurinji*, hills | the flower that opens once in about 12 years | Secret meeting |\n| *Mullai*, forest and pasture | jasmine | Patient waiting |\n| *Marutam*, farmland | a riverside tree | Quarrels; his unfaithfulness |\n| *Neytal*, seashore | water lily | Longing |\n| *Palai*, dry land | a desert tree | Parting; elopement |\n\n## Voices\n**Kapilar** wrote more than anyone else. **Avvaiyar**, a woman, wrote 59 of the poems in *Purananuru* and was a friend of the chief Athiyaman. Several later poets shared her name; it is a title of respect. The best-known line of all is by **Kaniyan Pungundranar**: every town is our town, and everyone is our kin.\n\n## The grammar\nThe *Tolkappiyam* sets out sounds, words and these rules of poetry. Its date is much disputed: its oldest layer may be from the last centuries BCE, and its present form from about the 5th century CE.\n\n## Lost and found\nFor centuries hardly anyone read these poems. They lay as palm leaves in monasteries until 19th-century editors, above all [[u-v-swaminatha-iyer]], put them in print.\n",
+   "linked_from": [
+    "kambar",
+    "sangam-age",
+    "silappatikaram",
+    "tamil",
+    "tamil-nadu",
+    "thirukkural",
+    "u-v-swaminatha-iyer"
    ]
   },
   {
@@ -11174,7 +12278,8 @@
     "gowri-ganesha",
     "hinduism",
     "kadalekai-parishe",
-    "karthigai-deepam"
+    "karthigai-deepam",
+    "rajaraja-chola"
    ]
   },
   {
@@ -11436,6 +12541,63 @@
    ]
   },
   {
+   "id": "silappatikaram",
+   "path": "content/philosophy/texts/tamil-nadu/silappatikaram.md",
+   "theme": "philosophy",
+   "folder": "texts/tamil-nadu",
+   "title": "Silappatikaram and Manimekalai",
+   "type": "text",
+   "summary": "The tale of an anklet: a wronged wife, a careless king and a burning city; and its Buddhist sequel.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "epic",
+    "justice"
+   ],
+   "related": [
+    "sangam-literature",
+    "pandya-dynasty",
+    "tamil",
+    "jainism",
+    "buddhism"
+   ],
+   "start": 450,
+   "end": null,
+   "facts": {
+    "Language": "[[tamil]]",
+    "Period": "Probably about the 5th century CE (estimates run from the 2nd to the 6th)",
+    "Author or tradition": "Ilango Adigal, by tradition a Jain monk; Sattanar for *Manimekalai*"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Cilappatikaram",
+     "url": "https://en.wikipedia.org/wiki/Silappatikaram"
+    },
+    {
+     "title": "Wikipedia — Manimekalai",
+     "url": "https://en.wikipedia.org/wiki/Manimekalai"
+    },
+    {
+     "title": "Wikipedia — Five Great Epics",
+     "url": "https://en.wikipedia.org/wiki/Five_Great_Epics"
+    }
+   ],
+   "body": "Most epics are about princes. This one is about a merchant's wife.\n\n## The story\n**Kannagi** and **Kovalan** marry in the Chola port of Puhar. He leaves her for the dancer **Madhavi**, spends everything and comes home ashamed. Kannagi forgives him. They walk to Madurai to start again, with nothing but her anklets to sell.\n\nA dealer accuses Kovalan of stealing the queen's anklet, and the king has him killed without a hearing. Kannagi walks into the court and shows her other anklet, proving the first was hers. The king sees what he has done and dies. Kannagi's curse burns Madurai.\n\nIn the last part a Chera king builds her a temple. She becomes the goddess **Pattini**, whose worship lives on in Sri Lanka.\n\n## What it stands for\nJustice is owed to ordinary people, and a ruler who fails at it loses the right to live. The poem crosses all three Tamil kingdoms, and has Jains, Buddhists and Hindus living side by side. It is also a treasure of detail on old music and dance.\n\n## The sequel\n*Manimekalai* follows the daughter of Kovalan and Madhavi. A prince pursues her, but she becomes a Buddhist nun and feeds the hungry from a bowl that never empties. It is a rare window on Tamil Buddhism.\n\n## The five great epics\nWith *Civaka Cintamani*, *Valaiyapathi* and *Kundalakesi* these make up the traditional five. The last two survive only in pieces. All five were written by Jains or Buddhists.\n",
+   "linked_from": [
+    "pandya-dynasty",
+    "sangam-literature",
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "u-v-swaminatha-iyer"
+   ]
+  },
+  {
    "id": "karnataka-silk",
    "path": "content/economy-development/industries/karnataka/karnataka-silk.md",
    "theme": "economy-development",
@@ -11516,6 +12678,7 @@
    ],
    "body": "Tension had built over the boundary — Aksai Chin in the west and the McMahon Line in the east — and India's 'forward policy'. China attacked on both fronts on 20 October 1962, advancing deep into today's [[arunachal-pradesh]] before declaring a ceasefire and pulling back in the east while keeping Aksai Chin. The defeat exposed poor preparation and led to major military expansion. The army's internal Henderson Brooks–Bhagat report has never been officially released. The border remains disputed (clashes at Galwan in 2020).\n",
    "linked_from": [
+    "c-n-annadurai",
     "indian-army",
     "jawaharlal-nehru"
    ]
@@ -11565,6 +12728,49 @@
     "mysore-kingdom",
     "mysore-sandal-soap",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "srinivasa-ramanujan",
+   "path": "content/people/tamil-nadu/srinivasa-ramanujan.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Srinivasa Ramanujan",
+   "type": "person",
+   "summary": "A clerk with no degree whose notebooks mathematicians are still working through.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "science",
+    "mathematics"
+   ],
+   "related": [
+    "indian-mathematics",
+    "c-v-raman"
+   ],
+   "start": 1887,
+   "end": 1920,
+   "facts": {
+    "Lived": "1887–1920",
+    "Field": "Mathematician",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Srinivasa Ramanujan",
+     "url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
+    }
+   ],
+   "body": "Born in **Erode** and raised in **Kumbakonam**, where his father was a clerk in a sari shop. He was so absorbed in mathematics that he failed his other subjects, twice, and lost his chance of a degree. He lived close to hunger, filling notebooks with results and few proofs.\n\nIn 1912 he got a clerk's post at the Madras Port Trust for ₹30 a month. His superiors saw what he was and gave him time.\n\n## Cambridge\nIn **1913** he wrote to the mathematician **G.H. Hardy**, who said some of the theorems \"defeated me completely\". Ramanujan went to England the next year. He was elected a Fellow of the Royal Society, and in 1918 became the first Indian Fellow of Trinity College.\n\nWar, cold and a strict vegetarian diet did him no good. He came home ill in 1919 and died the next year, aged **32**. He was still sending Hardy new ideas from his bed.\n\n## Why he matters\nHe worked on numbers, infinite series and fractions that never end. Nearly all of his thousands of results have been proved right. A \"lost notebook\" turned up in 1976. 22 December, his birthday, is National Mathematics Day. See [[indian-mathematics]].\n\nHe said his ideas came from his family goddess, Namagiri. Hardy, an atheist, did not agree, but never doubted the results.\n",
+   "linked_from": [
+    "c-v-raman",
+    "indian-mathematics",
+    "tamil-nadu"
    ]
   },
   {
@@ -11654,6 +12860,53 @@
    ]
   },
   {
+   "id": "subramania-bharati",
+   "path": "content/people/tamil-nadu/subramania-bharati.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Subramania Bharati",
+   "type": "person",
+   "summary": "The poet who gave modern Tamil its voice: for freedom, for women, against caste.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "poet",
+    "freedom fighter"
+   ],
+   "related": [
+    "tamil",
+    "v-o-chidambaram-pillai",
+    "tamil-nadu-freedom-struggle",
+    "puducherry"
+   ],
+   "start": 1882,
+   "end": 1921,
+   "facts": {
+    "Lived": "1882–1921",
+    "Field": "Poet, journalist, freedom fighter",
+    "Known as": "Mahakavi, the great poet",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Subramania Bharati",
+     "url": "https://en.wikipedia.org/wiki/Subramania_Bharati"
+    }
+   ],
+   "body": "He was given the name *Bharati* as a boy at the court of **Ettayapuram** for his verse. In Varanasi he learned Hindi and Sanskrit and saw a wider country. **Sister Nivedita**, whom he took as his guru, turned him towards the rights of women.\n\n## Exile\nHe edited the weekly *India* in Madras. In 1908, facing arrest, he slipped into French-ruled **Pondicherry** and stayed for ten years. His greatest work was written there, much of it in 1912:\n- ***Panchali Sabatham*:** Draupadi's vow, with the insulted queen standing for the nation.\n- ***Kuyil Pattu*:** the song of the cuckoo.\n- ***Kannan Pattu*:** Krishna as friend, child, servant and beloved.\n\n## What he changed\nHe wrote in plain, quick Tamil that anyone could sing. He called for an end to caste and child marriage and for the freedom of women.\n\n## The end\nIn 1921 a temple elephant he used to feed in Triplicane knocked him down. He died a few months later at 38. Only about 14 people are said to have come to his funeral. In **1949** his works became the first in India to be taken over by a government for the public.\n",
+   "linked_from": [
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle",
+    "v-o-chidambaram-pillai"
+   ]
+  },
+  {
    "id": "supreme-court-of-india",
    "path": "content/polity/institutions/supreme-court-of-india.md",
    "theme": "polity",
@@ -11730,6 +12983,59 @@
    ]
   },
   {
+   "id": "t-balasaraswati",
+   "path": "content/people/tamil-nadu/t-balasaraswati.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "T. Balasaraswati",
+   "type": "person",
+   "summary": "The last great dancer of her line, who said there was nothing in the old art to be ashamed of.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "dance",
+    "women"
+   ],
+   "related": [
+    "bharatanatyam",
+    "thanjavur-marathas",
+    "muthulakshmi-reddy"
+   ],
+   "start": 1918,
+   "end": 1984,
+   "facts": {
+    "Lived": "1918–1984",
+    "Field": "Bharatanatyam dancer",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — T. Balasaraswati",
+     "url": "https://en.wikipedia.org/wiki/T._Balasaraswati"
+    },
+    {
+     "title": "Wikipedia — Rukmini Devi Arundale",
+     "url": "https://en.wikipedia.org/wiki/Rukmini_Devi_Arundale"
+    },
+    {
+     "title": "The Swaddle — interview with Nrithya Pillai",
+     "url": "https://www.theswaddle.com/tell-me-more-talking-caste-dynamics-in-bharatanatyam-with-nrithya-pillai"
+    }
+   ],
+   "body": "She was the seventh generation of a family of musicians and dancers who had served the Thanjavur court. By the time she was grown, reformers had made the dance of such families a disgrace, and others were remaking it for a new stage.\n\n## Two women, two answers\n| | Balasaraswati | Rukmini Devi Arundale (1904–1986) |\n|---|---|---|\n| Came from | A hereditary dance family | A Brahmin family; the Theosophical Society |\n| Love in the dance (*shringara*) | Its heart, and sacred | To be refined, turned towards devotion |\n| Left behind | Students in India and abroad | **Kalakshetra**, founded in 1936, still a leading school |\n\nRukmini Devi's supporters say she rescued a dying art and gave it respect. Dancers from the old families, such as **Nrithya Pillai** today, say the rescue shut out the women who had made it. Many people now hold both thoughts at once. See [[bharatanatyam]].\n\nIn Parliament, Rukmini Devi also helped bring in India's law against cruelty to animals.\n\nBalasaraswati danced and taught in Europe and the United States, and the Madras Music Academy gave her its highest title.\n",
+   "linked_from": [
+    "bharatanatyam",
+    "m-s-subbulakshmi",
+    "muthulakshmi-reddy",
+    "tamil-nadu"
+   ]
+  },
+  {
    "id": "tamil",
    "path": "content/land-and-people/languages/tamil.md",
    "theme": "land-and-people",
@@ -11738,7 +13044,7 @@
    "type": "language",
    "summary": "One of the world's oldest living classical languages, with Sangam poetry over two thousand years old.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [
     "tamil-nadu",
@@ -11749,6 +13055,11 @@
     "classical language"
    ],
    "related": [
+    "tamil-nadu-languages",
+    "sangam-literature",
+    "silappatikaram",
+    "thirukkural",
+    "anti-hindi-agitations",
     "eighth-schedule-languages"
    ],
    "start": null,
@@ -11771,16 +13082,34 @@
     {
      "title": "Wikipedia — Classical languages of India",
      "url": "https://en.wikipedia.org/wiki/Classical_languages_of_India"
+    },
+    {
+     "title": "Wikipedia — Tamil script",
+     "url": "https://en.wikipedia.org/wiki/Tamil_script"
+    },
+    {
+     "title": "Wikipedia — Pure Tamil Movement",
+     "url": "https://en.wikipedia.org/wiki/Pure_Tamil_Movement"
     }
    ],
-   "body": "Tamil is a **Dravidian** language spoken mainly in [[tamil-nadu]] and [[puducherry]], and in Sri Lanka, Singapore and Malaysia, where it is an official language. Its earliest literature, the **Sangam** poems, is usually dated between about 300 BCE and 300 CE. The [[thirukkural]] is its best-known ethical work.\n\nTamil was the **first language declared classical** by the Government of India, in 2004.\n",
+   "body": "Tamil is a **Dravidian** language, the first to be declared classical by the Government of India (2004). It is official in [[tamil-nadu]], [[puducherry]], Sri Lanka and Singapore, and is spoken by close to 80 million people as a mother tongue.\n\n## A long, unbroken line\n| Stage | Roughly | What was written |\n|---|---|---|\n| Old Tamil | 3rd century BCE–8th century CE | Cave inscriptions, [[sangam-literature]], [[silappatikaram]], [[thirukkural]] |\n| Middle Tamil | 8th–16th century | Hymns of the saints ([[bhakti-movement]]), Chola inscriptions, [[kambar]]'s Ramayana |\n| Modern Tamil | from about 1600 | Novels, newspapers, [[subramania-bharati]], cinema |\n\nMalayalam grew apart from it between about the 9th and 14th centuries. [[kannada]] is a more distant cousin.\n\n## The script\nTwelve vowels, eighteen consonants and one special sign combine into **247** letters. There are far fewer consonants than in [[hindi]]: one letter does the work of *k* and *g*, and the reader knows which from its place in the word. The earliest writing used a form of [[brahmi]]. Today's letters grew from a script made under the [[pallava-dynasty]].\n\n## Two Tamils\nWritten Tamil and spoken Tamil differ so much that children learn the formal one at school. Speech changes by region too: see [[tamil-nadu-languages]].\n\n## Pure Tamil\nFrom 1916 **Maraimalai Adigal** and others set out to remove Sanskrit words. Many everyday words did change. To supporters this gave the language back its own voice; to critics it cut away a shared past. The movement fed into the [[dravidian-movement]] and the [[anti-hindi-agitations]].\n",
    "linked_from": [
-    "chola-dynasty",
+    "anti-hindi-agitations",
     "eighth-schedule-languages",
+    "kambar",
     "kannada",
+    "keeladi",
+    "pallava-dynasty",
+    "sangam-age",
+    "sangam-literature",
+    "silappatikaram",
+    "subramania-bharati",
     "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-languages",
     "thirukkural",
-    "tulu"
+    "tulu",
+    "u-v-swaminatha-iyer"
    ]
   },
   {
@@ -11878,43 +13207,80 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. From 1967 to 2026 every government was led by one of two Dravidian parties; in May 2026 a new party, the [[tvk]], took office.\n\n## Start here\n- **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]\n- **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]\n- **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]\n- **Language, thought and arts:** [[tamil]], [[thirukkural]], [[carnatic-music]], [[bharatanatyam]]\n- **History:** [[chola-dynasty]], [[bhakti-movement]]\n- **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]\n\n## Still to write\nThe Pallavas, Pandyas and Nayaks, the Dravidian movement and Periyar, communities, sacred places, industries and cities.\n",
+   "body": "Home of one of the world's oldest living literary languages, [[tamil]], and of the [[chola-dynasty]]. From 1967 to 2026 every government was led by one of two Dravidian parties; in May 2026 a new party, the [[tvk]], took office.\n\n## Start here\n- **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]\n- **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]\n- **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]\n- **History:** [[tamil-nadu-history]], [[sangam-age]], [[keeladi]], [[pallava-dynasty]], [[pandya-dynasty]], [[chola-dynasty]], [[tamil-nadu-nayaks]], [[thanjavur-marathas]], [[madras-presidency]], [[palaiyakkarar-wars]], [[vellore-mutiny-1806]], [[tamil-nadu-freedom-struggle]], [[dravidian-movement]], [[anti-hindi-agitations]], [[kilvenmani-1968]]\n- **Languages and literature:** [[tamil-nadu-languages]], [[tamil]], [[sangam-literature]], [[silappatikaram]], [[thirukkural]]\n- **Regions:** [[tamil-nadu-regions]]\n- **People, long ago:** [[andal]], [[rajaraja-chola]], [[kambar]], [[velu-nachiyar]]\n- **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]\n- **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]\n- **Arts:** [[carnatic-music]], [[bharatanatyam]]\n- **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]\n\n## Still to write\nM.G. Ramachandran, Karunanidhi, Jayalalithaa, Stalin and Vijay; how the state is governed; industries and cities; communities; sacred places.\n",
    "linked_from": [
     "aadi-perukku",
     "aiadmk",
     "ambur-biryani",
+    "andal",
+    "anti-hindi-agitations",
     "apj-abdul-kalam",
     "assembly-elections-2026",
     "bharatanatyam",
+    "c-n-annadurai",
+    "c-v-raman",
     "cauvery-dispute",
     "chettinad-food",
     "chithirai-festival",
     "chola-dynasty",
+    "dravidian-movement",
     "filter-coffee",
     "idli-dosa",
+    "ilaiyaraaja",
+    "iyothee-thass",
     "jallikattu",
+    "k-kamaraj",
+    "kambar",
     "kanchipuram-silk",
     "kandangi-saree",
     "karthigai-deepam",
+    "keeladi",
+    "kilvenmani-1968",
+    "m-s-subbulakshmi",
+    "m-s-swaminathan",
+    "madras-presidency",
     "madurai-sungudi",
     "makar-sankranti",
     "margazhi",
+    "muthulakshmi-reddy",
     "navaratri",
+    "palaiyakkarar-wars",
+    "pallava-dynasty",
+    "pandya-dynasty",
+    "periyar",
     "pongal",
     "puthandu",
+    "rajaraja-chola",
     "sambar",
+    "sangam-age",
+    "sangam-literature",
+    "silappatikaram",
+    "srinivasa-ramanujan",
+    "subramania-bharati",
+    "t-balasaraswati",
     "tamil",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-clothing",
     "tamil-nadu-festivals",
     "tamil-nadu-food",
+    "tamil-nadu-freedom-struggle",
     "tamil-nadu-government",
+    "tamil-nadu-history",
+    "tamil-nadu-languages",
+    "tamil-nadu-nayaks",
+    "tamil-nadu-regions",
     "thaipusam",
+    "thanjavur-marathas",
     "thirukkural",
     "toda-embroidery",
+    "u-v-swaminatha-iyer",
+    "v-o-chidambaram-pillai",
     "velankanni-and-nagore",
+    "vellore-mutiny-1806",
+    "velu-nachiyar",
     "veshti",
-    "virundhu"
+    "virundhu",
+    "viswanathan-anand"
    ]
   },
   {
@@ -12036,6 +13402,74 @@
     "tamil-nadu",
     "thaipusam",
     "velankanni-and-nagore"
+   ]
+  },
+  {
+   "id": "tamil-nadu-history",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/tamil-nadu-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "Tamil Nadu's history, ruler by ruler",
+   "type": "era",
+   "summary": "From river-bank towns and love poems to the Dravidian movement: who ruled, from where, and what is still standing.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "overview"
+   ],
+   "related": [
+    "sangam-age",
+    "pallava-dynasty",
+    "pandya-dynasty",
+    "chola-dynasty",
+    "tamil-nadu-nayaks",
+    "dravidian-movement"
+   ],
+   "start": -300,
+   "end": 1969,
+   "facts": {
+    "Period": "About 300 BCE to 1969"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — History of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/History_of_Tamil_Nadu"
+    },
+    {
+     "title": "Wikipedia — Pallava dynasty",
+     "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+    },
+    {
+     "title": "Wikipedia — Pandya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Pandya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Madurai Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Madurai_Sultanate"
+    },
+    {
+     "title": "Wikipedia — Madurai Nayak dynasty",
+     "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+    },
+    {
+     "title": "Wikipedia — Thanjavur Maratha kingdom",
+     "url": "https://en.wikipedia.org/wiki/Thanjavur_Maratha_kingdom"
+    },
+    {
+     "title": "Wikipedia — Madras Presidency",
+     "url": "https://en.wikipedia.org/wiki/Madras_Presidency"
+    }
+   ],
+   "body": "Three old names run through the whole story: **Chera, Chola and Pandya**, the \"three crowned kings\". The Cheras' land became [[kerala]]. The Cholas held the Kaveri delta and the Pandyas the south, and each rose, vanished and rose again.\n\n## In order\n| Rulers | Roughly when | Seat | What to look for today |\n|---|---|---|---|\n| [[sangam-age|Early Cheras, Cholas and Pandyas]] | about 300 BCE–300 CE | Madurai, Uraiyur, Karur | Poems; [[keeladi]]; cave inscriptions |\n| Kalabhras | about 300–600 | Unknown | Very little; see below |\n| [[pallava-dynasty|Pallavas]] | 6th–9th century at their height | Kanchipuram | Mamallapuram; Kailasanatha temple |\n| [[pandya-dynasty|Pandyas]] | 6th–10th, then 13th century | Madurai, later Tenkasi | Rock-cut temples; Tenkasi |\n| [[chola-dynasty|Imperial Cholas]] | about 850–1279 | Thanjavur, Gangaikonda Cholapuram | The great temples; bronzes |\n| Madurai Sultanate | 1335–1378 | Madurai | Coins; a short, violent interval |\n| [[vijayanagara-empire|Vijayanagara]] | late 14th–16th century | Ruled from Hampi | Tall gateway towers and pillared halls |\n| [[tamil-nadu-nayaks|Nayaks]] | about 1529–1736 | Madurai, Thanjavur, Gingee | Meenakshi temple as we see it; Tirumalai Nayak palace |\n| [[thanjavur-marathas]] | 1676–1855 | Thanjavur | Saraswathi Mahal Library |\n| [[madras-presidency|The British]] | 1639–1947 | Fort St George, Madras | Chennai itself |\n\n## The \"dark age\" that may not have been\nAfter about 300 CE the old kings disappear from the record for some three centuries. Later texts blame the **Kalabhras** and call them evil. But those writers belonged to the side that won. Jain and Buddhist authors seem to have done well in this period, and works such as the [[silappatikaram]] are often placed in or near it.\n\n## Three threads to follow\n- **Water.** The Kaveri delta fed the Cholas, and tanks fed everyone else. The river is still argued over: see [[cauvery-dispute]].\n- **The sea.** Pearls and pepper to Rome, Chola fleets to Sumatra, Tamil workers to Malaya and Ceylon.\n- **Language.** [[tamil]] was used for poems, land records and hymns, and in the 20th century it became the heart of politics.\n\n## The modern chapter\nResistance came early: the [[palaiyakkarar-wars]] and the [[vellore-mutiny-1806]]. The [[tamil-nadu-freedom-struggle]] and the [[dravidian-movement]] then ran side by side, and often against each other. Madras State was drawn around Tamil speakers in 1956 and took the name [[tamil-nadu]] in 1969.\n",
+   "linked_from": [
+    "chola-dynasty",
+    "rajaraja-chola",
+    "tamil-nadu"
    ]
   },
   {
@@ -12228,6 +13662,7 @@
    ],
    "body": "**The Eighth Schedule** started with 14 languages in 1950. Sindhi was added in 1967; Konkani, Manipuri and Nepali in 1992; Bodo, Dogri, Maithili and Santali in 2003. The 22 are:\n\nAssamese · Bengali · Bodo · Dogri · Gujarati · [[hindi]] · [[kannada]] · Kashmiri · Konkani · Maithili · Malayalam · Manipuri · Marathi · Nepali · Odia · Punjabi · [[sanskrit]] · Santali · Sindhi · [[tamil]] · Telugu · Urdu\n\nBeing listed brings representation on official language commissions and use in some national exams. Dozens of other languages, including Tulu, Bhili and Kodava, have campaigned to be added.\n\n**Classical languages** (a status given by the Government of India): [[tamil]] (2004), [[sanskrit]] (2005), Telugu and [[kannada]] (2008), Malayalam (2013), Odia (2014), and Marathi, Pali, Prakrit, Assamese and Bengali (October 2024) — 11 in all.\n\nThe 2011 Census recorded over 19,500 mother-tongue names, grouped into 121 languages.\n",
    "linked_from": [
+    "anti-hindi-agitations",
     "hindi",
     "kannada",
     "karnataka-languages",
@@ -12235,7 +13670,69 @@
     "konkani",
     "sanskrit",
     "tamil",
+    "tamil-nadu-languages",
     "tulu"
+   ]
+  },
+  {
+   "id": "anti-hindi-agitations",
+   "path": "content/history/movements/tamil-nadu/anti-hindi-agitations.md",
+   "theme": "history",
+   "folder": "movements/tamil-nadu",
+   "title": "The anti-Hindi agitations",
+   "type": "movement",
+   "summary": "Why Tamil Nadu teaches two languages when the Centre asks for three.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "language",
+    "protest"
+   ],
+   "related": [
+    "hindi",
+    "tamil",
+    "dmk",
+    "c-n-annadurai",
+    "eighth-schedule-languages"
+   ],
+   "start": 1937,
+   "end": null,
+   "facts": {
+    "Period": "1937 to today",
+    "Leaders": "Periyar, C.N. Annadurai, student councils"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Anti-Hindi agitations of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/Anti-Hindi_agitations_of_Tamil_Nadu"
+    },
+    {
+     "title": "Wikipedia — C. Rajagopalachari",
+     "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari"
+    },
+    {
+     "title": "Wikipedia — National Education Policy 2020",
+     "url": "https://en.wikipedia.org/wiki/National_Education_Policy_2020"
+    },
+    {
+     "title": "The News Minute (June 2026) — Governor's address: two-language policy to continue",
+     "url": "https://www.thenewsminute.com/tamil-nadu/governors-address-tamil-nadu-to-continue-with-2-language-policy-demands-ssa-funds"
+    }
+   ],
+   "body": "## 1937–40\nC. Rajagopalachari's Congress government made Hindi compulsory in some schools. There were marches, fasts and pickets, and 1,198 people were arrested, women with children among them. Two men, **Natarajan and Thalamuthu**, died in custody. The order was withdrawn in 1940.\n\n## 1965\nThe [[constitution-of-india|Constitution]] had given English 15 years as an official language beside [[hindi]], up to **26 January 1965**. As the day came near, many Tamils feared losing central jobs and their standing. Some set themselves on fire; the first, Chinnasamy, had done so the year before. Students led the protests.\n\nAbout **70 people** were killed by the official count, including two policemen. Some unofficial estimates go up to 500. Two Union ministers from Madras offered to resign. Prime Minister Shastri then promised that English would stay for as long as the non-Hindi states wanted it, and the law was changed in 1967 to say so.\n\n## 1967–68\nThe [[dmk]] came to power on this wave. In 1968 the state fixed its policy: **Tamil and English** in its schools, no compulsory third language.\n\n## Now\nThe Centre's National Education Policy of 2020 asks for three languages. The policy says no language will be imposed. Tamil Nadu calls it Hindi by the back door. In June 2026 the new [[tamil-nadu-government]] said it would keep two languages. It also asked for **₹3,458 crore** of Samagra Shiksha school funds, which it says the Centre is holding back until the state gives way.\n\n## Two honest points\n- The protest is against *compulsion*. Many Tamils learn Hindi by choice, in private schools and classes.\n- Supporters of a third language say state-school pupils lose a chance that richer children already have.\n",
+   "linked_from": [
+    "c-n-annadurai",
+    "dmk",
+    "dravidian-movement",
+    "periyar",
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-languages"
    ]
   },
   {
@@ -12359,7 +13856,83 @@
     "karnataka-politics",
     "kolar-gold-fields",
     "tamil-nadu",
-    "tamil-nadu-government"
+    "tamil-nadu-government",
+    "tamil-nadu-history",
+    "tamil-nadu-regions"
+   ]
+  },
+  {
+   "id": "dravidian-movement",
+   "path": "content/history/movements/tamil-nadu/dravidian-movement.md",
+   "theme": "history",
+   "folder": "movements/tamil-nadu",
+   "title": "The Dravidian movement",
+   "type": "movement",
+   "summary": "A century-long revolt against caste privilege and northern dominance that remade Tamil politics, with praise and criticism.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "social reform",
+    "politics"
+   ],
+   "related": [
+    "periyar",
+    "c-n-annadurai",
+    "dmk",
+    "aiadmk",
+    "anti-hindi-agitations",
+    "reservation"
+   ],
+   "start": 1916,
+   "end": null,
+   "facts": {
+    "Period": "1916 to today",
+    "Leaders": "C. Natesa Mudaliar, T.M. Nair, P. Theagaraya Chetty, Periyar, C.N. Annadurai"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dravidian movement",
+     "url": "https://en.wikipedia.org/wiki/Dravidian_movement"
+    },
+    {
+     "title": "Wikipedia — Justice Party",
+     "url": "https://en.wikipedia.org/wiki/Justice_Party_(India)"
+    },
+    {
+     "title": "Wikipedia — Self-Respect Movement",
+     "url": "https://en.wikipedia.org/wiki/Self-Respect_Movement"
+    },
+    {
+     "title": "Wikipedia — C. N. Annadurai",
+     "url": "https://en.wikipedia.org/wiki/C._N._Annadurai"
+    },
+    {
+     "title": "Outlook — The Inner Grammar of Dissent Lives",
+     "url": "https://www.outlookindia.com/society/the-inner-grammar-of-dissent-lives-news-298224"
+    },
+    {
+     "title": "The Wire — Questioning Periyar is necessary",
+     "url": "https://m.thewire.in/article/caste/periyar-anti-caste-politics/amp"
+    }
+   ],
+   "body": "## The grievance\nAround 1912 Brahmins were about **3%** of the Madras Presidency but held most of the government jobs open to Indians. Others began to organise. [[iyothee-thass]] had already been calling Dalits \"casteless Dravidians\" since the 1880s.\n\n## Four steps\n1. **1916: the Justice Party.** Landlords, lawyers and merchants asking for a fair share of posts. In office from 1920 it brought in reservation by community.\n2. **1925: the Self-Respect Movement.** S. Ramanathan and [[periyar]] turned from jobs to minds: no priests, no caste names, equality for women. Couples married without a Brahmin or a Sanskrit rite.\n3. **1944: the Dravidar Kazhagam.** Periyar's social movement, which refused to contest elections and wanted a separate Dravidian country.\n4. **1949: the [[dmk]].** [[c-n-annadurai]] left to form a party. It dropped the demand for a separate country in 1963 and won the state in **1967**. The [[aiadmk]] split from it in 1972. Between them they governed until 2026.\n\n## What it changed\nReservation, free school meals, legal self-respect marriages, Tamil in public life, and cinema as a political stage. See [[reservation]] and [[anti-hindi-agitations]].\n\n## What critics say\n- **Dalit writers:** power moved from Brahmins to the landowning middle castes, not to those at the bottom. Violence against Dalits went on, often by castes that had gained from the movement. [[kilvenmani-1968]] happened in its second year in office.\n- **Many Brahmins and others:** the attack on Brahminism too often became hatred of Brahmins as people.\n- **Nationalists:** it fed separatism.\n\n## What its defenders say\nIt broke a monopoly without a civil war, opened schools and offices to millions, and gave ordinary people a language of dignity. Its limits, they say, are those of Indian society as a whole.\n",
+   "linked_from": [
+    "c-n-annadurai",
+    "dmk",
+    "iyothee-thass",
+    "kambar",
+    "kilvenmani-1968",
+    "madras-presidency",
+    "periyar",
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle",
+    "tamil-nadu-history"
    ]
   },
   {
@@ -12508,6 +14081,7 @@
     "rabindranath-tagore",
     "sangolli-rayanna",
     "subhas-chandra-bose",
+    "tamil-nadu-freedom-struggle",
     "vidurashwatha-1938"
    ]
   },
@@ -12569,6 +14143,78 @@
     "rani-abbakka",
     "sangolli-rayanna",
     "vidurashwatha-1938"
+   ]
+  },
+  {
+   "id": "tamil-nadu-freedom-struggle",
+   "path": "content/history/movements/tamil-nadu/tamil-nadu-freedom-struggle.md",
+   "theme": "history",
+   "folder": "movements/tamil-nadu",
+   "title": "The freedom struggle in Tamil Nadu",
+   "type": "movement",
+   "summary": "A shipping company, a poet in exile, a salt march, and an argument about whose freedom came first.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "freedom struggle"
+   ],
+   "related": [
+    "freedom-struggle",
+    "v-o-chidambaram-pillai",
+    "subramania-bharati",
+    "k-kamaraj",
+    "dravidian-movement"
+   ],
+   "start": 1800,
+   "end": 1947,
+   "facts": {
+    "Period": "1800–1947",
+    "Leaders": "V.O. Chidambaram Pillai, Subramania Bharati, C. Rajagopalachari, K. Kamaraj"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — V. O. Chidambaram Pillai",
+     "url": "https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai"
+    },
+    {
+     "title": "Wikipedia — Vedaranyam March",
+     "url": "https://en.wikipedia.org/wiki/Vedaranyam_March"
+    },
+    {
+     "title": "Wikipedia — Vanchinathan",
+     "url": "https://en.wikipedia.org/wiki/Vanchinathan"
+    },
+    {
+     "title": "Wikipedia — Tiruppur Kumaran",
+     "url": "https://en.wikipedia.org/wiki/Tiruppur_Kumaran"
+    },
+    {
+     "title": "Wikipedia — C. Rajagopalachari",
+     "url": "https://en.wikipedia.org/wiki/C._Rajagopalachari"
+    },
+    {
+     "title": "Wikipedia — Justice Party",
+     "url": "https://en.wikipedia.org/wiki/Justice_Party_(India)"
+    },
+    {
+     "title": "The News Minute — EVR and Anna: a look back",
+     "url": "https://www.thenewsminute.com/article/evr-and-anna-look-back-guru-disciple-relationship-over-years-133080"
+    }
+   ],
+   "body": "## In order\n- **1799–1806:** the [[palaiyakkarar-wars]] and the [[vellore-mutiny-1806]].\n- **1906:** [[v-o-chidambaram-pillai]] starts an Indian shipping line to break a British monopoly. Two years later he is in prison.\n- **1908–1918:** [[subramania-bharati]] writes the songs of the movement from exile in French Pondicherry.\n- **1911:** **Vanchinathan** shoots Robert Ashe, the Collector of Tirunelveli, and then himself.\n- **1930:** **C. Rajagopalachari** (Rajaji) leads about 100 people 240 km from Tiruchirappalli to make salt at **Vedaranyam**. People who fed the marchers risked prison.\n- **1932:** **Tiruppur Kumaran**, 27, dies of a police beating still holding the flag.\n- **1942:** the south joins Quit India; [[k-kamaraj]] is among those jailed.\n\n## An argument worth knowing\nVanchinathan is honoured as a patriot. The letter found on him also attacked the British for destroying *sanatana dharma* and used caste language, so some see caste anger in the killing too. Others answer that such words were common among revolutionaries then. Both readings use the same letter.\n\n## The other argument\nNot everyone here saw the Congress as liberators. The **Justice Party**, and later [[periyar]], said that power would pass from British to Brahmin hands. [[iyothee-thass|Dalit leaders]] asked what freedom would mean for those barred from wells and temples. Temple entry became law in Madras in **1939**, and the Meenakshi temple at Madurai opened to Dalits and Nadars that year.\n\nPeriyar called for 15 August 1947 to be a day of mourning. His own lieutenant, [[c-n-annadurai]], disagreed. See [[dravidian-movement]].\n",
+   "linked_from": [
+    "k-kamaraj",
+    "madras-presidency",
+    "palaiyakkarar-wars",
+    "subramania-bharati",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "v-o-chidambaram-pillai"
    ]
   },
   {
@@ -12646,6 +14292,250 @@
    ]
   },
   {
+   "id": "tamil-nadu-languages",
+   "path": "content/land-and-people/languages/tamil-nadu/tamil-nadu-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/tamil-nadu",
+   "title": "The languages of Tamil Nadu",
+   "type": "language",
+   "summary": "Nearly nine in ten people speak Tamil at home. The rest speak Telugu, Kannada, Urdu, Malayalam, Saurashtra and the languages of the Nilgiri hills.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "overview"
+   ],
+   "related": [
+    "tamil",
+    "anti-hindi-agitations",
+    "eighth-schedule-languages",
+    "tamil-nadu-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Mostly Dravidian; Urdu and Saurashtra are Indo-Aryan",
+    "Script(s)": "Mainly Tamil",
+    "Spoken mainly in": "[[tamil-nadu]]",
+    "Classical status": "[[tamil]], 2004"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tamil Nadu (2011 Census figures)",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Nadu"
+    },
+    {
+     "title": "Wikipedia — Saurashtra language",
+     "url": "https://en.wikipedia.org/wiki/Saurashtra_language"
+    },
+    {
+     "title": "Wikipedia — Badaga language",
+     "url": "https://en.wikipedia.org/wiki/Badaga_language"
+    },
+    {
+     "title": "Wikipedia — Toda language",
+     "url": "https://en.wikipedia.org/wiki/Toda_language"
+    },
+    {
+     "title": "Wikipedia — Irula language",
+     "url": "https://en.wikipedia.org/wiki/Irula_language"
+    },
+    {
+     "title": "Wikipedia — Tamil language",
+     "url": "https://en.wikipedia.org/wiki/Tamil_language"
+    }
+   ],
+   "body": "## Mother tongues, 2011 Census\n| Language | Share of the state | Who and where |\n|---|---|---|\n| [[tamil]] | about 88.4% | Everywhere, in many forms |\n| Telugu | about 5.9% | Settled across the state since [[tamil-nadu-nayaks|Nayak]] times and before |\n| [[kannada]] | about 1.8% | Mostly near the Karnataka border |\n| Urdu | about 1.75% | Northern towns such as Vellore and Ambur; Chennai |\n| Malayalam | about 1% | Along the Kerala border |\n| Others | about 1.2% | Including those below |\n\nThese figures are 15 years old. [[census-2027]] will replace them. Many Telugu and Kannada families have been Tamil-speaking in public for centuries.\n\n## Smaller languages worth knowing\n- **Saurashtra.** Spoken in Madurai, Thanjavur and Salem by a community whose ancestors left Gujarat centuries ago. Many were silk weavers: see [[madurai-sungudi]]. It is an Indo-Aryan language with a script of its own.\n- **Badaga.** The most spoken language native to the Nilgiri hills. It is close to Kannada.\n- **Toda.** Spoken by the small community of [[toda-embroidery|Toda]] herders. Linguists prize it for sounds found in no other Dravidian language.\n- **Kota, Kurumba and Irula.** Also of the hills. The 2011 census counted about 11,900 Irula speakers.\n\n## One Tamil, many Tamils\n- **Kongu Tamil** in the west, around Coimbatore.\n- **Madurai** and **Tirunelveli** Tamil in the south.\n- **Kanyakumari**, shading into Malayalam.\n- **Madras Bashai**, Chennai's street speech, full of Telugu, Urdu and English words.\n\nWhat is written and read on the news is different again. See [[tamil]].\n\n## A living argument\nThe state teaches Tamil and English, not Hindi. See [[anti-hindi-agitations]].\n",
+   "linked_from": [
+    "tamil",
+    "tamil-nadu",
+    "tamil-nadu-nayaks",
+    "tamil-nadu-regions"
+   ]
+  },
+  {
+   "id": "tamil-nadu-nayaks",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/tamil-nadu-nayaks.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "The Nayaks of Madurai and Thanjavur",
+   "type": "dynasty-or-empire",
+   "summary": "Telugu-speaking governors who became kings and gave the great Tamil temples much of their present look.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "Madurai",
+    "temples"
+   ],
+   "related": [
+    "vijayanagara-empire",
+    "pandya-dynasty",
+    "thanjavur-marathas",
+    "chithirai-festival",
+    "palaiyakkarar-wars"
+   ],
+   "start": 1529,
+   "end": 1736,
+   "facts": {
+    "Period": "About 1529–1736",
+    "Capital": "Madurai (and Tiruchirappalli); Thanjavur; Gingee",
+    "Founder": "Viswanatha Nayak at Madurai; Sevappa Nayak at Thanjavur"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Madurai Nayak dynasty",
+     "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+    },
+    {
+     "title": "Wikipedia — Thanjavur Nayak kingdom",
+     "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+    }
+   ],
+   "body": "The [[vijayanagara-empire]] sent military governors south. After its defeat in 1565 they were kings in all but name.\n\n## Madurai\n- **Viswanatha Nayak** (from 1529) and his minister Ariyanatha divided the land into **72 *palayams***, estates held by chiefs who owed soldiers and tax. Those chiefs later fought the British: see [[palaiyakkarar-wars]].\n- **Tirumala Nayak** (1623–1659) brought the capital back to Madurai, enlarged the Meenakshi temple and built a palace mixing Indian and Islamic styles. Only part of it survives.\n- **Rani Mangammal** (1689–1704) ruled for her grandson and kept the state alive by paying the Mughals rather than fighting them.\n- **Queen Meenakshi** was the last. A quarrel over the succession let in Chanda Sahib, acting for the Nawab of Arcot, and the line ended in 1736.\n\n## Thanjavur\nSmaller and richer, and devoted to the arts. **Raghunatha Nayak** (1600–1634) wrote poetry in Telugu and Sanskrit. The court wrote in Tamil too, and helped shape what became [[carnatic-music]]. It fell in 1673, and the [[thanjavur-marathas]] followed.\n\n## Why it matters\nTamil Nadu has had rulers who spoke Telugu, Marathi and Urdu at home. Telugu is still its second language: see [[tamil-nadu-languages]].\n",
+   "linked_from": [
+    "palaiyakkarar-wars",
+    "pandya-dynasty",
+    "tamil-nadu",
+    "tamil-nadu-history",
+    "tamil-nadu-languages",
+    "thanjavur-marathas"
+   ]
+  },
+  {
+   "id": "tamil-nadu-regions",
+   "path": "content/land-and-people/regions/tamil-nadu/tamil-nadu-regions.md",
+   "theme": "land-and-people",
+   "folder": "regions/tamil-nadu",
+   "title": "The old countries of Tamil Nadu",
+   "type": "region",
+   "summary": "Delta, dry south, western uplands and northern plain: four old regions with their own food, speech and pride.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "region",
+    "overview"
+   ],
+   "related": [
+    "tamil-nadu",
+    "tamil-nadu-languages",
+    "cauvery-dispute",
+    "chettinad-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "States": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kanyakumari district",
+     "url": "https://en.wikipedia.org/wiki/Kanyakumari_district"
+    },
+    {
+     "title": "Wikipedia — Chola Nadu",
+     "url": "https://en.wikipedia.org/wiki/Chola_Nadu"
+    },
+    {
+     "title": "Wikipedia — Pandya Nadu",
+     "url": "https://en.wikipedia.org/wiki/Pandya_Nadu"
+    },
+    {
+     "title": "Wikipedia — Kongu Nadu",
+     "url": "https://en.wikipedia.org/wiki/Kongu_Nadu"
+    },
+    {
+     "title": "Wikipedia — Tondaimandalam",
+     "url": "https://en.wikipedia.org/wiki/Tondai_Nadu"
+    }
+   ],
+   "body": "Districts are new. People still place each other by *nadu*, \"country\".\n\n| Region | Today's districts, roughly | Known for |\n|---|---|---|\n| **Tondai Nadu**, the north | Chennai, Kanchipuram, Vellore, Tiruvannamalai, Villupuram | [[pallava-dynasty|Pallava]] temples, [[kanchipuram-silk]], [[ambur-biryani]], the capital |\n| **Chola Nadu**, the delta | Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai, Tiruchirappalli | Rice, the [[chola-dynasty|Chola]] temples, music |\n| **Pandya Nadu**, the south | Madurai, Sivaganga, Ramanathapuram, Virudhunagar, Tirunelveli, Thoothukudi | [[chithirai-festival|Madurai]], [[jallikattu]], [[chettinad-food]], old ports |\n| **Kongu Nadu**, the west | Coimbatore, Tiruppur, Erode, Salem, Namakkal, Karur | Textiles and engineering, turmeric, cattle fairs |\n\nThe **Nilgiri hills** sit apart, with their own peoples: see [[toda-embroidery]]. **Kanyakumari**, at the tip, was part of Travancore until 1956 and still feels half Malayali.\n\n## Why it helps to know\n- **Water.** The delta lives by the Kaveri. The south and west depend on tanks, wells and the north-east monsoon.\n- **Caste and politics.** Different communities lead in each region, so parties choose candidates and allies region by region. In Kongu Nadu the gap between Dalits and landed castes is noted as especially wide, and there have been \"honour\" killings.\n",
+   "linked_from": [
+    "tamil-nadu",
+    "tamil-nadu-languages"
+   ]
+  },
+  {
+   "id": "palaiyakkarar-wars",
+   "path": "content/history/events/tamil-nadu/palaiyakkarar-wars.md",
+   "theme": "history",
+   "folder": "events/tamil-nadu",
+   "title": "The Palaiyakkarar (Polygar) wars",
+   "type": "event",
+   "summary": "Local chiefs against the East India Company, half a century before 1857.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "resistance"
+   ],
+   "related": [
+    "velu-nachiyar",
+    "tamil-nadu-nayaks",
+    "vellore-mutiny-1806",
+    "tamil-nadu-freedom-struggle"
+   ],
+   "start": 1752,
+   "end": 1805,
+   "facts": {
+    "Date": "1750s–1805; main fighting 1799–1801",
+    "Where": "Tirunelveli, Sivaganga, Ramanathapuram and Coimbatore"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Polygar Wars",
+     "url": "https://en.wikipedia.org/wiki/Polygar_Wars"
+    },
+    {
+     "title": "Wikipedia — Puli Thevar",
+     "url": "https://en.wikipedia.org/wiki/Puli_Thevar"
+    },
+    {
+     "title": "Wikipedia — Veerapandiya Kattabomman",
+     "url": "https://en.wikipedia.org/wiki/Veerapandiya_Kattabomman"
+    },
+    {
+     "title": "Wikipedia — Maruthu Pandiyar",
+     "url": "https://en.wikipedia.org/wiki/Maruthu_Pandiyar"
+    },
+    {
+     "title": "Scroll — Remembering the Maruthu Pandiyar brothers",
+     "url": "https://scroll.in/article/851114"
+    },
+    {
+     "title": "Sivaganga district (Government of Tamil Nadu) — Eminent personalities",
+     "url": "https://sivaganga.nic.in/tourism/eminent-personalities/"
+    }
+   ],
+   "body": "A *palayam* was an estate under a fighting chief, the *palaiyakkarar*, which the British spelled \"polygar\". The [[tamil-nadu-nayaks|Nayaks]] had set them up. When the Nawab of Arcot let the Company collect his taxes, the chiefs were told to pay strangers.\n\n## Who fought\n- **Puli Thevar** of Nerkattumseval, from 1752 to 1767.\n- [[velu-nachiyar]], the queen who won back Sivaganga in 1780.\n- **Veerapandiya Kattabomman** of Panchalankurichi. A meeting about unpaid tax in 1798 ended in a fight in which an officer died. His fort fell the next year. The ruler of Pudukkottai handed him over, and he was hanged at Kayathar on **16 October 1799**.\n- **The Marudhu brothers** of Sivaganga, who joined with Kattabomman's brother Oomaithurai in the wider rising of 1800–01.\n\n## The proclamation of 1801\nOn **16 June 1801** the brothers put up a proclamation at Tiruchirappalli calling on people of every caste and community to unite against the Europeans. The historian K. Rajayyan calls the rising the first war of independence. Others see chiefs defending their lands. The text itself looks beyond any one estate.\n\nThey were caught and hanged at Tiruppattur on **24 October 1801**, with sons and followers beside them.\n\n## After\nThe Company abolished the *palayam* system and brought in landlords (*zamindars*) who paid rent. Kattabomman became a folk hero, and a famous 1959 film. He came from a Telugu-speaking family, a reminder of how mixed this \"Tamil\" history is.\n",
+   "linked_from": [
+    "madras-presidency",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle",
+    "tamil-nadu-history",
+    "tamil-nadu-nayaks",
+    "vellore-mutiny-1806",
+    "velu-nachiyar"
+   ]
+  },
+  {
    "id": "republic-of-india",
    "path": "content/history/eras/republic-of-india.md",
    "theme": "history",
@@ -12716,7 +14606,109 @@
    "linked_from": [
     "british-raj",
     "mughal-empire",
-    "rani-lakshmibai"
+    "rani-lakshmibai",
+    "vellore-mutiny-1806"
+   ]
+  },
+  {
+   "id": "sangam-age",
+   "path": "content/history/dynasties-and-empires/tamil-nadu/sangam-age.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/tamil-nadu",
+   "title": "The Sangam age",
+   "type": "era",
+   "summary": "Six centuries known mostly through poems: three kings, many chiefs, busy ports and poets who could scold a ruler.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "Sangam"
+   ],
+   "related": [
+    "sangam-literature",
+    "keeladi",
+    "pandya-dynasty",
+    "tamil"
+   ],
+   "start": -300,
+   "end": 300,
+   "facts": {
+    "Period": "About 300 BCE–300 CE (debated)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sangam literature",
+     "url": "https://en.wikipedia.org/wiki/Sangam_literature"
+    },
+    {
+     "title": "Wikipedia — Pandya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Pandya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Tamil Jain",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Jain"
+    },
+    {
+     "title": "Wikipedia — Avvaiyar (Sangam poet)",
+     "url": "https://en.wikipedia.org/wiki/Avvaiyar_(Sangam_poet)"
+    }
+   ],
+   "body": "The age is named after its poetry, the [[sangam-literature]]. The land was *Tamilakam*, which also took in today's Kerala.\n\n## Who ruled\nThe **Cheras, Cholas and Pandyas**, and between them many smaller chiefs called *Velir*. They were often closer to war leaders than to emperors. The poems praise raids, generosity and dying well.\n\n## What we can check against other evidence\n- [[ashoka]]'s edicts name the southern kingdoms as neighbours outside his empire.\n- Short inscriptions in Tamil-Brahmi, many in caves cut for Jain monks, name kings and donors. One near Madurai names a Pandya, Nedunjeliyan.\n- Greek and Roman writers describe the ports. Roman coins and pottery have been dug up on the coast at Korkai and elsewhere.\n- [[keeladi]] shows brick buildings and writing on everyday pots.\n\n## Trade\nMuziris belonged to the Cheras, Korkai to the Pandyas and the mouth of the Kaveri to the Cholas. Pearls were the Pandyas' fame.\n\n## The legend\nTradition speaks of three academies (*sangams*) of poets lasting almost 10,000 years, two of them lost to the sea. Scholars treat this as myth. What is real is the poetry: 2,381 poems by 473 named and unnamed poets, at least 27 of them women.\n",
+   "linked_from": [
+    "chola-dynasty",
+    "keeladi",
+    "pandya-dynasty",
+    "sangam-literature",
+    "tamil-nadu",
+    "tamil-nadu-history"
+   ]
+  },
+  {
+   "id": "vellore-mutiny-1806",
+   "path": "content/history/events/tamil-nadu/vellore-mutiny-1806.md",
+   "theme": "history",
+   "folder": "events/tamil-nadu",
+   "title": "The Vellore mutiny",
+   "type": "event",
+   "summary": "One night in 1806 when Indian soldiers took a British fort, 51 years before the great revolt.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "resistance",
+    "army"
+   ],
+   "related": [
+    "revolt-of-1857",
+    "tipu-sultan",
+    "palaiyakkarar-wars"
+   ],
+   "start": 1806,
+   "end": null,
+   "facts": {
+    "Date": "10 July 1806",
+    "Where": "Vellore Fort"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vellore Mutiny",
+     "url": "https://en.wikipedia.org/wiki/Vellore_Mutiny"
+    }
+   ],
+   "body": "## What set it off\nNew rules of dress for the Company's Indian soldiers. Hindus could not wear marks on the forehead, and Muslims had to shave their beards. A new round hat with a leather cockade looked to many like the hat of Christian converts. Two men who protested, one Hindu and one Muslim, were given 90 lashes each.\n\nThere was a second cause inside the walls. The family of [[tipu-sultan]] had been kept at Vellore since his death. A wedding there on 9 July gave cover for the plotters.\n\n## The night\nAt about two in the morning the sepoys attacked. They killed 14 of their officers and 115 men of the British 69th Regiment, many in their beds, and by dawn held the fort. One officer who had been outside rode for help. Cavalry from Arcot, 26 km away, broke in the same morning.\n\nAround **350** Indian soldiers died, about 100 of them executed on the spot.\n\n## What came of it\nThe dress rules were withdrawn, and the commander-in-chief and the Governor of Madras were called home. The lesson, that soldiers would not have their faith tampered with, was forgotten by 1857: see [[revolt-of-1857]].\n",
+   "linked_from": [
+    "palaiyakkarar-wars",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle",
+    "tamil-nadu-history"
    ]
   },
   {
@@ -12728,7 +14720,7 @@
    "type": "text",
    "summary": "Thiruvalluvar's 1,330 two-line couplets on virtue, wealth and love — Tamil's most celebrated ethical work.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2026-12-31",
    "region": "",
    "states": [
     "tamil-nadu"
@@ -12738,7 +14730,9 @@
     "ethics"
    ],
    "related": [
-    "tamil"
+    "tamil",
+    "sangam-literature",
+    "periyar"
    ],
    "start": null,
    "end": null,
@@ -12755,8 +14749,11 @@
    ],
    "body": "The *Kural* is divided into three books: **aram** (virtue), **porul** (wealth and statecraft) and **inbam** (love). It is notable for addressing everyone rather than a particular caste or religion, and is claimed by many faiths. It has been translated into dozens of languages. A 133-foot statue of Thiruvalluvar stands at Kanyakumari — one foot for each of its 133 chapters.\n",
    "linked_from": [
+    "periyar",
+    "sangam-literature",
     "tamil",
     "tamil-nadu",
+    "v-o-chidambaram-pillai",
     "virundhu"
    ]
   },
@@ -12829,7 +14826,8 @@
     "channapatna-toys",
     "karnataka",
     "karnataka-politics",
-    "mysore-kingdom"
+    "mysore-kingdom",
+    "vellore-mutiny-1806"
    ]
   },
   {
@@ -12880,7 +14878,9 @@
    "body": "The **Todas** are one of India's smallest communities: between about 700 and 900 people through the 20th century. They traditionally kept buffaloes on the high grasslands. Milk, the herd and the dairy are at the centre of their religion.\n\n## The cloth\nWomen work red and black thread, sometimes blue, into unbleached white cotton, by counting threads. No pattern is drawn first. It is so close that it can look woven. The great shawl, the **putukuli**, is worn for the temple and for festivals, and finally as a shroud.\n\n## Get the name right\nMany websites say the craft is called *pukhoor*. Vasamalli, a senior embroiderer, told a reporter that this is not a word in the Toda language. The Toda word is **pohor**.\n\n## The problem of copies\nSince 2013 the name has had legal protection. Yet machine-made and printed \"Toda\" cloth is widely sold. When a design belongs to a whole people, who gives permission, and who is paid?\n",
    "linked_from": [
     "tamil-nadu",
-    "tamil-nadu-clothing"
+    "tamil-nadu-clothing",
+    "tamil-nadu-languages",
+    "tamil-nadu-regions"
    ]
   },
   {
@@ -12992,6 +14992,54 @@
     "konkani",
     "mangaluru",
     "rani-abbakka"
+   ]
+  },
+  {
+   "id": "u-v-swaminatha-iyer",
+   "path": "content/people/tamil-nadu/u-v-swaminatha-iyer.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "U. V. Swaminatha Iyer",
+   "type": "person",
+   "summary": "The teacher who walked from house to house saving palm leaves, and gave Tamil back its oldest books.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "scholar",
+    "manuscripts"
+   ],
+   "related": [
+    "sangam-literature",
+    "silappatikaram",
+    "tamil"
+   ],
+   "start": 1855,
+   "end": 1942,
+   "facts": {
+    "Lived": "1855–1942",
+    "Field": "Scholar, editor",
+    "Known as": "Tamil Thatha, grandfather of Tamil",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — U. V. Swaminatha Iyer",
+     "url": "https://en.wikipedia.org/wiki/U._V._Swaminatha_Iyer"
+    },
+    {
+     "title": "Wikipedia — Sangam literature",
+     "url": "https://en.wikipedia.org/wiki/Sangam_literature"
+    }
+   ],
+   "body": "He had studied Tamil for years under the best teacher of the day. Then a visitor at Kumbakonam asked whether he knew the *Civaka Cintamani*. He had never heard of it.\n\nHe found a copy, could not follow it, and went to local **Jains** to have it explained. After seven years he printed it, in **1887**. That set the pattern for his life. He travelled to villages, temples and monasteries for old manuscripts, compared copies, noted every difference and published with explanations.\n\n## What he saved\n- The **Ten Songs** (1889) and other works of [[sangam-literature]].\n- [[silappatikaram]] (1892) and *Manimekalai*.\n- Over 90 books in all, and more than 3,000 manuscripts and papers.\n\nOthers worked on the same task, among them C.W. Damodaram Pillai of Jaffna. But he did the most.\n\n## Why it matters\nPalm leaf rots, and families were throwing old bundles away. Without these editions, much of what makes Tamil a *classical* language would be a list of lost titles. His autobiography, *En Charitram*, is also a fine picture of village life in the delta.\n",
+   "linked_from": [
+    "sangam-literature",
+    "tamil-nadu"
    ]
   },
   {
@@ -13272,6 +15320,51 @@
    ]
   },
   {
+   "id": "v-o-chidambaram-pillai",
+   "path": "content/people/tamil-nadu/v-o-chidambaram-pillai.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "V. O. Chidambaram Pillai",
+   "type": "person",
+   "summary": "The lawyer who fought the Empire with a shipping company, and paid for it at a prison oil press.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "freedom fighter",
+    "labour"
+   ],
+   "related": [
+    "subramania-bharati",
+    "tamil-nadu-freedom-struggle",
+    "thirukkural"
+   ],
+   "start": 1872,
+   "end": 1936,
+   "facts": {
+    "Lived": "1872–1936",
+    "Field": "Freedom fighter, lawyer, Tamil scholar",
+    "Known as": "Kappalottiya Tamizhan, the Tamil who sailed the ship",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — V. O. Chidambaram Pillai",
+     "url": "https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai"
+    }
+   ],
+   "body": "In the port of Thoothukudi, trade with Ceylon was in the hands of one British line. In **October 1906** he registered the **Swadeshi Steam Navigation Company**, sold shares around the country and bought ships. The British line cut its fares to break him.\n\nIn **February 1908** he and Subramania Siva led workers at the Coral Mill out on strike for better pay and a weekly day off. It was one of the first times nationalists and factory workers stood together.\n\n## Prison\nHe was charged with sedition and given two life terms, cut down on appeal. In jail he was yoked to an oil press in place of a bullock. When he came out in December **1912**, no crowd was waiting. His company had been wound up and a ship sold to his rivals.\n\n## After\nBarred from the law for years, he ran small shops in Madras, wrote on the [[thirukkural]] and died poor. The port at Thoothukudi now carries his name.\n\nHis friend [[subramania-bharati]] shared the same years and the same neglect.\n",
+   "linked_from": [
+    "subramania-bharati",
+    "tamil-nadu",
+    "tamil-nadu-freedom-struggle"
+   ]
+  },
+  {
    "id": "vachana-sahitya",
    "path": "content/philosophy/texts/vachana-sahitya.md",
    "theme": "philosophy",
@@ -13451,6 +15544,59 @@
    ]
   },
   {
+   "id": "velu-nachiyar",
+   "path": "content/people/tamil-nadu/velu-nachiyar.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Velu Nachiyar",
+   "type": "person",
+   "summary": "The queen of Sivaganga who lost her kingdom to the Company's army and took it back eight years later.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "ruler",
+    "resistance",
+    "women"
+   ],
+   "related": [
+    "palaiyakkarar-wars",
+    "kittur-chennamma",
+    "rani-lakshmibai"
+   ],
+   "start": 1730,
+   "end": 1796,
+   "facts": {
+    "Lived": "1730–1796",
+    "Field": "Ruler, military leader",
+    "Known as": "Veeramangai, the brave woman",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Sivaganga district (Government of Tamil Nadu) — Eminent personalities",
+     "url": "https://sivaganga.nic.in/tourism/eminent-personalities/"
+    },
+    {
+     "title": "Wikipedia — Velu Nachiyar",
+     "url": "https://en.wikipedia.org/wiki/Velu_Nachiyar"
+    },
+    {
+     "title": "Wikipedia — Kuyili",
+     "url": "https://en.wikipedia.org/wiki/Kuyili"
+    }
+   ],
+   "body": "Born a princess of Ramanathapuram, she was trained to ride and fight. She married the ruler of **Sivaganga**. In 1772 troops of the East India Company and the Nawab of Arcot killed him at Kalaiyarkoil.\n\nShe escaped with her daughter and lived under protection near Dindigul for eight years. She won support from Hyder Ali of Mysore, and the two **Marudhu brothers**, her husband's officers, gathered men. In **1780** she entered Sivaganga again as its ruler. The district's own history says the Nawab agreed to her return in exchange for tribute.\n\n## What came next\nShe gave the brothers charge of the administration. They later led the rising of 1801: see [[palaiyakkarar-wars]].\n\n## Fact and legend\nHer return is well established. The most famous story is less so: **Kuyili**, her commander, is said to have soaked herself in ghee, set herself alight and leapt into the Company's powder store. It rests on folk songs and local tradition; written evidence is scarce. She is honoured as a martyr all the same, with a state memorial, and matters especially to Dalit communities, from whom she is said to have come.\n\nCompare [[kittur-chennamma]] and [[rani-lakshmibai]], both many years later.\n",
+   "linked_from": [
+    "palaiyakkarar-wars",
+    "tamil-nadu"
+   ]
+  },
+  {
    "id": "veshti",
    "path": "content/traditions/textiles-and-clothing/tamil-nadu/veshti.md",
    "theme": "traditions",
@@ -13598,7 +15744,10 @@
     "mysore-kingdom",
     "mysore-silk",
     "mysuru-dasara",
-    "purandara-dasa"
+    "pandya-dynasty",
+    "purandara-dasa",
+    "tamil-nadu-history",
+    "tamil-nadu-nayaks"
    ]
   },
   {
@@ -13760,6 +15909,7 @@
    ],
    "body": "Vishnu maintains cosmic order (*dharma*). When it is threatened he descends as an **avatar**; the best-known list of ten includes Matsya (fish), Kurma (tortoise), Varaha (boar), Narasimha, Vamana (see [[onam]]), Parashurama, **Rama** (hero of the Ramayana), **Krishna** (of the Mahabharata and the [[bhagavad-gita]]), the Buddha (in many lists) and Kalki, still to come.\n\nMany of India's most-visited temples are Vishnu's: Venkateswara at Tirumala, Jagannath at Puri, Ranganatha at Srirangam. The [[bhakti-movement]] made devotion to Rama and Krishna central to popular religion.\n",
    "linked_from": [
+    "andal",
     "bhagavad-gita",
     "chithirai-festival",
     "diwali",
@@ -13768,6 +15918,55 @@
     "onam",
     "shiva",
     "udupi-cuisine"
+   ]
+  },
+  {
+   "id": "viswanathan-anand",
+   "path": "content/people/tamil-nadu/viswanathan-anand.md",
+   "theme": "people",
+   "folder": "tamil-nadu",
+   "title": "Viswanathan Anand",
+   "type": "person",
+   "summary": "India's first grandmaster, five-time world champion, and the reason Chennai is a chess city.",
+   "status": "secondary",
+   "updated": "2026-12-31",
+   "region": "South",
+   "states": [
+    "tamil-nadu"
+   ],
+   "tags": [
+    "Tamil Nadu",
+    "sport",
+    "chess"
+   ],
+   "related": [
+    "tamil-nadu"
+   ],
+   "start": 1969,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1969",
+    "Field": "Chess player",
+    "Known as": "Vishy",
+    "Region": "[[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Viswanathan Anand",
+     "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand"
+    },
+    {
+     "title": "Wikipedia — Gukesh Dommaraju",
+     "url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju"
+    },
+    {
+     "title": "Wikipedia — World Chess Championship 2026",
+     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    }
+   ],
+   "body": "Born in **Mayiladuthurai**, he grew up in Chennai. His mother taught him the game at six. He played so fast that he was called the \"Lightning Kid\".\n\n- **1988:** India's first grandmaster.\n- **2000:** world champion for the first time, in the FIDE version of the title.\n- **2007:** undisputed champion. He defends it in 2008, 2010 and 2012.\n- **2013:** loses the title to Magnus Carlsen, in Chennai.\n\nHe has been deputy president of the world body, FIDE, since 2022, and was briefly its acting president in 2026.\n\n## What he started\nWhen he became a grandmaster India had none. It now has dozens, many from Chennai. **Gukesh Dommaraju**, born in the city, passed him as India's top-rated player and in December 2024 became the youngest undisputed world champion, at 18. He lost the title to Javokhir Sindarov of Uzbekistan in **December 2026**.\n",
+   "linked_from": [
+    "tamil-nadu"
    ]
   },
   {

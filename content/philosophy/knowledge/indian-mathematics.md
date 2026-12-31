@@ -18,4 +18,4 @@ sources:
 - **Bhaskara II** (12th century) wrote the *Lilavati*.
 - The **Kerala school** (Madhava of Sangamagrama, 14th century) found infinite series for pi and trigonometric functions centuries before Europe.
 
-These ideas reached Europe through Arab scholars — hence 'Arabic numerals'. In modern times: Srinivasa Ramanujan (1887–1920).
+These ideas reached Europe through Arab scholars — hence 'Arabic numerals'. In modern times: [[srinivasa-ramanujan]] (1887–1920).

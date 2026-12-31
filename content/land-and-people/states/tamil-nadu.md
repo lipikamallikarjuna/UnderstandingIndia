@@ -25,9 +25,14 @@ Home of one of the world's oldest living literary languages, [[tamil]], and of t
 - **Food:** [[tamil-nadu-food]], [[idli-dosa]], [[sambar]], [[chettinad-food]], [[ambur-biryani]], [[filter-coffee]], [[virundhu]]
 - **Festivals:** [[tamil-nadu-festivals]], [[pongal]], [[jallikattu]], [[puthandu]], [[chithirai-festival]], [[aadi-perukku]], [[navaratri]], [[karthigai-deepam]], [[thaipusam]], [[margazhi]], [[velankanni-and-nagore]]
 - **Clothing:** [[tamil-nadu-clothing]], [[kanchipuram-silk]], [[madurai-sungudi]], [[kandangi-saree]], [[veshti]], [[toda-embroidery]]
-- **Language, thought and arts:** [[tamil]], [[thirukkural]], [[carnatic-music]], [[bharatanatyam]]
-- **History:** [[chola-dynasty]], [[bhakti-movement]]
+- **History:** [[tamil-nadu-history]], [[sangam-age]], [[keeladi]], [[pallava-dynasty]], [[pandya-dynasty]], [[chola-dynasty]], [[tamil-nadu-nayaks]], [[thanjavur-marathas]], [[madras-presidency]], [[palaiyakkarar-wars]], [[vellore-mutiny-1806]], [[tamil-nadu-freedom-struggle]], [[dravidian-movement]], [[anti-hindi-agitations]], [[kilvenmani-1968]]
+- **Languages and literature:** [[tamil-nadu-languages]], [[tamil]], [[sangam-literature]], [[silappatikaram]], [[thirukkural]]
+- **Regions:** [[tamil-nadu-regions]]
+- **People, long ago:** [[andal]], [[rajaraja-chola]], [[kambar]], [[velu-nachiyar]]
+- **Reformers, writers and leaders:** [[iyothee-thass]], [[u-v-swaminatha-iyer]], [[v-o-chidambaram-pillai]], [[periyar]], [[subramania-bharati]], [[muthulakshmi-reddy]], [[k-kamaraj]], [[c-n-annadurai]]
+- **Science, music, dance and sport:** [[srinivasa-ramanujan]], [[c-v-raman]], [[m-s-swaminathan]], [[apj-abdul-kalam]], [[m-s-subbulakshmi]], [[t-balasaraswati]], [[ilaiyaraaja]], [[viswanathan-anand]]
+- **Arts:** [[carnatic-music]], [[bharatanatyam]]
 - **Politics today:** [[tamil-nadu-government]], [[tamil-nadu-assembly-election-2026]], [[tvk]], [[dmk]], [[aiadmk]], [[cauvery-dispute]]
 
 ## Still to write
-The Pallavas, Pandyas and Nayaks, the Dravidian movement and Periyar, communities, sacred places, industries and cities.
+M.G. Ramachandran, Karunanidhi, Jayalalithaa, Stalin and Vijay; how the state is governed; industries and cities; communities; sacred places.
