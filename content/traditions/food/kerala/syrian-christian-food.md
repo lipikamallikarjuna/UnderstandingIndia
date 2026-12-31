@@ -21,7 +21,7 @@ The St Thomas Christians hold that the apostle Thomas came to this coast in 52 C
 
 ## The table
 - **Appam and stew** (*ishtu*), pale with coconut milk, for Sunday and feast mornings
-- **Beef *ularthiyathu***, dry-roasted with coconut slivers and pepper
+- **Beef ularthiyathu**, dry-roasted with coconut slivers and pepper
 - **Fish curry** made dark and sour with *kudampuli*, a smoked fruit
 - **Duck roast**
 - *Achappam*, a crisp flower-shaped snack, and *kuzhalappam*, a crisp tube
