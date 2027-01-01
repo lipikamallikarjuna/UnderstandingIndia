@@ -65,6 +65,11 @@
 - [ ] Attukal Pongala 2026: an official count, beyond the reported four million.
 - [ ] Thrissur Pooram: findings on the April 2026 blast, and will fireworks return in 2027?
 - [ ] Theyyam, Padayani and Bharani: replace Wikipedia with books and performers' own accounts.
+- [ ] Land reform: the date and terms on which tenancy ended (1970?), from the Act itself, and what farm labourers and tribal families received.
+- [ ] Malabar 1921: add standard histories (K.N. Panikkar, Conrad Wood) and accounts from Hindu and Mappila families.
+- [ ] Malayalam Language Act 2026: gazette text, and how Kannada schools in Kasaragod are treated in practice.
+- [ ] Guruvayur: has the rule on who may enter changed?
+- [ ] Kunjali Marakkar IV: a firm source for his death at Goa.
 - [ ] Food and dress pages: need cookbooks, GI Registry entries and family accounts.
 
 ## Parliament and delimitation

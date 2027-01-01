@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "themes": [
   {
    "id": "land-and-people",
@@ -586,6 +586,47 @@
    ]
   },
   {
+   "id": "accamma-cherian",
+   "path": "content/people/kerala/accamma-cherian.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Accamma Cherian",
+   "type": "person",
+   "summary": "A schoolteacher who led 20,000 people to the king's gate and told the police to shoot her first.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "freedom fighter",
+    "women"
+   ],
+   "related": [
+    "kerala-freedom-struggle",
+    "travancore",
+    "rani-lakshmibai"
+   ],
+   "start": 1909,
+   "end": 1982,
+   "facts": {
+    "Lived": "14 February 1909 – 5 May 1982",
+    "Field": "Freedom struggle"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Accamma Cherian",
+     "url": "https://en.wikipedia.org/wiki/Accamma_Cherian"
+    }
+   ],
+   "body": "She was a teacher. In 1938 she gave it up to join the **Travancore State Congress**, which wanted a government answerable to the people.\n\nThe chief minister, C.P. Ramaswami Iyer, banned it and jailed its leaders one after another. So she led the next march herself, to the palace in the capital, with more than 20,000 people.\n\nThe police chief ordered his men to fire. She stepped up: **\"I am the leader. Shoot me first before you kill others.\"** The order was taken back.\n\n[[mahatma-gandhi|Gandhi]] called her the **Jhansi Rani of Travancore**, after [[rani-lakshmibai]]. She was jailed in 1939, with her sister Rosamma Punnoose, who later became a communist leader.\n",
+   "linked_from": [
+    "kerala-freedom-struggle"
+   ]
+  },
+  {
    "id": "adi-shankaracharya",
    "path": "content/people/adi-shankaracharya.md",
    "theme": "people",
@@ -620,6 +661,7 @@
    "linked_from": [
     "bhagavad-gita",
     "karnataka-sacred-places",
+    "narayana-guru",
     "sringeri",
     "theyyam",
     "udupi-krishna-matha",
@@ -1170,6 +1212,48 @@
    ]
   },
   {
+   "id": "kerala-women-judges",
+   "path": "content/people/kerala/kerala-women-judges.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Anna Chandy and Fathima Beevi",
+   "type": "person",
+   "summary": "India's first woman judge and the first on its Supreme Court, both from Travancore.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "women",
+    "law"
+   ],
+   "related": [
+    "travancore",
+    "kerala-renaissance"
+   ],
+   "start": 1905,
+   "end": 2023,
+   "facts": {
+    "Lived": "Anna Chandy 1905–1996; Fathima Beevi 1927–2023",
+    "Field": "Law"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Anna Chandy",
+     "url": "https://en.wikipedia.org/wiki/Anna_Chandy"
+    },
+    {
+     "title": "Wikipedia — Fathima Beevi",
+     "url": "https://en.wikipedia.org/wiki/Fathima_Beevi"
+    }
+   ],
+   "body": "**Anna Chandy** was the first woman of her state to take a law degree, in 1926. In 1931 she stood for the [[travancore]] assembly, met a hostile press, and served from 1932 to 1934. In **1937** she became India's first woman judge, and in **1959** the first woman on any High Court. She founded and edited a magazine for women's rights.\n\n**Fathima Beevi**, from Pathanamthitta went to the top court. In **1989** she became the first woman judge of the **Supreme Court**, and the first Muslim woman in the higher courts. Later she was Governor of Tamil Nadu.\n",
+   "linked_from": []
+  },
+  {
    "id": "arthashastra",
    "path": "content/philosophy/texts/arthashastra.md",
    "theme": "philosophy",
@@ -1287,7 +1371,8 @@
    "linked_from": [
     "gupta-empire",
     "indian-mathematics",
-    "isro"
+    "isro",
+    "madhava"
    ]
   },
   {
@@ -1467,6 +1552,56 @@
    ]
   },
   {
+   "id": "ayyankali",
+   "path": "content/people/kerala/ayyankali.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Ayyankali",
+   "type": "person",
+   "summary": "He drove a cart down a forbidden road, and led farm workers on strike for their children's schooling.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Dalit",
+    "reformer",
+    "workers"
+   ],
+   "related": [
+    "kerala-renaissance",
+    "narayana-guru",
+    "b-r-ambedkar"
+   ],
+   "start": 1863,
+   "end": 1941,
+   "facts": {
+    "Lived": "28 August 1863 – 18 June 1941",
+    "Field": "Dalit rights"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ayyankali",
+     "url": "https://en.wikipedia.org/wiki/Ayyankali"
+    },
+    {
+     "title": "Wikipedia — Kallumala Samaram",
+     "url": "https://en.wikipedia.org/wiki/Kallumala_Samaram"
+    }
+   ],
+   "body": "He was a **Pulaya**, from a people held as slaves on the land, and could not read.\n\nIn **1893** he bought a bullock cart, put on the clothes that only upper castes wore, and drove down the public road. Others joined him on other roads and in the markets, and there were fights.\n\n## The strike for a school\nIn 1907 the government of [[travancore]] ordered schools to take in the lowest castes. Local men would not obey. When he took a small Pulaya girl to a school at Ooruttambalam, a mob burned the building down.\n\nSo the workers left the rice fields. It was one of the first strikes by farm labourers in India.\n\nHe later sat in the kingdom's assembly.\n\nHis fights were for the road, the market, the school and the wage.\n",
+   "linked_from": [
+    "dakshayani-velayudhan",
+    "k-r-narayanan",
+    "kerala",
+    "kerala-renaissance",
+    "narayana-guru"
+   ]
+  },
+  {
    "id": "b-r-ambedkar",
    "path": "content/people/b-r-ambedkar.md",
    "theme": "people",
@@ -1503,13 +1638,16 @@
    ],
    "body": "Born into the Mahar community, which was treated as 'untouchable', Ambedkar earned doctorates from Columbia and the London School of Economics. He led the Mahad satyagraha (1927) for access to public water, wrote *Annihilation of Caste* (1936), and as chairman of the **Drafting Committee** shaped the [[constitution-of-india]], including the abolition of untouchability and safeguards for Scheduled Castes and Tribes (see [[reservation]]). As India's first Law Minister he pushed for the Hindu Code Bill on women's rights.\n\nIn 1956, shortly before his death, he converted to [[buddhism]] with hundreds of thousands of followers.\n",
    "linked_from": [
+    "ayyankali",
     "bahujan-samaj-party",
     "buddhism",
     "caste",
     "constitution-of-india",
+    "dakshayani-velayudhan",
     "freedom-struggle",
     "ilaiyaraaja",
     "iyothee-thass",
+    "k-r-narayanan",
     "mahatma-gandhi",
     "tamil-nadu-assembly-election-2026",
     "tvk"
@@ -1914,6 +2052,51 @@
     "karnataka-legislature",
     "lingayats",
     "vachana-sahitya"
+   ]
+  },
+  {
+   "id": "colachel-1741",
+   "path": "content/history/events/kerala/colachel-1741.md",
+   "theme": "history",
+   "folder": "events/kerala",
+   "title": "Battle of Colachel",
+   "type": "event",
+   "summary": "An Indian king beats a European sea power, and hires its captain.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "battle",
+    "Dutch"
+   ],
+   "related": [
+    "travancore",
+    "tipu-sultan"
+   ],
+   "start": 1741,
+   "end": null,
+   "facts": {
+    "Date": "10 August 1741",
+    "Where": "Colachel, now in [[tamil-nadu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Battle of Colachel",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Colachel"
+    },
+    {
+     "title": "Wikipedia — Marthanda Varma",
+     "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+    }
+   ],
+   "body": "The Dutch East India Company wanted the pepper of the south cheap, and backed Marthanda Varma's rivals. It landed men at Colachel and took the coast. The king's army and the fishing people of the shore beat them. De Lannoy wrote that the fishermen were offered pots of money to change sides, and refused.\n\nTheir commander, **Eustachius De Lannoy**, was taken prisoner. Then the king gave him a job. De Lannoy drilled the Travancore army in the European way, made better guns and built forts. That army went on to take more than half of what is now Keralam. His northern wall held up [[tipu-sultan]] fifty years later.\n",
+   "linked_from": [
+    "kerala-history",
+    "travancore"
    ]
   },
   {
@@ -2982,6 +3165,7 @@
     "gangubai-hangal",
     "hindustani-music",
     "ilaiyaraaja",
+    "k-j-yesudas",
     "karnataka",
     "m-s-subbulakshmi",
     "margazhi",
@@ -3121,6 +3305,7 @@
     "kanaka-dasa",
     "karnataka-caste-survey",
     "karnataka-communities",
+    "kerala-renaissance",
     "kilvenmani-1968",
     "reservation",
     "saundatti-yellamma",
@@ -3854,6 +4039,8 @@
    "linked_from": [
     "christmas-in-india",
     "coastal-karnataka-tension",
+    "muziris",
+    "portuguese-in-kerala",
     "syrian-christian-food",
     "velankanni-and-nagore"
    ]
@@ -4036,9 +4223,13 @@
    "body": "The CPI(M) was formed in **1964** when the Communist Party of India split. It led the Left Front in [[west-bengal]] from 1977 to 2011 (Jyoti Basu, then Buddhadeb Bhattacharjee) — the longest-serving democratically elected communist government anywhere — and governed [[tripura]] and [[kerala]] for many terms. Its land reforms (Operation Barga in Bengal) and Kerala's social-development record are widely studied; its decline in Bengal followed the Singur and Nandigram land-acquisition protests (2006–07).\n\nIn 2026 it lost [[kerala|Keralam]] after ten years and fell to 26 seats there, so the Left leads no state government. Pinarayi Vijayan leads the opposition. See [[kerala-assembly-election-2026]].\n",
    "linked_from": [
     "assembly-elections-2026",
+    "ems-namboodiripad",
+    "first-communist-government",
+    "gouri-amma",
     "kerala",
     "kerala-assembly-election-2026",
-    "kilvenmani-1968"
+    "kilvenmani-1968",
+    "punnapra-vayalar-1946"
    ]
   },
   {
@@ -4083,9 +4274,12 @@
    "linked_from": [
     "anti-hindi-agitations",
     "b-r-ambedkar",
+    "dakshayani-velayudhan",
     "delimitation-2026",
+    "first-communist-government",
     "hindi",
     "how-government-is-layered",
+    "k-r-narayanan",
     "keralam-name",
     "parliament-of-india",
     "republic-of-india",
@@ -4460,6 +4654,46 @@
     "theyyam",
     "tulu"
    ]
+  },
+  {
+   "id": "dakshayani-velayudhan",
+   "path": "content/people/kerala/dakshayani-velayudhan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Dakshayani Velayudhan",
+   "type": "person",
+   "summary": "The only Dalit woman among those who made India's Constitution.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Dalit",
+    "women",
+    "Constitution"
+   ],
+   "related": [
+    "constitution-of-india",
+    "b-r-ambedkar",
+    "ayyankali"
+   ],
+   "start": 1912,
+   "end": 1978,
+   "facts": {
+    "Lived": "1912 – 20 July 1978",
+    "Field": "Politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dakshayani Velayudhan",
+     "url": "https://en.wikipedia.org/wiki/Dakshayani_Velayudhan"
+    }
+   ],
+   "body": "She was born a **Pulaya** on Mulavukad island at Kochi. She was the first girl of her people to wear an upper cloth, and the first Scheduled Caste woman in India to finish a degree. It was in science.\n\nHer wedding was held at Gandhi's ashram at Wardha, with [[mahatma-gandhi|Gandhi]] and Kasturba as witnesses and a man with leprosy as the priest.\n\nIn **1946** she entered the **Constituent Assembly**, which wrote the [[constitution-of-india|Constitution]]. She was 34. There she argued against separate electorates, a demand that [[b-r-ambedkar]] had given up. She asked instead for \"moral safeguards\" and for an immediate end to what held her people down.\n",
+   "linked_from": []
   },
   {
    "id": "davanagere",
@@ -5078,6 +5312,52 @@
    "body": "Durga, riding a lion, is shown slaying Mahishasura — the victory of divine power (*shakti*) over destructive force (see [[durga]]). She is also welcomed as a daughter returning to her parents' home with her children (Lakshmi, Saraswati, Ganesha, Kartikeya).\n\nIn Kolkata the festival is a city-wide art festival: neighbourhood committees build themed *pandals* and idols made by artisans of Kumartuli. The idols are immersed in the river on **Vijaya Dashami**. UNESCO inscribed *Durga Puja in Kolkata* on its list of Intangible Cultural Heritage in December 2021.\n",
    "linked_from": [
     "navaratri"
+   ]
+  },
+  {
+   "id": "ems-namboodiripad",
+   "path": "content/people/kerala/ems-namboodiripad.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "E.M.S. Namboodiripad",
+   "type": "person",
+   "summary": "A Nambudiri Brahmin who became the state's first Chief Minister, as a communist.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Chief Minister",
+    "communist"
+   ],
+   "related": [
+    "first-communist-government",
+    "gouri-amma",
+    "cpi-m"
+   ],
+   "start": 1909,
+   "end": 1998,
+   "facts": {
+    "Lived": "13 June 1909 – 19 March 1998",
+    "Field": "Politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — E. M. S. Namboodiripad",
+     "url": "https://en.wikipedia.org/wiki/E._M._S._Namboodiripad"
+    },
+    {
+     "title": "Wikipedia — First Namboodiripad ministry",
+     "url": "https://en.wikipedia.org/wiki/First_Namboodiripad_ministry"
+    }
+   ],
+   "body": "He was born to a prominent Nambudiri Brahmin family. He joined the Congress, helped found its socialist wing in 1934, and became a communist.\n\nIn **1957** he became the first Chief Minister of the new state, and the first in India who was not from the Congress. His laws on land and schools shook the state, and Delhi dismissed him in 1959: see [[first-communist-government]]. He was Chief Minister again from 1967 to 1969.\n\nWhen the party split in 1964 he went with the [[cpi-m]], and later led it for 14 years.\n\nHe wrote a great deal, above all on the history of his own land and language. He stammered. Asked if he always did, he said: \"No, only when I speak.\"\n\nMany credit his land and school laws for the state's later lead in health and education: see [[kerala-model]].\n",
+   "linked_from": [
+    "first-communist-government",
+    "gouri-amma"
    ]
   },
   {
@@ -5753,6 +6033,9 @@
     "2026-12",
     "kerala",
     "kerala-assembly-election-2026",
+    "kerala-floods-and-landslides",
+    "kerala-model",
+    "kerala-renaissance",
     "keralam-name"
    ]
   },
@@ -7216,6 +7499,7 @@
    "linked_from": [
     "aryabhata",
     "gupta-empire",
+    "madhava",
     "srinivasa-ramanujan"
    ]
   },
@@ -7469,7 +7753,9 @@
     "eid-al-fitr",
     "karnataka-sacred-places",
     "mahmud-of-ghazni",
-    "malabar-food"
+    "malabar-food",
+    "malabar-rebellion-1921",
+    "muziris"
    ]
   },
   {
@@ -7935,8 +8221,10 @@
    ],
    "body": "A leader of the Congress and of the [[freedom-struggle]], Nehru was Prime Minister for 17 years. He favoured parliamentary democracy, secularism, state-led industrialisation through five-year plans, and science (founding the IITs and supporting atomic and space research — see [[homi-bhabha]]). He co-founded the **Non-Aligned Movement**. The defeat in the [[sino-indian-war-1962]] badly damaged his standing. His legacy is central to today's political debates.\n",
    "linked_from": [
+    "first-communist-government",
     "indian-national-congress",
     "k-m-cariappa",
+    "k-r-narayanan",
     "vallam-kali"
    ]
   },
@@ -8091,6 +8379,57 @@
    ]
   },
   {
+   "id": "k-j-yesudas",
+   "path": "content/people/kerala/k-j-yesudas.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "K.J. Yesudas",
+   "type": "person",
+   "summary": "A Christian singer whose voice is heard in temples across the south, and who was kept out of one he longed to enter.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "music",
+    "cinema"
+   ],
+   "related": [
+    "narayana-guru",
+    "sabarimala",
+    "carnatic-music"
+   ],
+   "start": 1940,
+   "end": null,
+   "facts": {
+    "Lived": "Born 10 January 1940",
+    "Field": "Music"
+   },
+   "sources": [
+    {
+     "title": "Outlook — Yesudas allowed into Kerala temple",
+     "url": "https://www.outlookindia.com/national/legendary-singer-kj-yesudas-allowed-entry-into-kerala-temple-after-years-of-wait-news-301905"
+    },
+    {
+     "title": "The News Minute — Yesudas on Guruvayur (2018)",
+     "url": "https://www.thenewsminute.com/kerala/could-have-entered-guruvayur-if-id-been-insect-singer-yesudas-temple-entry-78451"
+    },
+    {
+     "title": "Wikipedia — K. J. Yesudas",
+     "url": "https://en.wikipedia.org/wiki/K._J._Yesudas"
+    },
+    {
+     "title": "Wikipedia — Sabarimala Temple",
+     "url": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+    }
+   ],
+   "body": "He was born in Fort Kochi to a Christian family. His father was a well-known singer and stage actor.\n\nHis first film song, in 1961, set to music lines of [[narayana-guru]] about a place where all live as brothers, without divisions of caste or hatred over religion.\n\nHe is said to have recorded more than 50,000 songs in many languages. He has won the National Award for best male singer **eight times**, more than anyone else.\n\nHis lullaby **Harivarasanam** is played as [[sabarimala]] closes for the night. Yet **Guruvayur**, the great Krishna temple, does not let in those who are not Hindu. In 2018 he said he could have gone in had he been born an insect. The Padmanabhaswamy temple in the capital did let him in. He says he follows Hindu ways of worship and does not want to enter by quarrelling.\n",
+   "linked_from": []
+  },
+  {
    "id": "k-m-cariappa",
    "path": "content/people/karnataka/k-m-cariappa.md",
    "theme": "people",
@@ -8131,6 +8470,95 @@
    "body": "Kodandera Madappa Cariappa was born in Madikeri, in Kodagu, a district with a long tradition of army service. He joined soon after the First World War.\n\n## 15 January 1949\nOn this day he took over from General Roy Bucher as Commander-in-Chief, the first Indian in the post. It is now celebrated each year as **Army Day**.\n\n## What he did\n- Commanded on the western front in the [[first-kashmir-war|1947–48 war]].\n- Helped set up the Territorial Army.\n- Kept the army out of politics. He refused to take back men of [[subhas-chandra-bose|Bose]]'s Indian National Army, against pressure from [[jawaharlal-nehru|Nehru]], but adopted its greeting, *Jai Hind*.\n\n## Debated\nHe also turned down reserved posts in the army for Scheduled Castes and Tribes. Supporters say this protected its unity. Critics see a missed chance to open it to everyone.\n\nHe is one of only two Indian Army officers to become **Field Marshal**; the other is Sam Manekshaw. See [[indian-army]].\n",
    "linked_from": [
     "karnataka"
+   ]
+  },
+  {
+   "id": "gouri-amma",
+   "path": "content/people/kerala/gouri-amma.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "K.R. Gouri Amma",
+   "type": "person",
+   "summary": "She piloted the first land reform bill, and was the Chief Minister the state never had.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "women",
+    "communist",
+    "land"
+   ],
+   "related": [
+    "first-communist-government",
+    "ems-namboodiripad",
+    "kerala-model"
+   ],
+   "start": 1919,
+   "end": 2021,
+   "facts": {
+    "Lived": "14 July 1919 – 11 May 2021",
+    "Field": "Politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. R. Gouri Amma",
+     "url": "https://en.wikipedia.org/wiki/K._R._Gouri_Amma"
+    }
+   ],
+   "body": "She was an Ezhava from Alappuzha and the first woman of her community with a law degree. She joined the communists and was jailed and tortured.\n\nAs revenue minister in **1957** she brought the land bill that gave tenants the soil they worked: see [[first-communist-government]].\n\nThat year she married a fellow minister, **T.V. Thomas**. They later grew apart.\n\nIn the 1987 election the Left put her forward as the next Chief Minister. The party won and chose a man, E.K. Nayanar. The state has never had a woman in the post.\n\nThe [[cpi-m]] expelled her in 1994. She was a minister in a Congress-led government from 2001 to 2006. She died at 101.\n",
+   "linked_from": [
+    "ems-namboodiripad",
+    "first-communist-government",
+    "kerala"
+   ]
+  },
+  {
+   "id": "k-r-narayanan",
+   "path": "content/people/kerala/k-r-narayanan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "K.R. Narayanan",
+   "type": "person",
+   "summary": "India's first Dalit President, who walked 15 kilometres a day to school.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Dalit",
+    "President"
+   ],
+   "related": [
+    "constitution-of-india",
+    "b-r-ambedkar",
+    "ayyankali"
+   ],
+   "start": 1920,
+   "end": 2005,
+   "facts": {
+    "Lived": "27 October 1920 – 9 November 2005",
+    "Field": "Diplomacy, President of India"
+   },
+   "sources": [
+    {
+     "title": "The Leaflet — Has the Constitution failed us, or have we failed the Constitution",
+     "url": "https://theleaflet.in/constitution-day-special-issue-2026/has-the-constitution-failed-us-or-have-we-failed-the-constitution-president-k-r-narayanan"
+    },
+    {
+     "title": "Wikipedia — K. R. Narayanan",
+     "url": "https://en.wikipedia.org/wiki/K._R._Narayanan"
+    }
+   ],
+   "body": "He was born to a poor Dalit family. His father was respected for his knowledge of medicine. The boy walked some 15 kilometres a day through the rice fields to school, and often could not pay the fees.\n\nHe came first in his university, studied in London on a scholarship and joined the foreign service under [[jawaharlal-nehru]]. He was ambassador in China and in the United States.\n\nIn **1997** he became the tenth President of India, the first Dalit in the post.\n\nHe did not just sign. He twice sent back Cabinet requests to dismiss state governments. In January 2000, when there was talk of rewriting the [[constitution-of-india|Constitution]], he asked whether it had failed us, or we had failed it.\n",
+   "linked_from": [
+    "kerala"
    ]
   },
   {
@@ -8404,6 +8832,49 @@
     "karnataka-freedom-struggle",
     "karnataka-politics",
     "raichur"
+   ]
+  },
+  {
+   "id": "kamala-das",
+   "path": "content/people/kerala/kamala-das.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Kamala Das (Madhavikutty)",
+   "type": "person",
+   "summary": "She wrote of a woman's desire and loneliness when no one else here would.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "writer",
+    "women"
+   ],
+   "related": [
+    "malayalam",
+    "vaikom-muhammad-basheer",
+    "marumakkathayam"
+   ],
+   "start": 1934,
+   "end": 2009,
+   "facts": {
+    "Lived": "31 March 1934 – 31 May 2009",
+    "Field": "Poetry, fiction"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kamala Surayya",
+     "url": "https://en.wikipedia.org/wiki/Kamala_Surayya"
+    }
+   ],
+   "body": "She had several names. In [[malayalam]] she was **Madhavikutty**, a master of the short story. In English she was the poet **Kamala Das**. At the end she was **Kamala Surayya**.\n\nHer mother, Balamani Amma, was a famous poet. The family was matrilineal: see [[marumakkathayam]].\n\n**Ente Katha** (\"My Story\") came out when she was 42. It spoke openly of marriage, love and the body. She later said that much of it was made up.\n\nIn December **1999**, at 65, she became a Muslim.\n\nWhen she died, she was buried in the capital at the Palayam mosque, with the state's honours.\n",
+   "linked_from": [
+    "kerala",
+    "malayalam",
+    "vaikom-muhammad-basheer"
    ]
   },
   {
@@ -8836,6 +9307,7 @@
     "karnataka-history",
     "karnataka-languages",
     "kerala-handlooms",
+    "kerala-languages",
     "kodava-takk",
     "kuvempu",
     "mangaluru",
@@ -8989,7 +9461,8 @@
    "body": "The town is named after **Kanya Kumari**, the maiden goddess. The story says she was to marry Shiva, but the hour passed and he did not come. She waits at the shore still.\n\nTwo rocks stand off the coast.\n- One holds a memorial (1970) to [[swami-vivekananda]], who is said to have meditated there in 1892.\n- The other holds a 133-foot statue of Valluvar, one foot for each chapter of the [[thirukkural]].\n\nThe district was part of Travancore, now [[kerala]]. Its Tamil speakers campaigned to join Tamil Nadu, and did so on **1 November 1956**. It is green like Kerala and has many Christians. See [[nadars]].\n",
    "linked_from": [
     "kerala",
-    "tamil-nadu"
+    "tamil-nadu",
+    "travancore"
    ]
   },
   {
@@ -10014,40 +10487,78 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]\n\n## Still to write\nMalayalam and its writers; the Cheras, Travancore, Cochin and the Zamorins; the Portuguese and the pepper wars; Vaikom, Sree Narayana Guru and the end of untouchability; the communists of 1957; Kathakali and Kalaripayattu; the Gulf; cities, industries and leaders.\n",
+   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]\n- **Languages:** [[malayalam]], [[kerala-languages]]\n- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]\n- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]\n\n## Still to write\nToday's politics and leaders in depth; industries; cities; sacred places beyond Sabarimala; Kathakali, Kalaripayattu and cinema; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.\n",
    "linked_from": [
+    "accamma-cherian",
     "adi-shankaracharya",
     "assembly-elections-2026",
     "attukal-pongala",
+    "ayyankali",
     "cauvery-dispute",
+    "chera-perumals",
+    "colachel-1741",
     "cpi-m",
+    "dakshayani-velayudhan",
+    "ems-namboodiripad",
+    "ezhuthachan",
+    "first-communist-government",
+    "gouri-amma",
+    "gulf-migration",
     "indian-national-congress",
+    "k-j-yesudas",
+    "k-r-narayanan",
+    "kamala-das",
     "kanyakumari",
     "karnataka-ekikarana",
     "kasavu-saree",
     "kerala-assembly-election-2026",
     "kerala-clothing",
     "kerala-festivals",
+    "kerala-floods-and-landslides",
     "kerala-food",
+    "kerala-freedom-struggle",
     "kerala-goddess-festivals",
     "kerala-government",
     "kerala-handlooms",
+    "kerala-history",
+    "kerala-languages",
+    "kerala-model",
+    "kerala-renaissance",
+    "kerala-women-judges",
     "keralam-name",
+    "kumaran-asan",
+    "m-t-vasudevan-nair",
+    "madhava",
     "malabar-food",
+    "malabar-rebellion-1921",
+    "malayalam",
+    "marumakkathayam",
     "mundu",
+    "muziris",
+    "narayana-guru",
     "onam",
     "onam-sadya",
+    "p-t-usha",
+    "pazhassi-raja",
+    "portuguese-in-kerala",
+    "punnapra-vayalar-1946",
     "puttu-and-appam",
+    "raja-ravi-varma",
     "sabarimala",
+    "silent-valley",
     "syrian-christian-food",
     "tamil-nadu-food",
     "tamil-nadu-history",
     "theyyam",
     "thrissur-pooram",
+    "travancore",
     "tulu",
+    "vaikom-muhammad-basheer",
+    "vaikom-satyagraha",
     "vallam-kali",
     "vikram-sarabhai",
-    "vishu"
+    "vishu",
+    "zamorins"
    ]
   },
   {
@@ -10106,6 +10617,7 @@
    "linked_from": [
     "assembly-elections-2026",
     "cpi-m",
+    "first-communist-government",
     "kerala",
     "kerala-government"
    ]
@@ -10632,6 +11144,7 @@
     "karnataka",
     "karnataka-communities",
     "karnataka-languages",
+    "kerala-languages",
     "mangaluru",
     "siddis",
     "tulu"
@@ -10753,6 +11266,53 @@
     "mysore-sandal-soap",
     "mysuru",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "kumaran-asan",
+   "path": "content/people/kerala/kumaran-asan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Kumaran Asan",
+   "type": "person",
+   "summary": "A fallen flower, a Buddhist nun and a Brahmin woman in a Pulaya's hut: poems that changed a society.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "poet",
+    "reformer"
+   ],
+   "related": [
+    "narayana-guru",
+    "malayalam",
+    "kerala-renaissance"
+   ],
+   "start": 1871,
+   "end": 1924,
+   "facts": {
+    "Lived": "12 April 1871 – 16 January 1924",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kerala Kalamandalam",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam"
+    },
+    {
+     "title": "Wikipedia — Kumaran Asan",
+     "url": "https://en.wikipedia.org/wiki/Kumaran_Asan"
+    }
+   ],
+   "body": "He came to [[narayana-guru]] as a young man and became the first secretary of the SNDP Yogam.\n\n**Veena Poovu** (\"The Fallen Flower\", 1907) looks at a flower lying on the ground and thinks about a life. With it [[malayalam]] poetry turned from gods and kings to feeling.\n\n**Duravastha** (1922) tells of a Nambudiri woman who loses her home in the [[malabar-rebellion-1921|rebellion of 1921]] and makes a life with a Pulaya man. It warns the upper castes to drop their old rules before the rules ruin them.\n\n**Chandalabhikshuki** and **Karuna** use Buddhist stories to ask who is pure.\n\nHe drowned at 50 when a river boat named *Redeemer* sank near Alappuzha.\n\nHe, Ulloor and Vallathol are remembered as the three great modern poets. Vallathol also founded **Kerala Kalamandalam** in 1930, which revived Kathakali.\n",
+   "linked_from": [
+    "kerala",
+    "malayalam",
+    "narayana-guru"
    ]
   },
   {
@@ -11326,6 +11886,92 @@
    ]
   },
   {
+   "id": "m-t-vasudevan-nair",
+   "path": "content/people/kerala/m-t-vasudevan-nair.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "M.T. Vasudevan Nair",
+   "type": "person",
+   "summary": "The novelist of the crumbling ancestral house, and of Bhima, the brother who always came second.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "writer",
+    "cinema"
+   ],
+   "related": [
+    "malayalam",
+    "marumakkathayam"
+   ],
+   "start": 1933,
+   "end": 2024,
+   "facts": {
+    "Lived": "15 July 1933 – 25 December 2024",
+    "Field": "Fiction, film"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. T. Vasudevan Nair",
+     "url": "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair"
+    }
+   ],
+   "body": "\"MT\" grew up in Kudallur, by the Bharathapuzha river, as the great matrilineal houses were falling apart: see [[marumakkathayam]].\n\n- **Naalukettu** (1958): a boy shut out of his family's great house grows up in its shadow\n- **Randamoozham** (\"The Second Turn\", 1984): the Mahabharata as **Bhima** lived it. He is strong, he is hurt, and he waits his turn for everything\n\nHe also wrote films that gave Malayalam cinema its serious voice, and directed *Nirmalyam*, about a temple oracle whom the village no longer needs.\n\nHe won the Jnanpith Award in 1995. He died on Christmas Day 2024.\n",
+   "linked_from": [
+    "malayalam",
+    "vaikom-muhammad-basheer"
+   ]
+  },
+  {
+   "id": "madhava",
+   "path": "content/people/kerala/madhava.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Madhava of Sangamagrama",
+   "type": "person",
+   "summary": "Around 1400, in a Kerala village, he found the endless sums that Europe would find 250 years later.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "mathematics",
+    "science"
+   ],
+   "related": [
+    "indian-mathematics",
+    "aryabhata",
+    "srinivasa-ramanujan"
+   ],
+   "start": 1340,
+   "end": 1425,
+   "facts": {
+    "Lived": "About 1340 – about 1425",
+    "Field": "Mathematics, astronomy"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Madhava of Sangamagrama",
+     "url": "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama"
+    },
+    {
+     "title": "Wikipedia — Kerala school of astronomy and mathematics",
+     "url": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
+    }
+   ],
+   "body": "Madhava lived near today's Irinjalakuda. Most of his own writing is lost. We know his work because pupils of pupils quoted him.\n\n## What he found\nTake 1, subtract a third, add a fifth, subtract a seventh, and go on for ever. You get a quarter of **π**. He also gave such endless sums for the sine and cosine, and ways to correct the error when you stop early. He also wrote on the positions of the moon.\n\nIn Europe the same results came with Gregory, Newton and Leibniz in the 1600s. The first is now often called the **Madhava–Leibniz series**.\n\n## His school\nFor some two hundred years teachers and pupils carried it on: Parameshvara, **Nilakantha Somayaji**, **Jyeshthadeva**. Jyeshthadeva's *Yuktibhasha* (about 1530) gives the proofs, in everyday [[malayalam]], not Sanskrit.\n\nWas it calculus? Parts of it. They did not build the general method. Did Jesuits carry it to Europe? Some scholars have suggested it. It has not been shown.\n\nSee [[indian-mathematics]].\n",
+   "linked_from": [
+    "kerala"
+   ]
+  },
+  {
    "id": "madhya-pradesh",
    "path": "content/land-and-people/states/madhya-pradesh.md",
    "theme": "land-and-people",
@@ -11648,14 +12294,20 @@
    ],
    "body": "Mohandas Karamchand Gandhi developed **satyagraha** (non-violent resistance) in South Africa (1893–1914). In India he led the Champaran and Kheda campaigns, the Non-Cooperation movement, the **Salt March** (1930) and **Quit India** (1942) (see [[freedom-struggle]]). He promoted [[khadi]] and village self-reliance, worked against untouchability, and for Hindu–Muslim unity. His views on caste were sharply criticised by [[b-r-ambedkar]].\n\nHe was assassinated on 30 January 1948 by Nathuram Godse. His birthday, 2 October, is the UN's International Day of Non-Violence.\n",
    "linked_from": [
+    "accamma-cherian",
     "belagavi",
     "bhagavad-gita",
+    "dakshayani-velayudhan",
     "freedom-struggle",
     "gujarat",
     "indian-national-congress",
     "jainism",
     "kamaladevi-chattopadhyay",
-    "khadi"
+    "kerala-freedom-struggle",
+    "khadi",
+    "malabar-rebellion-1921",
+    "narayana-guru",
+    "vaikom-satyagraha"
    ]
   },
   {
@@ -11696,6 +12348,128 @@
     "bihu",
     "pongal",
     "sankranti-in-karnataka"
+   ]
+  },
+  {
+   "id": "malabar-rebellion-1921",
+   "path": "content/history/events/kerala/malabar-rebellion-1921.md",
+   "theme": "history",
+   "folder": "events/kerala",
+   "title": "Malabar rebellion, 1921",
+   "type": "event",
+   "summary": "A rising of poor Muslim tenants against the British and landlords, in which many Hindus were also killed. It is still argued over.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    1921,
+    "freedom struggle",
+    "contested"
+   ],
+   "related": [
+    "kerala-history",
+    "islam-in-india",
+    "mahatma-gandhi"
+   ],
+   "start": 1921,
+   "end": 1922,
+   "facts": {
+    "Date": "August 1921 to early 1922",
+    "Where": "Eranad and Valluvanad, south Malabar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Malabar rebellion",
+     "url": "https://en.wikipedia.org/wiki/Malabar_rebellion"
+    },
+    {
+     "title": "Wikipedia — Wagon tragedy",
+     "url": "https://en.wikipedia.org/wiki/Wagon_tragedy"
+    }
+   ],
+   "body": "## Before\nMost of the land belonged to Hindu landlords, the *janmis*. Many of the tenants were Mappila Muslims. British courts let landlords throw them out. There had been 29 smaller outbreaks since 1836.\n\nIn 1920–21 the **Khilafat** movement, joined with [[mahatma-gandhi|Gandhi]]'s non-cooperation, gave the anger a cause.\n\n## What happened\nIn August 1921 attempts to arrest local leaders set off a rising. Rebels took police stations, courts and treasuries, and for months held a large part of the area. **Variyankunnath Kunjahammad Haji** and **Ali Musliyar** were among the leaders. The British sent troops and declared martial law.\n\nRebels also killed Hindus, both landlords and ordinary villagers, and forced others to convert.\n\n| Count | Source |\n|---|---|\n| 2,337 rebels killed, 45,404 jailed | Official |\n| About 10,000 dead in all | Common estimate |\n| About 600 Hindus killed, 2,500 forced to convert | Arya Samaj |\n\nIn November about 100 prisoners were sent by train in a closed goods wagon. **Seventy** suffocated. It is remembered as the **Wagon Tragedy**.\n\n## How it is seen\n- **A peasant and freedom struggle:** poor farmers rose against landlords and the empire that protected them.\n- **A communal massacre:** Hindu groups call it a genocide, and object to its leaders being honoured.\n- **Historians** still differ on how much was anger over land and how much was faith. It can have been both.\n\nThe Congress of the day disowned the violence.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-freedom-struggle",
+    "kerala-history",
+    "kumaran-asan"
+   ]
+  },
+  {
+   "id": "malayalam",
+   "path": "content/land-and-people/languages/kerala/malayalam.md",
+   "theme": "land-and-people",
+   "folder": "languages/kerala",
+   "title": "Malayalam",
+   "type": "language",
+   "summary": "The youngest of the four great southern languages, with a name that reads the same both ways in English.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "language",
+    "literature"
+   ],
+   "related": [
+    "kerala-languages",
+    "tamil",
+    "ezhuthachan",
+    "kumaran-asan"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian",
+    "Speakers": "About 3.7 crore (2011)",
+    "Script": "Malayalam script",
+    "Status": "Classical language since 2013"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Malayalam",
+     "url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+     "title": "Wikipedia — Malayalam script",
+     "url": "https://en.wikipedia.org/wiki/Malayalam_script"
+    },
+    {
+     "title": "Wikipedia — Malayalam literature",
+     "url": "https://en.wikipedia.org/wiki/Malayalam_literature"
+    },
+    {
+     "title": "Wikipedia — Thunchaththu Ezhuthachan",
+     "url": "https://en.wikipedia.org/wiki/Thunchaththu_Ezhuthachan"
+    },
+    {
+     "title": "Wikipedia — Hermann Gundert",
+     "url": "https://en.wikipedia.org/wiki/Hermann_Gundert"
+    },
+    {
+     "title": "Wikipedia — Kunchan Nambiar",
+     "url": "https://en.wikipedia.org/wiki/Kunchan_Nambiar"
+    }
+   ],
+   "body": "Most scholars hold that Malayalam grew out of the western speech of Middle Tamil and parted from it between the 9th and 13th centuries. Others think the two are sisters, apart from much earlier.\n\nIt took in Sanskrit more deeply than its neighbours, and words from Arabic, Portuguese and English after that.\n\n## A short story of its books\n| When | What |\n|---|---|\n| 849 | The Kollam copper plates, among the oldest writing in Old Malayalam |\n| About 1200 | *Ramacharitam*, the first long poem |\n| 1300s on | *Manipravalam*, \"ruby and coral\": Malayalam and Sanskrit strung together |\n| 1500s | [[ezhuthachan]] gives it the Ramayana and its modern letters |\n| 1700s | **Kunchan Nambiar** mocks the mighty in verse meant for dancing |\n| 1785 | *Varthamanappusthakam*, the first travel book in an Indian language |\n| 1847 | The first newspaper, started by the German missionary **Hermann Gundert**, who later made the great dictionary |\n| 1889 | *Indulekha*, by O. Chandu Menon: the first major novel |\n| 1900s | [[kumaran-asan]], [[vaikom-muhammad-basheer]], Thakazhi, [[kamala-das]], [[m-t-vasudevan-nair]] |\n\nThakazhi's **Chemmeen** (1956), a love story from a fishing village, carried the language round the world.\n\n## The script\nIt is round and full of loops, drawn from the old *Vatteluttu* and the *Grantha* letters used for Sanskrit. In **1971** it was made simpler, with simpler vowel signs.\n\n## Say hello\n*Namaskaram* (greetings) · *Sukhamano?* (are you well?) · *Nanni* (thank you) · *Chaya kudicho?* (have you had tea?)\n",
+   "linked_from": [
+    "chera-perumals",
+    "ezhuthachan",
+    "kamala-das",
+    "kerala",
+    "kerala-history",
+    "kerala-languages",
+    "kumaran-asan",
+    "m-t-vasudevan-nair",
+    "madhava",
+    "vaikom-muhammad-basheer"
    ]
   },
   {
@@ -11947,6 +12721,7 @@
    ],
    "body": "Arab sailors waited here for the wind to turn, and some married and stayed. The **Mappila** Muslims come from that meeting. So does the food.\n\n- **Thalassery biryani.** Made with short, scented *kaima* rice, not basmati, and layered with meat and fried onions.\n- **Pathiri.** A thin, white rice bread. The name may come from Arabic *fateer*. It is eaten when the Ramadan fast ends each evening.\n- **Arikkadukka.** Mussels stuffed with rice and coconut, steamed and fried.\n- **Unnakkaya.** Ripe plantain filled with cashews, raisins and sugar, and fried.\n- **Muttamala.** \"Egg garland\", a sweet made of eggs.\n- **Kuzhi mandi.** Rice and meat cooked in a pit, a newer arrival from Yemen by way of the Gulf.\n\nCompare [[ambur-biryani]] and [[mangalorean-food]].\n",
    "linked_from": [
+    "gulf-migration",
     "kerala",
     "kerala-festivals",
     "kerala-food"
@@ -12108,6 +12883,64 @@
     "m-s-subbulakshmi",
     "tamil-nadu",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "marumakkathayam",
+   "path": "content/society/kerala/marumakkathayam.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "Marumakkathayam, family through the mother",
+   "type": "concept",
+   "summary": "A man's heirs were his sister's children. It shaped houses, marriage and power for centuries.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "family",
+    "women"
+   ],
+   "related": [
+    "travancore",
+    "kerala-renaissance"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Nairs and several other communities; royal families",
+    "Ended": 1975
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — V. D. Satheesan",
+     "url": "https://en.wikipedia.org/wiki/V._D._Satheesan"
+    },
+    {
+     "title": "Wikipedia — Nair",
+     "url": "https://en.wikipedia.org/wiki/Nair"
+    },
+    {
+     "title": "Wikipedia — Marumakkathayam",
+     "url": "https://en.wikipedia.org/wiki/Marumakkathayam"
+    },
+    {
+     "title": "Wikipedia — Arakkal kingdom",
+     "url": "https://en.wikipedia.org/wiki/Arakkal_kingdom"
+    },
+    {
+     "title": "Wikipedia — Mannathu Padmanabha Pillai",
+     "url": "https://en.wikipedia.org/wiki/Mannathu_Padmanabha_Pillai"
+    }
+   ],
+   "body": "In many families of Keralam descent ran through women. A child belonged to the mother's house, the **tharavad**. Property passed from a man to his sister's children. The word means just that: *marumakkal*, sister's children.\n\nThe eldest man, the **karanavar**, ran the house and its land. His own sons did not inherit from him.\n\nKings followed it too: [[travancore]]'s throne went to the king's nephew. So did the **Arakkal** family of Kannur, the only Muslim royal house here, where women also ruled, as *Beevi*.\n\n## Was it women's rule?\nNot quite. The family line ran through women, but the eldest man held the property.\n\n## The end\nBy the late 1800s money and law were changing, and many great houses were falling to debt and quarrels. Laws of the 1920s and 1930s let people take out their shares. The state abolished the system in **1975**.\n\nTraces remain. Many still carry the mother's house name: Chief Minister V.D. Satheesan is one.\n\nCoastal Karnataka has a like custom, *aliyasantana*: see [[tulu]].\n",
+   "linked_from": [
+    "kamala-das",
+    "kerala-history",
+    "m-t-vasudevan-nair"
    ]
   },
   {
@@ -12608,6 +13441,68 @@
    ]
   },
   {
+   "id": "muziris",
+   "path": "content/history/eras/kerala/muziris.md",
+   "theme": "history",
+   "folder": "eras/kerala",
+   "title": "Muziris, the lost port",
+   "type": "era",
+   "summary": "Romans called it the first market of India. A river flood wiped it off the map in 1341, and people still argue over where it stood.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "trade",
+    "Rome",
+    "pepper"
+   ],
+   "related": [
+    "sangam-age",
+    "chera-perumals",
+    "christianity-in-india",
+    "islam-in-india"
+   ],
+   "start": -100,
+   "end": 1341,
+   "facts": {
+    "Period": "About 100 BCE to 1341 CE",
+    "Where": "Near Kodungallur"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muziris",
+     "url": "https://en.wikipedia.org/wiki/Muziris"
+    },
+    {
+     "title": "Wikipedia — Pattanam",
+     "url": "https://en.wikipedia.org/wiki/Pattanam"
+    },
+    {
+     "title": "Wikipedia — Quilon Syrian copper plates",
+     "url": "https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates"
+    },
+    {
+     "title": "Wikipedia — Jewish copper plates of Cochin",
+     "url": "https://en.wikipedia.org/wiki/Jewish_copper_plates_of_Cochin"
+    },
+    {
+     "title": "Wikipedia — Cheraman Juma Mosque",
+     "url": "https://en.wikipedia.org/wiki/Cheraman_Juma_Mosque"
+    }
+   ],
+   "body": "Ships from Egypt came on the monsoon wind for black pepper, pearls, ivory and fine stones. The Roman writer Pliny called Muziris the first emporium of India. The Tamil poems of the [[sangam-age]] praise it too.\n\nA papyrus from the 2nd century records a loan between merchants for a cargo shipped from here to Alexandria.\n\nIn **1341** a great flood of the Periyar river changed the coast, and the port was gone.\n\n## Where was it?\nSince 2007 digs at **Pattanam**, a village near Paravur, have turned up goods from the Mediterranean, West Asia and China, mostly from about 300 BCE to 500 CE. The diggers say this was Muziris. Other historians are not convinced. Only about 1% of the site has been dug.\n\n## Faiths that came by sea\n- **Christians** hold that the apostle Thomas landed here in 52 CE. The oldest firm record is a set of copper plates of **849** from Kollam, granting rights to a Syrian Christian merchant. Witnesses signed in Arabic, Persian and Hebrew letters.\n- **Jews.** About the year 1000 the king gave **Joseph Rabban**, a Jewish merchant, seventy-two privileges, among them a palanquin, an umbrella and a lamp by day.\n- **Muslims.** Tradition dates the **Cheraman mosque** at Kodungallur to 629, in the Prophet's lifetime. Some scholars put the building many centuries later.\n\nSee [[christianity-in-india]] and [[islam-in-india]].\n",
+   "linked_from": [
+    "chera-perumals",
+    "kerala",
+    "kerala-history",
+    "portuguese-in-kerala"
+   ]
+  },
+  {
    "id": "mysore-painting",
    "path": "content/traditions/crafts/karnataka/mysore-painting.md",
    "theme": "traditions",
@@ -12646,6 +13541,7 @@
    "linked_from": [
     "karnataka",
     "karnataka-crafts",
+    "raja-ravi-varma",
     "thanjavur-painting"
    ]
   },
@@ -12951,7 +13847,8 @@
     "kanyakumari",
     "kerala-clothing",
     "tamil-nadu",
-    "tamil-nadu-communities"
+    "tamil-nadu-communities",
+    "travancore"
    ]
   },
   {
@@ -13405,6 +14302,45 @@
    ]
   },
   {
+   "id": "p-t-usha",
+   "path": "content/people/kerala/p-t-usha.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "P.T. Usha",
+   "type": "person",
+   "summary": "The Payyoli Express, who missed an Olympic medal by a hundredth of a second.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "sport",
+    "women"
+   ],
+   "related": [
+    "viswanathan-anand"
+   ],
+   "start": 1964,
+   "end": null,
+   "facts": {
+    "Lived": "Born 27 June 1964",
+    "Field": "Athletics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — P. T. Usha",
+     "url": "https://en.wikipedia.org/wiki/P._T._Usha"
+    }
+   ],
+   "body": "She grew up at **Payyoli**, near Kozhikode.\n\nAt Los Angeles in **1984**, in the women's 400 metres hurdles, she came fourth in 55.42 seconds. The bronze went by **one hundredth of a second**.\n\nTwo years later in Seoul she won four gold medals and a silver at the Asian Games. Across her career she took four golds and seven silvers there.\n\nShe opened the Usha School of Athletics to train girls after her.\n\nSince 2022 she has been in the Rajya Sabha, named by the President, and president of the Indian Olympic Association.\n",
+   "linked_from": [
+    "kerala"
+   ]
+  },
+  {
    "id": "pallava-dynasty",
    "path": "content/history/dynasties-and-empires/tamil-nadu/pallava-dynasty.md",
    "theme": "history",
@@ -13659,6 +14595,47 @@
    ]
   },
   {
+   "id": "pazhassi-raja",
+   "path": "content/people/kerala/pazhassi-raja.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Pazhassi Raja",
+   "type": "person",
+   "summary": "The \"Lion of Kerala\", a prince who fought first Mysore and then the British from the forest.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "freedom fighter",
+    "Wayanad"
+   ],
+   "related": [
+    "kerala-freedom-struggle",
+    "tipu-sultan",
+    "kerala-history"
+   ],
+   "start": 1753,
+   "end": 1805,
+   "facts": {
+    "Lived": "3 January 1753 – 30 November 1805",
+    "Field": "Resistance"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pazhassi Raja",
+     "url": "https://en.wikipedia.org/wiki/Pazhassi_Raja"
+    }
+   ],
+   "body": "Kerala Varma was a prince of Kottayam in north Malabar. When Haidar Ali and then [[tipu-sultan]] took the land, other rajas fled south. He stayed and fought.\n\nThe English Company, which he had helped, then took Malabar for itself and let a relative of his collect taxes that farmers could not pay. From **1793** he stood with the farmers.\n\nHis strength was the forest of **Wayanad** and its people. **Kurichiya** archers under Thalakkal Chandu fought beside him. One of the officers sent against him was Arthur Wellesley, later the Duke of Wellington who beat Napoleon.\n\nOn **30 November 1805** he was cornered near Pulpally and died. British accounts say he was killed by their men. Folk memory says he swallowed a diamond rather than be caught.\n",
+   "linked_from": [
+    "kerala-freedom-struggle"
+   ]
+  },
+  {
    "id": "periyar",
    "path": "content/people/tamil-nadu/periyar.md",
    "theme": "people",
@@ -13730,7 +14707,8 @@
     "tamil-nadu-politics",
     "tamil-nadu-sacred-places",
     "thirukkural",
-    "tvk"
+    "tvk",
+    "vaikom-satyagraha"
    ]
   },
   {
@@ -14116,6 +15094,56 @@
    ]
   },
   {
+   "id": "punnapra-vayalar-1946",
+   "path": "content/history/events/kerala/punnapra-vayalar-1946.md",
+   "theme": "history",
+   "folder": "events/kerala",
+   "title": "Punnapra-Vayalar, 1946",
+   "type": "event",
+   "summary": "Coir workers and farm hands rose with wooden spears against guns, near Alappuzha.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "communist",
+    "workers"
+   ],
+   "related": [
+    "travancore",
+    "first-communist-government",
+    "cpi-m"
+   ],
+   "start": 1946,
+   "end": null,
+   "facts": {
+    "Date": "October 1946",
+    "Where": "Punnapra and Vayalar, Alappuzha"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Punnapra-Vayalar uprising",
+     "url": "https://en.wikipedia.org/wiki/Punnapra-Vayalar_uprising"
+    },
+    {
+     "title": "Wikipedia — C. P. Ramaswami Iyer",
+     "url": "https://en.wikipedia.org/wiki/C._P._Ramaswami_Iyer"
+    },
+    {
+     "title": "Wikipedia — V. S. Achuthanandan",
+     "url": "https://en.wikipedia.org/wiki/V._S._Achuthanandan"
+    }
+   ],
+   "body": "War had brought hunger: over 21,000 people are said to have died in Cherthala alone. Then the chief minister of [[travancore]], C.P. Ramaswami Iyer, put forward an \"American model\", with power kept in his own hands and the kingdom apart from India.\n\nThe communists answered with a slogan: *American model into the Arabian Sea*. Workers struck, attacked a police camp at Punnapra, and dug in at Vayalar. Martial law came on **25 October**. Troops surrounded Vayalar and opened fire. At least 130 people died in firing on one day. Local people said that there were many more and that bodies were hidden.\n\nWithin a year C.P. was gone and Travancore had joined India.\n\nFor the Left this is sacred ground, with a memorial at Alappuzha. The future Chief Minister **V.S. Achuthanandan**, then 23, was arrested and tortured after it.\n",
+   "linked_from": [
+    "kerala-freedom-struggle",
+    "kerala-history"
+   ]
+  },
+  {
    "id": "purandara-dasa",
    "path": "content/people/karnataka/purandara-dasa.md",
    "theme": "people",
@@ -14437,6 +15465,46 @@
    ]
   },
   {
+   "id": "raja-ravi-varma",
+   "path": "content/people/kerala/raja-ravi-varma.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Raja Ravi Varma",
+   "type": "person",
+   "summary": "The painter who gave India's gods the faces they still wear on calendars.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "artist"
+   ],
+   "related": [
+    "travancore",
+    "mysore-painting",
+    "thanjavur-painting"
+   ],
+   "start": 1848,
+   "end": 1906,
+   "facts": {
+    "Lived": "29 April 1848 – 2 October 1906",
+    "Field": "Painting"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Raja Ravi Varma",
+     "url": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma"
+    }
+   ],
+   "body": "He was born at Kilimanoor, to a family close to the [[travancore]] court. He learned oil painting, a European craft, and used it for Indian stories, above all Shakuntala and Damayanti from the Mahabharata.\n\nIn 1873 he won a prize at Vienna. Fame and princes followed.\n\n## The printing press\nIn **1894** he opened a press near Bombay and printed his gods in colour, cheap enough for ordinary houses. As a business it failed, and it was sold in 1901. The pictures went on without him.\n\n## Loved and doubted\nCritics called his work showy and sentimental, and blamed him for the loud colours of calendar art. Others honour him for taking art out of palaces and into homes.\n",
+   "linked_from": [
+    "kerala"
+   ]
+  },
+  {
    "id": "rajaraja-chola",
    "path": "content/people/tamil-nadu/rajaraja-chola.md",
    "theme": "people",
@@ -14686,6 +15754,7 @@
    ],
    "body": "After the British annexed Jhansi under the 'doctrine of lapse', Lakshmibai joined the [[revolt-of-1857]]. She defended Jhansi against Sir Hugh Rose's siege in 1858, escaped, helped capture Gwalior, and died fighting at Kotah-ki-Serai near Gwalior on 18 June 1858. The British commander himself called her the most dangerous of the rebel leaders.\n",
    "linked_from": [
+    "accamma-cherian",
     "revolt-of-1857",
     "velu-nachiyar"
    ]
@@ -14968,6 +16037,7 @@
    "body": "**Ayyappan** is the son of Shiva and of Vishnu in the form of Mohini. A king found him as a baby in the forest. Grown, he fetched tiger's milk riding on a tiger. He chose to live on this hill as a celibate.\n\n## The pilgrimage\nFor **41 days** a pilgrim keeps a vow: no meat, drink or sex, plain food, black or blue clothes, a bead chain. Then he walks up through the forest with a bundle on his head and climbs **eighteen steps**.\n\nEveryone is called *Swami*, whoever he is. Men of all castes and faiths may go. Many first stop at the mosque at Erumeli to honour **Vavar**, Ayyappan's Muslim friend.\n\nThe season runs from mid-November to **Makaravilakku** in mid-January, when a light is seen on a far hill. A former head of the temple board has said that police and board officials light it.\n\n## Women\nBy custom girls and women from 10 to 50 do not go, as the god is celibate.\n\n- **1991:** the Kerala High Court makes the custom binding.\n- **September 2018:** the Supreme Court, 4 to 1, says all women may enter.\n- **January 2019:** two women enter under police guard. There are protests and strikes, and the priests close the shrine to purify it.\n- **November 2019:** wider questions go to a larger bench.\n- **14 May 2026:** nine judges finish hearing and reserve their ruling. We have found no report of it yet.\n\n**For entry:** barring women for their age and bodies treats them as impure, against the Constitution. **Against:** this is one god's vow, not contempt for women, and judges should not rewrite faith. In January 2019 women formed a human wall along the length of the state in support of entry; other women have said they are willing to wait.\n\n## This season\nPilgrims passed one lakh on several days in December 2026, and the High Court stopped bookings on the spot from 25 December. Two inquiries watched by the court are looking into alleged irregularities over the temple's gold and ghee, dating from the last government's time. On 27 December the temple board's president, the poet K. Jayakumar, died after a cardiac arrest on his way down.\n",
    "linked_from": [
     "2026-12",
+    "k-j-yesudas",
     "kerala",
     "kerala-festivals",
     "kerala-government"
@@ -16067,6 +17137,54 @@
    ]
   },
   {
+   "id": "silent-valley",
+   "path": "content/history/movements/kerala/silent-valley.md",
+   "theme": "history",
+   "folder": "movements/kerala",
+   "title": "Silent Valley",
+   "type": "movement",
+   "summary": "How poets, teachers and scientists stopped a dam.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "environment",
+    "forest"
+   ],
+   "related": [
+    "kerala-floods-and-landslides",
+    "kerala-model"
+   ],
+   "start": 1973,
+   "end": 1985,
+   "facts": {
+    "Period": "1973–1985",
+    "Where": "Palakkad district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sugathakumari",
+     "url": "https://en.wikipedia.org/wiki/Sugathakumari"
+    },
+    {
+     "title": "Wikipedia — Silent Valley National Park",
+     "url": "https://en.wikipedia.org/wiki/Silent_Valley_National_Park"
+    },
+    {
+     "title": "Wikipedia — Kerala Sasthra Sahithya Parishad",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Sasthra_Sahithya_Parishad"
+    }
+   ],
+   "body": "The state wanted a dam across the **Kunthi** river for electricity. It would have drowned over 8 square kilometres of untouched rain forest, home of the rare **lion-tailed macaque**.\n\nIn the 1970s scientists, school teachers and writers began to object. The **Kerala Sasthra Sahithya Parishad**, a movement to take science to the people, argued the case. The poet **Sugathakumari** led the campaign, and her *Ode to a Tree* opened its meetings. It was one of India's first great arguments over whether a forest can be worth more than power.\n\nThe project was dropped and a park made in 1980. It was formally opened in **1985**.\n\nThe question never went away. See [[kerala-floods-and-landslides]].\n",
+   "linked_from": [
+    "kerala-floods-and-landslides"
+   ]
+  },
+  {
    "id": "karnataka-silk",
    "path": "content/economy-development/industries/karnataka/karnataka-silk.md",
    "theme": "economy-development",
@@ -16353,6 +17471,58 @@
    ]
   },
   {
+   "id": "narayana-guru",
+   "path": "content/people/kerala/narayana-guru.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Sree Narayana Guru",
+   "type": "person",
+   "summary": "He used the philosophy of oneness to ask why there should be caste at all.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "reformer",
+    "philosopher",
+    "Ezhava"
+   ],
+   "related": [
+    "kerala-renaissance",
+    "ayyankali",
+    "kumaran-asan",
+    "vedanta"
+   ],
+   "start": 1856,
+   "end": 1928,
+   "facts": {
+    "Lived": "20 August 1856 – 20 September 1928",
+    "Field": "Philosophy, reform"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Narayana Guru",
+     "url": "https://en.wikipedia.org/wiki/Narayana_Guru"
+    },
+    {
+     "title": "Wikipedia — Sree Narayana Dharma Paripalana Yogam",
+     "url": "https://en.wikipedia.org/wiki/Sree_Narayana_Dharma_Paripalana_Yogam"
+    }
+   ],
+   "body": "Born near Thiruvananthapuram to an Ezhava family of Ayurvedic physicians, he learned Sanskrit, then wandered and meditated for years.\n\n## A stone from the river\nIn **1888** at Aruvippuram he took a rock from the Neyyar river and set it up as Shiva. Only Brahmins could do such a thing. Asked by what right, he is said to have answered: this is an Ezhava Shiva.\n\nHe founded many temples, and they slowly changed. One held a slab with the words *Truth, Ethics, Compassion, Love*. Another held a mirror. Beside them he wanted schools.\n\nHis best known line: **\"One caste, one religion, one god for all human beings.\"** Shankara had taught that all is one: see [[adi-shankaracharya]] and [[vedanta]]. The Guru asked that people live as if it were true.\n\n## His reach\nThe **SNDP Yogam**, founded in 1903 with the poet [[kumaran-asan]] as secretary, carried his work into schools, shops and politics. [[mahatma-gandhi|Gandhi]] met him at Sivagiri in 1925, and saw low-caste children there recite the Upanishads.\n\nSee also [[kerala-renaissance]].\n",
+   "linked_from": [
+    "ayyankali",
+    "k-j-yesudas",
+    "kerala",
+    "kerala-renaissance",
+    "kumaran-asan",
+    "vaikom-satyagraha"
+   ]
+  },
+  {
    "id": "sri-lankan-tamil-refugees",
    "path": "content/society/tamil-nadu/sri-lankan-tamil-refugees.md",
    "theme": "society",
@@ -16481,6 +17651,7 @@
    "linked_from": [
     "c-v-raman",
     "indian-mathematics",
+    "madhava",
     "tamil-nadu"
    ]
   },
@@ -16888,7 +18059,8 @@
    "body": "The St Thomas Christians hold that the apostle Thomas came to this coast in 52 CE. They were here long before Europe's churches arrived: see [[christianity-in-india]].\n\n## The table\n- **Appam and stew** (*ishtu*), pale with coconut milk, for Sunday and feast mornings\n- **Beef ularthiyathu**, dry-roasted with coconut slivers and pepper\n- **Fish curry** made dark and sour with *kudampuli*, a smoked fruit\n- **Duck roast**\n- *Achappam*, a crisp flower-shaped snack, and *kuzhalappam*, a crisp tube\n\n## The fast\nFor fifty days before Easter, families that keep the old rule eat no meat, fish or egg. On the evening before Good Friday the head of the house breaks unleavened **Pesaha appam** and shares it with a sweet coconut drink. It is a last supper at home, close to the Jewish Passover.\n",
    "linked_from": [
     "kerala",
-    "kerala-food"
+    "kerala-food",
+    "portuguese-in-kerala"
    ]
   },
   {
@@ -17010,6 +18182,7 @@
     "kannada",
     "keeladi",
     "m-karunanidhi",
+    "malayalam",
     "murugan-six-abodes",
     "pallava-dynasty",
     "sangam-age",
@@ -17861,6 +19034,7 @@
    "body": "It began around 1600 under the [[tamil-nadu-nayaks|Nayaks]] and grew under the [[thanjavur-marathas]].\n\nCloth is pasted on a wooden board. A paste is built up in relief for jewels, pillars and crowns, then set with glass and covered in gold foil. Flat, bright colours fill the rest. The figures are round-faced and still. Baby Krishna with butter is the great favourite.\n\nIt drew on many styles: Deccan, Vijayanagara, Maratha and even European.\n\nIts quieter relation is [[mysore-painting]].\n",
    "linked_from": [
     "mysore-painting",
+    "raja-ravi-varma",
     "tamil-nadu",
     "tamil-nadu-crafts"
    ]
@@ -18032,7 +19206,8 @@
     "belagavi",
     "karnataka",
     "karnataka-legislature",
-    "karnataka-politics"
+    "karnataka-politics",
+    "kerala-languages"
    ]
   },
   {
@@ -18105,6 +19280,59 @@
     "tamil-nadu-politics",
     "tamil-nadu-regions",
     "thanjavur"
+   ]
+  },
+  {
+   "id": "chera-perumals",
+   "path": "content/history/dynasties-and-empires/kerala/chera-perumals.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/kerala",
+   "title": "The Chera Perumals",
+   "type": "dynasty-or-empire",
+   "summary": "The kings of Kodungallur, under whom the coast began to have a language and a life of its own.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Chera"
+   ],
+   "related": [
+    "muziris",
+    "zamorins",
+    "malayalam"
+   ],
+   "start": 844,
+   "end": 1124,
+   "facts": {
+    "Period": "About 844–1124 CE",
+    "Capital": "Mahodayapuram (Kodungallur)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chera Perumals of Makotai",
+     "url": "https://en.wikipedia.org/wiki/Chera_Perumals_of_Makotai"
+    },
+    {
+     "title": "Wikipedia — Kollam Era",
+     "url": "https://en.wikipedia.org/wiki/Kollam_Era"
+    },
+    {
+     "title": "Wikipedia — Kodungallur",
+     "url": "https://en.wikipedia.org/wiki/Kodungallur"
+    },
+    {
+     "title": "Wikipedia — Chera dynasty",
+     "url": "https://en.wikipedia.org/wiki/Chera_dynasty"
+    }
+   ],
+   "body": "The first Cheras were Tamil kings with a capital at Karur, inland: see [[sangam-age]]. In the 9th century a line called the **Perumals** ruled from Kodungallur on the coast.\n\nThey lived on sea trade with West Asia, through Kollam above all, and on rice land held by **Nambudiri Brahmin** villages. The Nambudiris had great power over faith and custom. Older books speak of a \"Second Chera Empire\". Most historians now think of a smaller kingdom that shared power with Brahmins and local chiefs.\n\n## What they left\n- The **Kollam Era**, the calendar still printed on Malayalam almanacs. Its year 1 is 825 CE.\n- The beginnings of [[malayalam]].\n- A legend. The last Perumal, it says, divided his land among his chiefs, sailed to Mecca and became a Muslim. It is a legend, not a proven fact.\n\nAfter about 1124 the land broke into small kingdoms, and for six hundred years no one ruled it all.\n",
+   "linked_from": [
+    "kerala-history",
+    "muziris"
    ]
   },
   {
@@ -18420,6 +19648,145 @@
    ]
   },
   {
+   "id": "kerala-renaissance",
+   "path": "content/history/movements/kerala/kerala-renaissance.md",
+   "theme": "history",
+   "folder": "movements/kerala",
+   "title": "The fight against caste in Keralam",
+   "type": "movement",
+   "summary": "How a land where some could not use the road became one that prides itself on equality.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "caste",
+    "reform"
+   ],
+   "related": [
+    "narayana-guru",
+    "ayyankali",
+    "vaikom-satyagraha",
+    "caste"
+   ],
+   "start": 1888,
+   "end": 1936,
+   "facts": {
+    "Period": "1888–1936 and after",
+    "Leaders": "[[narayana-guru]], [[ayyankali]], Poykayil Yohannan, Chattampi Swamikal and others"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Caste system in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Caste_system_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Temple Entry Proclamation",
+     "url": "https://en.wikipedia.org/wiki/Temple_Entry_Proclamation"
+    },
+    {
+     "title": "Wikipedia — Vaikom Satyagraha",
+     "url": "https://en.wikipedia.org/wiki/Vaikom_Satyagraha"
+    },
+    {
+     "title": "Wikipedia — Guruvayur Satyagraha",
+     "url": "https://en.wikipedia.org/wiki/Guruvayur_Satyagraha"
+    },
+    {
+     "title": "Wikipedia — Kallumala Samaram",
+     "url": "https://en.wikipedia.org/wiki/Kallumala_Samaram"
+    },
+    {
+     "title": "Wikipedia — Sree Narayana Dharma Paripalana Yogam",
+     "url": "https://en.wikipedia.org/wiki/Sree_Narayana_Dharma_Paripalana_Yogam"
+    },
+    {
+     "title": "Wikipedia — V. T. Bhattathiripad",
+     "url": "https://en.wikipedia.org/wiki/V._T._Bhattathiripad"
+    },
+    {
+     "title": "Wikipedia — Malayali Memorial",
+     "url": "https://en.wikipedia.org/wiki/Malayali_Memorial"
+    },
+    {
+     "title": "Wikipedia — Vakkom Moulavi",
+     "url": "https://en.wikipedia.org/wiki/Vakkom_Moulavi"
+    }
+   ],
+   "body": "## How it was\nIn most of India touch could \"pollute\". Here distance could. A missionary's wife wrote in 1860 that an Ezhava had to keep thirty-six steps from a Nambudiri Brahmin, and a Pulaya ninety-six. Low castes had to call out a warning as they walked. Many were slaves: in 1801 a traveller counted 41,367 in part of Malabar alone.\n\n## How it changed\n| Year | What happened |\n|---|---|\n| 1888 | [[narayana-guru]] sets up a Shiva stone himself, a thing only Brahmins did |\n| 1891 | Ten thousand people sign the **Malayali Memorial**, asking for state jobs |\n| 1893 | [[ayyankali]] drives his bullock cart down a forbidden road |\n| 1903 | The Ezhava body **SNDP Yogam** is founded |\n| 1907 | Ayyankali founds a society to win schools for the poorest; farm workers strike for it |\n| 1915 | At Perinad, Pulaya women throw off the stone beads that marked their caste |\n| 1924–25 | [[vaikom-satyagraha]], for the roads round a temple |\n| 1931–32 | K. Kelappan fasts at **Guruvayur** for the right to enter |\n| **12 November 1936** | The king of [[travancore]] opens state temples to all Hindus |\n\n## Inside every community\n- **Nairs:** Mannathu Padmanabhan founded the Nair Service Society in 1914.\n- **Nambudiris:** V.T. Bhattathiripad fought for the women shut inside Brahmin houses and arranged the first widow marriage.\n- **Muslims:** Vakkom Moulavi pressed for schooling and ran a newspaper that the state shut down in 1910.\n- **Dalit Christians:** Poykayil Yohannan, born to a family of freed slaves, left churches that kept caste and founded his own.\n\n## Is it over?\nMalayalis often call this their Renaissance. Critics point to those it left behind. Fishing families and tribal people have gained least, and in 2026 [[kerala-government|children were dying in Attappadi]].\n",
+   "linked_from": [
+    "ayyankali",
+    "kerala",
+    "kerala-history",
+    "kerala-model",
+    "kerala-women-judges",
+    "kumaran-asan",
+    "marumakkathayam",
+    "narayana-guru",
+    "travancore",
+    "vaikom-satyagraha"
+   ]
+  },
+  {
+   "id": "first-communist-government",
+   "path": "content/history/events/kerala/first-communist-government.md",
+   "theme": "history",
+   "folder": "events/kerala",
+   "title": "The first communist government, 1957–59",
+   "type": "event",
+   "summary": "Voters put communists in power by ballot. Twenty-eight months later Delhi removed them.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "communist",
+    1957
+   ],
+   "related": [
+    "ems-namboodiripad",
+    "gouri-amma",
+    "cpi-m",
+    "kerala-model"
+   ],
+   "start": 1957,
+   "end": 1959,
+   "facts": {
+    "Date": "5 April 1957 – 31 July 1959",
+    "Chief Minister": "[[ems-namboodiripad]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — First Namboodiripad ministry",
+     "url": "https://en.wikipedia.org/wiki/First_Namboodiripad_ministry"
+    },
+    {
+     "title": "Wikipedia — Liberation Struggle (Kerala)",
+     "url": "https://en.wikipedia.org/wiki/Liberation_Struggle_(Kerala)"
+    },
+    {
+     "title": "Wikipedia — K. R. Gouri Amma",
+     "url": "https://en.wikipedia.org/wiki/K._R._Gouri_Amma"
+    }
+   ],
+   "body": "In the new state's first election the Communist Party won, with five independents. It was one of the first communist governments anywhere to be elected.\n\n## Two laws\n- **Land.** [[gouri-amma|K.R. Gouri]], the revenue minister, brought a law to give tenants rights to the land they worked and to limit large holdings.\n- **Schools.** Most were run by churches and caste bodies with state money. The Education Bill set rules on how they hired, paid and dismissed teachers.\n\n## The Liberation Struggle\nThe Syrian Catholic church, the Nair Service Society, the Muslim League and the Congress joined against the government. Crowds filled the streets in 1959. Police fired on several of them, and at least 15 people died, one a pregnant woman.\n\nOn **31 July 1959** Prime Minister [[jawaharlal-nehru]]'s government dismissed the state under Article 356 of the [[constitution-of-india|Constitution]].\n\n## Two views\n- **For the removal:** the churches, community bodies and opposition parties said the government threatened their schools and could not keep order.\n- **Against:** an elected majority was thrown out by street pressure, and the door was opened to many later dismissals. Communists also said the American CIA paid for the protests.\n\nA milder land law came into force in 1964. Power has mostly swung between two fronts ever since: see [[kerala-assembly-election-2026]].\n",
+   "linked_from": [
+    "ems-namboodiripad",
+    "gouri-amma",
+    "kerala",
+    "kerala-history",
+    "kerala-model",
+    "punnapra-vayalar-1946"
+   ]
+  },
+  {
    "id": "tamil-fishing-coast",
    "path": "content/land-and-people/communities/tamil-nadu/tamil-fishing-coast.md",
    "theme": "land-and-people",
@@ -18533,6 +19900,54 @@
    ]
   },
   {
+   "id": "kerala-floods-and-landslides",
+   "path": "content/history/events/kerala/kerala-floods-and-landslides.md",
+   "theme": "history",
+   "folder": "events/kerala",
+   "title": "The floods of 2018 and the Wayanad landslides of 2024",
+   "type": "event",
+   "summary": "Two disasters that changed how the state thinks about its hills and rivers.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "disaster",
+    "climate"
+   ],
+   "related": [
+    "silent-valley",
+    "kerala-government",
+    "kerala-handlooms"
+   ],
+   "start": 2018,
+   "end": 2024,
+   "facts": {
+    "Date": "August 2018; 30 July 2024"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2018 Kerala floods",
+     "url": "https://en.wikipedia.org/wiki/2018_Kerala_floods"
+    },
+    {
+     "title": "Wikipedia — 2024 Wayanad landslides",
+     "url": "https://en.wikipedia.org/wiki/2024_Wayanad_landslides"
+    },
+    {
+     "title": "Onmanorama — Wayanad township, second phase (28 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html"
+    }
+   ],
+   "body": "## August 2018\nIt was the worst flood since 1924. More than 480 people died and about a million left their homes. The gates of 35 dams were opened, among them all five at Idukki.\n\nHelp came from the sea. Over **4,500 fishermen** came with 669 boats to pull people out.\n\nWas it only rain? An adviser to the High Court blamed bad handling of the dams. Studies by several institutes found that heavy rain and the way the dams were run both played a part.\n\n## 30 July 2024\nBefore dawn, after days of rain, a hillside in **Wayanad** came down on the villages of Mundakkai and Chooralmala. Reports count about 420 dead and over 100 missing.\n\nScientists point to heavier bursts of rain, cleared forest, and building on weak slopes. Papers of 2020 had already listed these villages as at risk.\n\nA new township is being built at Elstone estate. The first 178 houses were handed over in March 2026. Another 149 were due to be finished on 31 December, with keys in January.\n\n## The argument\nA panel led by the ecologist **Madhav Gadgil** had put all of Wayanad in the strictest zone and asked for a stop to new building and mining there. Only 32 resorts and villas were registered in the district; over 3,000 were on offer online. How much of the hills should be closed to building, and who pays for that, is still not settled.\n",
+   "linked_from": [
+    "silent-valley"
+   ]
+  },
+  {
    "id": "kerala-food",
    "path": "content/traditions/food/kerala/kerala-food.md",
    "theme": "traditions",
@@ -18586,6 +20001,7 @@
     "kerala",
     "malabar-food",
     "onam-sadya",
+    "portuguese-in-kerala",
     "puttu-and-appam",
     "syrian-christian-food"
    ]
@@ -18701,6 +20117,70 @@
     "rani-abbakka",
     "sangolli-rayanna",
     "vidurashwatha-1938"
+   ]
+  },
+  {
+   "id": "kerala-freedom-struggle",
+   "path": "content/history/movements/kerala/kerala-freedom-struggle.md",
+   "theme": "history",
+   "folder": "movements/kerala",
+   "title": "The freedom struggle in Keralam",
+   "type": "movement",
+   "summary": "A prince in the forest, a minister's last stand, a march led by a teacher, and peasants sent to the gallows.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "freedom struggle"
+   ],
+   "related": [
+    "pazhassi-raja",
+    "accamma-cherian",
+    "vaikom-satyagraha"
+   ],
+   "start": 1721,
+   "end": 1947,
+   "facts": {
+    "Period": "1721–1947"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vaikom Muhammad Basheer",
+     "url": "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer"
+    },
+    {
+     "title": "Wikipedia — Attingal Outbreak",
+     "url": "https://en.wikipedia.org/wiki/Attingal_Outbreak"
+    },
+    {
+     "title": "Wikipedia — Pazhassi Raja",
+     "url": "https://en.wikipedia.org/wiki/Pazhassi_Raja"
+    },
+    {
+     "title": "Wikipedia — Velu Thampi Dalawa",
+     "url": "https://en.wikipedia.org/wiki/Velu_Thampi_Dalawa"
+    },
+    {
+     "title": "Wikipedia — Accamma Cherian",
+     "url": "https://en.wikipedia.org/wiki/Accamma_Cherian"
+    },
+    {
+     "title": "Wikipedia — Kayyur incident",
+     "url": "https://en.wikipedia.org/wiki/Kayyur_incident"
+    },
+    {
+     "title": "Wikipedia — K. Kelappan",
+     "url": "https://en.wikipedia.org/wiki/K._Kelappan"
+    }
+   ],
+   "body": "There were three governments to fight: the British in Malabar, and two kings who leaned on them.\n\n- **1721, Attingal.** People angry at the English Company's cheating over pepper killed about 150 of its men. It is often called the first organised rising against the English in India.\n- **1793–1805.** [[pazhassi-raja]] fights from the forests of Wayanad.\n- **1809.** **Velu Thampi**, chief minister of [[travancore]], calls the people to rise is beaten, and dies that year.\n- **1921.** [[malabar-rebellion-1921]].\n- **1930.** Volunteers, [[vaikom-muhammad-basheer]] among them, go to Malabar for the salt protest and are jailed. **K. Kelappan**, \"the Kerala Gandhi\", leads the Congress there.\n- **1938.** [[accamma-cherian]] walks at the head of 20,000 people to the king's palace.\n- **1941, Kayyur.** A policeman drowns while fleeing a peasant march. Four men are hanged for it on 29 March 1943.\n- **1946.** [[punnapra-vayalar-1946]].\n\nSee also [[mahatma-gandhi]] and [[vaikom-satyagraha]]: here the fight for freedom and the fight against caste were often one.\n",
+   "linked_from": [
+    "accamma-cherian",
+    "pazhassi-raja"
    ]
   },
   {
@@ -18821,6 +20301,185 @@
     "mamallapuram",
     "tamil-nadu",
     "tamil-nadu-sacred-places"
+   ]
+  },
+  {
+   "id": "gulf-migration",
+   "path": "content/history/movements/kerala/gulf-migration.md",
+   "theme": "history",
+   "folder": "movements/kerala",
+   "title": "The Gulf and the Malayali",
+   "type": "movement",
+   "summary": "Half a century of leaving home to keep a home going.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "migration",
+    "Gulf"
+   ],
+   "related": [
+    "kerala-model",
+    "malabar-food"
+   ],
+   "start": 1970,
+   "end": null,
+   "facts": {
+    "Period": "1970s to today",
+    "Where": "UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2024 Mangaf building fire",
+     "url": "https://en.wikipedia.org/wiki/2024_Mangaf_building_fire"
+    },
+    {
+     "title": "Wikipedia — Kerala Gulf diaspora",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Gulf_diaspora"
+    },
+    {
+     "title": "GIFT / IIMAD — Kerala Migration Survey 2023",
+     "url": "https://iimad.org/wp-content/uploads/2024/06/KMS-2023-Report.pdf"
+    },
+    {
+     "title": "The Federal — No lessons learned from 50 years of emigration",
+     "url": "https://thefederal.com/category/states/south/kerala/kerala-no-lessons-learned-from-50-years-of-emigration-says-report-127809"
+    }
+   ],
+   "body": "When oil money began to build cities in the 1970s, hundreds of thousands of Malayalis went to work in them.\n\n## In numbers (Kerala Migration Survey)\n| | 2018 | 2023 |\n|---|---|---|\n| People living abroad | 21 lakh | 22 lakh |\n| Came back | 12 lakh | 18 lakh |\n| Students abroad | 1.3 lakh | 2.5 lakh |\n| Money sent home in the year | ₹85,092 crore | ₹2.17 lakh crore |\n\n## What it did\nIt lifted whole villages out of poverty. In 2003 the money sent home was 1.74 times what the state government itself took in.\n\n## What it costs\nOn 12 June 2024 a fire in a building full of migrant workers in Kuwait killed 50 people. At least 23 were from here. The survey's author, S. Irudaya Rajan, wrote that the country looks at migrants' safety only when there is a disaster.\n\n## Now\nThe flow to the Gulf has levelled off. Without the rise in students, the number abroad would have fallen. Nine of the 14 districts had fewer people abroad than in 2018.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-model"
+   ]
+  },
+  {
+   "id": "kerala-history",
+   "path": "content/history/dynasties-and-empires/kerala/kerala-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/kerala",
+   "title": "The history of Keralam, ruler by ruler",
+   "type": "dynasty-or-empire",
+   "summary": "Two thousand years of a coast that the world came to for pepper, and a society that had to fight its own caste order.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview"
+   ],
+   "related": [
+    "muziris",
+    "zamorins",
+    "travancore",
+    "kerala-renaissance"
+   ],
+   "start": -200,
+   "end": 1956,
+   "facts": {
+    "Period": "About 200 BCE to 1956",
+    "Region": "[[kerala]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Edakkal caves",
+     "url": "https://en.wikipedia.org/wiki/Edakkal_caves"
+    },
+    {
+     "title": "Wikipedia — Kerala",
+     "url": "https://en.wikipedia.org/wiki/Kerala"
+    },
+    {
+     "title": "Wikipedia — Chera Perumals of Makotai",
+     "url": "https://en.wikipedia.org/wiki/Chera_Perumals_of_Makotai"
+    },
+    {
+     "title": "Wikipedia — Travancore",
+     "url": "https://en.wikipedia.org/wiki/Travancore"
+    },
+    {
+     "title": "Wikipedia — Malabar District",
+     "url": "https://en.wikipedia.org/wiki/Malabar_District"
+    },
+    {
+     "title": "Wikipedia — Travancore-Cochin",
+     "url": "https://en.wikipedia.org/wiki/Travancore-Cochin"
+    }
+   ],
+   "body": "Mountains shut this coast off from the rest of the south. The sea opened it to everyone else. Most of its history follows from those two facts.\n\n| When | What |\n|---|---|\n| Stone Age | People cut pictures into the rock of the **Edakkal** caves in Wayanad |\n| To about 400 CE | The early Cheras of the [[sangam-age]]; Roman ships at [[muziris]] |\n| About 844–1124 | The [[chera-perumals]] rule from Kodungallur. [[malayalam]] parts from Tamil |\n| 1100s–1700s | Small kingdoms: the [[zamorins]] at Kozhikode, Kochi, Venad, Kolathunad |\n| 1498 | [[portuguese-in-kerala|Vasco da Gama lands]]; war over pepper |\n| 1729–58 | Marthanda Varma builds [[travancore]] and [[colachel-1741|beats the Dutch]] |\n| 1766–92 | Mysore under Haidar Ali and [[tipu-sultan]] takes Malabar |\n| 1792 | Malabar passes to the English Company. Travancore and Kochi stay, under British control |\n| 1888–1936 | [[kerala-renaissance|The fight against caste]] |\n| 1921 | [[malabar-rebellion-1921]] |\n| 1946 | [[punnapra-vayalar-1946]] |\n| 1949 | Travancore and Kochi are joined |\n| 1 November 1956 | Malabar is added: the state is born |\n| 1957 | [[first-communist-government|Voters choose a communist government]] |\n\n## Three lands in one\nThe old border still shows. **Malabar** in the north was ruled directly from Madras. **Kochi** and **Travancore** had their own kings until 1949, under British control.\n\n## Two hard threads\n- **Caste** rules here were called the most extreme in India. Distance itself was measured: see [[kerala-renaissance]].\n- **Inheritance** in many families ran through women: see [[marumakkathayam]].\n",
+   "linked_from": [
+    "kerala",
+    "malabar-rebellion-1921",
+    "pazhassi-raja",
+    "travancore",
+    "zamorins"
+   ]
+  },
+  {
+   "id": "kerala-model",
+   "path": "content/history/eras/kerala/kerala-model.md",
+   "theme": "history",
+   "folder": "eras/kerala",
+   "title": "The Kerala model",
+   "type": "era",
+   "summary": "Long lives, near-full literacy and small incomes: what the state got right, and what it has not solved.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "development",
+    "health",
+    "education"
+   ],
+   "related": [
+    "first-communist-government",
+    "gulf-migration",
+    "kerala-government"
+   ],
+   "start": 1957,
+   "end": null,
+   "facts": {
+    "Period": "1957 to today"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kerala model",
+     "url": "https://en.wikipedia.org/wiki/Kerala_model"
+    },
+    {
+     "title": "Wikipedia — Kerala",
+     "url": "https://en.wikipedia.org/wiki/Kerala"
+    },
+    {
+     "title": "Wikipedia — Kudumbashree",
+     "url": "https://en.wikipedia.org/wiki/Kudumbashree"
+    },
+    {
+     "title": "Wikipedia — People's Planning in Kerala",
+     "url": "https://en.wikipedia.org/wiki/People's_Planning_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Kerala Sasthra Sahithya Parishad",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Sasthra_Sahithya_Parishad"
+    }
+   ],
+   "body": "In the 1970s economists noticed something odd. Kerala was poor, yet its people lived long, could read and had small families, almost like those in rich countries.\n\n## How it happened\n- Kings, missionaries and caste reformers opened schools and hospitals early: see [[kerala-renaissance]].\n- **Land reform** after 1957 gave tenants rights.\n- Unions and parties made people ask for clinics, ration shops and teachers.\n- **1990:** a literacy drive in which two out of three volunteer teachers were educated women without jobs.\n- **1996:** about 35% of the state's plan money is handed to village and town councils.\n- **Kudumbashree**, from 1998, links some 48 lakh women in neighbourhood groups for saving, work and care.\n\nLife expectancy is about 77, and literacy 96% in a 2018 survey.\n\n## What it has not solved\n- **Jobs.** Educated people leave: see [[gulf-migration]].\n- **Women** study more but work for pay less than one would expect, and face violence at home.\n- **Those left out:** fishing families, Dalits and tribal people.\n- **Money.** The state's debt rose by 80% in five years: see [[kerala-government]].\n\nAdmirers say it shows that you need not be rich first. Critics say it lives on money earned elsewhere. Both can be true.\n",
+   "linked_from": [
+    "ems-namboodiripad",
+    "first-communist-government",
+    "gouri-amma",
+    "gulf-migration",
+    "silent-valley"
    ]
   },
   {
@@ -18949,6 +20608,74 @@
     "kodava-takk",
     "konkani",
     "tulu"
+   ]
+  },
+  {
+   "id": "kerala-languages",
+   "path": "content/land-and-people/languages/kerala/kerala-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/kerala",
+   "title": "The languages of Keralam",
+   "type": "region",
+   "summary": "Nearly everyone speaks Malayalam, but the far north has several tongues, and faiths and hills keep their own.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "Kasaragod"
+   ],
+   "related": [
+    "malayalam",
+    "tulu",
+    "konkani",
+    "kannada"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala]]",
+    "Official": "[[malayalam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Demographics of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Demographics_of_Kerala"
+    },
+    {
+     "title": "Wikipedia — Kasaragod taluk",
+     "url": "https://en.wikipedia.org/wiki/Kasaragod_taluk"
+    },
+    {
+     "title": "Wikipedia — Paniya language",
+     "url": "https://en.wikipedia.org/wiki/Paniya_language"
+    },
+    {
+     "title": "Wikipedia — Arabi Malayalam",
+     "url": "https://en.wikipedia.org/wiki/Arabi_Malayalam"
+    },
+    {
+     "title": "Wikipedia — Judeo-Malayalam",
+     "url": "https://en.wikipedia.org/wiki/Judeo-Malayalam"
+    },
+    {
+     "title": "Wikipedia — Suriyani Malayalam",
+     "url": "https://en.wikipedia.org/wiki/Suriyani_Malayalam"
+    },
+    {
+     "title": "The South First — Malayalam Language Bill gets assent (March 2026)",
+     "url": "https://thesouthfirst.com/kerala/kerala-malayalam/"
+    }
+   ],
+   "body": "In the 2011 census about **97%** gave [[malayalam]] as their mother tongue. After it came Tamil (1.5%), [[tulu]] (0.4%), [[kannada]] (0.2%) and [[konkani]] (0.2%).\n\n## Three Malayalams of faith\n- **Arabi Malayalam:** written in Arabic letters by the Mappila Muslims, with songs and stories of its own\n- **Suriyani Malayalam:** written in Syriac letters by the St Thomas Christians\n- **Judeo-Malayalam:** the speech of the Kochi Jews, and the only known Jewish language of the Dravidian family. A few dozen people still speak it, nearly all in Israel\n\n## The hills\nTribal peoples have languages of their own, such as **Paniya** in Wayanad (about 64,000 speakers in 1981), Ravula and Kurumba.\n\n## Kasaragod\nIn the northernmost taluk 16% speak Tulu and 6% Kannada. It was part of the old South Canara district until 1956.\n\nIn March 2026 the Governor signed the **Malayalam Language Act**. It makes Malayalam the one official language and a compulsory first language in school up to Class 10.\n\n- **Karnataka objected**, fearing for Kannada schools in Kasaragod.\n- **The state says** the law protects Kannada, Tamil, Tulu and Konkani speakers, who may write to offices in their own language in notified areas.\n\nCompare [[belagavi-border-dispute]].\n",
+   "linked_from": [
+    "ezhuthachan",
+    "kerala",
+    "malayalam"
    ]
   },
   {
@@ -19257,6 +20984,69 @@
    ]
   },
   {
+   "id": "portuguese-in-kerala",
+   "path": "content/history/eras/kerala/portuguese-in-kerala.md",
+   "theme": "history",
+   "folder": "eras/kerala",
+   "title": "The Portuguese and the pepper wars",
+   "type": "era",
+   "summary": "Vasco da Gama came in 1498 to buy spices. Cannon, a broken church and 165 years of war followed.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Portugal",
+    "trade"
+   ],
+   "related": [
+    "zamorins",
+    "muziris",
+    "christianity-in-india"
+   ],
+   "start": 1498,
+   "end": 1663,
+   "facts": {
+    "Period": "1498–1663",
+    "Where": "Kozhikode and Kochi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vasco da Gama",
+     "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    {
+     "title": "Wikipedia — Kingdom of Cochin",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Cochin"
+    },
+    {
+     "title": "Wikipedia — Synod of Diamper",
+     "url": "https://en.wikipedia.org/wiki/Synod_of_Diamper"
+    },
+    {
+     "title": "Wikipedia — Coonan Cross Oath",
+     "url": "https://en.wikipedia.org/wiki/Coonan_Cross_Oath"
+    },
+    {
+     "title": "Wikipedia — Dutch Malabar",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Malabar"
+    },
+    {
+     "title": "Wikipedia — Hortus Malabaricus",
+     "url": "https://en.wikipedia.org/wiki/Hortus_Malabaricus"
+    }
+   ],
+   "body": "On **20 May 1498** Vasco da Gama landed near Kozhikode. He had sailed round Africa, and a pilot who knew the monsoon brought him over the last sea. It was the first voyage from Europe to India by sea.\n\nIt was no discovery for the people here, who had traded across this sea for over a thousand years. What was new was the demand that no one else should.\n\n## Force\nIn **1502** da Gama stopped a ship of pilgrims sailing for Mecca. He took its goods, locked in more than 400 people, women among them, and burned it.\n\nThe [[zamorins]] fought back. The king of **Kochi**, their rival, sided with the newcomers and was under their wing from 1503 to 1663.\n\n## The Christians\nThe St Thomas Christians had their own old church, tied to the East and to Syriac.\n\n- **1599:** at the **Synod of Diamper** the Archbishop of Goa put them under Rome's Latin rule. Books called heretical were burned.\n- **3 January 1653:** a great crowd at Mattancherry held ropes tied to a cross and swore not to obey the Jesuits. People say the cross bent under the pull, so it is the **Coonan Cross Oath**, the oath of the leaning cross.\n\nThe community split into two, one loyal to Rome and one not. Today's many churches grew out of that.\n\n## After\nThe Dutch drove the Portuguese out in 1663. A Dutch governor had the plants of Malabar drawn and described in twelve volumes, the *Hortus Malabaricus*. Much of its knowledge came from **Itty Achudan**, an Ezhava physician.\n\nSee also [[kerala-food]] and [[syrian-christian-food]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-history",
+    "zamorins"
+   ]
+  },
+  {
    "id": "republic-of-india",
    "path": "content/history/eras/republic-of-india.md",
    "theme": "history",
@@ -19380,10 +21170,13 @@
    ],
    "body": "The age is named after its poetry, the [[sangam-literature]]. The land was *Tamilakam*, which also took in today's Kerala.\n\n## Who ruled\nThe **Cheras, Cholas and Pandyas**, and between them many smaller chiefs called *Velir*. They were often closer to war leaders than to emperors. The poems praise raids, generosity and dying well.\n\n## What we can check against other evidence\n- [[ashoka]]'s edicts name the southern kingdoms as neighbours outside his empire.\n- Short inscriptions in Tamil-Brahmi, many in caves cut for Jain monks, name kings and donors. One near Madurai names a Pandya, Nedunjeliyan.\n- Greek and Roman writers describe the ports. Roman coins and pottery have been dug up on the coast at Korkai and elsewhere.\n- [[keeladi]] shows brick buildings and writing on everyday pots.\n\n## Trade\nMuziris belonged to the Cheras, Korkai to the Pandyas and the mouth of the Kaveri to the Cholas. Pearls were the Pandyas' fame.\n\n## The legend\nTradition speaks of three academies (*sangams*) of poets lasting almost 10,000 years, two of them lost to the sea. Scholars treat this as myth. What is real is the poetry: 2,381 poems by 473 named and unnamed poets, at least 27 of them women.\n",
    "linked_from": [
+    "chera-perumals",
     "chola-dynasty",
     "keeladi",
+    "kerala-history",
     "keralam-name",
     "madurai",
+    "muziris",
     "pandya-dynasty",
     "sangam-literature",
     "tamil-nadu",
@@ -19594,7 +21387,63 @@
    "linked_from": [
     "kasavu-saree",
     "kerala",
-    "kerala-clothing"
+    "kerala-clothing",
+    "kerala-floods-and-landslides"
+   ]
+  },
+  {
+   "id": "zamorins",
+   "path": "content/history/dynasties-and-empires/kerala/zamorins.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/kerala",
+   "title": "The Zamorins of Kozhikode",
+   "type": "dynasty-or-empire",
+   "summary": "Hindu kings of a mostly Muslim-run port, who ruled the pepper trade and fought Portugal for a hundred years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Kozhikode",
+    "sea"
+   ],
+   "related": [
+    "portuguese-in-kerala",
+    "kerala-history",
+    "tipu-sultan"
+   ],
+   "start": 1100,
+   "end": 1766,
+   "facts": {
+    "Period": "About the 12th century to 1766",
+    "Capital": "Kozhikode (Calicut)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Zamorin",
+     "url": "https://en.wikipedia.org/wiki/Zamorin"
+    },
+    {
+     "title": "Wikipedia — Kunjali Marakkar",
+     "url": "https://en.wikipedia.org/wiki/Kunjali_Marakkar"
+    },
+    {
+     "title": "Wikipedia — Mamankam festival",
+     "url": "https://en.wikipedia.org/wiki/Mamankam_festival"
+    },
+    {
+     "title": "Wikipedia — Kozhikode",
+     "url": "https://en.wikipedia.org/wiki/Kozhikode"
+    }
+   ],
+   "body": "**Samoothiri**, or Zamorin, was the title of the kings of Kozhikode. They kept an open port. Ibn Battuta wrote of it in 1342. The Chinese fleet of Zheng He came, and one of its men counted twenty or thirty mosques. Cotton cloth from here gave English the word *calico*.\n\n## Mamankam\nEvery twelve years a great fair was held at Tirunavaya on the Bharathapuzha river. The Zamorin had taken the right to preside from the chief of Valluvanad. So at each fair Valluvanad sent young men to cut their way through thousands of guards and kill him. They were called **chavers**, those who go to die. Tradition says none reached him. The last fair was in 1755.\n\n## The Kunjali Marakkars\nFour Muslim admirals in turn led the Zamorin's fleet against the Portuguese, from about 1520 to 1600. They are honoured as the first to organise a naval defence of India's coast, and the Navy named INS Kunjali after them.\n\nThe end was bitter. The fourth Kunjali grew strong and defied his king. The Zamorin joined hands with the Portuguese, and in 1600 his fort was stormed and he was carried off a prisoner to Goa.\n\n## The fall\nIn **1766** Haidar Ali of Mysore took Kozhikode. The Zamorin set fire to his own palace and died in it.\n",
+   "linked_from": [
+    "chera-perumals",
+    "kerala-history",
+    "portuguese-in-kerala"
    ]
   },
   {
@@ -19797,6 +21646,50 @@
    ]
   },
   {
+   "id": "ezhuthachan",
+   "path": "content/people/kerala/ezhuthachan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Thunchaththu Ezhuthachan",
+   "type": "person",
+   "summary": "The poet who put the Ramayana into everyone's Malayalam.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "poet",
+    "bhakti"
+   ],
+   "related": [
+    "malayalam",
+    "kerala-languages"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Lived": "16th century",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thunchaththu Ezhuthachan",
+     "url": "https://en.wikipedia.org/wiki/Thunchaththu_Ezhuthachan"
+    },
+    {
+     "title": "Wikipedia — Malayalam literature",
+     "url": "https://en.wikipedia.org/wiki/Malayalam_literature"
+    }
+   ],
+   "body": "His name means \"father of letters\", or simply schoolmaster. Little is sure about his life. He was not a Brahmin, and is linked with **Tirur**, in today's Malappuram.\n\nHis **Adhyatma Ramayanam** retells the story of Rama as a song sung by a parrot. It went from house to house, and in the rainy month of Karkidakam it is read aloud in many Hindu homes to this day.\n\nTwo things changed with him. Sanskrit stories were no longer a secret of the few. And the fuller alphabet he used took the place of the old thirty-letter script. He is called the father of modern [[malayalam]].\n\nThe highest prize of the state for writers carries his name.\n",
+   "linked_from": [
+    "malayalam"
+   ]
+  },
+  {
    "id": "tipu-sultan",
    "path": "content/people/karnataka/tipu-sultan.md",
    "theme": "people",
@@ -19863,12 +21756,16 @@
    "linked_from": [
     "anglo-mysore-wars",
     "channapatna-toys",
+    "colachel-1741",
     "karnataka",
     "karnataka-politics",
+    "kerala-history",
     "mysore-kingdom",
+    "pazhassi-raja",
     "sringeri",
     "vellore",
-    "vellore-mutiny-1806"
+    "vellore-mutiny-1806",
+    "zamorins"
    ]
   },
   {
@@ -20122,6 +22019,76 @@
    ]
   },
   {
+   "id": "travancore",
+   "path": "content/history/dynasties-and-empires/kerala/travancore.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/kerala",
+   "title": "Travancore",
+   "type": "dynasty-or-empire",
+   "summary": "The southern kingdom given to a god, which built schools early and kept caste hard.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "kingdom"
+   ],
+   "related": [
+    "colachel-1741",
+    "kerala-history",
+    "kerala-renaissance"
+   ],
+   "start": 1729,
+   "end": 1949,
+   "facts": {
+    "Period": "1729–1949",
+    "Capital": "Padmanabhapuram, then Thiruvananthapuram"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Travancore",
+     "url": "https://en.wikipedia.org/wiki/Travancore"
+    },
+    {
+     "title": "Wikipedia — Marthanda Varma",
+     "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+    },
+    {
+     "title": "Wikipedia — Battle of Colachel",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Colachel"
+    },
+    {
+     "title": "Wikipedia — C. P. Ramaswami Iyer",
+     "url": "https://en.wikipedia.org/wiki/C._P._Ramaswami_Iyer"
+    },
+    {
+     "title": "Wikipedia — Swathi Thirunal Rama Varma",
+     "url": "https://en.wikipedia.org/wiki/Swathi_Thirunal_Rama_Varma"
+    },
+    {
+     "title": "Wikipedia — Velu Thampi Dalawa",
+     "url": "https://en.wikipedia.org/wiki/Velu_Thampi_Dalawa"
+    }
+   ],
+   "body": "**Marthanda Varma** became king of little Venad in 1729. He broke the power of the great Nair lords, took over his neighbours one by one, and made pepper a royal monopoly. At [[colachel-1741|Colachel]] he beat the Dutch.\n\nIn **January 1750** he laid his kingdom before the god Padmanabha, a form of [[vishnu]], and from then on ruled as the god's servant. Every king after him did the same.\n\n## Later rulers\n- **Velu Thampi**, chief minister, rose against the English Company and died in 1809.\n- **Swathi Thirunal**, a king who composed over 400 songs, opened an English school and an observatory before he died at 33.\n- **Chithira Thirunal** opened the temples to all castes in 1936: see [[kerala-renaissance]].\n\n## The other side\nThis was also a land where low castes could not walk on many roads, and where Nadar women had to fight for the right to cover themselves: see [[nadars]].\n\n## Nearly a country\nIn **June 1947** the chief minister, **C.P. Ramaswami Iyer**, said that Travancore would be independent. On 25 July someone tried to kill him at a concert. He resigned and left. The king then agreed to join India.\n\nIn 1949 Travancore was joined with Kochi. Tamil-speaking [[kanyakumari]] went to Madras in 1956.\n",
+   "linked_from": [
+    "accamma-cherian",
+    "ayyankali",
+    "colachel-1741",
+    "kerala",
+    "kerala-freedom-struggle",
+    "kerala-history",
+    "kerala-renaissance",
+    "kerala-women-judges",
+    "marumakkathayam",
+    "punnapra-vayalar-1946",
+    "raja-ravi-varma"
+   ]
+  },
+  {
    "id": "tripura",
    "path": "content/land-and-people/states/tripura.md",
    "theme": "land-and-people",
@@ -20227,9 +22194,11 @@
     "karnataka",
     "karnataka-communities",
     "karnataka-languages",
+    "kerala-languages",
     "kodava-takk",
     "konkani",
     "mangaluru",
+    "marumakkathayam",
     "rani-abbakka"
    ]
   },
@@ -20794,6 +22763,99 @@
    ]
   },
   {
+   "id": "vaikom-muhammad-basheer",
+   "path": "content/people/kerala/vaikom-muhammad-basheer.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Vaikom Muhammad Basheer",
+   "type": "person",
+   "summary": "He wrote as people speak, about prisoners, lovers and his sister's goat.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "writer"
+   ],
+   "related": [
+    "malayalam",
+    "kamala-das",
+    "m-t-vasudevan-nair"
+   ],
+   "start": 1908,
+   "end": 1994,
+   "facts": {
+    "Lived": "21 January 1908 – 5 July 1994",
+    "Field": "Fiction"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vaikom Muhammad Basheer",
+     "url": "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer"
+    }
+   ],
+   "body": "As a young man he went north to join the salt protest of 1930 and was jailed at Kannur. More prison followed. Later he ran two bookstalls in Ernakulam.\n\n## Books to try\n- **Balyakalasakhi** (\"Childhood Friend\", 1944): two children in love, and poverty\n- **Pathummayude Aadu** (\"Pathumma's Goat\"): a noisy house full of relatives, and the goat\n- **Mathilukal** (\"Walls\"): a prisoner falls in love with a woman's voice over the jail wall\n\nHis people are poor, mostly Muslim, and funny. His brother scolded him about his grammar, and he put the scolding in a book.\n\nHe was twice treated for mental illness, and wrote *Pathummayude Aadu* in a hospital in Thrissur. He settled at **Beypore**, near Kozhikode, and is fondly called the Sultan of Beypore.\n",
+   "linked_from": [
+    "kamala-das",
+    "kerala",
+    "kerala-freedom-struggle",
+    "malayalam"
+   ]
+  },
+  {
+   "id": "vaikom-satyagraha",
+   "path": "content/history/movements/kerala/vaikom-satyagraha.md",
+   "theme": "history",
+   "folder": "movements/kerala",
+   "title": "Vaikom Satyagraha",
+   "type": "movement",
+   "summary": "Twenty months of sitting before a barrier, to win the right to walk down a road.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "caste",
+    1924
+   ],
+   "related": [
+    "kerala-renaissance",
+    "periyar",
+    "mahatma-gandhi"
+   ],
+   "start": 1924,
+   "end": 1925,
+   "facts": {
+    "Period": "30 March 1924 – 23 November 1925",
+    "Leaders": "T.K. Madhavan, K. Kelappan, K.P. Kesava Menon, [[periyar]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nagammai",
+     "url": "https://en.wikipedia.org/wiki/Nagammai"
+    },
+    {
+     "title": "Wikipedia — Vaikom Satyagraha",
+     "url": "https://en.wikipedia.org/wiki/Vaikom_Satyagraha"
+    },
+    {
+     "title": "Wikipedia — Temple Entry Proclamation",
+     "url": "https://en.wikipedia.org/wiki/Temple_Entry_Proclamation"
+    }
+   ],
+   "body": "Low castes could not enter the Shiva temple at Vaikom. They could not even use the public roads round it. **T.K. Madhavan**, a follower of [[narayana-guru]], took the matter to the Congress.\n\nEach day a few volunteers of different castes walked up to the barrier together, were stopped and were arrested. When the first leaders were in jail, [[periyar]] came from Tamil Nadu. His wife **Nagammai** led the women. Both were arrested.\n\n[[mahatma-gandhi|Gandhi]] came in March 1925 and argued with the Brahmins of the temple. A bargain followed: the roads on three sides were opened to all, and the eastern road stayed shut. New roads were built so that others would not come near.\n\nPeriyar and others called it a poor bargain. The east road and the temple itself opened only with the proclamation of **1936**.\n\nIt was one of the first organised struggles against untouchability in India, and it taught the national movement to take caste seriously.\n",
+   "linked_from": [
+    "kerala-freedom-struggle",
+    "kerala-renaissance"
+   ]
+  },
+  {
    "id": "vedanta",
    "path": "content/philosophy/schools/vedanta.md",
    "theme": "philosophy",
@@ -20830,6 +22892,7 @@
     "adi-shankaracharya",
     "bhagavad-gita",
     "hinduism",
+    "narayana-guru",
     "swami-vivekananda",
     "vedic-period",
     "yoga"
@@ -21356,6 +23419,7 @@
     "shiva",
     "srirangam",
     "tamil-nadu-sacred-places",
+    "travancore",
     "udupi-cuisine",
     "udupi-krishna-matha"
    ]
@@ -21450,6 +23514,7 @@
    ],
    "body": "Born in **Mayiladuthurai**, he grew up in Chennai. His mother taught him the game at six. He played so fast that he was called the \"Lightning Kid\".\n\n- **1988:** India's first grandmaster.\n- **2000:** world champion for the first time, in the FIDE version of the title.\n- **2007:** undisputed champion. He defends it in 2008, 2010 and 2012.\n- **2013:** loses the title to Magnus Carlsen, in Chennai.\n\nHe has been deputy president of the world body, FIDE, since 2022, and was briefly its acting president in 2026.\n\n## What he started\nWhen he became a grandmaster India had none. It now has dozens, many from Chennai. **Gukesh Dommaraju**, born in the city, passed him as India's top-rated player and in December 2024 became the youngest undisputed world champion, at 18. He lost the title to Javokhir Sindarov of Uzbekistan in **December 2026**.\n",
    "linked_from": [
+    "p-t-usha",
     "tamil-nadu"
    ]
   },

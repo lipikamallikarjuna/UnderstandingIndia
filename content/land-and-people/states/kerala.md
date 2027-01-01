@@ -39,7 +39,10 @@ On **1 November 1956** the Malayalam-speaking lands were joined: the old kingdom
 - **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]
 - **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]
 - **Sacred places:** [[sabarimala]]
+- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]
+- **Languages:** [[malayalam]], [[kerala-languages]]
+- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]
 - **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]
 
 ## Still to write
-Malayalam and its writers; the Cheras, Travancore, Cochin and the Zamorins; the Portuguese and the pepper wars; Vaikom, Sree Narayana Guru and the end of untouchability; the communists of 1957; Kathakali and Kalaripayattu; the Gulf; cities, industries and leaders.
+Today's politics and leaders in depth; industries; cities; sacred places beyond Sabarimala; Kathakali, Kalaripayattu and cinema; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.
