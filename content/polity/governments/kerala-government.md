@@ -28,9 +28,9 @@ sources:
 *As of 31 December 2026.*
 
 ## How it began
-The [[kerala-assembly-election-2026|April election]] gave the UDF 102 of 140 seats. Three men wanted the top post: Satheesan, K.C. Venugopal and Ramesh Chennithala. The Congress leadership chose **V.D. Satheesan**, a lawyer born in 1964, who had led the opposition for five years. He was sworn in on **18 May** with 20 ministers.
+The [[kerala-assembly-election-2026|April election]] gave the UDF 102 of 140 seats. Three men wanted the top post: Satheesan, K.C. Venugopal and Ramesh Chennithala. The Congress leadership chose **[[v-d-satheesan|V.D. Satheesan]]**, a lawyer born in 1964, who had led the opposition for five years. He was sworn in on **18 May** with 20 ministers.
 
-He keeps Finance. **Ramesh Chennithala** has Home, **P.K. Kunhalikutty** of the Muslim League has Industries, and **K. Muraleedharan** has Health and temples. **Pinarayi Vijayan**, Chief Minister from 2016 to 2026, leads the opposition.
+He keeps Finance. **Ramesh Chennithala** has Home, **P.K. Kunhalikutty** of the Muslim League has Industries, and **K. Muraleedharan** has Health and temples. **[[pinarayi-vijayan|Pinarayi Vijayan]]**, Chief Minister from 2016 to 2026, leads the opposition.
 
 ## Money
 A white paper in June said the Left had left the state short of cash and deep in off-budget debt through a fund called KIIFB. The Left called it a political document. In October an expert panel advised that KIIFB stop borrowing.

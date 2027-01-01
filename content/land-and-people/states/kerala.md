@@ -3,7 +3,7 @@ title: Keralam (Kerala)
 type: state
 summary: Capital: Thiruvananthapuram. Known for Backwaters, Onam, Kathakali, spices, high literacy and life expectancy.
 status: secondary
-updated: 2026-12-31
+updated: 2027-01-01
 region: South
 start: 1956
 tags: [South]
@@ -42,7 +42,11 @@ On **1 November 1956** the Malayalam-speaking lands were joined: the old kingdom
 - **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]
 - **Languages:** [[malayalam]], [[kerala-languages]]
 - **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]
-- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]
+- **Politics:** [[kerala-politics|how it works]], [[kerala-government|the government now]], [[kerala-assembly-election-2026]], [[kerala-local-government]], [[indian-union-muslim-league]], [[kerala-congress-parties]], [[cpi-m]], [[keralam-name]]
+- **Leaders:** [[v-d-satheesan]], [[pinarayi-vijayan]], [[v-s-achuthanandan]], [[oommen-chandy]], [[k-karunakaran]], [[a-k-antony]], [[c-achutha-menon]], [[k-k-shailaja]]
+- **Work and money:** [[kerala-economy|the economy]], [[kerala-rubber]], [[munnar-tea]], [[kerala-coir]], [[kollam-cashew]], [[kerala-tourism]], [[kerala-it]], [[vizhinjam-port]], [[cochin-shipyard]], [[thumba]], [[malayalam-cinema]], [[kudumbashree]], [[kerala-cooperatives]]
+- **Cities and districts:** [[thiruvananthapuram]], [[kochi]], [[kozhikode]], [[thrissur]], [[kollam]], [[alappuzha]], [[kannur]], [[palakkad]], [[kottayam]], [[malappuram]], [[wayanad]], [[munnar]]
+- **Hard questions:** [[kannur-political-violence]], [[hema-committee]], [[kerala-fishing-coast]], [[plachimada]], [[endosulfan-kasaragod]]
 
 ## Still to write
-Today's politics and leaders in depth; industries; cities; sacred places beyond Sabarimala; Kathakali, Kalaripayattu and cinema; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.
+Sacred places beyond Sabarimala; Kathakali, Kalaripayattu and the crafts; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.

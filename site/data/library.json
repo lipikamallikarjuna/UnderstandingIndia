@@ -497,6 +497,52 @@
    ]
   },
   {
+   "id": "a-k-antony",
+   "path": "content/people/kerala/a-k-antony.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "A.K. Antony",
+   "type": "person",
+   "summary": "Chief Minister at 36, and India's longest-serving Defence Minister at a stretch.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "k-karunakaran",
+    "indian-army"
+   ],
+   "start": 1940,
+   "end": null,
+   "facts": {
+    "Lived": "Born 28 December 1940",
+    "Office": "Chief Minister 1977–78, 1995–96, 2001–04; Defence Minister 2006–2014"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muthanga incident",
+     "url": "https://en.wikipedia.org/wiki/Muthanga_incident"
+    },
+    {
+     "title": "Wikipedia — A. K. Antony",
+     "url": "https://en.wikipedia.org/wiki/A._K._Antony"
+    }
+   ],
+   "body": "In 1977 he became the youngest Chief Minister the state has had. He is known for resigning. In 1978 he gave up the post because the Congress was putting up Indira Gandhi in a by-election so soon after the [[the-emergency|Emergency]]. In 1994 he left the Union cabinet over a sugar import scandal in which no one had accused him.\n\nHis third term saw police fire on Adivasi families at Muthanga: see [[wayanad]].\n\nHe was Defence Minister for eight years without a break.\n\nHe was born a Syrian Catholic and calls himself an atheist. His son Anil joined the [[bjp]] in 2023.\n",
+   "linked_from": [
+    "k-karunakaran",
+    "kerala",
+    "kerala-politics"
+   ]
+  },
+  {
    "id": "aadi-perukku",
    "path": "content/traditions/festivals/tamil-nadu/aadi-perukku.md",
    "theme": "traditions",
@@ -825,6 +871,54 @@
     "kalyani-chalukyas",
     "kannada",
     "karnataka"
+   ]
+  },
+  {
+   "id": "alappuzha",
+   "path": "content/economy-development/cities/kerala/alappuzha.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Alappuzha",
+   "type": "city",
+   "summary": "Canals, coir, houseboats and rice grown below the sea.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "kerala-coir",
+    "vallam-kali",
+    "punnapra-vayalar-1946",
+    "kerala-tourism"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Backwaters, coir, boat races, Kuttanad"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Alappuzha",
+     "url": "https://en.wikipedia.org/wiki/Alappuzha"
+    },
+    {
+     "title": "Wikipedia — Kuttanad",
+     "url": "https://en.wikipedia.org/wiki/Kuttanad"
+    }
+   ],
+   "body": "**Raja Kesavadas**, minister of [[travancore]], opened the port in 1762 and cut canals to bring goods to it. [[kerala-coir|Coir]] made it rich. When the ships went to Kochi the town slowed down, and tourists now come for the quiet.\n\n## Kuttanad\nInland lies a country of water. Farmers built banks of mud round pieces of the lake, pumped them dry and planted rice, one to three metres **below the level of the sea**. The United Nations food agency lists it among the world's farming heritage. Floods, salt and rising costs make it hard to go on.\n\n## Red country\nThe coir workers' unions, and the rising at [[punnapra-vayalar-1946]], made this coast a cradle of the communist movement. [[v-s-achuthanandan]] came from here and is buried here among its dead.\n\nEach August the snake boats race for the Nehru Trophy: see [[vallam-kali]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-coir",
+    "kerala-tourism",
+    "palakkad"
    ]
   },
   {
@@ -1509,7 +1603,8 @@
    "linked_from": [
     "kerala",
     "kerala-festivals",
-    "kerala-goddess-festivals"
+    "kerala-goddess-festivals",
+    "thiruvananthapuram"
    ]
   },
   {
@@ -2259,6 +2354,7 @@
     "karnataka-economy",
     "karnataka-government",
     "kempegowda",
+    "kerala-it",
     "keres-tank-cascades",
     "m-visvesvaraya",
     "mysuru",
@@ -2539,6 +2635,7 @@
    ],
    "body": "The BJP grew out of the **Bharatiya Jana Sangh** (1951), founded by Syama Prasad Mookerjee. After the Jana Sangh merged into the Janata Party (1977) and that party broke up, the BJP was founded on 6 April 1980 under **Atal Bihari Vajpayee** and **L.K. Advani**. The Ram Janmabhoomi movement of the late 1980s–90s made it a national force; Vajpayee led the first full-term non-Congress government (1999–2004). Under **Narendra Modi** it won majorities in 2014 and 2019 and leads the [[nda]] government since 2024.\n\n**What it says it stands for:** 'integral humanism' (Deendayal Upadhyaya), cultural nationalism (*Hindutva*), development, a strong state and national security. Long-standing promises it has carried out include the end of Article 370's special status for Jammu and Kashmir (2019) and the Ram temple at Ayodhya (consecrated 2024).\n\n**Main criticisms:** from opponents and many independent observers — pressure on minorities, especially Muslims; concentration of power; the use of investigative agencies against opponents; shrinking press freedom. The party rejects these charges.\n\n**2026:** won West Bengal for the first time and Assam for a third term (see [[assembly-elections-2026]]).\n",
    "linked_from": [
+    "a-k-antony",
     "aap",
     "aiadmk",
     "assembly-elections-2026",
@@ -2549,11 +2646,15 @@
     "karnataka-assembly-election-2023",
     "karnataka-politics",
     "kerala-assembly-election-2026",
+    "kerala-local-government",
+    "kerala-politics",
     "lingayats",
     "nda",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-politics",
     "thiruparankundram-dispute",
+    "thiruvananthapuram",
+    "thrissur",
     "trinamool-congress",
     "tvk"
    ]
@@ -2945,6 +3046,51 @@
     "caste",
     "iyothee-thass",
     "silappatikaram"
+   ]
+  },
+  {
+   "id": "c-achutha-menon",
+   "path": "content/people/kerala/c-achutha-menon.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "C. Achutha Menon",
+   "type": "person",
+   "summary": "A communist who governed with the Congress and founded more than fifty institutions.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "kerala-model",
+    "ems-namboodiripad"
+   ],
+   "start": 1913,
+   "end": 1991,
+   "facts": {
+    "Lived": "13 January 1913 – 16 August 1991",
+    "Office": "Chief Minister 1969–1977, but for two months in 1970"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. Achutha Menon",
+     "url": "https://en.wikipedia.org/wiki/C._Achutha_Menon"
+    },
+    {
+     "title": "Wikipedia — Rajan case",
+     "url": "https://en.wikipedia.org/wiki/Rajan_case"
+    }
+   ],
+   "body": "A lawyer of the CPI, the smaller communist party. He led a government with Congress support, against the larger [[cpi-m]].\n\nMore than fifty institutions date from his years: the Sree Chitra medical institute, the Centre for Development Studies, and centres for earth science, water, forests and electronics.\n\nHis government also ran the state through the [[the-emergency|Emergency]], when opponents were jailed and the student Rajan was killed by the police: see [[k-karunakaran]].\n\nIn 1977 he left politics for good.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-politics"
    ]
   },
   {
@@ -4084,6 +4230,53 @@
    ]
   },
   {
+   "id": "cochin-shipyard",
+   "path": "content/economy-development/organisations/cochin-shipyard.md",
+   "theme": "economy-development",
+   "folder": "organisations",
+   "title": "Cochin Shipyard",
+   "type": "organisation",
+   "summary": "Where India built its first aircraft carrier, and now builds electric ferries.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "ships",
+    "defence"
+   ],
+   "related": [
+    "kochi",
+    "kerala-economy",
+    "indian-navy"
+   ],
+   "start": 1972,
+   "end": null,
+   "facts": {
+    "Founded": 1972,
+    "Owner": "Government of India, with public shareholders since 2017"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Cochin Shipyard",
+     "url": "https://en.wikipedia.org/wiki/Cochin_Shipyard"
+    },
+    {
+     "title": "Wikipedia — Kochi Water Metro",
+     "url": "https://en.wikipedia.org/wiki/Kochi_Water_Metro"
+    }
+   ],
+   "body": "The yard at [[kochi]] belongs to the Union government. Its most famous ship is **INS Vikrant**, the first aircraft carrier designed and built in India, which joined the Navy on 2 September 2022: see [[indian-navy]].\n\nIt also builds tankers and supply ships, and sells to Europe. It made the quiet electric boats of the **Kochi Water Metro**. In September 2026 it began work on battery-powered harbour tugs for a foreign buyer.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "kochi"
+   ]
+  },
+  {
    "id": "karnataka-coffee",
    "path": "content/economy-development/industries/karnataka/karnataka-coffee.md",
    "theme": "economy-development",
@@ -4180,10 +4373,65 @@
    ],
    "body": "The second city of the state and the chief town of Kongu Nadu: see [[tamil-nadu-regions]]. A gap in the mountains here lets cooler air through from Kerala.\n\n## \"The Manchester of South India\"\nRobert Stanes opened the first mills in the late 19th century. In the 1920s and 30s, with cotton all around and cheap electricity from the hills, mills multiplied. Workshops that mended the machines began to make their own.\n\nSo a cotton town became an engineering town. **G.D. Naidu** developed India's first home-made electric motor in 1937. The city now makes about half of India's motors and pumps, and three-quarters of its wet grinders: the machine behind [[idli-dosa|idli batter]] across the south.\n\nIt has more than 25,000 firms, large and small.\n\n## A wound\nOn **14 February 1998** bombs set by the Islamist group Al-Umma killed 58 people across the city. They followed riots in November and December 1997, after a police constable's murder, in which 18 Muslims were killed. More violence followed the bombs. The city's communities have had to rebuild trust since.\n\n## Water and air\nIt drinks from the Siruvani and Pilloor in the hills. The small Noyyal, its own river, is badly polluted by the time it reaches [[tiruppur-knitwear|Tiruppur]].\n",
    "linked_from": [
+    "palakkad",
     "tamil-nadu",
     "tamil-nadu-communities",
     "tamil-nadu-economy",
     "tiruppur-knitwear"
+   ]
+  },
+  {
+   "id": "kerala-coir",
+   "path": "content/economy-development/industries/kerala/kerala-coir.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Coir: rope and mats from a coconut husk",
+   "type": "industry",
+   "summary": "A golden fibre, a factory town and work that moved away.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "craft",
+    "labour"
+   ],
+   "related": [
+    "alappuzha",
+    "kerala-economy"
+   ],
+   "start": 1859,
+   "end": null,
+   "facts": {
+    "Centre": "[[alappuzha]]",
+    "First mat factory": 1859
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Coir",
+     "url": "https://en.wikipedia.org/wiki/Coir"
+    },
+    {
+     "title": "Wikipedia — Alappuzha",
+     "url": "https://en.wikipedia.org/wiki/Alappuzha"
+    },
+    {
+     "title": "Informatics Journals — Coir industry in Alappuzha and labour displacement",
+     "url": "https://informaticsjournals.co.in/index.php/hijrh/article/download/36876/23504/73633"
+    },
+    {
+     "title": "PRS — Kerala Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+    }
+   ],
+   "body": "The husk of a coconut is soaked for months until it rots soft. It is beaten, and the fibre is spun into yarn. The yarn becomes rope, mats and carpets.\n\nFactory weaving began at Alappuzha in **1859**. The coir workers' unions shaped the politics of the coast: [[v-s-achuthanandan]] began there, and many who died at [[punnapra-vayalar-1946|Vayalar]] were coir workers.\n\n## Why it shrank\nMuch of the work has moved to Tamil Nadu, and coir workers here have lost their jobs. Soaking husks also fouls the backwaters.\n\nThe June 2026 budget promised a fund to steady coir prices. We found no later report on it.\n",
+   "linked_from": [
+    "alappuzha",
+    "kerala",
+    "kerala-economy"
    ]
   },
   {
@@ -4223,13 +4471,19 @@
    "body": "The CPI(M) was formed in **1964** when the Communist Party of India split. It led the Left Front in [[west-bengal]] from 1977 to 2011 (Jyoti Basu, then Buddhadeb Bhattacharjee) — the longest-serving democratically elected communist government anywhere — and governed [[tripura]] and [[kerala]] for many terms. Its land reforms (Operation Barga in Bengal) and Kerala's social-development record are widely studied; its decline in Bengal followed the Singur and Nandigram land-acquisition protests (2006–07).\n\nIn 2026 it lost [[kerala|Keralam]] after ten years and fell to 26 seats there, so the Left leads no state government. Pinarayi Vijayan leads the opposition. See [[kerala-assembly-election-2026]].\n",
    "linked_from": [
     "assembly-elections-2026",
+    "c-achutha-menon",
     "ems-namboodiripad",
     "first-communist-government",
     "gouri-amma",
+    "kannur",
+    "kannur-political-violence",
     "kerala",
     "kerala-assembly-election-2026",
+    "kerala-politics",
     "kilvenmani-1968",
-    "punnapra-vayalar-1946"
+    "pinarayi-vijayan",
+    "punnapra-vayalar-1946",
+    "v-s-achuthanandan"
    ]
   },
   {
@@ -5356,8 +5610,10 @@
    ],
    "body": "He was born to a prominent Nambudiri Brahmin family. He joined the Congress, helped found its socialist wing in 1934, and became a communist.\n\nIn **1957** he became the first Chief Minister of the new state, and the first in India who was not from the Congress. His laws on land and schools shook the state, and Delhi dismissed him in 1959: see [[first-communist-government]]. He was Chief Minister again from 1967 to 1969.\n\nWhen the party split in 1964 he went with the [[cpi-m]], and later led it for 14 years.\n\nHe wrote a great deal, above all on the history of his own land and language. He stammered. Asked if he always did, he said: \"No, only when I speak.\"\n\nMany credit his land and school laws for the state's later lead in health and education: see [[kerala-model]].\n",
    "linked_from": [
+    "c-achutha-menon",
     "first-communist-government",
-    "gouri-amma"
+    "gouri-amma",
+    "kerala-politics"
    ]
   },
   {
@@ -5468,6 +5724,56 @@
    ],
    "body": "Set up on **25 January 1950** (now National Voters' Day) under Article 324. It prepares electoral rolls, sets schedules, enforces the Model Code of Conduct, and has used electronic voting machines (EVMs) nationwide since 2004, with paper trails (VVPAT). The 2024 general election, with about 970 million registered voters, was the largest election ever held.\n\nDebates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025, and the reliability of EVMs, which the Supreme Court has upheld.\n",
    "linked_from": []
+  },
+  {
+   "id": "endosulfan-kasaragod",
+   "path": "content/society/kerala/endosulfan-kasaragod.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "Endosulfan in Kasaragod",
+   "type": "issue",
+   "summary": "Twenty years of poison sprayed from the air over cashew hills, and the children born after.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "environment",
+    "health",
+    "hard questions"
+   ],
+   "related": [
+    "v-s-achuthanandan",
+    "plachimada"
+   ],
+   "start": 1978,
+   "end": null,
+   "facts": {
+    "Sprayed": "About 1978 to 2000",
+    "Banned in India": 2011
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — Aid for 1,031 left off the list (October 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/10/22/endosulfan-victims-kasaragod-government-aid.html"
+    },
+    {
+     "title": "Wikipedia — Endosulfan tragedy in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Endosulfan_tragedy_in_Kerala"
+    },
+    {
+     "title": "Onmanorama — Endosulfan victims protest at the Collectorate (October 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/10/16/endosulfan-victims-stage-protest-in-kasaragod-collectorate-as-promise-of-cm-fail.html"
+    }
+   ],
+   "body": "A state company owned cashew plantations across the hills of Kasaragod, in the far north. To kill an insect it sprayed the pesticide **endosulfan** from helicopters, three times a year.\n\nPeople in eleven village councils lived with the results: children born with deformities, and illnesses of the mind and body.\n\n**Leela Kumari Amma**, a farm officer who lived there, went to court and won. Aerial spraying stopped about 2000. In 2011 the Supreme Court banned endosulfan across India, and the world's treaty on lasting poisons listed it.\n\nA national health institute found more illness in the sprayed villages. Two entomologists have argued in a science journal that the blood tests did not prove the pesticide was the cause. In 2017 the Supreme Court told the state to pay **₹5 lakh** to each victim. In 2022 it scolded the state because hardly anyone had been paid.\n\nIn October 2025 families sat down at the Collector's office over the treatment promised to 1,031 people left off the list. Days later the government agreed to help them. We found no newer report.\n",
+   "linked_from": [
+    "kerala",
+    "v-s-achuthanandan"
+   ]
   },
   {
    "id": "erode",
@@ -6028,15 +6334,20 @@
      "url": "https://en.wikipedia.org/wiki/Satheesan_ministry"
     }
    ],
-   "body": "*As of 31 December 2026.*\n\n## How it began\nThe [[kerala-assembly-election-2026|April election]] gave the UDF 102 of 140 seats. Three men wanted the top post: Satheesan, K.C. Venugopal and Ramesh Chennithala. The Congress leadership chose **V.D. Satheesan**, a lawyer born in 1964, who had led the opposition for five years. He was sworn in on **18 May** with 20 ministers.\n\nHe keeps Finance. **Ramesh Chennithala** has Home, **P.K. Kunhalikutty** of the Muslim League has Industries, and **K. Muraleedharan** has Health and temples. **Pinarayi Vijayan**, Chief Minister from 2016 to 2026, leads the opposition.\n\n## Money\nA white paper in June said the Left had left the state short of cash and deep in off-budget debt through a fund called KIIFB. The Left called it a political document. In October an expert panel advised that KIIFB stop borrowing.\n\nThe June budget, in numbers:\n\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹16.29 lakh crore |\n| Spending, without debt repayment | ₹2.28 lakh crore |\n| Debt to be repaid this year | ₹1.40 lakh crore |\n| Fiscal deficit | 3.5% of the economy |\n\n## What it has done\n- **Priyadarshini:** free travel for women and transgender people on ordinary state buses, from 15 June\n- **Health cover** of up to ₹25 lakh a family, announced in the budget\n- A department for **older people**, in a state that is ageing\n- **Private and foreign universities** allowed in special zones by a law passed on 9 December, replacing the Left's own law of 2025\n- **The name.** In July the Assembly approved the change to *Keralam*: see [[keralam-name]]\n\n## Under pressure\n- **Attappadi.** Pinarayi Vijayan said 11 children had died in six months in these tribal villages. The Chief Minister called deaths from malnutrition a shame and announced a package on 16 December.\n- **The private jet.** He flew to a flood area in September and would not say who paid. The Lok Ayukta, the state's anti-corruption body, ordered a first inquiry.\n- **A police officer.** On 23 December a senior officer, M.R. Ajith Kumar, was brought back from suspension while still under investigation. It drew criticism within his own ranks.\n- **[[sabarimala]].** Overcrowding, and inquiries into the temple's gold and ghee.\n- **His own party.** On 31 December he was protesting to Delhi about a committee named without asking him.\n\n## Wayanad\nLandslides in July 2024 destroyed Mundakkai and Chooralmala. The last government handed over the first 178 new houses in March 2026. Another 149 were due by the end of December, with keys in January.\n\n## Watch next\nThe Supreme Court on Sabarimala, KIIFB's future, the budget, and whether the welfare pension rises to the promised ₹3,000.\n",
+   "body": "*As of 31 December 2026.*\n\n## How it began\nThe [[kerala-assembly-election-2026|April election]] gave the UDF 102 of 140 seats. Three men wanted the top post: Satheesan, K.C. Venugopal and Ramesh Chennithala. The Congress leadership chose **[[v-d-satheesan|V.D. Satheesan]]**, a lawyer born in 1964, who had led the opposition for five years. He was sworn in on **18 May** with 20 ministers.\n\nHe keeps Finance. **Ramesh Chennithala** has Home, **P.K. Kunhalikutty** of the Muslim League has Industries, and **K. Muraleedharan** has Health and temples. **[[pinarayi-vijayan|Pinarayi Vijayan]]**, Chief Minister from 2016 to 2026, leads the opposition.\n\n## Money\nA white paper in June said the Left had left the state short of cash and deep in off-budget debt through a fund called KIIFB. The Left called it a political document. In October an expert panel advised that KIIFB stop borrowing.\n\nThe June budget, in numbers:\n\n| | |\n|---|---|\n| Size of the state economy (projected) | ₹16.29 lakh crore |\n| Spending, without debt repayment | ₹2.28 lakh crore |\n| Debt to be repaid this year | ₹1.40 lakh crore |\n| Fiscal deficit | 3.5% of the economy |\n\n## What it has done\n- **Priyadarshini:** free travel for women and transgender people on ordinary state buses, from 15 June\n- **Health cover** of up to ₹25 lakh a family, announced in the budget\n- A department for **older people**, in a state that is ageing\n- **Private and foreign universities** allowed in special zones by a law passed on 9 December, replacing the Left's own law of 2025\n- **The name.** In July the Assembly approved the change to *Keralam*: see [[keralam-name]]\n\n## Under pressure\n- **Attappadi.** Pinarayi Vijayan said 11 children had died in six months in these tribal villages. The Chief Minister called deaths from malnutrition a shame and announced a package on 16 December.\n- **The private jet.** He flew to a flood area in September and would not say who paid. The Lok Ayukta, the state's anti-corruption body, ordered a first inquiry.\n- **A police officer.** On 23 December a senior officer, M.R. Ajith Kumar, was brought back from suspension while still under investigation. It drew criticism within his own ranks.\n- **[[sabarimala]].** Overcrowding, and inquiries into the temple's gold and ghee.\n- **His own party.** On 31 December he was protesting to Delhi about a committee named without asking him.\n\n## Wayanad\nLandslides in July 2024 destroyed Mundakkai and Chooralmala. The last government handed over the first 178 new houses in March 2026. Another 149 were due by the end of December, with keys in January.\n\n## Watch next\nThe Supreme Court on Sabarimala, KIIFB's future, the budget, and whether the welfare pension rises to the promised ₹3,000.\n",
    "linked_from": [
     "2026-12",
     "kerala",
     "kerala-assembly-election-2026",
+    "kerala-economy",
     "kerala-floods-and-landslides",
     "kerala-model",
+    "kerala-politics",
     "kerala-renaissance",
-    "keralam-name"
+    "keralam-name",
+    "palakkad",
+    "v-d-satheesan",
+    "wayanad"
    ]
   },
   {
@@ -7309,6 +7620,7 @@
    "linked_from": [
     "british-raj",
     "freedom-struggle",
+    "indian-union-muslim-league",
     "kamaladevi-chattopadhyay",
     "sardar-vallabhbhai-patel"
    ]
@@ -7450,6 +7762,7 @@
    ],
    "body": "The modern Indian Army descends from the armies of the East India Company's presidencies, unified as the Indian Army in 1895. At independence it was divided with Pakistan. **Army Day, 15 January**, marks the day in 1949 when **K.M. Cariappa** (from Kodagu, [[karnataka]]) became the first Indian Commander-in-Chief.\n\nIt has fought the [[first-kashmir-war]], the [[sino-indian-war-1962]], the [[indo-pakistani-war-1965]], the [[bangladesh-liberation-war-1971]] and the [[kargil-war]], holds the Siachen glacier, and is one of the largest contributors to UN peacekeeping.\n\nSince 2020 the three services are co-ordinated by a **Chief of Defence Staff**. The **Agnipath** scheme (2022) changed recruitment to four-year terms for most new soldiers, and remains debated.\n",
    "linked_from": [
+    "a-k-antony",
     "bangladesh-liberation-war-1971",
     "first-kashmir-war",
     "indian-air-force",
@@ -7552,6 +7865,7 @@
     "kerala",
     "kerala-assembly-election-2026",
     "kerala-government",
+    "kerala-politics",
     "mahatma-gandhi",
     "sardar-vallabhbhai-patel",
     "siddaramaiah",
@@ -7600,8 +7914,65 @@
    "body": "Its roots go back to the East India Company's marine (1612); it became the **Indian Navy** on 26 January 1950. **Navy Day, 4 December**, marks the missile-boat attack on Karachi in 1971 (see [[bangladesh-liberation-war-1971]]). India also remembers older naval traditions: the [[chola-dynasty]]'s overseas expeditions and the Maratha navy of Kanhoji Angre (see [[chhatrapati-shivaji-maharaj]]).\n\n**INS Vikrant**, India's first home-built aircraft carrier, was commissioned on 2 September 2022 — on the same day the Navy adopted a new ensign inspired by Shivaji's seal.\n",
    "linked_from": [
     "bangladesh-liberation-war-1971",
+    "cochin-shipyard",
     "indian-air-force",
     "indian-army"
+   ]
+  },
+  {
+   "id": "indian-union-muslim-league",
+   "path": "content/polity/parties/indian-union-muslim-league.md",
+   "theme": "polity",
+   "folder": "parties",
+   "title": "Indian Union Muslim League",
+   "type": "party",
+   "summary": "The party of Malabar's Muslims, a steady partner in government for decades.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "party"
+   ],
+   "related": [
+    "kerala-politics",
+    "malappuram",
+    "malabar-food"
+   ],
+   "start": 1948,
+   "end": null,
+   "facts": {
+    "Founded": "10 March 1948, Madras",
+    "Base": "Northern Keralam; also Tamil Nadu",
+    "Seats in the Assembly": "22 of 140 (2026)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. H. Mohammed Koya",
+     "url": "https://en.wikipedia.org/wiki/C._H._Mohammed_Koya"
+    },
+    {
+     "title": "Wikipedia — Indian Union Muslim League",
+     "url": "https://en.wikipedia.org/wiki/Indian_Union_Muslim_League"
+    },
+    {
+     "title": "Wikipedia — P. K. Kunhalikutty",
+     "url": "https://en.wikipedia.org/wiki/P._K._Kunhalikutty"
+    },
+    {
+     "title": "Onmanorama — Fathima Thahiliya and women in the League (5 May 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/05/05/kerala-assembly-election-result-2026-fathima-thahiliya-muslim-league-women-leadership.html"
+    }
+   ],
+   "body": "After [[partition-of-india|Partition]] the old Muslim League became a party of Pakistan. Those who stayed in India met at Madras in March 1948 and began again, under M. Muhammad Ismail. They took a new constitution in 1951.\n\nHere it grew into the main voice of the Muslims of Malabar. In 1979 its leader **C.H. Mohammed Koya** was Chief Minister for about two months.\n\n## How it works\nIt sits in the Congress-led UDF. The Thangal family of **Panakkad** in [[malappuram]] gives it its presidents and moral weight. When the Babri mosque was pulled down in 1992, Mohammed Ali Shihab Thangal asked Muslims to stay calm, and the state stayed at peace.\n\nIn 2026 it won 22 seats, its best ever. **P.K. Kunhalikutty** is Minister for Industries.\n\n## Women\nIn 2016 a senior woman leader was refused leave to speak at a party meeting. In 2021 the party broke up the state committee of *Haritha*, its women students' body, after members complained of harassment. In 2026 one of those women, the lawyer **Fathima Thahiliya**, became its first woman in the Assembly.\n\n## How it is judged\nSupporters say that it speaks for one community without preaching hatred, and kept Muslims inside the constitutional system. Opponents call any party of one religion communal.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-assembly-election-2026",
+    "kerala-politics",
+    "malappuram"
    ]
   },
   {
@@ -7800,6 +8171,8 @@
    "linked_from": [
     "apj-abdul-kalam",
     "bengaluru-aerospace",
+    "nambi-narayanan",
+    "thumba",
     "vikram-sarabhai"
    ]
   },
@@ -7855,6 +8228,7 @@
     "economic-liberalisation-1991",
     "karnataka",
     "karnataka-economy",
+    "kerala-it",
     "upi"
    ]
   },
@@ -8379,6 +8753,58 @@
    ]
   },
   {
+   "id": "k-karunakaran",
+   "path": "content/people/kerala/k-karunakaran.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "K. Karunakaran",
+   "type": "person",
+   "summary": "The Congress kingmaker who built the front that governs today.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "a-k-antony",
+    "nambi-narayanan"
+   ],
+   "start": 1918,
+   "end": 2010,
+   "facts": {
+    "Lived": "5 July 1918 – 23 December 2010",
+    "Office": "Chief Minister four times between 1977 and 1995"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. Karunakaran",
+     "url": "https://en.wikipedia.org/wiki/K._Karunakaran"
+    },
+    {
+     "title": "Wikipedia — Rajan case",
+     "url": "https://en.wikipedia.org/wiki/Rajan_case"
+    },
+    {
+     "title": "Wikipedia — S. Nambi Narayanan",
+     "url": "https://en.wikipedia.org/wiki/S._Nambi_Narayanan"
+    }
+   ],
+   "body": "Good at drawing, he made posters for the trade union he worked with. In 1979 he put together the **United Democratic Front**. Close to Indira and Rajiv Gandhi, he helped make P.V. Narasimha Rao Prime Minister in 1991. Kochi's airport, built with public and private money, was pushed through in his time.\n\n## Two falls\n- **Rajan, 1977.** P. Rajan, an engineering student at Kozhikode, was taken by the police in the [[the-emergency|Emergency]], when Karunakaran was Home Minister. He was tortured to death at a camp at Kakkayam. His body was never found. His father, **T.V. Eachara Warrier**, went to court and forced the truth out. Karunakaran resigned after a month as Chief Minister.\n- **The spy case, 1994.** Scientists were accused of selling rocket secrets, and a police officer close to him was drawn in. He had to go in 1995. The case was false: see [[nambi-narayanan]].\n\nIn 2005 he left the Congress and started his own party. His son **K. Muraleedharan** is a minister in the present government.\n",
+   "linked_from": [
+    "a-k-antony",
+    "c-achutha-menon",
+    "kerala",
+    "kerala-politics",
+    "nambi-narayanan"
+   ]
+  },
+  {
    "id": "k-j-yesudas",
    "path": "content/people/kerala/k-j-yesudas.md",
    "theme": "people",
@@ -8427,7 +8853,57 @@
     }
    ],
    "body": "He was born in Fort Kochi to a Christian family. His father was a well-known singer and stage actor.\n\nHis first film song, in 1961, set to music lines of [[narayana-guru]] about a place where all live as brothers, without divisions of caste or hatred over religion.\n\nHe is said to have recorded more than 50,000 songs in many languages. He has won the National Award for best male singer **eight times**, more than anyone else.\n\nHis lullaby **Harivarasanam** is played as [[sabarimala]] closes for the night. Yet **Guruvayur**, the great Krishna temple, does not let in those who are not Hindu. In 2018 he said he could have gone in had he been born an insect. The Padmanabhaswamy temple in the capital did let him in. He says he follows Hindu ways of worship and does not want to enter by quarrelling.\n",
-   "linked_from": []
+   "linked_from": [
+    "malayalam-cinema"
+   ]
+  },
+  {
+   "id": "k-k-shailaja",
+   "path": "content/people/kerala/k-k-shailaja.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "K.K. Shailaja",
+   "type": "person",
+   "summary": "The physics teacher who ran the fight against Nipah and Covid.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics",
+    "health"
+   ],
+   "related": [
+    "kerala-politics",
+    "kerala-model"
+   ],
+   "start": 1956,
+   "end": null,
+   "facts": {
+    "Lived": "Born 20 November 1956",
+    "Office": "Health Minister 2016–2021"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Second Vijayan ministry",
+     "url": "https://en.wikipedia.org/wiki/Second_Vijayan_ministry"
+    },
+    {
+     "title": "Wikipedia — K. K. Shailaja",
+     "url": "https://en.wikipedia.org/wiki/K._K._Shailaja"
+    },
+    {
+     "title": "Wikipedia — 2018 Nipah virus outbreak in Kerala",
+     "url": "https://en.wikipedia.org/wiki/2018_Nipah_virus_outbreak_in_Kerala"
+    }
+   ],
+   "body": "People call her *Teacher*. She taught physics at a high school in Kannur before politics.\n\nIn **May 2018** the Nipah virus, carried by fruit bats, broke out near Kozhikode. It killed 17 people. It was stopped within weeks. More than 2,000 people who might have caught it were kept apart and watched. When Covid came in 2020 she briefed the public every day. The United Nations invited her to speak, and the world's press took notice.\n\nIn 2021 she won her seat by 60,963 votes, then a state record. Her party left her out of the new cabinet all the same: it chose new faces for every post but the Chief Minister's.\n",
+   "linked_from": [
+    "kerala"
+   ]
   },
   {
    "id": "k-m-cariappa",
@@ -9416,6 +9892,60 @@
     "karnataka-ekikarana",
     "karnataka-festivals",
     "rajkumar"
+   ]
+  },
+  {
+   "id": "kannur",
+   "path": "content/economy-development/cities/kerala/kannur.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Kannur",
+   "type": "city",
+   "summary": "Looms, theyyam and hard politics.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "theyyam",
+    "kannur-political-violence",
+    "kerala-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Theyyam, handloom, St Angelo Fort, party strongholds"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — St. Angelo Fort",
+     "url": "https://en.wikipedia.org/wiki/St._Angelo_Fort"
+    },
+    {
+     "title": "Wikipedia — Kannur",
+     "url": "https://en.wikipedia.org/wiki/Kannur"
+    },
+    {
+     "title": "Wikipedia — Kannur district",
+     "url": "https://en.wikipedia.org/wiki/Kannur_district"
+    },
+    {
+     "title": "Wikipedia — Thalassery",
+     "url": "https://en.wikipedia.org/wiki/Thalassery"
+    }
+   ],
+   "body": "The British called it Cannanore and kept an army post here. The Portuguese built **St Angelo Fort** in 1505. The Arakkal house, the state's only Muslim royal family, ruled from here: see [[marumakkathayam]].\n\nFrom about November to May the gods dance in village shrines at night: see [[theyyam]].\n\nIt is a weaving town: see [[kerala-handlooms]]. Its workers also built [[kerala-cooperatives|the Dinesh beedi co-operative]].\n\n**Thalassery**, nearby, is proud of three Cs: cricket, circus and cakes.\n\nIt has given the [[cpi-m]] many of its leaders, [[pinarayi-vijayan]] among them, and many of its dead: see [[kannur-political-violence]].\n",
+   "linked_from": [
+    "kannur-political-violence",
+    "kerala",
+    "kerala-cooperatives"
    ]
   },
   {
@@ -10450,7 +10980,7 @@
    "type": "state",
    "summary": "Capital: Thiruvananthapuram. Known for Backwaters, Onam, Kathakali, spices, high literacy and life expectancy.",
    "status": "secondary",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "region": "South",
    "states": [],
    "tags": [
@@ -10487,33 +11017,49 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]\n- **Languages:** [[malayalam]], [[kerala-languages]]\n- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]\n- **Politics today:** [[kerala-government]], [[kerala-assembly-election-2026]], [[cpi-m]], [[keralam-name]]\n\n## Still to write\nToday's politics and leaders in depth; industries; cities; sacred places beyond Sabarimala; Kathakali, Kalaripayattu and cinema; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.\n",
+   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]\n- **Languages:** [[malayalam]], [[kerala-languages]]\n- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]\n- **Politics:** [[kerala-politics|how it works]], [[kerala-government|the government now]], [[kerala-assembly-election-2026]], [[kerala-local-government]], [[indian-union-muslim-league]], [[kerala-congress-parties]], [[cpi-m]], [[keralam-name]]\n- **Leaders:** [[v-d-satheesan]], [[pinarayi-vijayan]], [[v-s-achuthanandan]], [[oommen-chandy]], [[k-karunakaran]], [[a-k-antony]], [[c-achutha-menon]], [[k-k-shailaja]]\n- **Work and money:** [[kerala-economy|the economy]], [[kerala-rubber]], [[munnar-tea]], [[kerala-coir]], [[kollam-cashew]], [[kerala-tourism]], [[kerala-it]], [[vizhinjam-port]], [[cochin-shipyard]], [[thumba]], [[malayalam-cinema]], [[kudumbashree]], [[kerala-cooperatives]]\n- **Cities and districts:** [[thiruvananthapuram]], [[kochi]], [[kozhikode]], [[thrissur]], [[kollam]], [[alappuzha]], [[kannur]], [[palakkad]], [[kottayam]], [[malappuram]], [[wayanad]], [[munnar]]\n- **Hard questions:** [[kannur-political-violence]], [[hema-committee]], [[kerala-fishing-coast]], [[plachimada]], [[endosulfan-kasaragod]]\n\n## Still to write\nSacred places beyond Sabarimala; Kathakali, Kalaripayattu and the crafts; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.\n",
    "linked_from": [
+    "a-k-antony",
     "accamma-cherian",
     "adi-shankaracharya",
+    "alappuzha",
     "assembly-elections-2026",
     "attukal-pongala",
     "ayyankali",
+    "c-achutha-menon",
     "cauvery-dispute",
     "chera-perumals",
+    "cochin-shipyard",
     "colachel-1741",
     "cpi-m",
     "dakshayani-velayudhan",
     "ems-namboodiripad",
+    "endosulfan-kasaragod",
     "ezhuthachan",
     "first-communist-government",
     "gouri-amma",
     "gulf-migration",
+    "hema-committee",
     "indian-national-congress",
+    "indian-union-muslim-league",
     "k-j-yesudas",
+    "k-k-shailaja",
+    "k-karunakaran",
     "k-r-narayanan",
     "kamala-das",
+    "kannur",
+    "kannur-political-violence",
     "kanyakumari",
     "karnataka-ekikarana",
     "kasavu-saree",
     "kerala-assembly-election-2026",
     "kerala-clothing",
+    "kerala-coir",
+    "kerala-congress-parties",
+    "kerala-cooperatives",
+    "kerala-economy",
     "kerala-festivals",
+    "kerala-fishing-coast",
     "kerala-floods-and-landslides",
     "kerala-food",
     "kerala-freedom-struggle",
@@ -10521,25 +11067,45 @@
     "kerala-government",
     "kerala-handlooms",
     "kerala-history",
+    "kerala-it",
     "kerala-languages",
+    "kerala-local-government",
     "kerala-model",
+    "kerala-politics",
     "kerala-renaissance",
+    "kerala-rubber",
+    "kerala-tourism",
     "kerala-women-judges",
     "keralam-name",
+    "kochi",
+    "kollam",
+    "kollam-cashew",
+    "kottayam",
+    "kozhikode",
+    "kudumbashree",
     "kumaran-asan",
     "m-t-vasudevan-nair",
     "madhava",
     "malabar-food",
     "malabar-rebellion-1921",
+    "malappuram",
     "malayalam",
+    "malayalam-cinema",
     "marumakkathayam",
     "mundu",
+    "munnar",
+    "munnar-tea",
     "muziris",
+    "nambi-narayanan",
     "narayana-guru",
     "onam",
     "onam-sadya",
+    "oommen-chandy",
     "p-t-usha",
+    "palakkad",
     "pazhassi-raja",
+    "pinarayi-vijayan",
+    "plachimada",
     "portuguese-in-kerala",
     "punnapra-vayalar-1946",
     "puttu-and-appam",
@@ -10550,14 +11116,21 @@
     "tamil-nadu-food",
     "tamil-nadu-history",
     "theyyam",
+    "thiruvananthapuram",
+    "thrissur",
     "thrissur-pooram",
+    "thumba",
     "travancore",
     "tulu",
+    "v-d-satheesan",
+    "v-s-achuthanandan",
     "vaikom-muhammad-basheer",
     "vaikom-satyagraha",
     "vallam-kali",
     "vikram-sarabhai",
     "vishu",
+    "vizhinjam-port",
+    "wayanad",
     "zamorins"
    ]
   },
@@ -10613,13 +11186,17 @@
      "url": "https://en.wikipedia.org/wiki/16th_Kerala_Assembly"
     }
    ],
-   "body": "Power usually swings between two fronts. In 2021 the Left became the first since 1977 to win twice running. In 2026 the swing came back hard.\n\n| Front | Led by | 2021 | 2026 |\n|---|---|---|---|\n| **UDF** | [[indian-national-congress|Congress]], with the Muslim League | 41 | **102** |\n| **LDF** | [[cpi-m]] | 99 | 35 |\n| **NDA** | [[bjp]] | 0 | 3 |\n\nThe Congress alone has 63 seats and the Indian Union Muslim League 22. The CPI(M) fell to 26.\n\n## What stood out\n- **Rebels.** Three former CPI(M) leaders beat their old party in its own strongholds, among them ex-minister G. Sudhakaran.\n- **The BJP** won three seats, its most ever here: Nemom, Kazhakoottam and Chathannoor.\n- **The Left** now governs no state in India.\n\n## How people explain it\nWeariness after ten years, minority voters gathering behind the UDF, and quarrels inside the CPI(M). The CPI(M)'s own Central Committee named one more reason: signing up to the Union government's PM SHRI schools scheme, which its partner the CPI had opposed.\n\nIt then took the Congress ten days to choose a Chief Minister: see [[kerala-government]].\n",
+   "body": "Power usually swings between two fronts. In 2021 the Left became the first since 1977 to win twice running. In 2026 the swing came back hard.\n\n| Front | Led by | 2021 | 2026 |\n|---|---|---|---|\n| **UDF** | [[indian-national-congress|Congress]], with the Muslim League | 41 | **102** |\n| **LDF** | [[cpi-m]] | 99 | 35 |\n| **NDA** | [[bjp]] | 0 | 3 |\n\nThe Congress alone has 63 seats and the [[indian-union-muslim-league]] 22. The CPI(M) fell to 26.\n\n## What stood out\n- **Rebels.** Three former CPI(M) leaders beat their old party in its own strongholds, among them ex-minister G. Sudhakaran.\n- **The BJP** won three seats, its most ever here: Nemom, Kazhakoottam and Chathannoor.\n- **The Left** now governs no state in India.\n\n## How people explain it\nWeariness after ten years, minority voters gathering behind the UDF, and quarrels inside the CPI(M). The CPI(M)'s own Central Committee named one more reason: signing up to the Union government's PM SHRI schools scheme, which its partner the CPI had opposed.\n\nIt then took the Congress ten days to choose a Chief Minister: see [[kerala-government]].\n",
    "linked_from": [
     "assembly-elections-2026",
     "cpi-m",
     "first-communist-government",
     "kerala",
-    "kerala-government"
+    "kerala-government",
+    "kerala-local-government",
+    "kerala-politics",
+    "pinarayi-vijayan",
+    "v-d-satheesan"
    ]
   },
   {
@@ -10875,6 +11452,83 @@
    ]
   },
   {
+   "id": "kochi",
+   "path": "content/economy-development/cities/kerala/kochi.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Kochi",
+   "type": "city",
+   "summary": "The harbour a flood made, and the city that runs the state's money.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "muziris",
+    "cochin-shipyard",
+    "portuguese-in-kerala",
+    "kerala-it"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Port, shipyard, spice trade, Water Metro, art Biennale"
+   },
+   "sources": [
+    {
+     "title": "Mongabay India — Brahmapuram: fumes over waste (March 2023)",
+     "url": "https://india.mongabay.com/2023/03/brahmapuram-fumes-over-waste/"
+    },
+    {
+     "title": "Wikipedia — Cochin Jews",
+     "url": "https://en.wikipedia.org/wiki/Cochin_Jews"
+    },
+    {
+     "title": "Wikipedia — Kochi",
+     "url": "https://en.wikipedia.org/wiki/Kochi"
+    },
+    {
+     "title": "Wikipedia — Fort Kochi",
+     "url": "https://en.wikipedia.org/wiki/Fort_Kochi"
+    },
+    {
+     "title": "Wikipedia — Paradesi Synagogue",
+     "url": "https://en.wikipedia.org/wiki/Paradesi_Synagogue"
+    },
+    {
+     "title": "Wikipedia — Kochi Water Metro",
+     "url": "https://en.wikipedia.org/wiki/Kochi_Water_Metro"
+    },
+    {
+     "title": "Wikipedia — Kochi Metro",
+     "url": "https://en.wikipedia.org/wiki/Kochi_Metro"
+    },
+    {
+     "title": "Wikipedia — Cochin International Airport",
+     "url": "https://en.wikipedia.org/wiki/Cochin_International_Airport"
+    },
+    {
+     "title": "Wikipedia — Kochi-Muziris Biennale",
+     "url": "https://en.wikipedia.org/wiki/Kochi-Muziris_Biennale"
+    }
+   ],
+   "body": "It is said that a great flood in **1341** choked [[muziris]] and opened a new harbour here. Arabs, Chinese, Jews, Portuguese, Dutch and British followed.\n\n## Old Kochi\n- **Fort Kochi:** the first European fort in India, 1503: see [[portuguese-in-kerala]].\n- **Mattancherry:** the Dutch palace, spice stores and the **Paradesi Synagogue** of 1568. Most of the Jews of Kochi left for Israel in the 1950s.\n- The big cantilevered **fishing nets**, called Chinese.\n\n## New Kochi\nErnakulam, across the water, is the business centre. The urban area had 21 lakh people in 2011, the state's largest. It has the [[cochin-shipyard|shipyard]], a refinery, [[kerala-it|Infopark]] and the High Court. Its airport was the first in the world to run fully on solar power.\n\nThe **Metro** opened in 2017. The **Water Metro** of electric boats, opened in 2023, will join ten islands to the city. It had carried 81 lakh people by November 2026.\n\n## Trouble\nIn March 2023 the rubbish mountain at **Brahmapuram** burned for about 12 days, and smoke covered the city.\n\nSince 2012 the **Kochi-Muziris Biennale**, a great art show, has filled old buildings and public places every few years.\n",
+   "linked_from": [
+    "cochin-shipyard",
+    "kerala",
+    "kerala-economy",
+    "kerala-it",
+    "kerala-tourism"
+   ]
+  },
+  {
    "id": "kodava-dress",
    "path": "content/traditions/textiles-and-clothing/karnataka/kodava-dress.md",
    "theme": "traditions",
@@ -11092,6 +11746,101 @@
    ]
   },
   {
+   "id": "kollam",
+   "path": "content/economy-development/cities/kerala/kollam.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Kollam",
+   "type": "city",
+   "summary": "Older than most ports of the world still at work.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "kollam-cashew",
+    "travancore",
+    "kerala-fishing-coast"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Cashew, Ashtamudi lake, old port of Quilon"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kollam",
+     "url": "https://en.wikipedia.org/wiki/Kollam"
+    },
+    {
+     "title": "Wikipedia — Cashew business in Kollam",
+     "url": "https://en.wikipedia.org/wiki/Cashew_business_in_Kollam"
+    }
+   ],
+   "body": "Foreigners called it Quilon. The Malayalam calendar starts in **825**, and is said to count from the founding or rebuilding of this town. A Persian merchant of that century found great Chinese ships here. Ibn Battuta in the 1300s listed it among the five Indian ports he had seen.\n\nIt was the seat of **Venad**, the small kingdom that grew into [[travancore]].\n\nFor a hundred years it has lived by [[kollam-cashew|cashew]], and now watches the factories shut. The sea off it is rich in fish, and [[kerala-fishing-coast|fishing people fear sand mining]].\n\n**Ashtamudi**, the lake of eight arms, opens behind the town.\n",
+   "linked_from": [
+    "kerala",
+    "kollam-cashew"
+   ]
+  },
+  {
+   "id": "kollam-cashew",
+   "path": "content/economy-development/industries/kerala/kollam-cashew.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Kollam, the cashew capital",
+   "type": "industry",
+   "summary": "From 850 factories to fewer than 70.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "labour",
+    "women"
+   ],
+   "related": [
+    "kollam",
+    "kerala-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Centre": "[[kollam]]",
+    "Factories": "About 850 at the peak; fewer than 70 in 2026"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — 850 factories to barely 70 (23 November 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/11/23/kollam-cashew-industry-crisis.html"
+    },
+    {
+     "title": "Matrix News — ₹955-crore plan proposed (December 2026)",
+     "url": "https://web.matrixnews.in/news/fbgsngbixk62c/955-crore-plan-proposed-to-revive-keralams-cashew-industry"
+    },
+    {
+     "title": "Wikipedia — Cashew business in Kollam",
+     "url": "https://en.wikipedia.org/wiki/Cashew_business_in_Kollam"
+    }
+   ],
+   "body": "For most of a century much of the world's cashew passed through this town. Raw nuts came from Africa. Women shelled, peeled and sorted them by hand. At the peak more than **three lakh** people worked at it, about 95 in every 100 of them women.\n\nThe shell holds an oil that burns skin. The steam rooms are very hot.\n\n## What went wrong\n- East Africa and South-East Asia now process nuts more cheaply.\n- Wages are higher here than in other states. Owners moved their works, and some still sell under Kollam's name.\n- Many owners fell into debt.\n\nIn November 2026 fewer than 70 factories were open, and many of those only now and then: 40 run by the state and co-operatives, about 30 private. Many of the women have gone to housework or to public job schemes.\n\nIn December 2026 a plan for **₹955 crore** to reopen 250 factories was put to the Union government. No answer had been reported.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "kollam"
+   ]
+  },
+  {
    "id": "konkani",
    "path": "content/land-and-people/languages/karnataka/konkani.md",
    "theme": "land-and-people",
@@ -11148,6 +11897,109 @@
     "mangaluru",
     "siddis",
     "tulu"
+   ]
+  },
+  {
+   "id": "kottayam",
+   "path": "content/economy-development/cities/kerala/kottayam.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Kottayam",
+   "type": "city",
+   "summary": "Letters, latex and the lake.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "kerala-rubber",
+    "kerala-congress-parties",
+    "vaikom-satyagraha"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Newspapers, publishing, rubber, first fully literate town"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kottayam",
+     "url": "https://en.wikipedia.org/wiki/Kottayam"
+    },
+    {
+     "title": "Wikipedia — Kottayam district",
+     "url": "https://en.wikipedia.org/wiki/Kottayam_district"
+    },
+    {
+     "title": "Wikipedia — Malayala Manorama",
+     "url": "https://en.wikipedia.org/wiki/Malayala_Manorama"
+    }
+   ],
+   "body": "Three Ls, people say: letters, latex, lakes.\n\n- **Letters.** CMS College, begun in 1817, was the state's first Western-style college. *Deepika* (1887) and *Malayala Manorama* (1888) were founded here. Manorama sells more copies than any other paper in the state and is among the largest in India. In **1989** Kottayam became the first town in India declared fully literate.\n- **Latex.** The Rubber Board sits here: see [[kerala-rubber]].\n- **Lakes.** Kumarakom, on Vembanad, lies just to the west: see [[kerala-tourism]].\n\nIt is a heartland of the Syrian Christians: see [[syrian-christian-food]] and [[kerala-congress-parties]]. [[vaikom-satyagraha|Vaikom]] is in the district.\n\nIn the survey of 2015–16 it was the first Indian district where no one counted as poor by NITI Aayog's measure.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-congress-parties",
+    "kerala-rubber",
+    "oommen-chandy"
+   ]
+  },
+  {
+   "id": "kozhikode",
+   "path": "content/economy-development/cities/kerala/kozhikode.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Kozhikode",
+   "type": "city",
+   "summary": "City of the Zamorins, of halwa, songs and books.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "zamorins",
+    "malabar-food",
+    "vaikom-muhammad-basheer"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Old spice port, Mappila food, UNESCO City of Literature"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — Local body results 2025",
+     "url": "https://www.onmanorama.com/news/kerala/2025/12/13/kerala-local-body-election-results-ldf-udf-nda-live.html"
+    },
+    {
+     "title": "Wikipedia — Kozhikode",
+     "url": "https://en.wikipedia.org/wiki/Kozhikode"
+    },
+    {
+     "title": "Wikipedia — Uru (boat)",
+     "url": "https://en.wikipedia.org/wiki/Uru_(boat)"
+    },
+    {
+     "title": "Wikipedia — 2018 Nipah virus outbreak in Kerala",
+     "url": "https://en.wikipedia.org/wiki/2018_Nipah_virus_outbreak_in_Kerala"
+    }
+   ],
+   "body": "Europeans called it Calicut, and named *calico* cloth after it. Under the [[zamorins]] merchants from Arabia and China traded here. Vasco da Gama landed nearby in 1498: see [[portuguese-in-kerala]].\n\nIn **2023** UNESCO named it India's first **City of Literature**. [[vaikom-muhammad-basheer]] settled at Beypore nearby, and [[m-t-vasudevan-nair]] died in the city.\n\nIts food is a reason to visit: see [[malabar-food]]. Sweet Meat Street, *Mittai Theruvu*, sells its halwa.\n\nAt **Beypore**, the port to the south, carpenters still build the **uru**, a great wooden ship, for buyers in the Gulf.\n\nAbout 6.1 lakh people lived in the city limits (2011). It was the only big city that the Left kept in December 2025.\n",
+   "linked_from": [
+    "kerala"
    ]
   },
   {
@@ -11266,6 +12118,52 @@
     "mysore-sandal-soap",
     "mysuru",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "kudumbashree",
+   "path": "content/economy-development/programmes/kerala/kudumbashree.md",
+   "theme": "economy-development",
+   "folder": "programmes/kerala",
+   "title": "Kudumbashree",
+   "type": "programme",
+   "summary": "Forty-eight lakh women in three lakh neighbourhood groups.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "women",
+    "welfare"
+   ],
+   "related": [
+    "kerala-local-government",
+    "kerala-model"
+   ],
+   "start": 1998,
+   "end": null,
+   "facts": {
+    "Started": "17 May 1998",
+    "Members": "About 48 lakh women in 3.17 lakh groups"
+   },
+   "sources": [
+    {
+     "title": "Kudumbashree Mission — About us",
+     "url": "https://www.kudumbashree.org/pages/171"
+    },
+    {
+     "title": "Wikipedia — Kudumbashree",
+     "url": "https://en.wikipedia.org/wiki/Kudumbashree"
+    }
+   ],
+   "body": "The name means \"prosperity of the family\". Any adult woman may join, one from each family. Neighbourhood groups join into a ward society, and ward societies into one for the whole village or town.\n\nIt began in the years of the People's Plan, so each village body works with the [[kerala-local-government|council]]. The women run small businesses and farms. In the Covid years they ran kitchens and opened cheap canteens that sold a meal for ₹20.\n\nIn 2012 the Union government chose it to help other states set up the like.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "kerala-local-government"
    ]
   },
   {
@@ -11922,7 +12820,9 @@
    ],
    "body": "\"MT\" grew up in Kudallur, by the Bharathapuzha river, as the great matrilineal houses were falling apart: see [[marumakkathayam]].\n\n- **Naalukettu** (1958): a boy shut out of his family's great house grows up in its shadow\n- **Randamoozham** (\"The Second Turn\", 1984): the Mahabharata as **Bhima** lived it. He is strong, he is hurt, and he waits his turn for everything\n\nHe also wrote films that gave Malayalam cinema its serious voice, and directed *Nirmalyam*, about a temple oracle whom the village no longer needs.\n\nHe won the Jnanpith Award in 1995. He died on Christmas Day 2024.\n",
    "linked_from": [
+    "kozhikode",
     "malayalam",
+    "malayalam-cinema",
     "vaikom-muhammad-basheer"
    ]
   },
@@ -12396,7 +13296,61 @@
     "kerala",
     "kerala-freedom-struggle",
     "kerala-history",
-    "kumaran-asan"
+    "kumaran-asan",
+    "malappuram"
+   ]
+  },
+  {
+   "id": "malappuram",
+   "path": "content/economy-development/cities/kerala/malappuram.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Malappuram",
+   "type": "city",
+   "summary": "The most peopled district: football, faith and Gulf money.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "indian-union-muslim-league",
+    "malabar-rebellion-1921",
+    "gulf-migration"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Muslim League, football, Ayurveda at Kottakkal, Calicut University"
+   },
+   "sources": [
+    {
+     "title": "The South First — The call to divide Malappuram",
+     "url": "https://thesouthfirst.com/kerala/old-demand-new-politics-call-for-bifurcating-malappuram-grows-louder/"
+    },
+    {
+     "title": "Wikipedia — Malappuram",
+     "url": "https://en.wikipedia.org/wiki/Malappuram"
+    },
+    {
+     "title": "Wikipedia — Malappuram district",
+     "url": "https://en.wikipedia.org/wiki/Malappuram_district"
+    },
+    {
+     "title": "Wikipedia — Arya Vaidya Sala",
+     "url": "https://en.wikipedia.org/wiki/Arya_Vaidya_Sala"
+    }
+   ],
+   "body": "About 13 in every 100 people of the state live in this one district. Most are Muslim. It was made on 16 June **1969** after a fierce debate. Opponents, [[kerala-freedom-struggle|K. Kelappan]] among them, did not want a district with a Muslim majority. Some still paint it in communal colours.\n\nMany families live on money from the Gulf: see [[gulf-migration]]. It now has four universities, among them Calicut.\n\n- **Football.** The district is known for it, with eight major grounds.\n- **Ayurveda.** P.S. Varier opened the **Arya Vaidya Sala** at Kottakkal in 1902.\n- **Letters.** [[ezhuthachan]] is remembered at Tirur, and Ponnani was an old seat of Islamic learning.\n- **Memory.** Much of the [[malabar-rebellion-1921]] took place here.\n\nPolitics: see [[indian-union-muslim-league]].\n",
+   "linked_from": [
+    "indian-union-muslim-league",
+    "kerala"
    ]
   },
   {
@@ -12470,6 +13424,72 @@
     "m-t-vasudevan-nair",
     "madhava",
     "vaikom-muhammad-basheer"
+   ]
+  },
+  {
+   "id": "malayalam-cinema",
+   "path": "content/economy-development/industries/kerala/malayalam-cinema.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Malayalam cinema",
+   "type": "industry",
+   "summary": "Small budgets, good stories and a hard look in the mirror.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "film",
+    "arts"
+   ],
+   "related": [
+    "hema-committee",
+    "m-t-vasudevan-nair",
+    "k-j-yesudas"
+   ],
+   "start": 1930,
+   "end": null,
+   "facts": {
+    "First film": "Vigathakumaran, 23 October 1930",
+    "Screens": "777 (2024)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. T. Vasudevan Nair",
+     "url": "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair"
+    },
+    {
+     "title": "Wikipedia — J. C. Daniel",
+     "url": "https://en.wikipedia.org/wiki/J._C._Daniel"
+    },
+    {
+     "title": "Wikipedia — Malayalam cinema",
+     "url": "https://en.wikipedia.org/wiki/Malayalam_cinema"
+    },
+    {
+     "title": "Wikipedia — P. K. Rosy",
+     "url": "https://en.wikipedia.org/wiki/P._K._Rosy"
+    },
+    {
+     "title": "Wikipedia — Elippathayam",
+     "url": "https://en.wikipedia.org/wiki/Elippathayam"
+    },
+    {
+     "title": "Wikipedia — Lokah Chapter 1: Chandra",
+     "url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra"
+    },
+    {
+     "title": "Wikipedia — 2018 (film)",
+     "url": "https://en.wikipedia.org/wiki/2018_(film)"
+    }
+   ],
+   "body": "It is known across India for stories about ordinary people, told without much fuss.\n\n## It began with a wound\n**J.C. Daniel** made the first film, *Vigathakumaran*, shown at Thiruvananthapuram in 1930. His heroine, **P.K. Rosy**, was a Dalit woman playing a Nair. Upper-caste men in the audience rioted, and her house was burned. She fled to Tamil Nadu and lived under another name. The state's highest film award is now named after Daniel.\n\n## Films to start with\n| Film | Why |\n|---|---|\n| *Neelakuyil* (1954) | Caste and a child left behind; won a national medal |\n| *Chemmeen* (1965) | Love in a fishing village; first southern film to win India's top award |\n| *Elippathayam* (1982) | Adoor Gopalakrishnan's landlord, trapped like a rat as his world ends |\n| *2018* (2023) | The [[kerala-floods-and-landslides|great flood]], and neighbours saving one another |\n| *Lokah* (2025) | A woman superhero out of Kerala legend; first Malayalam film to earn ₹300 crore |\n\n**Mammootty** and **Mohanlal** are its two great stars. Writers matter as much: [[m-t-vasudevan-nair]] wrote 54 scripts. Its best-loved voice is [[k-j-yesudas]].\n\nWhat women in the industry faced: see [[hema-committee]].\n",
+   "linked_from": [
+    "hema-committee",
+    "kerala"
    ]
   },
   {
@@ -12722,9 +13742,11 @@
    "body": "Arab sailors waited here for the wind to turn, and some married and stayed. The **Mappila** Muslims come from that meeting. So does the food.\n\n- **Thalassery biryani.** Made with short, scented *kaima* rice, not basmati, and layered with meat and fried onions.\n- **Pathiri.** A thin, white rice bread. The name may come from Arabic *fateer*. It is eaten when the Ramadan fast ends each evening.\n- **Arikkadukka.** Mussels stuffed with rice and coconut, steamed and fried.\n- **Unnakkaya.** Ripe plantain filled with cashews, raisins and sugar, and fried.\n- **Muttamala.** \"Egg garland\", a sweet made of eggs.\n- **Kuzhi mandi.** Rice and meat cooked in a pit, a newer arrival from Yemen by way of the Gulf.\n\nCompare [[ambur-biryani]] and [[mangalorean-food]].\n",
    "linked_from": [
     "gulf-migration",
+    "indian-union-muslim-league",
     "kerala",
     "kerala-festivals",
-    "kerala-food"
+    "kerala-food",
+    "kozhikode"
    ]
   },
   {
@@ -12939,6 +13961,7 @@
    "body": "In many families of Keralam descent ran through women. A child belonged to the mother's house, the **tharavad**. Property passed from a man to his sister's children. The word means just that: *marumakkal*, sister's children.\n\nThe eldest man, the **karanavar**, ran the house and its land. His own sons did not inherit from him.\n\nKings followed it too: [[travancore]]'s throne went to the king's nephew. So did the **Arakkal** family of Kannur, the only Muslim royal house here, where women also ruled, as *Beevi*.\n\n## Was it women's rule?\nNot quite. The family line ran through women, but the eldest man held the property.\n\n## The end\nBy the late 1800s money and law were changing, and many great houses were falling to debt and quarrels. Laws of the 1920s and 1930s let people take out their shares. The state abolished the system in **1975**.\n\nTraces remain. Many still carry the mother's house name: Chief Minister V.D. Satheesan is one.\n\nCoastal Karnataka has a like custom, *aliyasantana*: see [[tulu]].\n",
    "linked_from": [
     "kamala-das",
+    "kannur",
     "kerala-history",
     "m-t-vasudevan-nair"
    ]
@@ -13341,6 +14364,57 @@
    ]
   },
   {
+   "id": "munnar",
+   "path": "content/economy-development/cities/kerala/munnar.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Munnar",
+   "type": "city",
+   "summary": "Three rivers, tea to the skyline and a flower that blooms every twelve years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "munnar-tea",
+    "kerala-tourism",
+    "v-s-achuthanandan"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Tea, neelakurinji, Nilgiri tahr, land disputes"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Munnar",
+     "url": "https://en.wikipedia.org/wiki/Munnar"
+    },
+    {
+     "title": "Wikipedia — Neelakurinji",
+     "url": "https://en.wikipedia.org/wiki/Strobilanthes_kunthiana"
+    },
+    {
+     "title": "Wikipedia — V. S. Achuthanandan",
+     "url": "https://en.wikipedia.org/wiki/V._S._Achuthanandan"
+    }
+   ],
+   "body": "The name means \"three rivers\". British planters cleared the forest in the 1880s: see [[munnar-tea]] for those who work there.\n\nIn **Eravikulam** National Park lives the Nilgiri tahr, a wild mountain goat. The hills turn blue when the **neelakurinji** flowers, once in twelve years. The last great bloom was in 2018, so the next is due in 2030.\n\n## Who owns the hills?\nResorts have gone up on land that the state says is its own. In 2007 [[v-s-achuthanandan]] sent in bulldozers. In 2014 the High Court found many of the demolitions unlawful, and told the state to pay the owners.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-tourism",
+    "munnar-tea",
+    "v-s-achuthanandan"
+   ]
+  },
+  {
    "id": "murugan-six-abodes",
    "path": "content/traditions/faith/tamil-nadu/murugan-six-abodes.md",
    "theme": "traditions",
@@ -13499,6 +14573,8 @@
     "chera-perumals",
     "kerala",
     "kerala-history",
+    "kochi",
+    "munnar-tea",
     "portuguese-in-kerala"
    ]
   },
@@ -14177,6 +15253,56 @@
    ]
   },
   {
+   "id": "oommen-chandy",
+   "path": "content/people/kerala/oommen-chandy.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Oommen Chandy",
+   "type": "person",
+   "summary": "The Chief Minister who sat in public and heard people's troubles one by one.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "vizhinjam-port",
+    "kottayam"
+   ],
+   "start": 1943,
+   "end": 2023,
+   "facts": {
+    "Lived": "31 October 1943 – 18 July 2023",
+    "Office": "Chief Minister 2004–2006 and 2011–2016"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Oommen Chandy",
+     "url": "https://en.wikipedia.org/wiki/Oommen_Chandy"
+    },
+    {
+     "title": "Wikipedia — 2013 Kerala solar panel scam",
+     "url": "https://en.wikipedia.org/wiki/2013_Kerala_solar_panel_scam"
+    },
+    {
+     "title": "PRS — Kerala Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+    }
+   ],
+   "body": "He won **Puthuppally**, near Kottayam, in 1970 and held it until he died, longer than anyone has sat in this Assembly.\n\nHis mark was the **mass contact programme**. He met crowds of people himself and settled their complaints on the spot. In 2013 it won a United Nations award for public service.\n\n[[vizhinjam-port|Vizhinjam port]], Kochi Metro and Kannur airport were taken forward in his time.\n\n## The solar case\nIn 2013 two people who sold false solar power schemes were found to have had links with his office. One of his personal staff was arrested. The Left demanded that he go. The High Court rejected the case against the government.\n\nHe died of throat cancer. In 2026 the new government named its health insurance plan after him.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-politics",
+    "vizhinjam-port"
+   ]
+  },
+  {
    "id": "ooty",
    "path": "content/economy-development/cities/tamil-nadu/ooty.md",
    "theme": "economy-development",
@@ -14338,6 +15464,63 @@
    "body": "She grew up at **Payyoli**, near Kozhikode.\n\nAt Los Angeles in **1984**, in the women's 400 metres hurdles, she came fourth in 55.42 seconds. The bronze went by **one hundredth of a second**.\n\nTwo years later in Seoul she won four gold medals and a silver at the Asian Games. Across her career she took four golds and seven silvers there.\n\nShe opened the Usha School of Athletics to train girls after her.\n\nSince 2022 she has been in the Rajya Sabha, named by the President, and president of the Indian Olympic Association.\n",
    "linked_from": [
     "kerala"
+   ]
+  },
+  {
+   "id": "palakkad",
+   "path": "content/economy-development/cities/kerala/palakkad.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Palakkad",
+   "type": "city",
+   "summary": "The gap in the mountains, rice fields and palmyra palms.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "silent-valley",
+    "plachimada",
+    "coimbatore"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Rice, the Palakkad Gap, Tipu's fort, factories at Kanjikode"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Attappadi",
+     "url": "https://en.wikipedia.org/wiki/Attappadi"
+    },
+    {
+     "title": "Wikipedia — Palakkad",
+     "url": "https://en.wikipedia.org/wiki/Palakkad"
+    },
+    {
+     "title": "Wikipedia — Palakkad Gap",
+     "url": "https://en.wikipedia.org/wiki/Palakkad_Gap"
+    },
+    {
+     "title": "Wikipedia — Palakkad Fort",
+     "url": "https://en.wikipedia.org/wiki/Palakkad_Fort"
+    },
+    {
+     "title": "Wikipedia — Kanjikode",
+     "url": "https://en.wikipedia.org/wiki/Kanjikode"
+    }
+   ],
+   "body": "The Western Ghats break here for about 32 kilometres. Through the gap come the road and railway to [[coimbatore]], hot dry wind from the plains, and once the army of Mysore. **Haider Ali** built the fort in 1766: see [[tipu-sultan]].\n\nWith [[alappuzha|Kuttanad]] it is the state's rice country. **Kanjikode**, on the road east, is its second-largest factory belt. An IIT opened nearby.\n\nIn the hills to the north are [[silent-valley]] and **Attappadi**, home of Irula, Muduga and Kurumba people. Children there died in 2026, some of them poorly fed: see [[kerala-government]].\n\n[[plachimada]], which took on Coca-Cola, is in this district.\n",
+   "linked_from": [
+    "kerala",
+    "plachimada"
    ]
   },
   {
@@ -14632,7 +15815,8 @@
    ],
    "body": "Kerala Varma was a prince of Kottayam in north Malabar. When Haidar Ali and then [[tipu-sultan]] took the land, other rajas fled south. He stayed and fought.\n\nThe English Company, which he had helped, then took Malabar for itself and let a relative of his collect taxes that farmers could not pay. From **1793** he stood with the farmers.\n\nHis strength was the forest of **Wayanad** and its people. **Kurichiya** archers under Thalakkal Chandu fought beside him. One of the officers sent against him was Arthur Wellesley, later the Duke of Wellington who beat Napoleon.\n\nOn **30 November 1805** he was cornered near Pulpally and died. British accounts say he was killed by their men. Folk memory says he swallowed a diamond rather than be caught.\n",
    "linked_from": [
-    "kerala-freedom-struggle"
+    "kerala-freedom-struggle",
+    "wayanad"
    ]
   },
   {
@@ -14770,6 +15954,115 @@
    ]
   },
   {
+   "id": "pinarayi-vijayan",
+   "path": "content/people/kerala/pinarayi-vijayan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "Pinarayi Vijayan",
+   "type": "person",
+   "summary": "A weaver for a year, a party boss for seventeen, Chief Minister for ten.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "v-s-achuthanandan",
+    "kerala-assembly-election-2026"
+   ],
+   "start": 1945,
+   "end": null,
+   "facts": {
+    "Lived": "Born 24 May 1945",
+    "Office": "Chief Minister 2016–2026; now Leader of the Opposition"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pinarayi Vijayan",
+     "url": "https://en.wikipedia.org/wiki/Pinarayi_Vijayan"
+    },
+    {
+     "title": "The South First — How CPI(M) lost Kerala: the party's own account (July 2026)",
+     "url": "https://thesouthfirst.com/kerala/how-cpim-lost-kerala-inside-the-partys-account-of-its-electoral-collapse/"
+    },
+    {
+     "title": "Onmanorama — ED questions Veena T again (25 June 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/06/25/veena-t-second-ed-questioning.html"
+    },
+    {
+     "title": "LiveLaw — Supreme Court adjourns the SNC-Lavalin case (2023)",
+     "url": "https://www.livelaw.in/news-updates/supreme-court-adjourns-hearing-in-snc-lavalin-case-241287"
+    }
+   ],
+   "body": "He was born at Pinarayi in Kannur, the village where the Communist Party here took shape at a conference in 1939. Of fourteen brothers and sisters, three lived. After school he worked a handloom for a year to go on studying.\n\nDuring the [[the-emergency|Emergency]] he was held for a year and a half and tortured by the police. Out of jail, he told the Assembly about it.\n\n## Party and power\nHe was state secretary of the [[cpi-m]] from 1998 to 2015, longer than anyone. His long quarrel with [[v-s-achuthanandan]] split the party into camps; in 2007 both were suspended from its top body.\n\nAs Chief Minister from 2016 he faced the [[kerala-floods-and-landslides|floods of 2018]], Nipah and Covid. In 2021 he became the first here to win again after a full term.\n\nAfter the defeat of 2026 the party's own review said that he had led the government well, but that the campaign had been built too much round one man.\n\n## Cases\n- **Lavalin.** A power deal he signed as minister in the 1990s was said to have cost the state ₹375 crore. Courts cleared him before trial; the High Court agreed in 2017. The CBI appealed to the Supreme Court. In the latest reports we found, from 2024, the appeal was still waiting.\n- **His daughter's firm.** Investigators say a mineral company paid it ₹2.78 crore for no real work. He calls the case political. She was questioned in June 2026. Nothing has been proved in court.\n",
+   "linked_from": [
+    "kannur",
+    "kerala",
+    "kerala-government",
+    "kerala-politics",
+    "v-s-achuthanandan"
+   ]
+  },
+  {
+   "id": "plachimada",
+   "path": "content/society/kerala/plachimada.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "Plachimada and Coca-Cola",
+   "type": "issue",
+   "summary": "A village whose wells went bad, and a bill never paid.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "environment",
+    "water",
+    "hard questions"
+   ],
+   "related": [
+    "palakkad",
+    "silent-valley",
+    "v-s-achuthanandan"
+   ],
+   "start": 2000,
+   "end": null,
+   "facts": {
+    "Where": "[[palakkad]] district",
+    "Plant": "Opened 2000, closed March 2004"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mayilamma",
+     "url": "https://en.wikipedia.org/wiki/Mayilamma"
+    },
+    {
+     "title": "Wikipedia — Plachimada Coca-Cola struggle",
+     "url": "https://en.wikipedia.org/wiki/Plachimada_Coca-Cola_struggle"
+    },
+    {
+     "title": "Down To Earth — Polluter didn't pay",
+     "url": "https://www.downtoearth.org.in/pollution/polluter-didn-t-pay-plachimada-awaits-compensation-from-coca-cola-2-decades-on-85357"
+    }
+   ],
+   "body": "In 2000 Coca-Cola's Indian company opened a bottling plant in a dry farming village, much of it Adivasi. It drew about five lakh litres of ground water a day.\n\nSoon people said that their wells were sinking and the water tasted foul. Waste from the plant had been given to farmers as manure. In 2002 they sat down at the gate. **Mayilamma**, an Adivasi woman, became a leader of the protest. In April 2003 the village council cancelled the licence, and in March 2004 the plant shut.\n\n## The bill\nA state committee put the damage at **₹216 crore**. In 2011 the Assembly passed a law, without a single vote against, to set up a tribunal. Delhi held it back, and in 2015 the President refused assent.\n\nThe company says that it followed the rules. By the latest reports we found nothing had been paid.\n",
+   "linked_from": [
+    "endosulfan-kasaragod",
+    "kerala",
+    "palakkad",
+    "v-s-achuthanandan"
+   ]
+  },
+  {
    "id": "pokhran-nuclear-tests",
    "path": "content/defence/programmes/pokhran-nuclear-tests.md",
    "theme": "defence",
@@ -14810,6 +16103,62 @@
    "linked_from": [
     "apj-abdul-kalam",
     "homi-bhabha"
+   ]
+  },
+  {
+   "id": "kannur-political-violence",
+   "path": "content/society/kerala/kannur-political-violence.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "Political killings in Kannur",
+   "type": "issue",
+   "summary": "Two party armies, one district and a count of the dead that both sides keep.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics",
+    "hard questions"
+   ],
+   "related": [
+    "kannur",
+    "kerala-politics",
+    "v-s-achuthanandan"
+   ],
+   "start": 1969,
+   "end": null,
+   "facts": {
+    "Dead": "About 216 between 1969 and May 2016, by one scholar's count",
+    "Where": "[[kannur]] district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. K. Rema",
+     "url": "https://en.wikipedia.org/wiki/K._K._Rema"
+    },
+    {
+     "title": "The News Minute — Kannur's trail of blood",
+     "url": "https://www.thenewsminute.com/kerala/kannur-s-trail-blood-how-every-major-party-kerala-has-history-political-violence-69636"
+    },
+    {
+     "title": "ThePrint — Inside Kerala's cycle of RSS–CPM killings",
+     "url": "https://theprint.in/politics/inside-kerala-cycle-rss-cpm-revenge-killings/30764"
+    },
+    {
+     "title": "Wikipedia — T. P. Chandrasekharan",
+     "url": "https://en.wikipedia.org/wiki/T._P._Chandrasekharan"
+    }
+   ],
+   "body": "Kannur is a stronghold of the [[cpi-m]]. It also has a strong RSS. For half a century men from both have killed one another.\n\n## How it began\nThe first killing is usually dated to 1969. Vadikkal Ramakrishnan, a Jana Sangh man, had backed a beedi (leaf cigarette) firm whose workers were in dispute with it. Communist leaders took the workers' side. He was murdered, and revenge followed revenge.\n\n## The count\n| Count | CPI(M) | RSS and BJP |\n|---|---|---|\n| T. Sasidharan, professor at Kannur, 1969–2016 | nearly 120 | 85 |\n| Police figures, 2000–2016 (69 dead) | 30 | 31 |\n\nCongress and other workers make up the rest. The BJP presents the violence as the Left's work alone. The Left says that it has lost more men. The figures show both sides killing.\n\n## When a party kills its own\nOn 4 May 2012 **T.P. Chandrasekharan**, who had left the CPI(M) to start his own party at Onchiyam, was hacked to death with more than fifty wounds. In 2014 a court convicted 12 men, three of them CPI(M) leaders. [[v-s-achuthanandan]] defied his party and went to see the widow, **K.K. Rema**. She won a seat in the Assembly in 2021.\n",
+   "linked_from": [
+    "kannur",
+    "kerala",
+    "kerala-politics",
+    "v-s-achuthanandan"
    ]
   },
   {
@@ -14878,6 +16227,87 @@
     "karnataka-economy",
     "karnataka-government",
     "karnataka-legislature"
+   ]
+  },
+  {
+   "id": "kerala-politics",
+   "path": "content/polity/concepts/kerala/kerala-politics.md",
+   "theme": "polity",
+   "folder": "concepts/kerala",
+   "title": "Politics in Keralam",
+   "type": "concept",
+   "summary": "Two fronts, strong communities, and voters who rarely let anyone settle in.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "politics"
+   ],
+   "related": [
+    "kerala-government",
+    "kerala-assembly-election-2026",
+    "kerala-local-government",
+    "kannur-political-violence"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "Wikipedia — C. Achutha Menon",
+     "url": "https://en.wikipedia.org/wiki/C._Achutha_Menon"
+    },
+    {
+     "title": "Wikipedia — Suresh Gopi",
+     "url": "https://en.wikipedia.org/wiki/Suresh_Gopi"
+    },
+    {
+     "title": "Wikipedia — List of chief ministers of Kerala",
+     "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Kerala"
+    },
+    {
+     "title": "Wikipedia — United Democratic Front (Kerala)",
+     "url": "https://en.wikipedia.org/wiki/United_Democratic_Front_(Kerala)"
+    },
+    {
+     "title": "Wikipedia — Left Democratic Front (Kerala)",
+     "url": "https://en.wikipedia.org/wiki/Left_Democratic_Front_(Kerala)"
+    },
+    {
+     "title": "The South First — How CPI(M) lost Kerala: the party's own account (July 2026)",
+     "url": "https://thesouthfirst.com/kerala/how-cpim-lost-kerala-inside-the-partys-account-of-its-electoral-collapse/"
+    },
+    {
+     "title": "Onmanorama — Local body results 2025",
+     "url": "https://www.onmanorama.com/news/kerala/2025/12/13/kerala-local-body-election-results-ldf-udf-nda-live.html"
+    },
+    {
+     "title": "Onmanorama — Keralam's political year in review (29 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/29/kerala-political-developments-2026-assembly-election-satheesan-controversies-sabarimala.html"
+    }
+   ],
+   "body": "Since 1980 power has passed between two alliances. No party governs alone.\n\n| Front | Led by | Main partners |\n|---|---|---|\n| **UDF** | [[indian-national-congress|Congress]] | [[indian-union-muslim-league|Muslim League]], some of the [[kerala-congress-parties|Kerala Congress]] groups |\n| **LDF** | [[cpi-m]] | CPI and smaller parties |\n| **NDA** | [[bjp]] | Smaller partners; three seats in 2026 |\n\n## How power moved\n| When | Who led |\n|---|---|\n| 1957–59 | [[ems-namboodiripad]]: see [[first-communist-government]] |\n| 1969–77 | [[c-achutha-menon]] of the CPI, with the Congress for most of it |\n| 1977–95 | [[k-karunakaran]], four times; [[a-k-antony]]; and E.K. Nayanar of the CPI(M), who held the post longest of all, nearly 11 years in three spells |\n| 2001–06 | Antony, then [[oommen-chandy]] |\n| 2006–11 | [[v-s-achuthanandan]] |\n| 2011–16 | Oommen Chandy |\n| 2016–26 | [[pinarayi-vijayan]], the first to win again after a full term |\n| 2026– | [[v-d-satheesan]] |\n\n## What shapes a vote\n- **Community.** The Muslim League is strong in the north, the Kerala Congress groups among Syrian Christians in the middle. The Nair Service Society and the SNDP speak for Nairs and Ezhavas: see [[kerala-renaissance]]. No community votes as one.\n- **Schools, hospitals, pensions.** Every government is judged on them: see [[kerala-model]].\n- **Delhi.** In 2024 the actor **Suresh Gopi** won Thrissur, the BJP's first Lok Sabha seat here.\n\n## Live questions\n- **Can the Left recover?** Its own review blamed a campaign built round one man, mistakes about religion and a party out of touch. For the first time since 1977 the CPI(M) governs no state. M.V. Govindan stayed on as state secretary.\n- **Will the BJP grow?** It runs the capital's city council since December 2025.\n- **Can the Congress keep its own house quiet?** See [[kerala-government]].\n",
+   "linked_from": [
+    "a-k-antony",
+    "c-achutha-menon",
+    "hema-committee",
+    "indian-union-muslim-league",
+    "k-k-shailaja",
+    "k-karunakaran",
+    "kannur-political-violence",
+    "kerala",
+    "kerala-congress-parties",
+    "kerala-local-government",
+    "oommen-chandy",
+    "pinarayi-vijayan",
+    "thrissur",
+    "v-d-satheesan",
+    "v-s-achuthanandan"
    ]
   },
   {
@@ -15139,8 +16569,11 @@
    ],
    "body": "War had brought hunger: over 21,000 people are said to have died in Cherthala alone. Then the chief minister of [[travancore]], C.P. Ramaswami Iyer, put forward an \"American model\", with power kept in his own hands and the kingdom apart from India.\n\nThe communists answered with a slogan: *American model into the Arabian Sea*. Workers struck, attacked a police camp at Punnapra, and dug in at Vayalar. Martial law came on **25 October**. Troops surrounded Vayalar and opened fire. At least 130 people died in firing on one day. Local people said that there were many more and that bodies were hidden.\n\nWithin a year C.P. was gone and Travancore had joined India.\n\nFor the Left this is sacred ground, with a memorial at Alappuzha. The future Chief Minister **V.S. Achuthanandan**, then 23, was arrested and tortured after it.\n",
    "linked_from": [
+    "alappuzha",
+    "kerala-coir",
     "kerala-freedom-struggle",
-    "kerala-history"
+    "kerala-history",
+    "v-s-achuthanandan"
    ]
   },
   {
@@ -15921,6 +17354,102 @@
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
     "tamil-nadu-communities"
+   ]
+  },
+  {
+   "id": "kerala-rubber",
+   "path": "content/economy-development/industries/kerala/kerala-rubber.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Rubber in Keralam",
+   "type": "industry",
+   "summary": "A farm crop of central Keralam that now has too few hands.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "farming"
+   ],
+   "related": [
+    "kottayam",
+    "kerala-economy",
+    "kerala-congress-parties"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Centre": "[[kottayam]], seat of the Rubber Board",
+    "Record price": "₹300 a kilo, 2 November 2026"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — Rubber touches ₹300 (3 November 2026)",
+     "url": "https://www.onmanorama.com/news/business/2026/11/03/rubber-prices-hit-all-time-high-of-300-per-kg-in-kerala.html"
+    },
+    {
+     "title": "Metro Vaartha / PTI — Rubber at ₹300, but relief remains elusive",
+     "url": "https://english.metrovaartha.com/news/kerala/rubber-at-rs-300-but-relief-remains-elusive-for-keralams-growers"
+    },
+    {
+     "title": "Wikipedia — Rubber Board",
+     "url": "https://en.wikipedia.org/wiki/Rubber_Board"
+    },
+    {
+     "title": "PRS — Kerala Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+    }
+   ],
+   "body": "Most of India's own rubber comes from here.\n\nTappers start at about three in the morning. Each makes a thin sloping cut in the bark and hangs a cup. White latex drips until the day grows warm. The cut must be exact, or the tree is hurt.\n\n## A record price, and little joy\nOn 2 November 2026 the price reached **₹300 a kilo** for the first time. Farmers said it was not enough:\n- skilled tappers are hard to find\n- rain and heat have changed, and one grower says an acre gives a third of what it did 15 years ago\n- fertiliser costs more\n\nFirms that make rubber goods say the opposite, that it now costs too much. Abroad it was selling at about ₹267.\n\nIn June 2026 the new government raised the price at which it steps in to help farmers from ₹200 to ₹250. The price of rubber can move votes: see [[kerala-congress-parties]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-congress-parties",
+    "kerala-economy",
+    "kottayam"
+   ]
+  },
+  {
+   "id": "nambi-narayanan",
+   "path": "content/people/kerala/nambi-narayanan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "S. Nambi Narayanan",
+   "type": "person",
+   "summary": "The rocket scientist accused of spying, and cleared.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "science"
+   ],
+   "related": [
+    "thumba",
+    "isro",
+    "k-karunakaran"
+   ],
+   "start": 1941,
+   "end": null,
+   "facts": {
+    "Lived": "Born 12 December 1941",
+    "Field": "Rocket engines"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — S. Nambi Narayanan",
+     "url": "https://en.wikipedia.org/wiki/S._Nambi_Narayanan"
+    }
+   ],
+   "body": "He worked on engines at [[thumba|ISRO's centre in Thiruvananthapuram]] and for a time was in charge of cryogenics, the very cold fuels that heavy rockets need.\n\nOn **30 November 1994** the state police arrested him. They said that he had sold rocket drawings through two women from the Maldives. He spent 50 days in jail.\n\nIn 1996 the CBI reported that there had been no spying. The Supreme Court stopped the state from opening the case again. In **2018** it awarded him ₹50 lakh. In 2019 he received the Padma Bhushan.\n\nThe case had already brought down a Chief Minister: see [[k-karunakaran]].\n",
+   "linked_from": [
+    "k-karunakaran",
+    "thumba"
    ]
   },
   {
@@ -17181,7 +18710,10 @@
    ],
    "body": "The state wanted a dam across the **Kunthi** river for electricity. It would have drowned over 8 square kilometres of untouched rain forest, home of the rare **lion-tailed macaque**.\n\nIn the 1970s scientists, school teachers and writers began to object. The **Kerala Sasthra Sahithya Parishad**, a movement to take science to the people, argued the case. The poet **Sugathakumari** led the campaign, and her *Ode to a Tree* opened its meetings. It was one of India's first great arguments over whether a forest can be worth more than power.\n\nThe project was dropped and a park made in 1980. It was formally opened in **1985**.\n\nThe question never went away. See [[kerala-floods-and-landslides]].\n",
    "linked_from": [
-    "kerala-floods-and-landslides"
+    "kerala-floods-and-landslides",
+    "palakkad",
+    "plachimada",
+    "wayanad"
    ]
   },
   {
@@ -17415,6 +18947,7 @@
    ],
    "body": "The **chundan vallam**, or snake boat, is over 100 feet long. Its stern rises like a cobra's hood. The first are said to have been built for war between small kingdoms of the rice country.\n\nAround a hundred or more men paddle to a boat song, the *vanchippattu*, at 80 to 100 strokes a minute. Each boat belongs to a village, which picks its best oarsmen.\n\n## Two kinds\n- **Nehru Trophy**, Alappuzha. In 1952 [[jawaharlal-nehru]] was met by snake boats and climbed into the winner. A trophy was given in his name. It is now the great race of the year.\n- **Aranmula.** Not a race so much as worship. Boats escort offerings to the temple of Krishna as Parthasarathy, and the rowers get a vast [[onam-sadya|sadya]].\n",
    "linked_from": [
+    "alappuzha",
     "kerala",
     "kerala-festivals",
     "onam"
@@ -18060,6 +19593,7 @@
    "linked_from": [
     "kerala",
     "kerala-food",
+    "kottayam",
     "portuguese-in-kerala"
    ]
   },
@@ -18855,6 +20389,125 @@
    ]
   },
   {
+   "id": "munnar-tea",
+   "path": "content/economy-development/industries/kerala/munnar-tea.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Tea, cardamom and pepper: the hill estates",
+   "type": "industry",
+   "summary": "Green slopes that everyone photographs, and the families who have picked them for four generations.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "farming",
+    "labour",
+    "women"
+   ],
+   "related": [
+    "munnar",
+    "kerala-economy",
+    "tamil-nadu-communities"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Daily wage": "₹546 from 1 April 2026",
+    "Where": "[[munnar]], Idukki and [[wayanad]]"
+   },
+   "sources": [
+    {
+     "title": "THIRST — April 2026 news update, on the Kerala wage rise",
+     "url": "https://thirst-tea.org/news/april-news-update-2026/"
+    },
+    {
+     "title": "Wikipedia — Munnar",
+     "url": "https://en.wikipedia.org/wiki/Munnar"
+    },
+    {
+     "title": "Wikipedia — 2015 Munnar Plantation strike",
+     "url": "https://en.wikipedia.org/wiki/2015_Munnar_Plantation_strike"
+    },
+    {
+     "title": "The South First — Munnar's Tamil tea workers (July 2026)",
+     "url": "https://thesouthfirst.com/kerala/nobodys-people-munnars-tamil-tea-workers-struggle-for-identity-and-dignity/"
+    },
+    {
+     "title": "The Statesman — Bengal tea workers compare their wage with Kerala's (2026)",
+     "url": "https://www.thestatesman.com/bengal/tea-workers-launch-protest-over-low-wages-compare-it-with-kerala-model-1503568755.html"
+    },
+    {
+     "title": "Wikipedia — Cardamom",
+     "url": "https://en.wikipedia.org/wiki/Cardamom"
+    },
+    {
+     "title": "Wikipedia — Black pepper",
+     "url": "https://en.wikipedia.org/wiki/Black_pepper"
+    }
+   ],
+   "body": "**Pepper** is native to these hills, and brought the world here: see [[muziris]]. **Cardamom** grows in the shade of the forest in Idukki, India's chief source of it. **Tea** came with British planters in the 1880s.\n\n## Who picks the tea\nPlanters brought Tamil workers, most of them Dalit, up from the plains. Their great-grandchildren still live in rows of company rooms. Few own land. At retirement the worker must leave the company's house. In 2026 families told reporters that the state had stopped renewing their caste certificates.\n\n## The women who walked out\nIn **September 2015** the biggest company at Munnar cut the yearly bonus from 20% to 10%. About 5,000 workers, most of them women, sat down in the road. They would not let the big unions or the men take over, saying that the unions had grown too close to the company. They named themselves **Pembilai Orumai**, \"women's unity\".\n\nAfter nine days of it the government called them to the table, in the front seats, and their demands on the bonus were met.\n\nThe wage was then about ₹232 a day. It is now ₹546, more than twice Bengal's.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "munnar"
+   ]
+  },
+  {
+   "id": "kerala-it",
+   "path": "content/economy-development/industries/kerala/kerala-it.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Technopark and the IT parks",
+   "type": "industry",
+   "summary": "India's first technology park came from a communist Chief Minister's visit to Apple.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "technology"
+   ],
+   "related": [
+    "thiruvananthapuram",
+    "kochi",
+    "it-services"
+   ],
+   "start": 1990,
+   "end": null,
+   "facts": {
+    "Technopark": "84,000 jobs; exports ₹17,092 crore (2025–26)",
+    "Infopark": "73,500 jobs (2025)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Technopark, Trivandrum",
+     "url": "https://en.wikipedia.org/wiki/Technopark,_Trivandrum"
+    },
+    {
+     "title": "Wikipedia — Infopark, Kochi",
+     "url": "https://en.wikipedia.org/wiki/Infopark,_Kochi"
+    },
+    {
+     "title": "IBEF — Kerala",
+     "url": "https://www.ibef.org/states/kerala"
+    }
+   ],
+   "body": "In 1989 **E.K. Nayanar**, Chief Minister and a veteran communist, went to see Apple in the United States. The next year he laid the foundation stone of **Technopark** at [[thiruvananthapuram]], the first park of its kind in India.\n\n| Park | Opened | Firms | Jobs |\n|---|---|---|---|\n| Technopark, Thiruvananthapuram | 1990 | 540 | 84,000 |\n| Infopark, [[kochi]] | 2004 | 584 | 73,500 |\n\nTechnopark's exports grew 17% in 2025–26. It is still small beside [[bengaluru]]. The aim set out in 2026 is five lakh jobs.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "kochi",
+    "thiruvananthapuram"
+   ]
+  },
+  {
    "id": "telangana",
    "path": "content/land-and-people/states/telangana.md",
    "theme": "land-and-people",
@@ -19453,6 +21106,7 @@
    "body": "| Community | Where they are strong | Known for |\n|---|---|---|\n| **Paraiyars** | North and centre | Dalit community, perhaps the state's largest; [[iyothee-thass]] |\n| **Pallars** (Devendrakula Velalar) | South | Dalit farming people of the wetlands |\n| **Arunthathiyars** | West | Dalit; many in leather and cleaning work. They have a share of their own within reservation |\n| **Vanniyars** | North | Farmers and labourers; won a \"most backward\" quota after protests in the 1980s |\n| **Thevars** (Kallar, Maravar, Agamudayar) | South and centre | Once chiefs and soldiers; see [[palaiyakkarar-wars]] |\n| **Gounders** | [[coimbatore]] and the west | Farmers who became mill and factory owners |\n| [[nadars]] | Far south | From palm climbers to shopkeepers |\n| [[nagarathars]] | Chettinad | Bankers to Asia |\n| [[tamil-fishing-coast|Paravars, Mukkuvars and Pattanavars]] | The coast | Fishing and pearls |\n| [[nilgiri-peoples]] | The Nilgiris | Todas, Kotas, Irulas and others |\n| **Tamil Muslims** | Ports, [[ambur-biryani|Ambur]], the delta | Rowthers, once horsemen; Marakkars, sea traders |\n\nScheduled Castes were about 20% of people in the 2011 census, and Scheduled Tribes just over 1%.\n\n## How it shapes life\nCaste still guides most marriages and many votes. The [[dravidian-movement]] fought Brahmin power and opened colleges and jobs to the middle castes: see [[reservation]]. Dalit writers say it did much less for those at the bottom: see [[caste-conflict-tamil-nadu]].\n\nA caste name tells you about history. It does not tell you what any one person thinks or does.\n",
    "linked_from": [
     "caste-conflict-tamil-nadu",
+    "munnar-tea",
     "tamil-nadu"
    ]
   },
@@ -19535,6 +21189,66 @@
    ]
   },
   {
+   "id": "kerala-economy",
+   "path": "content/economy-development/concepts/kerala/kerala-economy.md",
+   "theme": "economy-development",
+   "folder": "concepts/kerala",
+   "title": "The economy of Keralam",
+   "type": "concept",
+   "summary": "Good incomes, few factories, money from abroad and a government deep in debt.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "economy"
+   ],
+   "related": [
+    "kerala-model",
+    "gulf-migration",
+    "kerala-government"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Size": "₹16.29 lakh crore (projected, 2026–27)",
+    "Income per head": "₹3.46 lakh (2024–25; India ₹2.35 lakh)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muthoot Finance",
+     "url": "https://en.wikipedia.org/wiki/Muthoot_Finance"
+    },
+    {
+     "title": "PRS — Kerala Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+    },
+    {
+     "title": "Wikipedia — Economy of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Kerala"
+    },
+    {
+     "title": "IBEF — Kerala",
+     "url": "https://www.ibef.org/states/kerala"
+    }
+   ],
+   "body": "People here earn about half as much again as the average Indian. Yet the state makes little of what it uses.\n\n| Where it comes from (2024–25) | Share |\n|---|---|\n| Services: shops, travel, banks, health, schools, IT | 67% |\n| Industry and building | 24% |\n| Farming and fishing | 9% |\n\nMoney sent home from abroad came to ₹2.16 lakh crore in 2023–24, equal to 23% of the state's economy: see [[gulf-migration]].\n\n## What it is known for\n- **Old trades:** [[kerala-coir|coir]], [[kollam-cashew|cashew]], [[kerala-handlooms|handloom]], [[munnar-tea|tea and spices]], [[kerala-rubber|rubber]]. Most are shrinking.\n- **New ones:** [[kerala-it|IT]], [[kerala-tourism|tourism]], [[vizhinjam-port|the new port]], [[cochin-shipyard|ships]], and gold loans: Muthoot Finance, India's largest in that trade, is based in [[kochi]].\n- **Its own way of working:** [[kudumbashree|women's groups]] and [[kerala-cooperatives|co-operatives]].\n\n## The knot\nSalaries, pensions and interest take **72%** of the state's regular income. One rupee in five goes on interest alone. Little is left to build with.\n\nWhy so few factories? That is an old argument here, and this page needs good sources on it.\n",
+   "linked_from": [
+    "cochin-shipyard",
+    "kerala",
+    "kerala-coir",
+    "kerala-cooperatives",
+    "kerala-rubber",
+    "kerala-tourism",
+    "kollam-cashew",
+    "munnar-tea"
+   ]
+  },
+  {
    "id": "the-emergency",
    "path": "content/history/events/the-emergency.md",
    "theme": "history",
@@ -19566,10 +21280,14 @@
    ],
    "body": "On 25 June 1975, after the Allahabad High Court voided Indira Gandhi's election and amid a mass movement led by **Jayaprakash Narayan**, a national emergency was declared under Article 352. Elections were postponed, opposition leaders jailed, the press censored, and a forced sterilisation drive carried out. In the March 1977 election the Congress was defeated and the Janata Party formed India's first non-Congress government. The 44th Amendment (1978) made it much harder to declare an emergency again.\n",
    "linked_from": [
+    "a-k-antony",
     "b-s-yediyurappa",
+    "c-achutha-menon",
     "indian-national-congress",
+    "k-karunakaran",
     "m-k-stalin",
     "m-karunanidhi",
+    "pinarayi-vijayan",
     "republic-of-india",
     "shivaram-karanth",
     "tamil-nadu-politics"
@@ -19723,6 +21441,7 @@
     "kerala",
     "kerala-history",
     "kerala-model",
+    "kerala-politics",
     "kerala-women-judges",
     "kumaran-asan",
     "marumakkathayam",
@@ -19783,6 +21502,7 @@
     "kerala",
     "kerala-history",
     "kerala-model",
+    "kerala-politics",
     "punnapra-vayalar-1946"
    ]
   },
@@ -19835,8 +21555,67 @@
    ],
    "body": "Old Tamil poems have a word for this country: *neithal*, the seashore, whose mood is waiting for someone to come home.\n\n## Paravars\nPearl divers and boatmen around [[thoothukudi]]. In the 1530s, attacked by rivals at sea, their leaders sought Portuguese protection and were baptised in great numbers. **Francis Xavier** came to teach them in 1542. A prayer book in Tamil, made with the help of three Paravar men, was printed in Lisbon in **1554**, in Roman letters.\n\n## Others\n**Mukkuvars** live around Kanyakumari, and many are Catholic. **Pattanavars** fish the northern coast and have long governed themselves through their own councils.\n\n## Living with the sea\n- The tsunami of **26 December 2004** killed thousands on this coast.\n- Trawlers and small boats compete for fewer fish.\n- Men are often arrested across the strait: see [[palk-strait-fishermen]].\n",
    "linked_from": [
+    "kerala-fishing-coast",
     "tamil-nadu",
     "tamil-nadu-communities"
+   ]
+  },
+  {
+   "id": "kerala-fishing-coast",
+   "path": "content/society/kerala/kerala-fishing-coast.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "The fishing coast of Keralam",
+   "type": "issue",
+   "summary": "The people who saved others in the flood, and a shore under pressure.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "sea",
+    "labour"
+   ],
+   "related": [
+    "vizhinjam-port",
+    "kerala-floods-and-landslides",
+    "tamil-fishing-coast"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Coast": "Over 580 km"
+   },
+   "sources": [
+    {
+     "title": "IBEF — Kerala",
+     "url": "https://www.ibef.org/states/kerala"
+    },
+    {
+     "title": "Deccan Herald — Coastal strike against offshore mining (February 2025)",
+     "url": "https://www.deccanherald.com/india/kerala/fishermen-unions-to-hold-hartal-on-febraury-27-against-offshore-mining-in-kerala-3382688"
+    },
+    {
+     "title": "Marine Insight — Owners deposit ₹1,227 crore over MSC Elsa 3",
+     "url": "https://www.marineinsight.com/msc-elsa-iii-owners-deposit-inr-1227-crore-in-kerala-high-court-sister-vessel-released/"
+    },
+    {
+     "title": "Safety4Sea — Compensation talks over MSC Elsa 3 may resume",
+     "url": "https://safety4sea.com/kerala-high-court-allows-compensation-talks-over-msc-elsa-3-sinking-to-resume/"
+    },
+    {
+     "title": "Wikipedia — Vizhinjam International Seaport",
+     "url": "https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport_Thiruvananthapuram"
+    }
+   ],
+   "body": "Fishing villages line almost the whole coast. In the [[kerala-floods-and-landslides|flood of 2018]] they came with 669 boats to save people. They have gained less than others from the state's progress: see [[kerala-model]].\n\n## What they face\n- **The sea is taking the land.** Families have lost homes to it. At [[vizhinjam-port|Vizhinjam]] they blame the new harbour wall.\n- **A shipwreck.** On 25 May 2025 the container ship **MSC Elsa 3** sank off the coast with 643 containers. All 24 crew were saved. Oil and cargo went into the sea. The state asked for ₹9,531 crore, of which ₹526 crore was for what fishing families had lost. The High Court made the owners put up a guarantee of **₹1,227 crore**. It has since let talks on compensation go on, but any deal must come back to the court.\n- **Mining the seabed.** The Union government wants to auction sand off Kollam, one of the richest fishing grounds. In February 2025 the coast stopped work in protest. Both the Left government of the day and the Congress opposed the plan.\n",
+   "linked_from": [
+    "kerala",
+    "kollam",
+    "vizhinjam-port"
    ]
   },
   {
@@ -19944,7 +21723,11 @@
    ],
    "body": "## August 2018\nIt was the worst flood since 1924. More than 480 people died and about a million left their homes. The gates of 35 dams were opened, among them all five at Idukki.\n\nHelp came from the sea. Over **4,500 fishermen** came with 669 boats to pull people out.\n\nWas it only rain? An adviser to the High Court blamed bad handling of the dams. Studies by several institutes found that heavy rain and the way the dams were run both played a part.\n\n## 30 July 2024\nBefore dawn, after days of rain, a hillside in **Wayanad** came down on the villages of Mundakkai and Chooralmala. Reports count about 420 dead and over 100 missing.\n\nScientists point to heavier bursts of rain, cleared forest, and building on weak slopes. Papers of 2020 had already listed these villages as at risk.\n\nA new township is being built at Elstone estate. The first 178 houses were handed over in March 2026. Another 149 were due to be finished on 31 December, with keys in January.\n\n## The argument\nA panel led by the ecologist **Madhav Gadgil** had put all of Wayanad in the strictest zone and asked for a stop to new building and mining there. Only 32 resorts and villas were registered in the district; over 3,000 were on offer online. How much of the hills should be closed to building, and who pays for that, is still not settled.\n",
    "linked_from": [
-    "silent-valley"
+    "kerala-fishing-coast",
+    "malayalam-cinema",
+    "pinarayi-vijayan",
+    "silent-valley",
+    "wayanad"
    ]
   },
   {
@@ -20180,6 +21963,7 @@
    "body": "There were three governments to fight: the British in Malabar, and two kings who leaned on them.\n\n- **1721, Attingal.** People angry at the English Company's cheating over pepper killed about 150 of its men. It is often called the first organised rising against the English in India.\n- **1793–1805.** [[pazhassi-raja]] fights from the forests of Wayanad.\n- **1809.** **Velu Thampi**, chief minister of [[travancore]], calls the people to rise is beaten, and dies that year.\n- **1921.** [[malabar-rebellion-1921]].\n- **1930.** Volunteers, [[vaikom-muhammad-basheer]] among them, go to Malabar for the salt protest and are jailed. **K. Kelappan**, \"the Kerala Gandhi\", leads the Congress there.\n- **1938.** [[accamma-cherian]] walks at the head of 20,000 people to the king's palace.\n- **1941, Kayyur.** A policeman drowns while fleeing a peasant march. Four men are hanged for it on 29 March 1943.\n- **1946.** [[punnapra-vayalar-1946]].\n\nSee also [[mahatma-gandhi]] and [[vaikom-satyagraha]]: here the fight for freedom and the fight against caste were often one.\n",
    "linked_from": [
     "accamma-cherian",
+    "malappuram",
     "pazhassi-raja"
    ]
   },
@@ -20353,7 +22137,9 @@
    "body": "When oil money began to build cities in the 1970s, hundreds of thousands of Malayalis went to work in them.\n\n## In numbers (Kerala Migration Survey)\n| | 2018 | 2023 |\n|---|---|---|\n| People living abroad | 21 lakh | 22 lakh |\n| Came back | 12 lakh | 18 lakh |\n| Students abroad | 1.3 lakh | 2.5 lakh |\n| Money sent home in the year | ₹85,092 crore | ₹2.17 lakh crore |\n\n## What it did\nIt lifted whole villages out of poverty. In 2003 the money sent home was 1.74 times what the state government itself took in.\n\n## What it costs\nOn 12 June 2024 a fire in a building full of migrant workers in Kuwait killed 50 people. At least 23 were from here. The survey's author, S. Irudaya Rajan, wrote that the country looks at migrants' safety only when there is a disaster.\n\n## Now\nThe flow to the Gulf has levelled off. Without the rise in students, the number abroad would have fallen. Nine of the 14 districts had fewer people abroad than in 2018.\n",
    "linked_from": [
     "kerala",
-    "kerala-model"
+    "kerala-economy",
+    "kerala-model",
+    "malappuram"
    ]
   },
   {
@@ -20422,6 +22208,57 @@
    ]
   },
   {
+   "id": "kerala-congress-parties",
+   "path": "content/polity/parties/kerala-congress-parties.md",
+   "theme": "polity",
+   "folder": "parties",
+   "title": "The Kerala Congress parties",
+   "type": "party",
+   "summary": "The party of rubber farmers and central Travancore, famous for splitting.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "party"
+   ],
+   "related": [
+    "kerala-politics",
+    "kerala-rubber",
+    "kottayam"
+   ],
+   "start": 1964,
+   "end": null,
+   "facts": {
+    "Founded": "9 October 1964, Kottayam",
+    "Base": "Central Keralam, above all Syrian Christian farmers"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kerala Congress",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Congress"
+    },
+    {
+     "title": "Wikipedia — K. M. Mani",
+     "url": "https://en.wikipedia.org/wiki/K._M._Mani"
+    },
+    {
+     "title": "Wikipedia — 16th Kerala Assembly",
+     "url": "https://en.wikipedia.org/wiki/16th_Kerala_Assembly"
+    }
+   ],
+   "body": "In 1964 a group of Congress leaders under **K.M. George** walked out and founded a party at [[kottayam]]. Syrian Christians and Nairs of the south backed it. In 1965 it won 26 seats.\n\nThen it split, and split again. Groups are known by a letter or a leader, such as Kerala Congress (M) and Kerala Congress (Joseph). They have stood on both sides, often at the same time.\n\n## K.M. Mani\n**K.M. Mani** (1933–2019) held the seat of Pala from 1965 until he died, through thirteen elections. He served as Finance, Home, Revenue and Law Minister. He resigned in November 2015 over a claim that bar owners had paid him bribes. The case was still being looked into.\n\n## Why they matter\nThey speak for hill farmers: the price of [[kerala-rubber|rubber]] above all. In 2026 one Kerala Congress group has seven seats in the ruling front.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-politics",
+    "kerala-rubber",
+    "kottayam"
+   ]
+  },
+  {
    "id": "kerala-model",
    "path": "content/history/eras/kerala/kerala-model.md",
    "theme": "history",
@@ -20475,10 +22312,17 @@
    ],
    "body": "In the 1970s economists noticed something odd. Kerala was poor, yet its people lived long, could read and had small families, almost like those in rich countries.\n\n## How it happened\n- Kings, missionaries and caste reformers opened schools and hospitals early: see [[kerala-renaissance]].\n- **Land reform** after 1957 gave tenants rights.\n- Unions and parties made people ask for clinics, ration shops and teachers.\n- **1990:** a literacy drive in which two out of three volunteer teachers were educated women without jobs.\n- **1996:** about 35% of the state's plan money is handed to village and town councils.\n- **Kudumbashree**, from 1998, links some 48 lakh women in neighbourhood groups for saving, work and care.\n\nLife expectancy is about 77, and literacy 96% in a 2018 survey.\n\n## What it has not solved\n- **Jobs.** Educated people leave: see [[gulf-migration]].\n- **Women** study more but work for pay less than one would expect, and face violence at home.\n- **Those left out:** fishing families, Dalits and tribal people.\n- **Money.** The state's debt rose by 80% in five years: see [[kerala-government]].\n\nAdmirers say it shows that you need not be rich first. Critics say it lives on money earned elsewhere. Both can be true.\n",
    "linked_from": [
+    "c-achutha-menon",
     "ems-namboodiripad",
     "first-communist-government",
     "gouri-amma",
     "gulf-migration",
+    "k-k-shailaja",
+    "kerala-economy",
+    "kerala-fishing-coast",
+    "kerala-local-government",
+    "kerala-politics",
+    "kudumbashree",
     "silent-valley"
    ]
   },
@@ -21043,6 +22887,8 @@
    "linked_from": [
     "kerala",
     "kerala-history",
+    "kochi",
+    "kozhikode",
     "zamorins"
    ]
   },
@@ -21385,9 +23231,11 @@
    ],
    "body": "| Village | Who came, and why | Known for |\n|---|---|---|\n| **Balaramapuram**, south | Weavers from Nagercoil, called by a Travancore king around 1800 | Pit looms, pure gold borders |\n| **Chendamangalam**, near Kochi | Devanga weavers settled in the 16th century by the Paliam family, ministers of Kochi | Fine, light cloth |\n| **Kuthampully**, Thrissur | Devangas from Mysore, who still speak [[kannada]] at home | Sarees with woven figures in the border |\n| **Kannur**, north | An old handloom centre | Curtains and furnishing cloth for export |\n\n## After the flood\nIn August 2018 the great floods ruined looms and Onam stock at Chendamangalam. Volunteers washed the spoiled cloth and made it into small dolls called **Chekutty**, sold to help the weavers start again.\n",
    "linked_from": [
+    "kannur",
     "kasavu-saree",
     "kerala",
     "kerala-clothing",
+    "kerala-economy",
     "kerala-floods-and-landslides"
    ]
   },
@@ -21443,6 +23291,7 @@
    "linked_from": [
     "chera-perumals",
     "kerala-history",
+    "kozhikode",
     "portuguese-in-kerala"
    ]
   },
@@ -21490,6 +23339,7 @@
    ],
    "body": "It is not a show. The performer fasts and prays. Before a shrine, his face is painted for hours and a great headdress is set on him. From then he *is* the god. He dances, sometimes through fire, blesses people and hears their troubles.\n\nThere are about 400 theyyams: mother goddesses, serpents, ancestors, and men and women wrongly killed.\n\n## Turned upside down\nThe performers come from communities such as the **Vannan** and **Malayan**, and Pulayar, long treated as low in caste. While the god is in them, landlords and high castes bow and ask for blessing.\n\nOne theyyam, **Pottan**, tells of a low-caste man who stood in the way of the philosopher [[adi-shankaracharya|Shankara]] on a road. Told to move aside so as not to pollute him, he asks why, and argues against caste itself.\n\n## Muthappan\nThe best loved. He is a hunter god who drinks toddy and eats fish, with dogs always near. His shrines turn no one away, whatever their caste or faith.\n\nIts close relation over the border is [[daiva-kola]].\n",
    "linked_from": [
+    "kannur",
     "kerala",
     "kerala-festivals",
     "kerala-goddess-festivals"
@@ -21540,6 +23390,60 @@
     "tamil-nadu",
     "v-o-chidambaram-pillai",
     "virundhu"
+   ]
+  },
+  {
+   "id": "thiruvananthapuram",
+   "path": "content/economy-development/cities/kerala/thiruvananthapuram.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Thiruvananthapuram",
+   "type": "city",
+   "summary": "A capital on low hills: a sleeping god, a secretariat and rockets.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "travancore",
+    "thumba",
+    "vizhinjam-port",
+    "attukal-pongala"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Padmanabhaswamy temple, government, ISRO, Technopark"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thiruvananthapuram",
+     "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram"
+    },
+    {
+     "title": "Wikipedia — Padmanabhaswamy Temple",
+     "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+    },
+    {
+     "title": "Wikipedia — V. V. Rajesh",
+     "url": "https://en.wikipedia.org/wiki/V._V._Rajesh"
+    }
+   ],
+   "body": "The name means the town of the holy Ananta, the serpent on whom Vishnu sleeps. That image lies in the **Padmanabhaswamy temple**. In 1750 the king of [[travancore]] gave his kingdom to the god and ruled as his servant.\n\nIn 2011 court-appointed inspectors opened vaults under the temple and found gold and jewels worth a fortune. One vault is still shut. Since 2020 a committee set up by the Supreme Court runs it, with a member from the old royal family.\n\n## What people do\nGovernment is the main trade. [[thumba|Rockets]] are designed here and [[kerala-it|software]] written. [[vizhinjam-port|The new port]] is 14 km away.\n\nIn the city limits lived 9.6 lakh people in 2011. Since December 2025 the city has had a [[bjp]] mayor, **V.V. Rajesh**, the first in the state.\n\nIn spring women fill the streets with cooking fires for [[attukal-pongala]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-it",
+    "kerala-local-government",
+    "kerala-tourism",
+    "thumba",
+    "vizhinjam-port"
    ]
   },
   {
@@ -21595,6 +23499,62 @@
    ]
   },
   {
+   "id": "thrissur",
+   "path": "content/economy-development/cities/kerala/thrissur.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Thrissur",
+   "type": "city",
+   "summary": "A round town about a temple: drums, gold and banks.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city"
+   ],
+   "related": [
+    "thrissur-pooram",
+    "kerala-politics"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Thrissur Pooram, arts academies, gold, banks"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thrissur",
+     "url": "https://en.wikipedia.org/wiki/Thrissur"
+    },
+    {
+     "title": "Wikipedia — Sakthan Thampuran",
+     "url": "https://en.wikipedia.org/wiki/Sakthan_Thampuran"
+    },
+    {
+     "title": "Wikipedia — Kalyan Jewellers",
+     "url": "https://en.wikipedia.org/wiki/Kalyan_Jewellers"
+    },
+    {
+     "title": "Wikipedia — South Indian Bank",
+     "url": "https://en.wikipedia.org/wiki/South_Indian_Bank"
+    },
+    {
+     "title": "Wikipedia — Suresh Gopi",
+     "url": "https://en.wikipedia.org/wiki/Suresh_Gopi"
+    }
+   ],
+   "body": "The **Vadakkunnathan** temple stands on a low hill. A wide green surrounds it, and the town goes round the green. **Sakthan Thampuran**, a ruler of Cochin about 1800, laid it out so and began the [[thrissur-pooram]].\n\nIt is called the cultural capital. The state academies of literature, of music and drama, and of art are here. Kerala Kalamandalam, the school of Kathakali, is in the district.\n\nIt is also a money town. South Indian Bank, CSB Bank and Dhanlaxmi Bank have their head offices here. Kalyan Jewellers began with one shop in 1993 and had more than 500 by 2026.\n\nIn 2024 Thrissur gave the [[bjp]] its first Lok Sabha seat in the state.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-tourism"
+   ]
+  },
+  {
    "id": "thrissur-pooram",
    "path": "content/traditions/festivals/kerala/thrissur-pooram.md",
    "theme": "traditions",
@@ -21642,7 +23602,55 @@
    "body": "In 1796 rain made the temples of Thrissur late for a festival at Arattupuzha, and they were turned away. **Sakthan Thampuran**, ruler of Kochi, told them to hold their own. It outgrew the first.\n\n## The two sides\n**Paramekkavu** and **Thiruvambady**, both temples in the town, each bring a line of fifteen elephants to the Vadakkunnathan temple of Shiva. Other temples join in.\n\n- **Ilanjithara Melam.** Drums, trumpets, pipes and cymbals play together inside the temple from two in the afternoon.\n- **Kudamattam.** Men on the elephants change bright umbrellas in quick turns. Each side tries to surprise the other.\n- **Fireworks.** Before dawn, loud enough to feel in the chest.\n\n## 2026\nOn **21 April 2026** a unit making fireworks for the festival blew up at Mundathikode, and **15 people died**. The Pooram was held five days later with no fireworks, and the umbrellas were cut to about twenty minutes.\n\nThe danger is not new. Some ask whether the fireworks should come back at all. Others say safer rules are the answer. Compare [[sivakasi-fireworks]].\n",
    "linked_from": [
     "kerala",
-    "kerala-festivals"
+    "kerala-festivals",
+    "thrissur"
+   ]
+  },
+  {
+   "id": "thumba",
+   "path": "content/economy-development/organisations/thumba.md",
+   "theme": "economy-development",
+   "folder": "organisations",
+   "title": "Thumba: where India's space story began",
+   "type": "organisation",
+   "summary": "A fishing village, a church and a small rocket.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "science",
+    "space"
+   ],
+   "related": [
+    "isro",
+    "thiruvananthapuram",
+    "nambi-narayanan"
+   ],
+   "start": 1963,
+   "end": null,
+   "facts": {
+    "First launch": "21 November 1963",
+    "Now": "Vikram Sarabhai Space Centre, ISRO"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thumba Equatorial Rocket Launching Station",
+     "url": "https://en.wikipedia.org/wiki/Thumba_Equatorial_Rocket_Launching_Station"
+    },
+    {
+     "title": "Wikipedia — Vikram Sarabhai Space Centre",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai_Space_Centre"
+    }
+   ],
+   "body": "The earth's magnetic equator passes close to this beach, north of [[thiruvananthapuram]]. Scientists studying the upper air wanted to launch from just there. But it had a fishing village and a church.\n\n**Vikram Sarabhai** and his colleagues went to the bishop, **Peter Bernard Pereira**. He gave up the prayer hall and his own room. Some 600 acres came from the people of the shore. The first rockets were put together in an old school building beside it, now a space museum.\n\nOn **21 November 1963** a small American-made rocket went up. From that beach grew [[isro]]. The centre, named after Sarabhai, still designs India's rockets.\n",
+   "linked_from": [
+    "kerala",
+    "nambi-narayanan",
+    "thiruvananthapuram"
    ]
   },
   {
@@ -21686,6 +23694,7 @@
    ],
    "body": "His name means \"father of letters\", or simply schoolmaster. Little is sure about his life. He was not a Brahmin, and is linked with **Tirur**, in today's Malappuram.\n\nHis **Adhyatma Ramayanam** retells the story of Rama as a song sung by a parrot. It went from house to house, and in the rainy month of Karkidakam it is read aloud in many Hindu homes to this day.\n\nTwo things changed with him. Sanskrit stories were no longer a secret of the few. And the fuller alphabet he used took the place of the old thirty-letter script. He is called the father of modern [[malayalam]].\n\nThe highest prize of the state for writers carries his name.\n",
    "linked_from": [
+    "malappuram",
     "malayalam"
    ]
   },
@@ -21761,6 +23770,7 @@
     "karnataka-politics",
     "kerala-history",
     "mysore-kingdom",
+    "palakkad",
     "pazhassi-raja",
     "sringeri",
     "vellore",
@@ -22019,6 +24029,61 @@
    ]
   },
   {
+   "id": "kerala-tourism",
+   "path": "content/economy-development/industries/kerala/kerala-tourism.md",
+   "theme": "economy-development",
+   "folder": "industries/kerala",
+   "title": "Tourism in Keralam",
+   "type": "industry",
+   "summary": "How \"God's Own Country\" sold quiet water, green hills and oil massage to the world.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "travel"
+   ],
+   "related": [
+    "alappuzha",
+    "munnar",
+    "kerala-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Visitors in 2025": "2.59 crore: 2.51 crore Indian, 8.2 lakh foreign"
+   },
+   "sources": [
+    {
+     "title": "Channel I'M — Record arrivals in 2025 (February 2026)",
+     "url": "https://en.channeliam.com/2026/02/17/kerala-record-tourist-arrivals/"
+    },
+    {
+     "title": "Wikipedia — Tourism in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Tourism_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Kerala backwaters",
+     "url": "https://en.wikipedia.org/wiki/Kerala_backwaters"
+    },
+    {
+     "title": "Wikipedia — Kumarakom",
+     "url": "https://en.wikipedia.org/wiki/Kumarakom"
+    }
+   ],
+   "body": "The slogan **\"God's Own Country\"** made one state a brand of its own. 2025 was a record year.\n\n| District | Indian visitors, 2025 |\n|---|---|\n| Idukki ([[munnar]]) | 46.8 lakh |\n| Ernakulam ([[kochi]]) | 44.3 lakh |\n| [[thiruvananthapuram]] | 43.8 lakh |\n| [[thrissur]] | 31.2 lakh |\n\nForeign visitors have still not come back to the numbers before Covid.\n\n## The houseboat\nThe *kettuvallam* was a rice barge with a roof of bamboo and palm. Fitted with bedrooms, it found a new trade. More than 2,000 now work the backwaters around [[alappuzha]]. Oil and smoke from their engines harm the water that people come to see.\n\n## Another way\nAt **Kumarakom** on Vembanad lake hotels buy food and services from the village. The plan won national and international awards.\n",
+   "linked_from": [
+    "alappuzha",
+    "kerala",
+    "kerala-economy",
+    "kottayam",
+    "munnar"
+   ]
+  },
+  {
    "id": "travancore",
    "path": "content/history/dynasties-and-empires/kerala/travancore.md",
    "theme": "history",
@@ -22076,6 +24141,7 @@
    "body": "**Marthanda Varma** became king of little Venad in 1729. He broke the power of the great Nair lords, took over his neighbours one by one, and made pepper a royal monopoly. At [[colachel-1741|Colachel]] he beat the Dutch.\n\nIn **January 1750** he laid his kingdom before the god Padmanabha, a form of [[vishnu]], and from then on ruled as the god's servant. Every king after him did the same.\n\n## Later rulers\n- **Velu Thampi**, chief minister, rose against the English Company and died in 1809.\n- **Swathi Thirunal**, a king who composed over 400 songs, opened an English school and an observatory before he died at 33.\n- **Chithira Thirunal** opened the temples to all castes in 1936: see [[kerala-renaissance]].\n\n## The other side\nThis was also a land where low castes could not walk on many roads, and where Nadar women had to fight for the right to cover themselves: see [[nadars]].\n\n## Nearly a country\nIn **June 1947** the chief minister, **C.P. Ramaswami Iyer**, said that Travancore would be independent. On 25 July someone tried to kill him at a concert. He resigned and left. The king then agreed to join India.\n\nIn 1949 Travancore was joined with Kochi. Tamil-speaking [[kanyakumari]] went to Madras in 1956.\n",
    "linked_from": [
     "accamma-cherian",
+    "alappuzha",
     "ayyankali",
     "colachel-1741",
     "kerala",
@@ -22083,9 +24149,11 @@
     "kerala-history",
     "kerala-renaissance",
     "kerala-women-judges",
+    "kollam",
     "marumakkathayam",
     "punnapra-vayalar-1946",
-    "raja-ravi-varma"
+    "raja-ravi-varma",
+    "thiruvananthapuram"
    ]
   },
   {
@@ -22714,6 +24782,100 @@
    ]
   },
   {
+   "id": "v-d-satheesan",
+   "path": "content/people/kerala/v-d-satheesan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "V.D. Satheesan",
+   "type": "person",
+   "summary": "The Chief Minister who had never been a minister.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-government",
+    "kerala-assembly-election-2026",
+    "kerala-politics"
+   ],
+   "start": 1964,
+   "end": null,
+   "facts": {
+    "Lived": "Born 31 May 1964",
+    "Office": "Chief Minister since 18 May 2026"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — V. D. Satheesan",
+     "url": "https://en.wikipedia.org/wiki/V._D._Satheesan"
+    },
+    {
+     "title": "Onmanorama — Keralam's political year in review (29 December 2026)",
+     "url": "https://www.onmanorama.com/news/kerala/2026/12/29/kerala-political-developments-2026-assembly-election-satheesan-controversies-sabarimala.html"
+    }
+   ],
+   "body": "A lawyer who came up through the Congress student wing. He led the students' union of Mahatma Gandhi University in 1986–87.\n\nIn 1996 he stood for **Paravur**, a communist seat near Kochi, and lost by 1,116 votes. He won it in 2001 and has never lost it since.\n\nCongress governments passed him over for a ministry. After the defeat of 2021 the party made him Leader of the Opposition. In April 2026 he led the UDF to 102 of 140 seats. The Congress leadership took ten days to choose him over K.C. Venugopal and Ramesh Chennithala.\n\nWhat he has done since, and what he is criticised for: see [[kerala-government]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-government",
+    "kerala-politics"
+   ]
+  },
+  {
+   "id": "v-s-achuthanandan",
+   "path": "content/people/kerala/v-s-achuthanandan.md",
+   "theme": "people",
+   "folder": "kerala",
+   "title": "V.S. Achuthanandan",
+   "type": "person",
+   "summary": "Tailor's boy, coir worker, rebel in his own party, and for many the conscience of the Left.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics"
+   ],
+   "related": [
+    "kerala-politics",
+    "pinarayi-vijayan",
+    "punnapra-vayalar-1946"
+   ],
+   "start": 1923,
+   "end": 2025,
+   "facts": {
+    "Lived": "20 October 1923 – 21 July 2025",
+    "Office": "Chief Minister 2006–2011"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — V. S. Achuthanandan",
+     "url": "https://en.wikipedia.org/wiki/V._S._Achuthanandan"
+    }
+   ],
+   "body": "People just said **VS**. He lost his mother at four and his father at eleven, left school after the seventh standard, helped in his brother's tailoring shop, then twisted coir rope in a factory. There he began to organise the workers.\n\nAfter the rising at [[punnapra-vayalar-1946|Punnapra-Vayalar]] the police beat him until they thought him dead. Bayonets went through the soles of his feet.\n\nIn 1964 he was one of 32 leaders who walked out of the CPI to form the [[cpi-m]]. He outlived them all.\n\n## Against the current\nHe took up causes, often against his own party: grabbed land, big dams, a nuclear plant, [[plachimada]], [[endosulfan-kasaragod]], the killing of a rebel comrade in [[kannur-political-violence|2012]]. The party disciplined him again and again, and twice dropped him from its top body.\n\nHe became Chief Minister at 82, the oldest to take the post. In 2007 he sent bulldozers against resorts built on public land at [[munnar]]. The High Court later found many of the demolitions unlawful. He also put free software into the state's schools.\n\nWhen he died at 101, his last journey home to Alappuzha was held up by the crowds along the road.\n",
+   "linked_from": [
+    "alappuzha",
+    "endosulfan-kasaragod",
+    "kannur-political-violence",
+    "kerala",
+    "kerala-coir",
+    "kerala-politics",
+    "munnar",
+    "pinarayi-vijayan",
+    "plachimada"
+   ]
+  },
+  {
    "id": "vachana-sahitya",
    "path": "content/philosophy/texts/vachana-sahitya.md",
    "theme": "philosophy",
@@ -22802,6 +24964,7 @@
     "kamala-das",
     "kerala",
     "kerala-freedom-struggle",
+    "kozhikode",
     "malayalam"
    ]
   },
@@ -22852,7 +25015,8 @@
    "body": "Low castes could not enter the Shiva temple at Vaikom. They could not even use the public roads round it. **T.K. Madhavan**, a follower of [[narayana-guru]], took the matter to the Congress.\n\nEach day a few volunteers of different castes walked up to the barrier together, were stopped and were arrested. When the first leaders were in jail, [[periyar]] came from Tamil Nadu. His wife **Nagammai** led the women. Both were arrested.\n\n[[mahatma-gandhi|Gandhi]] came in March 1925 and argued with the Brahmins of the temple. A bargain followed: the roads on three sides were opened to all, and the eastern road stayed shut. New roads were built so that others would not come near.\n\nPeriyar and others called it a poor bargain. The east road and the temple itself opened only with the proclamation of **1936**.\n\nIt was one of the first organised struggles against untouchability in India, and it taught the national movement to take caste seriously.\n",
    "linked_from": [
     "kerala-freedom-struggle",
-    "kerala-renaissance"
+    "kerala-renaissance",
+    "kottayam"
    ]
   },
   {
@@ -23330,6 +25494,64 @@
    ]
   },
   {
+   "id": "kerala-local-government",
+   "path": "content/polity/concepts/kerala/kerala-local-government.md",
+   "theme": "polity",
+   "folder": "concepts/kerala",
+   "title": "Village and town councils in Keralam",
+   "type": "concept",
+   "summary": "Councils with real money, and the 2025 vote that foretold the fall of the Left.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "politics",
+    "local government"
+   ],
+   "related": [
+    "kerala-politics",
+    "kudumbashree",
+    "kerala-model"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Councils": "941 village, 152 block, 14 district, 87 towns, 6 cities"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — Local body results 2025",
+     "url": "https://www.onmanorama.com/news/kerala/2025/12/13/kerala-local-body-election-results-ldf-udf-nda-live.html"
+    },
+    {
+     "title": "Wikipedia — 2025 Kerala local elections",
+     "url": "https://en.wikipedia.org/wiki/2025_Kerala_local_elections"
+    },
+    {
+     "title": "Wikipedia — Twenty20 Kizhakkambalam",
+     "url": "https://en.wikipedia.org/wiki/Twenty20_Kizhakkambalam"
+    },
+    {
+     "title": "Wikipedia — V. V. Rajesh",
+     "url": "https://en.wikipedia.org/wiki/V._V._Rajesh"
+    },
+    {
+     "title": "Wikipedia — Arya Rajendran",
+     "url": "https://en.wikipedia.org/wiki/Arya_Rajendran"
+    }
+   ],
+   "body": "A village council here runs schools, clinics and roads with its own share of the state's plan money. That began with the People's Plan of 1996: see [[kerala-model]]. Women's groups of [[kudumbashree]] work beside it.\n\n## The vote of December 2025\n| | UDF | LDF | NDA |\n|---|---|---|---|\n| Cities (6) | 4 | 1 | 1 |\n| Towns (86 voted) | 54 | 28 | 2 |\n| Villages (941; 64 tied) | 504 | 341 | 26 |\n\nIt was the first sign of what came in the [[kerala-assembly-election-2026|Assembly election]] four months later.\n\nIn [[thiruvananthapuram]] the [[bjp]] won 50 of 101 wards. **V.V. Rajesh** became its first mayor of any city in the state. The mayor before him, **Arya Rajendran** of the CPI(M), had taken office at 21.\n\n## A company that runs a village\nAt **Kizhakkambalam** near Kochi a garment firm, Kitex, paid for welfare work, then put up candidates as **Twenty20**. In 2015 it won 17 of 19 seats. In 2025 it kept the village and won every seat in the next one, Aikaranadu, but lost others.\n\nThe firm says it won because the old parties had failed the village. It raises a question: what becomes of democracy when an employer is also the government?\n",
+   "linked_from": [
+    "kerala",
+    "kerala-politics",
+    "kudumbashree"
+   ]
+  },
+  {
    "id": "virundhu",
    "path": "content/traditions/food/tamil-nadu/virundhu.md",
    "theme": "traditions",
@@ -23516,6 +25738,113 @@
    "linked_from": [
     "p-t-usha",
     "tamil-nadu"
+   ]
+  },
+  {
+   "id": "vizhinjam-port",
+   "path": "content/economy-development/programmes/kerala/vizhinjam-port.md",
+   "theme": "economy-development",
+   "folder": "programmes/kerala",
+   "title": "Vizhinjam port",
+   "type": "programme",
+   "summary": "India's deep-water answer to Colombo, and what it cost the fishing shore.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "port",
+    "sea"
+   ],
+   "related": [
+    "thiruvananthapuram",
+    "kerala-fishing-coast",
+    "oommen-chandy"
+   ],
+   "start": 2015,
+   "end": null,
+   "facts": {
+    "Opened": "Trade from 3 December 2024; inaugurated 2 May 2025",
+    "Run by": "Adani Group for 40 years; owned by the state"
+   },
+   "sources": [
+    {
+     "title": "Onmanorama — Vizhinjam protest called off (December 2022)",
+     "url": "https://onmanorama.com/news/kerala/2022/12/06/vizhinjam-strike-called-off-after-meeting-with-cm.html"
+    },
+    {
+     "title": "Maritime Gateway — 2.8 million containers in two years (December 2026)",
+     "url": "https://www.maritimegateway.com/vizhinjam-handles-2-8-million-teus-in-first-two-years-of-commercial-operations/"
+    },
+    {
+     "title": "Wikipedia — Vizhinjam International Seaport",
+     "url": "https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport_Thiruvananthapuram"
+    }
+   ],
+   "body": "Much of India's cargo has been moved between big and small ships at foreign ports such as Colombo. Vizhinjam, south of [[thiruvananthapuram]], is naturally deep and lies about 10 nautical miles from the main sea road between Europe and Asia.\n\nIt was planned for decades. The contract went to the only bidder, Adani, in 2015, under [[oommen-chandy]]. The first container ship came on 11 July 2024.\n\n| | |\n|---|---|\n| Containers in two years | 28 lakh (standard 20-foot units) |\n| Share of India's ship-to-ship container trade | nearly 30% |\n| Expansion by December 2028 | about ₹16,000 crore, to 30 lakh or more a year |\n\n## The shore\nFishing families blame the long sea wall for eating their beaches and taking their homes. From **August 2022** hundreds blocked the gate for over four months, led by the Latin Catholic church. They asked for a halt, a study of the coast, and homes for those who had lost theirs. On 27 November a crowd attacked the police station. The protest was called off on 6 December. Work was not halted, and the archbishop wrote that the demands had not been met.\n\nSee [[kerala-fishing-coast]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-economy",
+    "kerala-fishing-coast",
+    "oommen-chandy",
+    "thiruvananthapuram"
+   ]
+  },
+  {
+   "id": "wayanad",
+   "path": "content/economy-development/cities/kerala/wayanad.md",
+   "theme": "economy-development",
+   "folder": "cities/kerala",
+   "title": "Wayanad",
+   "type": "city",
+   "summary": "High country of coffee, forests and the state's first peoples.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "city",
+    "tribal peoples"
+   ],
+   "related": [
+    "pazhassi-raja",
+    "kerala-floods-and-landslides",
+    "silent-valley"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[kerala|Keralam]]",
+    "Known for": "Adivasi peoples, coffee and pepper, Edakkal caves, the 2024 landslides"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Wayanad district",
+     "url": "https://en.wikipedia.org/wiki/Wayanad_district"
+    },
+    {
+     "title": "Wikipedia — Muthanga incident",
+     "url": "https://en.wikipedia.org/wiki/Muthanga_incident"
+    },
+    {
+     "title": "Deccan Herald — 344 killed in human–wildlife conflict, 2021–25",
+     "url": "https://www.deccanherald.com/india/344-people-in-kerala-died-between-2021-and-2025-due-to-human-animal-conflict-yadav-3465405"
+    },
+    {
+     "title": "ETV Bharat — Protest after elephant kills a man in Wayanad (June 2026)",
+     "url": "https://www.etvbharat.com/en/state/wild-elephant-attack-claims-life-of-elderly-man-in-wayanad-angry-locals-besiege-medical-college-enn26061005020"
+    }
+   ],
+   "body": "A plateau in the north, 700 to 2,100 metres high. People cut pictures into the rock of the **Edakkal caves** thousands of years ago. [[pazhassi-raja]] held out in its forests against the East India Company.\n\n## First peoples\nNearly one in five here is Adivasi, the highest share in the state: **Paniya**, Kurichiya, Kuruma, Adiya, Kattunayakan and others. Until 1976 landlords held the Adiya as bonded labourers. Settlers from the rest of the state came for the rich soil.\n\nIn 2001 the state promised land to landless Adivasi families. It was slow. Hundreds of families led by the Adivasi Gothra Maha Sabha and **C.K. Janu** moved into the **Muthanga** forest. On **19 February 2003** police drove them out and fired. A policeman was also killed. The state put the dead at five. Complaints to the National Human Rights Commission put it as high as 16.\n\n## People and animals\nElephants, tigers and wild boar come into farms. Across the state 344 people were killed from 2021 to 2025: 180 by snakes, 103 by elephants, 35 by boar, 4 by tigers. When an elephant killed a man in June 2026, an angry crowd gathered at the hospital and asked for night patrols.\n\nThe landslides of 2024, and the new township: see [[kerala-floods-and-landslides]] and [[kerala-government]].\n",
+   "linked_from": [
+    "a-k-antony",
+    "kerala"
    ]
   },
   {
@@ -23914,6 +26243,108 @@
    "linked_from": [
     "tamil-nadu",
     "tirunelveli"
+   ]
+  },
+  {
+   "id": "hema-committee",
+   "path": "content/society/kerala/hema-committee.md",
+   "theme": "society",
+   "folder": "kerala",
+   "title": "Women in Malayalam cinema and the Hema report",
+   "type": "issue",
+   "summary": "An attack on an actress, a report kept secret for four years, and what came of it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "women",
+    "hard questions"
+   ],
+   "related": [
+    "malayalam-cinema",
+    "kerala-politics"
+   ],
+   "start": 2017,
+   "end": null,
+   "facts": {
+    "Attack": "17 February 2017",
+    "Report": "Handed in December 2019; released 19 August 2024"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Justice Hema Committee",
+     "url": "https://en.wikipedia.org/wiki/Justice_Hema_Committee"
+    },
+    {
+     "title": "Wikipedia — 2017 Kerala actress assault case",
+     "url": "https://en.wikipedia.org/wiki/2017_Kerala_actress_assault_case"
+    },
+    {
+     "title": "Onmanorama — All Hema Committee cases closed (June 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/06/25/kerala-film-industry-hema-committee-cases-closed.html"
+    },
+    {
+     "title": "LiveLaw — High Court admits the State's appeal (March 2026)",
+     "url": "https://www.livelaw.in/high-court/kerala-high-court/actress-assault-kerala-high-court-condones-delay-525791"
+    }
+   ],
+   "body": "In February 2017 a leading actress was attacked in a car on the way to Kochi, raped and filmed. She went to the police. Women in the industry formed the **Women in Cinema Collective** and asked the government to look into how they were treated.\n\n## The report\nA committee under the retired judge **K. Hema** reported in December 2019. The government did not publish it. It came out only in August 2024, after orders from the Information Commission and the High Court, with parts left out.\n\nIt described sexual harassment, blacklisting and a group of about 15 powerful men who decided who would work. The whole committee of the actors' association resigned within days.\n\nPolice opened 34 cases. By June 2025 **all had been closed**, because those who had spoken to the committee did not want to go to court.\n\n## The trial\nOn **8 December 2025** six men were convicted and given 20 years. The actor **Dileep**, accused of ordering the attack, was acquitted with three others: the court held that their part in it had not been proved. The state has appealed, and the High Court took up the appeal in 2026.\n",
+   "linked_from": [
+    "kerala",
+    "malayalam-cinema"
+   ]
+  },
+  {
+   "id": "kerala-cooperatives",
+   "path": "content/economy-development/organisations/kerala-cooperatives.md",
+   "theme": "economy-development",
+   "folder": "organisations",
+   "title": "Workers who own the firm",
+   "type": "organisation",
+   "summary": "A building company, a coffee house and a beedi works, all run by their workers.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "labour",
+    "co-operative"
+   ],
+   "related": [
+    "kerala-economy",
+    "kannur"
+   ],
+   "start": 1925,
+   "end": null,
+   "facts": {
+    "Oldest here": "Uralungal society, 13 February 1925"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Uralungal Labour Contract Co-operative Society",
+     "url": "https://en.wikipedia.org/wiki/Uralungal_Labour_Contract_Co-operative_Society"
+    },
+    {
+     "title": "Wikipedia — Indian Coffee House",
+     "url": "https://en.wikipedia.org/wiki/Indian_Coffee_House"
+    },
+    {
+     "title": "Wikipedia — Kerala Dinesh Beedi",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Dinesh_Beedi"
+    }
+   ],
+   "body": "## Uralungal\nIn 1925 followers of the reformer **Vagbhatananda** in north Malabar had no work. They started a co-operative to hire themselves out. Today the **Uralungal Labour Contract Co-operative Society** builds highways and bridges. It has finished more than 7,000 projects, and the workers own it.\n\n## Indian Coffee House\nIn the 1950s the Coffee Board shut its coffee houses and laid off the staff. The communist leader **A.K. Gopalan** told the workers to take them over themselves. They did, from 1957, and the chain still runs across India.\n\n## Dinesh Beedi\nWhen the state brought in a law to protect beedi workers, private makers in [[kannur]] moved their works to Karnataka. In 1969 the state helped the workers set up their own. By the 1990s it was rolling 685 crore beedis a year.\n",
+   "linked_from": [
+    "kannur",
+    "kerala",
+    "kerala-economy"
    ]
   },
   {

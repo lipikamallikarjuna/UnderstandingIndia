@@ -28,7 +28,7 @@ Power usually swings between two fronts. In 2021 the Left became the first since
 | **LDF** | [[cpi-m]] | 99 | 35 |
 | **NDA** | [[bjp]] | 0 | 3 |
 
-The Congress alone has 63 seats and the Indian Union Muslim League 22. The CPI(M) fell to 26.
+The Congress alone has 63 seats and the [[indian-union-muslim-league]] 22. The CPI(M) fell to 26.
 
 ## What stood out
 - **Rebels.** Three former CPI(M) leaders beat their old party in its own strongholds, among them ex-minister G. Sudhakaran.

@@ -65,6 +65,13 @@
 - [ ] Attukal Pongala 2026: an official count, beyond the reported four million.
 - [ ] Thrissur Pooram: findings on the April 2026 blast, and will fireworks return in 2027?
 - [ ] Theyyam, Padayani and Bharani: replace Wikipedia with books and performers' own accounts.
+- [ ] Keralam politics: has the Supreme Court decided the Lavalin appeal, and has the CMRL–Exalogic inquiry led to charges?
+- [ ] Actress assault case: what did the High Court decide on the State's appeal?
+- [ ] Endosulfan victims and Plachimada: what was paid by 2027? Our latest reports are from 2025 or earlier.
+- [ ] Coir: current jobs, exports and the 2026 price fund. Cashew: did the Union government back the ₹955-crore plan?
+- [ ] Why Keralam has so few factories: good studies from more than one side.
+- [ ] Muthanga 2003: the official inquiry and Adivasi accounts.
+- [ ] MSC Elsa 3: the final compensation.
 - [ ] Land reform: the date and terms on which tenancy ended (1970?), from the Act itself, and what farm labourers and tribal families received.
 - [ ] Malabar 1921: add standard histories (K.N. Panikkar, Conrad Wood) and accounts from Hindu and Mappila families.
 - [ ] Malayalam Language Act 2026: gazette text, and how Kannada schools in Kasaragod are treated in practice.
