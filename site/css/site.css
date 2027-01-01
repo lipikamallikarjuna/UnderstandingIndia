@@ -204,7 +204,7 @@ svg.lanes { width: 100%; height: auto; display: block; }
 .tl-row a { font-weight: 600; color: var(--text); } .tl-row span { display: block; font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
 
 @media (max-width: 1000px) {
-  .home, .page, .hero-split { grid-template-columns: 1fr; }
+  .home, .page, .hero-split { grid-template-columns: minmax(0, 1fr); }
   .panel { position: static; }
   #q { width: 100%; order: 9; }
   .homehead { flex-direction: column; align-items: flex-start; }
