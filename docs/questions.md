@@ -108,6 +108,14 @@
 - [ ] Red sanders: what became of the case over the killings of 2015?
 - [ ] Shrimp: one agreed figure for Andhra's share of India's exports; sources differ.
 - [ ] Urban polls of November 2026: totals differ between sources; use the State Election Commission.
+- [ ] Sacred places, arts and crafts: these pages rest mostly on Wikipedia and newspapers. Look for temple inscriptions, ASI notes and books on Kuchipudi and the puppeteers.
+- [ ] Simhachalam, Tirupati and Kasibugga (2025): what did the inquiries find, and was anyone held to account?
+- [ ] The state's caste survey of 2023–24: will the results be published?
+- [ ] Teaching posts for hill peoples (GO 3): has the promised law been passed?
+- [ ] The 4% quota for Muslim groups: has the Supreme Court given a final ruling?
+- [ ] Balakrishnan Commission on converts and Scheduled Caste status: was the report handed in, and what does it say?
+- [ ] Kondapalli: how many makers are left now, and was any Tella Poniki planted?
+- [ ] Still missing: Komatis, Rajus, Velamas and weavers in full; Budithi, Durgi, Udayagiri and Narsapur crafts; the hereditary women dancers (Kalavantulu).
 
 ## Timeline, ancient to colonial: gaps found while writing
 - [ ] Nearly all these pages rest on Wikipedia. Replace with the Archaeological Survey, UNESCO, and standard histories, starting with the contested ones: Nalanda, Tarain, Talikota, the famines.

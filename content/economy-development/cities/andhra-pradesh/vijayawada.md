@@ -22,10 +22,10 @@ sources:
 
 Also called **Bezawada**. It had 10.2 lakh people in 2011, and is packed tightly between hills and river. Trade, newspapers and politics run through it. The new capital is just across the water: see [[amaravati-capital]].
 
-- **Kanaka Durga**, on the Indrakeeladri hill: the great days are at Dasara.
+- [[kanaka-durga-temple|Kanaka Durga]], on the Indrakeeladri hill: the great days are at Dasara.
 - **Prakasam Barrage.** A dam of 1855 was replaced in 1957 by this long bridge of gates. It waters some 12 lakh acres.
-- **Undavalli caves**, across the river: four storeys cut from a hill, with a huge Vishnu lying asleep.
-- Mangoes from the **Nunna** market, and the wooden toys of **Kondapalli**.
+- [[andhra-buddhist-sites|Undavalli caves]], across the river: four storeys cut from a hill, with a huge Vishnu lying asleep.
+- Mangoes from the **Nunna** market, and the wooden toys of [[kondapalli-toys|Kondapalli]].
 
 ## The flood of 2024
 On 31 August and 1 September the **Budameru**, a small stream, burst its banks. About 2.76 lakh people were caught, many in the poor quarter of **Ajit Singh Nagar**. At least 35 died in the district. Houses had been built where the stream used to spread.

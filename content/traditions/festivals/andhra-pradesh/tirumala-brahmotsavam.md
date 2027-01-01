@@ -22,4 +22,4 @@ The festival is named after **Brahma**, who is said to have held the first. A sm
 
 The stone god does not leave his room. A metal image, **Malayappa**, goes out in his place with two goddesses, morning and evening, through the four streets around the temple.
 
-The temple will have its own page later. For its famous sweet, and the trouble over it, see [[tirupati-laddu]].
+See [[tirumala]] for the temple, and [[tirupati-laddu]] for its famous sweet and the trouble over it.

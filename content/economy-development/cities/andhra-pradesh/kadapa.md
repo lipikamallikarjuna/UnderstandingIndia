@@ -20,8 +20,8 @@ sources:
 
 About 3.4 lakh people with its suburbs in 2011, roughly two thirds Hindu and a third Muslim. It is hot, dry and rocky.
 
-- **Ameen Peer Dargah**, a Sufi shrine where people of every faith come, and the **Devuni Kadapa** temple. The town's own name comes from *gadapa*, threshold: pilgrims from the west passed through on their way to Tirumala
-- **Gandikota**, a fort above a red gorge of the Penna
+- [[ameen-peer-dargah]], a Sufi shrine where people of every faith come, and the **Devuni Kadapa** temple. The town's own name comes from *gadapa*, threshold: pilgrims from the west passed through on their way to Tirumala
+- [[gandikota]], a fort above a red gorge of the Penna
 - **Spicy food:** see [[rayalaseema-food]]
 
 The family of [[y-s-rajasekhara-reddy]] and [[y-s-jagan-mohan-reddy]] comes from **Pulivendula** in this district, and has held it for decades. In November 2026 even its town council went to their rivals.

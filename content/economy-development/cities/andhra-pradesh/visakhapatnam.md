@@ -33,7 +33,7 @@ sources:
 A new **railway zone** has its office here since 1 June 2026. The **Alluri Sitarama Raju airport**, 45 km north, opened to flights on 17 August 2026. Google is building [[visakhapatnam-data-centres|data centres]].
 
 ## What to see
-**Simhachalam**, the hill temple of Narasimha; the Buddhist sites of Thotlakonda and Bavikonda; Kailasagiri; the road to [[araku]].
+[[simhachalam]], the hill temple of Narasimha; the [[andhra-buddhist-sites|Buddhist sites]] of Thotlakonda and Bavikonda; Kailasagiri; the road to [[araku]].
 
 ## Trouble
 Cyclone **Hudhud** struck the city head-on on 12 October 2014. People remember [[visakhapatnam-gas-leak-2020|the gas leak of 2020]].

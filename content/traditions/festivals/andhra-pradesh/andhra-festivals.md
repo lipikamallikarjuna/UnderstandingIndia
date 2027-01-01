@@ -25,7 +25,7 @@ sources:
 | May | [[tirupati-gangamma-jatara]] | Men dress as women for the goddess |
 | In Muharram | [[rottela-panduga]], Nellore | People swap flatbreads and wishes in a lake |
 | September or October | [[tirumala-brahmotsavam]] | Nine days of processions on the hill |
-| Dasara | **Kanaka Durga**, Vijayawada | Crowds climb the hill above the Krishna and bathe in the river |
+| Dasara | [[kanaka-durga-temple|Kanaka Durga]], Vijayawada | Crowds climb the hill above the Krishna and bathe in the river |
 | Dasara night | [[devaragattu-banni]] | A stick fight for the god's image |
 | October | [[sirimanotsavam]], Vizianagaram | A priest rides the tip of a 60-foot pole |
 | After the October full moon | **Atla Tadde** | Women fast for their husbands, or for a good one to come, and eat small pancakes |

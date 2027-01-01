@@ -17,7 +17,7 @@ sources:
   - Akashvani News — Stampede in Tirupati (January 2025) — https://www.newsonair.gov.in/6-killed-29-injured-in-stampede-in-tirupati/
 ---
 
-Pilgrims on their way to Lord Venkateswara at **Tirumala** pass through here, day and night. The town grew around the Govindaraja temple, which was consecrated about 1130. In the time of the teacher **Ramanuja** it became a great centre of Vishnu worship.
+Pilgrims on their way to Lord Venkateswara at [[tirumala]] pass through here, day and night. The town grew around the Govindaraja temple, which was consecrated about 1130. In the time of the teacher **Ramanuja** it became a great centre of Vishnu worship.
 
 2.87 lakh people lived in the town in 2011, 4.6 lakh with its suburbs.
 

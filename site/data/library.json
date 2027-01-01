@@ -819,6 +819,49 @@
    ]
   },
   {
+   "id": "ahobilam",
+   "path": "content/traditions/faith/andhra-pradesh/ahobilam.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Ahobilam",
+   "type": "sacred-place",
+   "summary": "Nine lion shrines hidden in a gorge.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Vishnu",
+    "forest"
+   ],
+   "related": [
+    "vishnu",
+    "kurnool"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Nallamala hills, Nandyal district, [[andhra-pradesh]]",
+    "Tradition": "[[vishnu|Vishnu]] as Narasimha"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ahobilam",
+     "url": "https://en.wikipedia.org/wiki/Ahobilam"
+    }
+   ],
+   "body": "**Narasimha** is neither man nor beast: half of each, because the demon king had been promised that no man or beast could kill him.\n\n**Upper Ahobilam** is in a wild ravine. Nine shrines there show nine moods of the god, from terrible to calm. The oldest honours him at his fiercest. **Lower Ahobilam**, 8 km away, has the large temple, mostly of the 1500s, where he is gentle and blesses the boy Prahlada.\n\nA Tamil poet-saint, Thirumangai Alvar, sang of the place in the ninth century. The [[reddy-kingdom|Reddi kings]] and then [[vijayanagara-empire|Vijayanagara]] looked after it. In 1579 a commander of [[golconda-and-the-coast|Golconda]], Murahari Rao, raided the temple and took the jewelled image to his sultan.\n\nThe **Ahobila Math**, an order of monks, began here about 500 years ago.\n",
+   "linked_from": [
+    "andhra-crafts",
+    "andhra-pradesh",
+    "andhra-sacred-places"
+   ]
+  },
+  {
    "id": "ahom-kingdom",
    "path": "content/history/dynasties-and-empires/ahom-kingdom.md",
    "theme": "history",
@@ -1221,6 +1264,7 @@
    ],
    "body": "When the state was divided in 2014, Hyderabad went to [[telangana]]. Andhra Pradesh had to build a capital of its own.\n\n| When | What happened |\n|---|---|\n| 2014–15 | The place is chosen. Farmers pool about 33,000 acres; in return they are to get back smaller, developed plots |\n| 2019–20 | The new Chief Minister, **Jagan Mohan Reddy**, wants three capitals: Amaravati, Visakhapatnam and Kurnool. Work stops, and farmers protest |\n| 2021 | The three-capitals law is withdrawn |\n| 2022 | The High Court tells the state to build Amaravati |\n| 2024 | **Chandrababu Naidu** returns, and work starts again |\n| 2–7 April 2026 | Parliament passes a law: \"Amaravati shall be the new capital\". The President agrees |\n\n## The argument\n**For:** the farmers gave their land on a promise. A state needs one settled capital, and a planned city brings work.\n\n**Against:** Jagan says that ₹2 lakh crore is far too much. He would build up the three towns already there, Machilipatnam, Vijayawada and Guntur, for a tenth of the price. His party walked out of the Lok Sabha debate, and says that farmers are pressed to give land. He alleges corruption; Naidu denies it.\n\nA second round began in January 2026, for about 16,700 acres more. Critics say that promises from the first round are still unpaid, and tenants and labourers, who own no land, fear for their work. In December 2026 the state agreed to go on paying yearly rent to the first farmers for ten more years.\n\n## The old Amaravati\nThe name comes from a much older town close by, a seat of the **Satavahana** kings and a great centre of [[buddhism]].\n",
    "linked_from": [
+    "amaravati-stupa",
     "andhra-pradesh",
     "andhra-pradesh-government",
     "andhra-telangana-division",
@@ -1288,6 +1332,56 @@
    ]
   },
   {
+   "id": "ameen-peer-dargah",
+   "path": "content/traditions/faith/andhra-pradesh/ameen-peer-dargah.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Ameen Peer Dargah",
+   "type": "sacred-place",
+   "summary": "The Big Dargah of Kadapa, where no one asks your caste or your faith.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Islam",
+    "Sufi",
+    "shared faith"
+   ],
+   "related": [
+    "islam-in-india",
+    "rottela-panduga",
+    "andhra-muslims"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[kadapa]], [[andhra-pradesh]]",
+    "Tradition": "Sufi Islam",
+    "Also called": "Pedda Dargah"
+   },
+   "sources": [
+    {
+     "title": "The Federal — Where boundaries dissolve (October 2026)",
+     "url": "https://thefederal.com/category/features/amin-peer-dargah-kadapa-urs-ar-rahman-261319"
+    },
+    {
+     "title": "Wikipedia — Ameen Peer Dargah",
+     "url": "https://en.wikipedia.org/wiki/Ameen_Peer_Dargah"
+    }
+   ],
+   "body": "**Syed Shah Peerullah Hussaini** came from Bidar in 1683, by the shrine's own account, and taught love and peace. He died in 1716, and the dargah grew around his tomb. The eleventh head of the line leads it now.\n\nHindus, Muslims and Christians all bring a *chadar*, a cloth to lay on the tomb. The heads of the shrine wear **saffron** robes and caps.\n\n## The Urs\nA saint's death day is kept as his wedding with God. Sandalwood paste is carried in procession and laid on the tombs, and singers give *qawwali* till midnight. It ends with a free meal for all. In 2026 it ran from 24 to 29 October.\n\nFilm stars come too. The composer **A. R. Rahman** is among those who return.\n\nSee also [[rottela-panduga]] and [[andhra-muslims]].\n",
+   "linked_from": [
+    "andhra-muslims",
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "kadapa"
+   ]
+  },
+  {
    "id": "anantapur",
    "path": "content/economy-development/cities/andhra-pradesh/anantapur.md",
    "theme": "economy-development",
@@ -1335,9 +1429,10 @@
      "url": "https://en.wikipedia.org/wiki/Neelam_Sanjiva_Reddy"
     }
    ],
-   "body": "Officially **Ananthapuramu**. About 580 mm of rain falls in a year, and not every year.\n\n- **Work:** farming that gambles on the rain, and since 2019 [[andhra-factories|the Kia car plant]] at Penukonda\n- **Water:** the trust of [[sathya-sai-baba]] began bringing drinking water to over ten lakh people in 1995\n- **Lepakshi:** a temple of the [[vijayanagara-empire]] known for its hanging pillar\n- **Politics:** home of [[neelam-sanjiva-reddy]]\n\n[[kurnool]], [[kadapa]] and Anantapur share one old complaint: that the water and the money go to the coast. See [[andhra-regions]].\n",
+   "body": "Officially **Ananthapuramu**. About 580 mm of rain falls in a year, and not every year.\n\n- **Work:** farming that gambles on the rain, and since 2019 [[andhra-factories|the Kia car plant]] at Penukonda\n- **Water:** the trust of [[sathya-sai-baba]] began bringing drinking water to over ten lakh people in 1995\n- [[lepakshi]]: a temple of the [[vijayanagara-empire]] known for its hanging pillar\n- **Politics:** home of [[neelam-sanjiva-reddy]]\n\n[[kurnool]], [[kadapa]] and Anantapur share one old complaint: that the water and the money go to the coast. See [[andhra-regions]].\n",
    "linked_from": [
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "lepakshi"
    ]
   },
   {
@@ -1514,9 +1609,11 @@
     "South"
    ],
    "related": [
-    "andhra-pradesh-government",
-    "andhra-food",
-    "amaravati-capital"
+    "andhra-sacred-places",
+    "andhra-communities",
+    "andhra-arts",
+    "andhra-crafts",
+    "andhra-pradesh-government"
    ],
    "start": 1956,
    "end": null,
@@ -1540,26 +1637,39 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.\n\n## How the state was made\nIt was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.\n\nOn **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].\n\n## Government now (as of Jan 2027)\n**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].\n\n## Start here\n- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]\n- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]\n- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]\n- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-politics|how politics works here]], [[andhra-pradesh-election-2024]], [[amaravati-capital]], [[andhra-village-volunteers]]\n- **Parties and leaders:** [[telugu-desam-party]], [[ysr-congress-party]], [[jana-sena-party]]; [[n-chandrababu-naidu]], [[y-s-jagan-mohan-reddy]], [[pawan-kalyan]], [[y-s-rajasekhara-reddy]], [[y-s-sharmila]], [[nara-lokesh]], [[neelam-sanjiva-reddy]], [[venkaiah-naidu]]\n- **Work and money:** [[andhra-economy|the economy]], [[andhra-farming]], [[andhra-aquaculture]], [[guntur-chilli]], [[visakhapatnam-steel-plant]], [[andhra-ports]], [[andhra-factories]], [[visakhapatnam-data-centres]], [[polavaram]], [[telugu-cinema]], [[sriharikota]]\n- **Cities and towns:** [[visakhapatnam]], [[vijayawada]], [[guntur]], [[tirupati]], [[nellore]], [[kurnool]], [[rajahmundry]], [[kakinada]], [[kadapa]], [[anantapur]], [[vizianagaram]], [[araku]]\n- **Hard questions:** [[uddanam-kidney-disease]], [[visakhapatnam-gas-leak-2020]], [[red-sanders]], [[anti-arrack-movement]]\n- **History:** [[andhra-history|ruler by ruler]], [[satavahana-dynasty]], [[nagarjunakonda]], [[eastern-chalukyas]], [[kakatiya-dynasty]], [[battle-of-palnadu]], [[golconda-and-the-coast]], [[battle-of-bobbili]], [[northern-circars]]\n- **Revolts, freedom and the state:** [[uyyalawada-narasimha-reddy]], [[rampa-rebellion]], [[andhra-freedom-struggle]], [[andhra-state-movement]], [[andhra-telangana-division]]\n- **Hard chapters:** [[srikakulam-uprising]], [[diviseema-cyclone-1977]], [[karamchedu-and-tsundur]]\n- **Lands and languages:** [[andhra-regions|three lands]], [[telugu]], [[telugu-script]], [[andhra-languages]]\n- **Poets and reformers:** [[telugu-epic-poets]], [[annamacharya]], [[molla]], [[vemana]], [[kandukuri-veeresalingam]], [[gurajada-apparao]], [[gurram-jashuva]], [[sri-sri]]\n- **Public life:** [[potti-sriramulu]], [[tanguturi-prakasam]], [[pingali-venkayya]], [[durgabai-deshmukh]], [[damodaram-sanjivayya]], [[n-t-rama-rao]], [[dokka-seethamma]], [[arthur-cotton]]\n- **Thought, music, science, sport:** [[jiddu-krishnamurti]], [[sathya-sai-baba]], [[m-balamuralikrishna]], [[yellapragada-subbarow]], [[c-r-rao]], [[karnam-malleswari]]\n\n## Still to write\nTirumala and other sacred places, communities, Kuchipudi and the crafts.\n",
+   "body": "Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.\n\n## How the state was made\nIt was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.\n\nOn **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].\n\n## Government now (as of Jan 2027)\n**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].\n\n## Start here\n- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]\n- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]\n- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]\n- **Sacred places:** [[andhra-sacred-places|all of them]], [[tirumala]], [[srisailam]], [[srikalahasti]], [[simhachalam]], [[kanaka-durga-temple]], [[ahobilam]], [[pancharama]], [[mantralayam]], [[ameen-peer-dargah]], [[gunadala]]\n- **Old stones:** [[amaravati-stupa]], [[andhra-buddhist-sites]], [[lepakshi]], [[gandikota]]\n- **Arts:** [[andhra-arts|dance, story and song]], [[kuchipudi]], [[burrakatha]], [[harikatha]], [[tholu-bommalata]], [[surabhi-theatre]], [[dhimsa]], [[dappu]]\n- **Crafts:** [[andhra-crafts|all crafts]], [[kondapalli-toys]], [[etikoppaka-toys]], [[bobbili-veena]], [[kalamkari]]\n- **Communities:** [[andhra-communities|who lives here]], [[reddys]], [[kammas]], [[kapus]], [[andhra-dalits]], [[andhra-hill-peoples]], [[chenchus]], [[yerukalas]], [[andhra-fishing-coast]], [[andhra-muslims]], [[andhra-christians]]\n- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-politics|how politics works here]], [[andhra-pradesh-election-2024]], [[amaravati-capital]], [[andhra-village-volunteers]]\n- **Parties and leaders:** [[telugu-desam-party]], [[ysr-congress-party]], [[jana-sena-party]]; [[n-chandrababu-naidu]], [[y-s-jagan-mohan-reddy]], [[pawan-kalyan]], [[y-s-rajasekhara-reddy]], [[y-s-sharmila]], [[nara-lokesh]], [[neelam-sanjiva-reddy]], [[venkaiah-naidu]]\n- **Work and money:** [[andhra-economy|the economy]], [[andhra-farming]], [[andhra-aquaculture]], [[guntur-chilli]], [[visakhapatnam-steel-plant]], [[andhra-ports]], [[andhra-factories]], [[visakhapatnam-data-centres]], [[polavaram]], [[telugu-cinema]], [[sriharikota]]\n- **Cities and towns:** [[visakhapatnam]], [[vijayawada]], [[guntur]], [[tirupati]], [[nellore]], [[kurnool]], [[rajahmundry]], [[kakinada]], [[kadapa]], [[anantapur]], [[vizianagaram]], [[araku]]\n- **Hard questions:** [[uddanam-kidney-disease]], [[visakhapatnam-gas-leak-2020]], [[red-sanders]], [[anti-arrack-movement]]\n- **History:** [[andhra-history|ruler by ruler]], [[satavahana-dynasty]], [[nagarjunakonda]], [[eastern-chalukyas]], [[kakatiya-dynasty]], [[battle-of-palnadu]], [[golconda-and-the-coast]], [[battle-of-bobbili]], [[northern-circars]]\n- **Revolts, freedom and the state:** [[uyyalawada-narasimha-reddy]], [[rampa-rebellion]], [[andhra-freedom-struggle]], [[andhra-state-movement]], [[andhra-telangana-division]]\n- **Hard chapters:** [[srikakulam-uprising]], [[diviseema-cyclone-1977]], [[karamchedu-and-tsundur]]\n- **Lands and languages:** [[andhra-regions|three lands]], [[telugu]], [[telugu-script]], [[andhra-languages]]\n- **Poets and reformers:** [[telugu-epic-poets]], [[annamacharya]], [[molla]], [[vemana]], [[kandukuri-veeresalingam]], [[gurajada-apparao]], [[gurram-jashuva]], [[sri-sri]]\n- **Public life:** [[potti-sriramulu]], [[tanguturi-prakasam]], [[pingali-venkayya]], [[durgabai-deshmukh]], [[damodaram-sanjivayya]], [[n-t-rama-rao]], [[dokka-seethamma]], [[arthur-cotton]]\n- **Thought, music, science, sport:** [[jiddu-krishnamurti]], [[sathya-sai-baba]], [[m-balamuralikrishna]], [[yellapragada-subbarow]], [[c-r-rao]], [[karnam-malleswari]]\n",
    "linked_from": [
+    "ahobilam",
     "amaravati-capital",
+    "amaravati-stupa",
+    "ameen-peer-dargah",
     "anantapur",
     "andhra-aquaculture",
+    "andhra-arts",
+    "andhra-buddhist-sites",
+    "andhra-christians",
     "andhra-clothing",
+    "andhra-communities",
+    "andhra-crafts",
+    "andhra-dalits",
     "andhra-economy",
     "andhra-factories",
     "andhra-farming",
     "andhra-festivals",
+    "andhra-fishing-coast",
     "andhra-food",
     "andhra-freedom-struggle",
     "andhra-handlooms",
+    "andhra-hill-peoples",
     "andhra-history",
     "andhra-languages",
+    "andhra-muslims",
     "andhra-politics",
     "andhra-ports",
     "andhra-pradesh-election-2024",
     "andhra-pradesh-government",
     "andhra-regions",
+    "andhra-sacred-places",
     "andhra-sankranti",
     "andhra-state-movement",
     "andhra-sweets",
@@ -1572,33 +1682,49 @@
     "avakaya",
     "battle-of-bobbili",
     "battle-of-palnadu",
+    "bobbili-veena",
+    "burrakatha",
     "c-r-rao",
+    "chenchus",
     "damodaram-sanjivayya",
+    "dappu",
     "devaragattu-banni",
+    "dhimsa",
     "diviseema-cyclone-1977",
     "dokka-seethamma",
     "durgabai-deshmukh",
     "eastern-chalukyas",
     "eastern-gangas-and-konark",
+    "etikoppaka-toys",
+    "gandikota",
     "godavari-pushkaralu",
     "golconda-and-the-coast",
     "great-famine-1876",
+    "gunadala",
     "guntur",
     "guntur-chilli",
     "gurajada-apparao",
     "gurram-jashuva",
+    "harikatha",
     "jana-sena-party",
     "jiddu-krishnamurti",
     "kadapa",
     "kakatiya-dynasty",
     "kakinada",
     "kalamkari",
+    "kammas",
+    "kanaka-durga-temple",
     "kandukuri-veeresalingam",
+    "kapus",
     "karamchedu-and-tsundur",
     "karnam-malleswari",
+    "kondapalli-toys",
     "krishnadevaraya",
+    "kuchipudi",
     "kurnool",
+    "lepakshi",
     "m-balamuralikrishna",
+    "mantralayam",
     "molla",
     "n-chandrababu-naidu",
     "n-t-rama-rao",
@@ -1608,6 +1734,7 @@
     "neelam-sanjiva-reddy",
     "nellore",
     "northern-circars",
+    "pancharama",
     "pawan-kalyan",
     "pingali-venkayya",
     "polavaram",
@@ -1618,19 +1745,26 @@
     "rayalaseema-food",
     "red-sanders",
     "reddy-kingdom",
+    "reddys",
     "rottela-panduga",
     "satavahana-dynasty",
     "sathya-sai-baba",
+    "simhachalam",
     "sirimanotsavam",
     "sri-sri",
     "sriharikota",
     "srikakulam-uprising",
+    "srikalahasti",
+    "srisailam",
+    "surabhi-theatre",
     "tanguturi-prakasam",
     "telugu",
     "telugu-cinema",
     "telugu-desam-party",
     "telugu-epic-poets",
     "telugu-script",
+    "tholu-bommalata",
+    "tirumala",
     "tirumala-brahmotsavam",
     "tirupati",
     "tirupati-gangamma-jatara",
@@ -1651,6 +1785,7 @@
     "y-s-rajasekhara-reddy",
     "y-s-sharmila",
     "yellapragada-subbarow",
+    "yerukalas",
     "ysr-congress-party"
    ]
   },
@@ -1892,9 +2027,11 @@
    ],
    "body": "He was born at **Tallapaka** in Kadapa, and gave his life to Venkateswara, the god of Tirumala. He is said to have made **32,000 songs**, in simple Telugu. Some are prayers. Some are love songs, in which the goddess pines for her lord.\n\nOne of the best known says that *there is but one God*, and that before him no one's caste, colour or money counts.\n\nHis family had the songs cut on **copper plates**. They were put away in a small room in the temple, opposite the offering-box, and forgotten for centuries. Some 12,000 to 15,000 are left.\n\nLater composers of [[carnatic-music]] learned from him.\n\nHis wife **Timmakka** wrote a long poem of her own, and is often called the first woman poet in Telugu. See [[bhakti-movement]].\n",
    "linked_from": [
+    "andhra-arts",
     "andhra-pradesh",
     "kadapa",
-    "m-balamuralikrishna"
+    "m-balamuralikrishna",
+    "tirumala"
    ]
   },
   {
@@ -1984,8 +2121,11 @@
    ],
    "body": "A valley in the [[andhra-languages|tribal]] north, about 114 km from [[visakhapatnam]]. The train climbs to it through tunnels, past the **Borra caves**.\n\n## Coffee\nThe forest department planted it after Independence. A state cooperative for hill people took it on. Tribal families now grow it under shade trees, mostly without chemicals. By 2025 it covered about 2.58 lakh acres and some 2.3 lakh farmers. The name has been protected since 2019.\n\n## What lies under the hills\nThe same hills hold **bauxite**, the ore of aluminium. For years the state wanted to mine it, and villagers refused: they would lose forest and streams. In 2019 the lease over 1,521 hectares was cancelled. The fear has not gone away.\n",
    "linked_from": [
+    "andhra-arts",
     "andhra-economy",
+    "andhra-hill-peoples",
     "andhra-pradesh",
+    "dhimsa",
     "visakhapatnam"
    ]
   },
@@ -2072,6 +2212,7 @@
     "andhra-farming",
     "andhra-pradesh",
     "andhra-regions",
+    "kammas",
     "polavaram",
     "rajahmundry"
    ]
@@ -2195,6 +2336,7 @@
    ],
    "body": "Ashoka's own **Rock Edict XIII** describes his remorse after the [[kalinga-war|Kalinga war]] (about 261 BCE), in which, it says, 100,000 were killed. He then promoted *dhamma* — tolerance, non-violence, care for people and animals — and sent Buddhist missions as far as Sri Lanka. His edicts in [[brahmi]] are among India's earliest written records. His Lion Capital is India's national emblem and the **Ashoka Chakra** is on the national flag.\n",
    "linked_from": [
+    "amaravati-stupa",
     "brahmi",
     "buddhism",
     "chola-dynasty",
@@ -3755,6 +3897,7 @@
     "brihadisvara-temple",
     "carnatic-music",
     "chidambaram",
+    "kuchipudi",
     "margazhi",
     "mohiniyattam",
     "muthulakshmi-reddy",
@@ -4240,11 +4383,12 @@
      "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
     }
    ],
-   "body": "**Venkateswara**, a form of [[vishnu]], stands on the last of seven hills, which are seen as the seven heads of the serpent Shesha. About 60,000 people climb to him on an ordinary day, and far more at this time. Few temples on earth are richer or more visited. Many pilgrims shave their heads and leave him their hair.\n\nThe festival is named after **Brahma**, who is said to have held the first. A small empty chariot goes ahead for him.\n\nThe stone god does not leave his room. A metal image, **Malayappa**, goes out in his place with two goddesses, morning and evening, through the four streets around the temple.\n\nThe temple will have its own page later. For its famous sweet, and the trouble over it, see [[tirupati-laddu]].\n",
+   "body": "**Venkateswara**, a form of [[vishnu]], stands on the last of seven hills, which are seen as the seven heads of the serpent Shesha. About 60,000 people climb to him on an ordinary day, and far more at this time. Few temples on earth are richer or more visited. Many pilgrims shave their heads and leave him their hair.\n\nThe festival is named after **Brahma**, who is said to have held the first. A small empty chariot goes ahead for him.\n\nThe stone god does not leave his room. A metal image, **Malayappa**, goes out in his place with two goddesses, morning and evening, through the four streets around the temple.\n\nSee [[tirumala]] for the temple, and [[tirupati-laddu]] for its famous sweet and the trouble over it.\n",
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
     "annamacharya",
+    "tirumala",
     "tirupati",
     "tirupati-gangamma-jatara",
     "tirupati-laddu"
@@ -4290,7 +4434,8 @@
     "great-famine-1876",
     "indenture",
     "madras-presidency",
-    "revolt-of-1857"
+    "revolt-of-1857",
+    "yerukalas"
    ]
   },
   {
@@ -4328,6 +4473,9 @@
    "body": "The Buddha taught the **Four Noble Truths** (suffering, its cause in craving, its end, and the path to end it) and the **Eightfold Path**. He attained enlightenment at Bodh Gaya and taught first at Sarnath. Emperor [[ashoka]] spread Buddhism across and beyond India; Nalanda was a great Buddhist university until its destruction around 1200 CE.\n\nBuddhism faded in most of India by the medieval period, but revived in 1956 when [[b-r-ambedkar]] and hundreds of thousands of followers converted, rejecting caste. Himalayan Buddhism continues in [[ladakh]], [[sikkim]] and [[arunachal-pradesh]].\n",
    "linked_from": [
     "amaravati-capital",
+    "amaravati-stupa",
+    "andhra-buddhist-sites",
+    "andhra-sacred-places",
     "ashoka",
     "b-r-ambedkar",
     "caste",
@@ -4342,6 +4490,51 @@
     "shunga-dynasty",
     "silappatikaram",
     "vakatakas-and-ajanta"
+   ]
+  },
+  {
+   "id": "burrakatha",
+   "path": "content/traditions/arts/andhra-pradesh/burrakatha.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Burrakatha",
+   "type": "art-form",
+   "summary": "One tells the story, one makes you laugh, one asks about politics.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "storytelling",
+    "song",
+    "politics"
+   ],
+   "related": [
+    "andhra-arts",
+    "andhra-muslims",
+    "harikatha"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Ballad and storytelling",
+    "Region": "[[andhra-pradesh]] and [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Burra katha",
+     "url": "https://en.wikipedia.org/wiki/Burra_katha"
+    }
+   ],
+   "body": "*Burra* is the hollow shell of the lute; *katha* is story.\n\nThree people perform. The **teller** in the middle plays, sings and dances, with a ring on the thumb to beat time. The **joker** on the right mocks everything. The one on the left talks **politics**. They interrupt him, doubt him, and bring him back to the tale with a refrain: *tandana tane tandana na*.\n\nIt grew out of the songs of the **Jangams**, wanderers who sang of Shiva.\n\n## A weapon\nAbout **1942**, at Guntur, the form was remade to carry political ideas to people who could not read. **Shaik Nazar** sang of the questions of the day, and is called its father. It spread in the years of the [[telangana]] peasants' revolt.\n\nIt is heard less now: on radio and television, and in villages at Dasara and [[andhra-sankranti|Sankranti]].\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-muslims",
+    "andhra-pradesh",
+    "harikatha"
    ]
   },
   {
@@ -4644,14 +4837,18 @@
    ],
    "body": "Carnatic music is organised around the **raga** (melodic framework) and **tala** (rhythmic cycle). **Purandara Dasa** (1484–1564), a saint-poet of the [[vijayanagara-empire]], created the graded lessons still used to teach it and is called the 'father of Carnatic music'. The 18th–19th-century **Trinity** — Tyagaraja, Muthuswami Dikshitar and Syama Sastri — composed much of today's concert repertoire. Chennai's December music season is its biggest annual festival.\n\nCompare [[hindustani-music]], the northern system; the two shared roots until roughly the 13th–16th centuries.\n",
    "linked_from": [
+    "andhra-arts",
     "annamacharya",
     "bharatanatyam",
+    "bobbili-veena",
     "gangubai-hangal",
+    "harikatha",
     "hindustani-music",
     "ilaiyaraaja",
     "k-j-yesudas",
     "karnataka",
     "kerala-temple-drums",
+    "kuchipudi",
     "m-balamuralikrishna",
     "m-s-subbulakshmi",
     "margazhi",
@@ -4853,6 +5050,9 @@
    ],
    "body": "**Varna and jati.** Ancient texts describe four *varnas* (Brahmin, Kshatriya, Vaishya, Shudra); in practice people belong to thousands of **jatis** — hereditary groups often linked to occupation, with rules on marriage and food. Groups outside the varna order were treated as 'untouchable'; they call themselves **Dalits**.\n\n**Challenges to caste** run through Indian history: [[buddhism]] and [[jainism]], the [[bhakti-movement]] and [[basavanna]], Jyotirao and [[savitribai-phule]], Periyar, Narayana Guru, and [[b-r-ambedkar]].\n\n**The Constitution** abolishes untouchability (Article 17), bans discrimination (Articles 15–16) and allows [[reservation]]. In the 2011 Census, **Scheduled Castes** were 16.6% of the population and **Scheduled Tribes** 8.6%.\n\n**Today:** caste still influences marriage (most marriages are within the caste), occupation and violence; it is also a basis of political mobilisation. The next census (see [[census-2027]]) will count caste for the first time since 1931.\n",
    "linked_from": [
+    "andhra-christians",
+    "andhra-communities",
+    "andhra-dalits",
     "andhra-politics",
     "b-r-ambedkar",
     "caste-conflict-tamil-nadu",
@@ -5218,9 +5418,55 @@
    ],
    "body": "Channapatna is called *Gombegala Ooru*, the town of toys.\n\n## How they are made\nThe wood is seasoned, cut and shaped. Coloured lacquer is then applied and the piece is polished. The traditional wood is pale, close-grained *aale mara*; rubber, cedar, pine and others are used today. Many makers use vegetable colours.\n\n## Where the craft came from\nToys were made here before [[tipu-sultan]], as gifts at Dasara, but his support made the craft well known.\n\n## Nearly lost\nOrders fell for over a decade and the craft almost died. Training, a state craft centre and new designers helped to revive it. The name now has a Geographical Indication tag.\n",
    "linked_from": [
+    "etikoppaka-toys",
     "karnataka",
     "karnataka-crafts",
-    "karnataka-economy"
+    "karnataka-economy",
+    "kondapalli-toys"
+   ]
+  },
+  {
+   "id": "chenchus",
+   "path": "content/land-and-people/communities/andhra-pradesh/chenchus.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Chenchus",
+   "type": "community",
+   "summary": "People of the Nallamala forest, who live by gathering more than by farming.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Adivasi",
+    "forest"
+   ],
+   "related": [
+    "srisailam",
+    "srikalahasti",
+    "andhra-hill-peoples"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Nallamala hills, [[andhra-pradesh]] and [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chenchu people",
+     "url": "https://en.wikipedia.org/wiki/Chenchu_people"
+    }
+   ],
+   "body": "The Chenchus have long lived by hunting and gathering, and by selling what the forest gives. They speak a tongue of the Dravidian family. The government counts them among the tribes that need most care.\n\nOfficials have tried for generations to make farmers of them, without much success. Many let their land to others for a part of the crop.\n\n[[srisailam]] stands in the middle of their forest. The saint **Kannappa**, the hunter who gave his eyes to Shiva at [[srikalahasti]], is held to have been one of them.\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-hill-peoples",
+    "andhra-pradesh",
+    "srikalahasti",
+    "srisailam"
    ]
   },
   {
@@ -5469,6 +5715,7 @@
    ],
    "body": "**Nataraja** is Shiva as lord of the dance. One hand holds the drum that starts creation, one the fire that ends it. One foot crushes ignorance; the other is lifted, and offers refuge.\n\n## The secret\nNext to the image is a curtain. Behind it hang gold *bilva* leaves and an empty space. That is the point: God here is worshipped as space itself. Of the five great Shiva temples of the elements, this is the one for space.\n\nThe [[chola-dynasty|Cholas]] held it dearest of all their temples. One of them covered the roof in gold.\n\nThe five temples: space here, fire at [[tiruvannamalai]], earth at [[kanchipuram]], water near [[tiruchirappalli]], and air at Srikalahasti in Andhra Pradesh.\n\nA dance festival, **Natyanjali**, is held here at Maha Shivaratri. The poses of [[bharatanatyam]] are carved on the temple's towers. The temple has its own hereditary priests, the **Dikshitars**.\n",
    "linked_from": [
+    "srikalahasti",
     "swamimalai-bronzes",
     "tamil-nadu",
     "tamil-nadu-sacred-places"
@@ -5702,8 +5949,10 @@
    ],
    "body": "Kerala's Saint Thomas Christians form one of the world's oldest Christian communities. Catholic missions came with the Portuguese (Goa, from 1510), and Protestant missions under British rule — the first New Testament in an Indian language was printed at Tranquebar in Tamil (1714). Christians are a majority in [[nagaland]], [[mizoram]] and [[meghalaya]]. Missions ran many of India's early schools and hospitals. See [[christmas-in-india]].\n",
    "linked_from": [
+    "andhra-christians",
     "christmas-in-india",
     "coastal-karnataka-tension",
+    "gunadala",
     "kerala-christian-shrines",
     "kerala-sacred-places",
     "muziris",
@@ -5711,6 +5960,72 @@
     "saint-thomas-christians",
     "syrian-christian-food",
     "velankanni-and-nagore"
+   ]
+  },
+  {
+   "id": "andhra-christians",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-christians.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Christians of Andhra Pradesh",
+   "type": "community",
+   "summary": "Farmers first, then Dalits by the thousand. The law says that one cannot be both of a Scheduled Caste and Christian.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Christianity",
+    "Dalit",
+    "court case"
+   ],
+   "related": [
+    "christianity-in-india",
+    "andhra-dalits",
+    "gunadala",
+    "caste"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Catholic Connect, from The Hindu — Report on converts ready (June 2026)",
+     "url": "https://catholicconnect.in/news/report-on-sc-status-for-dalit-christians-and-muslims-ready-for-submission"
+    },
+    {
+     "title": "The Wire — Why the Union government wants the list kept as it is",
+     "url": "https://thewire.in/caste/union-govt-cites-foreign-contributions-for-keeping-out-dalit-christians-muslims-out-of-sc-list"
+    },
+    {
+     "title": "Wikipedia — Christianity in Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/Christianity_in_Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Madiga",
+     "url": "https://en.wikipedia.org/wiki/Madiga"
+    },
+    {
+     "title": "Akashvani News — Supreme Court on conversion and Scheduled Caste status",
+     "url": "https://www.newsonair.gov.in/sc-status-only-for-hindus-sikhs-buddhists-conversion-to-other-religions-ends-sc-status-supreme-court"
+    },
+    {
+     "title": "The Leaflet — Can a Dalit Christian claim Scheduled Caste status?",
+     "url": "https://theleaflet.in/equality/can-a-dalit-christian-claim-scheduled-caste-status-supreme-courts-ruling-invisibilises-caste-oppression-faced-after-conversion"
+    }
+   ],
+   "body": "The census of 2011 counted only 1.4%. The true number is thought to be higher, because a Dalit who is recorded as Christian loses the help the law gives to Scheduled Castes.\n\n## How it came\n- **1535:** Franciscan friars reach the Deccan\n- **1715:** thirty Reddy families join the church\n- **1805:** the first Protestants, of the London Missionary Society, settle at Visakhapatnam\n- **1842:** **John Heyer**, a Lutheran pastor and later a doctor, comes from America to Guntur. He leaves schools and hospitals\n- **Later 1800s:** Malas and Madigas of the coast join in great numbers, many of them through the Baptist mission at Ongole\n\nMost are Protestant: Baptists, Lutherans, the Church of South India, and many Pentecostal churches. Catholics go to [[gunadala]].\n\nJoining did not end caste. Malas and Madigas often joined different churches, and kept their caste names.\n\n## The ruling of 24 March 2026\n**Chinthada Anand**, a pastor born a Madiga, said that he had been beaten and abused by caste name. The Supreme Court held that someone who has become a Christian is no longer of a Scheduled Caste, and so cannot use the law against caste atrocities. By a rule of 1950 only Hindus, Sikhs and Buddhists can be.\n\nCritics say that caste follows a person into church, whatever the law says. The Union government has argued in court against widening the list. Petitions against the 1950 rule itself are still pending. In June 2026 a commission under a former Chief Justice, **K. G. Balakrishnan**, was said to have its report ready. We do not know whether it has been handed in.\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-dalits",
+    "andhra-pradesh",
+    "gunadala",
+    "yerukalas"
    ]
   },
   {
@@ -6154,6 +6469,59 @@
     "reservation",
     "supreme-court-of-india",
     "the-emergency"
+   ]
+  },
+  {
+   "id": "andhra-crafts",
+   "path": "content/traditions/crafts/andhra-pradesh/andhra-crafts.md",
+   "theme": "traditions",
+   "folder": "crafts/andhra-pradesh",
+   "title": "Crafts of Andhra Pradesh",
+   "type": "craft",
+   "summary": "Toys of soft wood, a lute cut from one log, gods on leather and cloth, spoons, lace and stone.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "handmade",
+    "GI"
+   ],
+   "related": [
+    "kondapalli-toys",
+    "kalamkari",
+    "andhra-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Government of Andhra Pradesh — Protected (GI) products",
+     "url": "https://handlooms.ap.gov.in/documents/ODOP_GI_Tagged_Products.pdf"
+    },
+    {
+     "title": "Outlook Traveller — GI-tagged treasures of Andhra Pradesh",
+     "url": "https://www.outlooktraveller.com/experiences/heritage/timeless-traditions-exploring-andhra-pradeshs-gi-tagged-treasures"
+    },
+    {
+     "title": "Wikipedia — Allagadda",
+     "url": "https://en.wikipedia.org/wiki/Allagadda"
+    }
+   ],
+   "body": "| Craft | Where | What stands out |\n|---|---|---|\n| [[kondapalli-toys]] | Near [[vijayawada]] | Village scenes and gods in soft wood |\n| [[etikoppaka-toys]] | Anakapalli district | Lacquer coloured with seeds, bark and roots |\n| [[bobbili-veena]] | Bobbili | The body from a single piece of jackwood |\n| [[tholu-bommalata|Leather puppets]] | Nimmalakunta | Skins that glow |\n| [[kalamkari]] | Srikalahasti and Machilipatnam | Cloth drawn with a pen, or printed with blocks |\n| [[andhra-handlooms|Handlooms]] | Venkatagiri, Uppada, Mangalagiri, Dharmavaram | See also [[ponduru-khadi]] |\n| **Budithi metalwork** | Srikakulam | Pots of brass and bell metal |\n| **Durgi stone carving** | Palnadu | Gods in soft stone |\n| **Allagadda stone carving** | Nandyal, near [[ahobilam]] | Gods for temples |\n| **Udayagiri cutlery** | [[nellore]] | Spoons and forks of wood |\n| **Narsapur lace** | The Godavari delta | Fine crochet; protected in 2024 |\n\nNearly all of these have a **GI tag**: only things from that place may carry its name. The tag guards the name. It does not by itself bring buyers, or keep the young at work.\n\nStill to write: lace, stone and metal in full.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "bobbili-veena",
+    "etikoppaka-toys",
+    "kondapalli-toys",
+    "tholu-bommalata"
    ]
   },
   {
@@ -6718,7 +7086,116 @@
    ],
    "body": "He was born to a **Mala** family near Kurnool, and lost his father when he was a child. He studied at the town school and became a lawyer.\n\nIn **January 1960** he became Chief Minister of Andhra Pradesh, at 38, and held the post for two years. He began **pensions** for old people and widows.\n\nLater he was Labour Minister in Delhi, and the first Dalit to be president of the [[indian-national-congress|Congress]].\n\nHe also set up an office to fight corruption.\n",
    "linked_from": [
+    "andhra-dalits",
     "andhra-politics",
+    "andhra-pradesh"
+   ]
+  },
+  {
+   "id": "andhra-arts",
+   "path": "content/traditions/arts/andhra-pradesh/andhra-arts.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Dance, story and song in Andhra Pradesh",
+   "type": "art-form",
+   "summary": "A dance named after a village, a ballad with a joker in it, gods made of leather, and a drum that talks back.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "dance",
+    "theatre",
+    "music"
+   ],
+   "related": [
+    "kuchipudi",
+    "carnatic-music",
+    "telugu-cinema"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Overview",
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kuchipudi",
+     "url": "https://en.wikipedia.org/wiki/Kuchipudi"
+    },
+    {
+     "title": "Wikipedia — Andhra Natyam",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Natyam"
+    },
+    {
+     "title": "Wikipedia — Veeranatyam",
+     "url": "https://en.wikipedia.org/wiki/Veeranatyam"
+    },
+    {
+     "title": "Wikipedia — Dwaram Venkataswamy Naidu",
+     "url": "https://en.wikipedia.org/wiki/Dwaram_Venkataswamy_Naidu"
+    }
+   ],
+   "body": "| Art | What it is |\n|---|---|\n| [[kuchipudi]] | Dance-drama, one of India's classical dances |\n| **Andhra Natyam** | The older dance of women, in temples and courts. It faded, and was brought back from 1970 |\n| [[burrakatha]] | Three people, a lute, two drums and a story |\n| [[harikatha]] | One singer who is also actor, dancer and preacher |\n| [[tholu-bommalata]] | Shadow plays with painted leather puppets |\n| [[surabhi-theatre]] | A family that has been a theatre company since 1885 |\n| [[dhimsa]] | The circle dance of the hills near [[araku]] |\n| [[dappu]] | The leather drum of the Madigas |\n| **Veeranatyam** | Men dance for Virabhadra, Shiva's anger, with a tray of burning camphor along their arms. Some pierce tongue and hands with small spears |\n\n## Music\nMany of the best loved songs of [[carnatic-music]] are in Telugu. Its most famous composer, **Tyagaraja**, wrote in Telugu although he lived in the Tamil country. [[annamacharya]] came before him.\n\n**Dwaram Venkataswamy Naidu** (1893–1964), partly blind, taught at [[vizianagaram]] and made the violin an instrument for solo concerts. [[m-balamuralikrishna]] came from the Godavari delta. The veenas are made at [[bobbili-veena|Bobbili]].\n\nAnd then there is [[telugu-cinema]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "burrakatha",
+    "dappu",
+    "dhimsa",
+    "kuchipudi",
+    "surabhi-theatre",
+    "tholu-bommalata"
+   ]
+  },
+  {
+   "id": "dappu",
+   "path": "content/traditions/arts/andhra-pradesh/dappu.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Dappu",
+   "type": "art-form",
+   "summary": "A drum no festival could do without, and whose players could not come in.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "music",
+    "Dalit",
+    "drum"
+   ],
+   "related": [
+    "andhra-dalits",
+    "andhra-arts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Drum",
+    "Region": "[[andhra-pradesh]] and [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — The social history of the dappu (2021)",
+     "url": "https://www.thenewsminute.com/article/social-and-political-paradox-telangana-bjp-adopting-dappu-156269"
+    },
+    {
+     "title": "Wikipedia — Madiga",
+     "url": "https://en.wikipedia.org/wiki/Madiga"
+    }
+   ],
+   "body": "Hide is cured with ash and salt and stretched on a wooden ring with a paste of tamarind seed. The drum is warmed at a fire to tighten it, and struck with two light sticks.\n\n**Madigas** make it and play it. It led weddings, feasts of the village goddess and funerals, and called out the news. But those who beat it were held to be untouchable, and the drum with them.\n\nFrom **1994** the Madiga movement turned that round. It called itself **Dandora**, the beat of the crier's drum, and marched with it. Left-wing singers and the movement for [[telangana]] took it up too. In recent years even parties of the right have put it on their stages, and some Dalit writers ask whether the respect will reach the players.\n\nSee [[andhra-dalits]].\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-dalits",
     "andhra-pradesh"
    ]
   },
@@ -7107,6 +7584,53 @@
    ]
   },
   {
+   "id": "dhimsa",
+   "path": "content/traditions/arts/andhra-pradesh/dhimsa.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Dhimsa",
+   "type": "art-form",
+   "summary": "Women form a chain that curls into a circle.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "dance",
+    "Adivasi"
+   ],
+   "related": [
+    "andhra-hill-peoples",
+    "araku",
+    "andhra-arts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Folk dance",
+    "Region": "[[araku]], [[andhra-pradesh]], and Koraput, [[odisha]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dhimsa",
+     "url": "https://en.wikipedia.org/wiki/Dhimsa"
+    },
+    {
+     "title": "Wikipedia — Gadaba people",
+     "url": "https://en.wikipedia.org/wiki/Gadaba_people"
+    }
+   ],
+   "body": "The word is said to mean the sound of footsteps. Fifteen or twenty women form a chain and step together in small circles that grow large. Men play the drums and pipes.\n\nThere are about a dozen kinds. Some copy the day's work, such as picking leaves. Some are for weddings, and **Boda Dhimsa** is for the village god.\n\nIt is danced by the **Gadaba** and other peoples on both sides of the Odisha border, for themselves and now for visitors too. See [[andhra-hill-peoples]].\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-hill-peoples",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "diwali",
    "path": "content/traditions/festivals/diwali.md",
    "theme": "traditions",
@@ -7405,6 +7929,7 @@
    "linked_from": [
     "durga-puja",
     "hinduism",
+    "kanaka-durga-temple",
     "kerala-goddess-festivals",
     "mysuru-dasara",
     "navaratri"
@@ -7626,7 +8151,9 @@
     }
    ],
    "body": "The family had ruled parts of [[odisha|Kalinga]] for centuries. **Anantavarman Chodaganga** made it an empire, and the **Jagannath temple at Puri** is his family's work.\n\nIn about 1250 **Narasimhadeva I** raised the **Sun temple at Konark**: a chariot of stone with 24 carved wheels, each taller than a person, and seven horses. Its tower, once over 60 metres high, has fallen. Nobody is sure why; natural damage and attack by armies have both been blamed.\n\nSailors called it the Black Pagoda, and used it as a landmark.\n",
-   "linked_from": []
+   "linked_from": [
+    "simhachalam"
+   ]
   },
   {
    "id": "economic-liberalisation-1991",
@@ -7831,6 +8358,60 @@
    "linked_from": [
     "tamil-nadu",
     "tamil-nadu-crafts"
+   ]
+  },
+  {
+   "id": "etikoppaka-toys",
+   "path": "content/traditions/crafts/andhra-pradesh/etikoppaka-toys.md",
+   "theme": "traditions",
+   "folder": "crafts/andhra-pradesh",
+   "title": "Etikoppaka toys",
+   "type": "craft",
+   "summary": "Lacquered tops, rattles and boxes, coloured with plants so that they are safe for a child.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "toys",
+    "lacquer",
+    "GI",
+    "natural dyes"
+   ],
+   "related": [
+    "kondapalli-toys",
+    "channapatna-toys",
+    "andhra-crafts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Etikoppaka, Anakapalli district",
+    "Material": "Ankudu wood, lac, plant dyes",
+    "GI tag": 2017
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Etikoppaka",
+     "url": "https://en.wikipedia.org/wiki/Etikoppaka"
+    },
+    {
+     "title": "WIPO Magazine — Women and the toys of Etikoppaka",
+     "url": "https://www.wipo.int/en/web/wipo-magazine/articles/crafting-a-better-future-for-women-with-etikoppaka-wooden-toys-63898"
+    },
+    {
+     "title": "Swadesh — Etikoppaka lacquerware",
+     "url": "https://www.swadeshonline.com/page/etikoppaka-wood-lacquerware"
+    }
+   ],
+   "body": "The village is on the Varaha river. Soft **ankudu** wood is turned and coated with coloured **lac**, a resin made by insects, till it has a smooth, shining skin.\n\nThey make tops, rattles, animals and small boxes for *kumkum*. A girl used to get a set of tiny pots and a stove, *lakkapidathalu*, on her first birthday.\n\n## Back to plants\nThe colours come from seeds, roots, bark and leaves. **C. V. Raju**, of the village, led the craft's revival with them. He was given the Padma Shri in 2023.\n\nThe same craft is done at [[channapatna-toys|Channapatna]] in Karnataka. Compare [[kondapalli-toys]].\n",
+   "linked_from": [
+    "andhra-crafts",
+    "andhra-pradesh",
+    "kondapalli-toys"
    ]
   },
   {
@@ -8190,6 +8771,49 @@
    ]
   },
   {
+   "id": "gandikota",
+   "path": "content/traditions/architecture/andhra-pradesh/gandikota.md",
+   "theme": "traditions",
+   "folder": "architecture/andhra-pradesh",
+   "title": "Gandikota",
+   "type": "architecture",
+   "summary": "A fort on the lip of a red gorge, with a temple and a mosque inside its walls.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "fort",
+    "gorge",
+    "mosque",
+    "temple"
+   ],
+   "related": [
+    "kadapa",
+    "golconda-and-the-coast"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[kadapa]] district, on the Penna",
+    "Period": "From 1123"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gandikota",
+     "url": "https://en.wikipedia.org/wiki/Gandikota"
+    }
+   ],
+   "body": "*Gandi* is a gorge. Here the **Penna** squeezes through the Erramala hills in a cut only about 100 metres wide at the foot of the fort.\n\nIt began in 1123 as an earthen fort under a small chief. The **Pemmasani Nayaks**, who served [[vijayanagara-empire|Vijayanagara]], made it strong. Later [[golconda-and-the-coast|Golconda]] took it and built in its own style.\n\nInside are:\n- two ruined temples, of **Madhava** and **Ranganatha**\n- the **Jamia Masjid**, with its twin minarets\n- a granary with a vaulted roof, a pigeon tower and an old cannon\n- a tank which once fed the mosque's fountain through pipes\n\nThe French jeweller **Tavernier** came this way in the 1600s. The poet [[vemana]] is believed to have lived nearby for a time.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "kadapa"
+   ]
+  },
+  {
    "id": "ganesha",
    "path": "content/traditions/faith/ganesha.md",
    "theme": "traditions",
@@ -8453,9 +9077,13 @@
    ],
    "body": "The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became Hyderabad. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.\n\n## Diamonds\nGolconda held a monopoly of its diamond mines, and grew rich on it. The **Kollur** mine lay on the Krishna, in today's Andhra Pradesh. Stones were sent to Hyderabad to be cut and sold.\n\n## Machilipatnam\nCloth and diamonds left from the port of **Machilipatnam**, also called *Bandar*, harbour. Portuguese, Dutch, English and French all had posts here. The printed cloth they came for is still made near by: see [[kalamkari]].\n\nIn **1687** the [[mughal-empire|Mughal]] emperor Aurangzeb took Golconda after a siege, and its last sultan died a prisoner. In 1864 a cyclone is said to have killed 30,000 people at Machilipatnam.\n",
    "linked_from": [
+    "ahobilam",
     "andhra-history",
+    "andhra-muslims",
     "andhra-ports",
     "andhra-pradesh",
+    "gandikota",
+    "kuchipudi",
     "northern-circars"
    ]
   },
@@ -9092,6 +9720,51 @@
    "linked_from": []
   },
   {
+   "id": "gunadala",
+   "path": "content/traditions/faith/andhra-pradesh/gunadala.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Gunadala, Our Lady on the hill",
+   "type": "sacred-place",
+   "summary": "Pilgrims shave their heads and break coconuts for Mary.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Christianity",
+    "pilgrimage",
+    "shared faith"
+   ],
+   "related": [
+    "christianity-in-india",
+    "andhra-christians",
+    "vijayawada"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[vijayawada]], [[andhra-pradesh]]",
+    "Tradition": "Catholic",
+    "When": "9–11 February"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gunadala Matha Shrine",
+     "url": "https://en.wikipedia.org/wiki/Gunadala_Matha_Shrine"
+    }
+   ],
+   "body": "In 1924 Father **Arlati**, who ran an orphanage here, put a small statue of Our Lady of Lourdes in a cave on the hillside. A yearly festival for the whole diocese began in 1937.\n\nNow some **ten lakh** people are said to come over three days each February. They climb past the cave to a cross, 18 feet high, at the top.\n\nMany offer their hair or break a coconut, as they would at a temple. Parents bring babies to be blessed. A good number are not Christians. Compare [[velankanni-and-nagore]], the larger shrine of the same kind in Tamil Nadu.\n",
+   "linked_from": [
+    "andhra-christians",
+    "andhra-pradesh",
+    "andhra-sacred-places"
+   ]
+  },
+  {
    "id": "guntur",
    "path": "content/economy-development/cities/andhra-pradesh/guntur.md",
    "theme": "economy-development",
@@ -9315,6 +9988,7 @@
    ],
    "body": "He was born at **Vinukonda** to parents of two different castes. His mother was a **Madiga**, a people treated as untouchable, and he was raised a Christian. He had to fight for his schooling.\n\nIn his great poem *Gabbilam*, 'The Bat', a poor Dalit man lies awake at night. No one in the human world will listen. But a bat flies into his hut, and he thinks: *you* may go into the temple, and I may not. So he asks it to carry his message to Shiva, when the priest is not about.\n\nHe won the national Sahitya Akademi award in 1964.\n\nMany Dalits honour him as the first modern Dalit poet in Telugu. Compare [[kumaran-asan]].\n",
    "linked_from": [
+    "andhra-dalits",
     "andhra-pradesh",
     "guntur",
     "karamchedu-and-tsundur"
@@ -9568,9 +10242,58 @@
    "body": "- **Mangalagiri.** Cotton with no pattern on the body and a zari border. It is woven on looms set in a pit. Pilgrims to the town's Narasimha temple buy it too.\n- **Uppada.** Light silk with *jamdani* patterns, a skill that came from Bengal. Two or three weavers may take from 10 to 60 days over one saree. About 3,000 looms work in the area.\n- **Venkatagiri.** Fine cotton with zari, first woven in the 1700s for queens and great landlords.\n- **Dharmavaram.** Mulberry silk, for brides.\n\nAll four names are protected by law. That has not always helped: weavers of Venkatagiri said so in 2015.\n\nSince April 2026 the state has given handloom weavers 200 units of free electricity a month.\n",
    "linked_from": [
     "andhra-clothing",
+    "andhra-communities",
+    "andhra-crafts",
     "andhra-pradesh",
     "guntur",
     "kalamkari"
+   ]
+  },
+  {
+   "id": "harikatha",
+   "path": "content/traditions/arts/andhra-pradesh/harikatha.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Harikatha",
+   "type": "art-form",
+   "summary": "A whole evening of gods, songs and jokes, carried by one person with a pair of cymbals.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "storytelling",
+    "music"
+   ],
+   "related": [
+    "burrakatha",
+    "carnatic-music",
+    "vizianagaram"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Storytelling with music",
+    "Region": "Coastal [[andhra-pradesh]]; also Karnataka, Tamil Nadu, Maharashtra"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Harikatha",
+     "url": "https://en.wikipedia.org/wiki/Harikatha"
+    },
+    {
+     "title": "Wikipedia — Ajjada Adibhatla Narayana Dasu",
+     "url": "https://en.wikipedia.org/wiki/Ajjada_Adibhatla_Narayana_Dasu"
+    }
+   ],
+   "body": "*Hari's story.* The teller, a **Haridasa**, takes one tale from the epics. He sings it, acts all the parts, wanders off into side stories and comes back. A drummer keeps him company.\n\nThe idea is old and is shared across the south and west. The Telugu form was made by one man, **Ajjada Adibhatla Narayana Dasu** (1864–1945), from a village near Bobbili. He knew some eight or more languages and wrote over fifty books. He disliked FitzGerald's English version of **Omar Khayyam**, so he put both the Persian and the English into Sanskrit and into pure Telugu, to show the difference.\n\nHe was head of the music college at [[vizianagaram]].\n\nIn the month before [[andhra-sankranti|Sankranti]], Haridasus still go round the villages singing.\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-pradesh",
+    "burrakatha"
    ]
   },
   {
@@ -9845,6 +10568,7 @@
    ],
    "body": "Hinduism (followers often say *Sanatana Dharma*, 'eternal order') includes many schools and ways of worship: devotion to [[vishnu]] (Vaishnavism), [[shiva]] (Shaivism) or the Goddess (Shaktism; see [[durga]]); philosophies like [[vedanta]] and [[yoga]]; and countless local traditions. Shared ideas include *dharma* (duty/order), *karma*, rebirth and *moksha* (liberation).\n\nKey texts include the Vedas and Upanishads, the epics (Ramayana and Mahabharata, including the [[bhagavad-gita]]) and the Puranas.\n",
    "linked_from": [
+    "andhra-sacred-places",
     "diwali",
     "durga",
     "ganesha",
@@ -11289,6 +12013,8 @@
    ],
    "body": "Arab merchants brought Islam to the Malabar coast early — the Cheraman Juma Masjid in Kerala is traditionally dated to the 7th century. Military conquest from the north began with Muhammad bin Qasim in Sindh (712) and the raids of [[mahmud-of-ghazni]], followed by the [[delhi-sultanate]] and the [[mughal-empire]].\n\nSufi orders (such as the Chishtis at Ajmer and Nizamuddin in Delhi) spread a devotional Islam that blended with local cultures. India has one of the largest Muslim populations in the world. See also [[eid-al-fitr]].\n",
    "linked_from": [
+    "ameen-peer-dargah",
+    "andhra-muslims",
     "arabs-in-sindh",
     "coastal-karnataka-tension",
     "eid-al-fitr",
@@ -11790,6 +12516,7 @@
     "andhra-politics",
     "andhra-pradesh",
     "andhra-pradesh-election-2024",
+    "kapus",
     "pawan-kalyan",
     "uddanam-kidney-disease"
    ]
@@ -12501,10 +13228,12 @@
      "url": "https://en.wikipedia.org/wiki/Y._S._Rajasekhara_Reddy"
     }
    ],
-   "body": "About 3.4 lakh people with its suburbs in 2011, roughly two thirds Hindu and a third Muslim. It is hot, dry and rocky.\n\n- **Ameen Peer Dargah**, a Sufi shrine where people of every faith come, and the **Devuni Kadapa** temple. The town's own name comes from *gadapa*, threshold: pilgrims from the west passed through on their way to Tirumala\n- **Gandikota**, a fort above a red gorge of the Penna\n- **Spicy food:** see [[rayalaseema-food]]\n\nThe family of [[y-s-rajasekhara-reddy]] and [[y-s-jagan-mohan-reddy]] comes from **Pulivendula** in this district, and has held it for decades. In November 2026 even its town council went to their rivals.\n\nPoets too: [[molla]] and, by most accounts, [[vemana]] belong to this land. [[annamacharya]] was born here.\n",
+   "body": "About 3.4 lakh people with its suburbs in 2011, roughly two thirds Hindu and a third Muslim. It is hot, dry and rocky.\n\n- [[ameen-peer-dargah]], a Sufi shrine where people of every faith come, and the **Devuni Kadapa** temple. The town's own name comes from *gadapa*, threshold: pilgrims from the west passed through on their way to Tirumala\n- [[gandikota]], a fort above a red gorge of the Penna\n- **Spicy food:** see [[rayalaseema-food]]\n\nThe family of [[y-s-rajasekhara-reddy]] and [[y-s-jagan-mohan-reddy]] comes from **Pulivendula** in this district, and has held it for decades. In November 2026 even its town council went to their rivals.\n\nPoets too: [[molla]] and, by most accounts, [[vemana]] belong to this land. [[annamacharya]] was born here.\n",
    "linked_from": [
     "anantapur",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "gandikota"
    ]
   },
   {
@@ -12648,7 +13377,9 @@
    "body": "Once **Cocanada**. The old port of **Coringa**, close by, was battered by cyclones, worst of all in November **1839**, and silted up. Trade moved here. Many Telugus sailed from this coast to work in Burma.\n\nIn December 1923 the [[indian-national-congress|Congress]] met here.\n\n- **Gas.** The sea and delta here hold some of India's largest known fields of natural gas. The first was found in 1983. Fertiliser, oil refining and power followed.\n- **Coringa.** One of India's largest mangrove forests, with otters, fishing cats and turtles. The trees shield the coast from storm surges.\n- **Kaja**, the syrupy rolled sweet: see [[andhra-sweets]].\n",
    "linked_from": [
     "andhra-ports",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "pancharama"
    ]
   },
   {
@@ -12757,8 +13488,10 @@
    "body": "*Kalam* is pen, *kari* is work, both from Persian. There are two kinds.\n\n| | Srikalahasti | Machilipatnam (Pedana) |\n|---|---|---|\n| **How** | Drawn freehand with a bamboo pen | Printed with carved wooden blocks |\n| **What** | Gods and scenes from the epics | Patterns |\n| **For** | Temple hangings, scrolls, chariot banners | Cloth to wear and use |\n\nBoth use only dyes from plants and minerals. The work goes slowly, through many rounds of washing, drawing and dyeing: as many as 23 steps.\n\nThe Srikalahasti craft grew around temples, and goes back to the time of the [[vijayanagara-empire]].\n",
    "linked_from": [
     "andhra-clothing",
+    "andhra-crafts",
     "andhra-pradesh",
-    "golconda-and-the-coast"
+    "golconda-and-the-coast",
+    "srikalahasti"
    ]
   },
   {
@@ -13127,6 +13860,48 @@
    ]
   },
   {
+   "id": "kammas",
+   "path": "content/land-and-people/communities/andhra-pradesh/kammas.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Kammas",
+   "type": "community",
+   "summary": "Farmers of the Krishna delta, whom canals made rich and schools made richer.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "caste",
+    "farming",
+    "business"
+   ],
+   "related": [
+    "telugu-desam-party",
+    "arthur-cotton",
+    "andhra-communities"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kamma (caste)",
+     "url": "https://en.wikipedia.org/wiki/Kamma_(caste)"
+    }
+   ],
+   "body": "They take their name from **Kammanadu**, the land between the Krishna and the Gundlakamma rivers. Inscriptions name it from the third century on. Kamma warriors served [[vijayanagara-empire|Vijayanagara]], and some went south with its armies and stayed in the Tamil country.\n\n## Water, then schools\n[[arthur-cotton|Cotton's]] dams brought steady water to the deltas in the 1800s. Kamma farmers did well from it. They put the money into schools and libraries, and by 1921 more of them could read than among the Reddys or Kapus. Then came mills, transport, cinema, the press and software.\n\n## Power\nThey were 4.8% of the undivided state at the last census figure we have. Until the early 1980s many backed the Congress. In 1982 [[n-t-rama-rao]], a Kamma film star, founded the [[telugu-desam-party]]. [[n-chandrababu-naidu]] leads it now.\n\nSuccess has also bred resentment. [[karamchedu-and-tsundur|Karamchedu]], in 1985, was an attack by Kamma landowners on Madiga families.\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "kanaka-dasa",
    "path": "content/people/karnataka/kanaka-dasa.md",
    "theme": "people",
@@ -13183,6 +13958,50 @@
     "purandara-dasa",
     "rajkumar",
     "udupi-krishna-matha"
+   ]
+  },
+  {
+   "id": "kanaka-durga-temple",
+   "path": "content/traditions/faith/andhra-pradesh/kanaka-durga-temple.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Kanaka Durga, the goddess above the river",
+   "type": "sacred-place",
+   "summary": "She came to rest on a sage who had become a hill.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Goddess"
+   ],
+   "related": [
+    "durga",
+    "vijayawada",
+    "navaratri"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Indrakeeladri hill, [[vijayawada]]",
+    "Tradition": "[[durga]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kanaka Durga Temple",
+     "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple"
+    }
+   ],
+   "body": "The sage **Indrakila** prayed that the goddess would live on his head and keep watch against demons. She agreed, and he is the hill. Here, people say, she killed the buffalo demon **Mahishasura**.\n\nHer image is about four feet tall. She has eight arms, each with a weapon, and stands over the demon with her trident in him. Shiva, as **Malleswara**, has his shrine beside hers. Hanuman guards the hill.\n\nAn inscription of 1229 records a gift to the Shiva of this hill.\n\nHer great days are at [[navaratri|Dasara]], when crowds bathe in the Krishna. See [[andhra-festivals]].\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "vijayawada"
    ]
   },
   {
@@ -13655,6 +14474,60 @@
    ]
   },
   {
+   "id": "kapus",
+   "path": "content/land-and-people/communities/andhra-pradesh/kapus.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Kapus",
+   "type": "community",
+   "summary": "A name that means farmer and guardian, and a long claim for a fairer share.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "caste",
+    "farming",
+    "reservation"
+   ],
+   "related": [
+    "jana-sena-party",
+    "battle-of-bobbili",
+    "andhra-communities"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Hindustan Times — Assembly passes bill on Kapu reservation (December 2017)",
+     "url": "https://www.pressreader.com/india/hindustan-times-lucknow/20171203/281913068438102"
+    },
+    {
+     "title": "Wikipedia — Jana Sena Party",
+     "url": "https://en.wikipedia.org/wiki/Jana_Sena_Party"
+    },
+    {
+     "title": "Wikipedia — Kapu (caste)",
+     "url": "https://en.wikipedia.org/wiki/Kapu_(caste)"
+    },
+    {
+     "title": "Deccan Herald — Small groups dominate the seat lists (2024)",
+     "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Fcaste-power-play-numerically-small-groups-reddys-kammas-dominate-seats-lists-in-andhra-pradesh-2962644"
+    }
+   ],
+   "body": "*Kapu* means cultivator, and also protector. Once it was a name for almost any farmer. Reddys, Kammas and Velamas took names of their own; those who kept the old one are today's Kapus.\n\nThey live mostly in the Godavari and Krishna deltas. **Telagas** and **Ontaris** belong with them, and the **Balijas** of Rayalaseema are close kin. They farmed in peace and served as soldiers in war. Telagas fought in the [[battle-of-bobbili]].\n\nThe **Turpu Kapus** of the north coast and the **Munnuru Kapus** of [[telangana]] are separate communities.\n\n## The claim\nThey outnumber both Reddys and Kammas. They are classed as a forward caste, and have pressed for years for reserved places in jobs and colleges. In December 2017 the Assembly passed a bill for it, which did not settle the matter.\n\n[[pawan-kalyan]], Deputy Chief Minister since 2024, draws much of his support from Kapus. See [[jana-sena-party]].\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "karamchedu-and-tsundur",
    "path": "content/history/events/andhra-pradesh/karamchedu-and-tsundur.md",
    "theme": "history",
@@ -13701,9 +14574,11 @@
    ],
    "body": "## Karamchedu, 1985\nA Kamma boy washed his buffalo by the tank from which **Madiga** Dalits drank. A Madiga boy and girl objected, and were whipped. The next morning hundreds of armed men of the landowning caste attacked the Madiga quarter. **Six men were killed** and three women raped.\n\nHundreds left and would not go back. Out of their camp grew the **Dalit Mahasabha**, which changed Dalit politics in the state.\n\nIn **2008**, twenty-three years later, the Supreme Court gave one man life imprisonment and thirty others three years.\n\n## Tsundur, 1991\nA young Dalit man was beaten because his foot had brushed a Reddy woman in a cinema. Landowners stopped giving Dalits work. On **6 August** they hunted down and killed **eight** men who had fled into the fields. Survivors say that the police helped.\n\nA special court was set up, and in 2007 it found 56 people guilty. In **2014** the High Court freed them all, for want of proof. The Supreme Court has since stayed that order, by one account from 2026, and there the case is stuck. We could not confirm this from the court itself.\n\nSee [[caste]] and [[kilvenmani-1968]].\n",
    "linked_from": [
+    "andhra-dalits",
     "andhra-pradesh",
     "damodaram-sanjivayya",
-    "gurram-jashuva"
+    "gurram-jashuva",
+    "kammas"
    ]
   },
   {
@@ -14670,6 +15545,7 @@
     "kerala-arts",
     "kerala-murals",
     "koodiyattam",
+    "kuchipudi",
     "mohiniyattam",
     "thrissur"
    ]
@@ -15741,6 +16617,60 @@
    ]
   },
   {
+   "id": "kondapalli-toys",
+   "path": "content/traditions/crafts/andhra-pradesh/kondapalli-toys.md",
+   "theme": "traditions",
+   "folder": "crafts/andhra-pradesh",
+   "title": "Kondapalli toys",
+   "type": "craft",
+   "summary": "A bullock cart, a peacock, the ten forms of Vishnu, all in soft wood from one hill.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "toys",
+    "wood",
+    "GI"
+   ],
+   "related": [
+    "etikoppaka-toys",
+    "channapatna-toys",
+    "andhra-crafts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kondapalli, near [[vijayawada]]",
+    "Material": "Tella Poniki wood",
+    "GI tag": 2006
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kondapalli Toys",
+     "url": "https://en.wikipedia.org/wiki/Kondapalli_Toys"
+    },
+    {
+     "title": "PARI — No longer a toy story",
+     "url": "https://ruralindiaonline.org/articles/no-longer-a-toy-story"
+    },
+    {
+     "title": "The Hans India — Struggling for survival",
+     "url": "https://www.thehansindia.com/andhra-pradesh/kondapalli-toys-struggling-for-survival-642932"
+    }
+   ],
+   "body": "Each limb is carved apart. A paste of **tamarind seed and sawdust** joins the pieces and smooths them. Then comes paint. Women do much of the painting.\n\nThey are favourites in the steps of dolls that families put up at [[andhra-sankranti|Sankranti]] and [[navaratri]].\n\n## The makers\nBy their own account a few families came from **Rajasthan** some 400 years ago or more, at a king's call. It is no longer the work of one caste. In 2017 there were **229** makers, more women than men: Backward Classes, Dalits, Muslims and others.\n\n## The wood\nThe tree, **Tella Poniki**, grows on the hills nearby, and it is running short. Makers now bring wood from far off. One master remembered over 400 makers at work when he began, and by about 2020 only 60 to 70 families.\n\nCompare [[channapatna-toys]] and [[etikoppaka-toys]].\n",
+   "linked_from": [
+    "andhra-crafts",
+    "andhra-pradesh",
+    "etikoppaka-toys",
+    "vijayawada"
+   ]
+  },
+  {
    "id": "konkani",
    "path": "content/land-and-people/languages/karnataka/konkani.md",
    "theme": "land-and-people",
@@ -16089,6 +17019,61 @@
    ]
   },
   {
+   "id": "kuchipudi",
+   "path": "content/traditions/arts/andhra-pradesh/kuchipudi.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Kuchipudi",
+   "type": "art-form",
+   "summary": "A village of Brahmin men who played every part, women included. Then the women took the stage.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "dance",
+    "theatre",
+    "Krishna"
+   ],
+   "related": [
+    "bharatanatyam",
+    "carnatic-music",
+    "andhra-arts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Classical dance-drama",
+    "Region": "Kuchipudi village, Krishna district, [[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kuchipudi",
+     "url": "https://en.wikipedia.org/wiki/Kuchipudi"
+    },
+    {
+     "title": "Wikipedia — Vempati Chinna Satyam",
+     "url": "https://en.wikipedia.org/wiki/Vempati_Chinna_Satyam"
+    },
+    {
+     "title": "Sahapedia — Kuchipudi: an overview",
+     "url": "https://www.sahapedia.org/kuchipudi-0"
+    },
+    {
+     "title": "The News Minute — Women dancers now outnumber men",
+     "url": "https://www.thenewsminute.com/article/once-all-male-now-women-kuchipudi-dancers-outnumber-men-58256"
+    }
+   ],
+   "body": "It is one of India's eight main classical dances, named after its village. It is quick and light-footed. Dancers also act, and at times speak and sing. The songs are Telugu, set to [[carnatic-music]].\n\n## How it began\nTroupes of Brahmin men went from village to village with plays about the gods. In the 1600s, tradition says, a monk named **Siddhendra Yogi** wrote **Bhama Kalapam** and taught it to the boys of this village. Its heroine is **Satyabhama**, Krishna's proud and jealous wife. The villagers promised to perform it every year.\n\nAbout 1678 **Abul Hasan Tana Shah**, the last sultan of [[golconda-and-the-coast|Golconda]], saw them dance. He gave them the village's land on one condition: that they never stop.\n\n## Men as women\nOnly Brahmin men and boys could perform. Men won fame as Satyabhama.\n\nIn the early 1900s **Vedantam Lakshminarayana Sastri** (1886–1956) began to teach women and people of other castes, and made solo dances. **Vempati Chinna Satyam** (1929–2012) polished the style and took it from his school in Madras to the world. **Indrani Rahman** and **Yamini Krishnamurthy** made it known abroad. Women now outnumber men.\n\n## What was lost on the way\nHereditary women dancers of temple and court had an art of their own. The campaign against temple dancing, and the laws that followed, took their living away. The dance of the village men was honoured as classical; theirs was nearly forgotten. Something of it lives on as **Andhra Natyam**.\n\nCompare [[bharatanatyam]], [[yakshagana]] and [[kathakali]].\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "kudumbashree",
    "path": "content/economy-development/programmes/kerala/kudumbashree.md",
    "theme": "economy-development",
@@ -16225,8 +17210,11 @@
    ],
    "body": "It stands on the **Tungabhadra** and had about 4.25 lakh people in 2011. People call it the gateway of Rayalaseema.\n\nFrom **1 October 1953 to 31 October 1956** it was the capital of [[andhra-state-movement|Andhra State]]. Then the offices moved to Hyderabad. When the state was divided in 2014 the coast got the capital. A plan to put the High Court here was dropped: see [[amaravati-capital]].\n\n- **Konda Reddy Buruju**, a tower of the old fort\n- The last Nawab, **Ghulam Rasul Khan**, was deposed by the British in 1839 and died in prison the next year\n- After the first rains people comb the fields for **diamonds**, and now and then someone finds one\n\nClose by is the village of the [[devaragattu-banni]].\n",
    "linked_from": [
+    "ahobilam",
     "anantapur",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "mantralayam",
+    "srisailam"
    ]
   },
   {
@@ -16489,6 +17477,7 @@
    ],
    "body": "The Lambanis, also called Banjaras or Lambadis, were carriers who moved grain and salt across India with their cattle. Many now live in settlements called *tandas* in Karnataka, Telangana, Andhra Pradesh and Maharashtra.\n\n## The dress\n- **Phetiya:** a full, gathered skirt.\n- **Kanchali:** an embroidered, open-backed blouse.\n- **Head-cloth:** a long veil with a heavily worked border.\n\nReds and blues dominate, covered in geometric stitching and small mirrors.\n\n## What the pieces mean\nIn the accounts we found, **cowrie shells** stand for Lakshmi, goddess of prosperity, and **coins** are believed to ward off evil. Embroidered clothes and bags also formed part of a bride's trousseau. We have not found a reliable source for what the mirrors mean, so that is left open.\n\n## The craft\nAbout 14 kinds of stitch are used, along with patchwork. Women learn from older women, often sewing in groups. In Sandur, the Sandur Kushala Kala Kendra helps them sell their work, which earned a Geographical Indication in 2010.\n\n## A note on history\nWhere the community came from, and when it reached the Deccan, is debated. Accounts mention Rajasthan, and supply work for Mughal or Maratha armies.\n",
    "linked_from": [
+    "andhra-hill-peoples",
     "andhra-languages",
     "karnataka",
     "karnataka-clothing",
@@ -16550,6 +17539,62 @@
     "tamil-nadu",
     "tamil-nadu-economy",
     "vellore"
+   ]
+  },
+  {
+   "id": "lepakshi",
+   "path": "content/traditions/architecture/andhra-pradesh/lepakshi.md",
+   "theme": "traditions",
+   "folder": "architecture/andhra-pradesh",
+   "title": "Lepakshi",
+   "type": "architecture",
+   "summary": "A painted ceiling, a pillar that hangs, a giant bull, and the man said to have put out his own eyes.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "painting",
+    "Vijayanagara"
+   ],
+   "related": [
+    "vijayanagara-empire",
+    "shiva",
+    "anantapur"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Near Hindupur, Sri Sathya Sai district",
+    "Style": "Vijayanagara",
+    "Period": "About 1530"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Veerabhadra Temple, Lepakshi",
+     "url": "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi"
+    },
+    {
+     "title": "30 Stades — The hanging pillar and its legends",
+     "url": "https://30stades.com/travel/hanging-pillar-legends-of-lepakshi-temple-veerbhadra-andhra-architecture-history"
+    },
+    {
+     "title": "Deccan Herald — Built stones, big stories",
+     "url": "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"
+    },
+    {
+     "title": "Deccan Herald — Storied stones",
+     "url": "https://www.deccanherald.com/features/storied-stones-2181916"
+    }
+   ],
+   "body": "The temple stands on a low rock shaped like a tortoise. It honours **Virabhadra**, Shiva's anger in human form. Two brothers, **Virupanna** and **Viranna**, built it while serving the [[vijayanagara-empire]] under Achyuta Deva Raya.\n\n## What to look for\n- **The ceiling.** Scenes from the epics in ochre, black, green and white on red. They show how people of the 1500s dressed, and are among the best Vijayanagara paintings left\n- **The hanging pillar.** One of about seventy does not quite touch the floor. People pass a cloth under it\n- **The bull.** 200 metres off sits a **Nandi** cut from one block, one of the largest in the world\n\n## The legend\nVirupanna kept the king's treasury. His enemies said that he had spent it on the temple without leave. Before he could be punished, the story goes, he put out his own eyes and threw them at a wall, where people still point to two holes and the stains under them. Some say that the town's name comes from *lepa-akshi*, blinded eyes.\n\nOthers give it to the *Ramayana*. The great bird **Jatayu** fell here, fighting to save Sita. Rama found him and said *Le, pakshi!* Rise, bird!\n\nSince 2022 the temple and bull have been on India's list of places to propose to UNESCO.\n",
+   "linked_from": [
+    "anantapur",
+    "andhra-pradesh"
    ]
   },
   {
@@ -16633,6 +17678,7 @@
    ],
    "body": "He was born at **Sankaraguptam**, in the Godavari delta. His father was a musician and his mother played the veena.\n\nAt **eight** he gave a full concert at Vijayawada. By fifteen he had mastered all **72** parent scales of [[carnatic-music]] and written songs in each.\n\nHe also made new ragas, some with only three or four notes. He sang for films, played the viola, and sang duets with the masters of [[hindustani-music|the north]].\n\nHe received the Padma Vibhushan in 1991, and an honour from France in 2005.\n",
    "linked_from": [
+    "andhra-arts",
     "andhra-pradesh"
    ]
   },
@@ -17098,6 +18144,63 @@
     "pratihara-dynasty",
     "raja-bhoja",
     "shunga-dynasty"
+   ]
+  },
+  {
+   "id": "andhra-dalits",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-dalits.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Madigas and Malas",
+   "type": "community",
+   "summary": "One made the drum and the shoe, the other wove. They fought untouchability together, and each other over a quota.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Dalit",
+    "caste",
+    "reservation"
+   ],
+   "related": [
+    "caste",
+    "dappu",
+    "karamchedu-and-tsundur",
+    "andhra-christians"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Madiga",
+     "url": "https://en.wikipedia.org/wiki/Madiga"
+    },
+    {
+     "title": "Wikipedia — Mala (caste)",
+     "url": "https://en.wikipedia.org/wiki/Mala_(caste)"
+    },
+    {
+     "title": "Scroll — Ordinance dividing the Scheduled Castes into three groups (April 2025)",
+     "url": "https://scroll.in/latest/1081463/andhra-pradesh-issues-ordinance-to-notify-sub-categorisation-of-scheduled-castes"
+    },
+    {
+     "title": "PRS — Andhra Pradesh Act 22 of 2025",
+     "url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/2025/Act22of2025AP.pdf"
+    }
+   ],
+   "body": "**Madigas** worked leather, made shoes and beat the [[dappu]]. In the village order they also had to clear dead cattle, and owed landlords unpaid labour called *vetti*. Most now work on other people's fields. **Malas** laboured too, and some were weavers. The **Rellis** are a much smaller group.\n\nAll were treated as untouchable. See [[caste]] and [[karamchedu-and-tsundur]].\n\n## Two roads out\nMany on the coast became Christians in the 1800s, often Madigas as Baptists and Malas as Lutherans, and mission schools taught their children: see [[andhra-christians]]. Poets answered back: [[gurram-jashuva]]. [[damodaram-sanjivayya]], became India's first Dalit Chief Minister in 1960.\n\n## The quota within a quota\nDalits have 15% of public jobs and college places. Madigas said that Malas were getting most of it. In **1994** they formed the **MRPS**, led by **Manda Krishna Madiga**, and made the drum its sign. Malas answered with the **Mala Mahanadu**, and said that the demand split Dalits apart.\n\n- **2004:** the Supreme Court struck down the state's first division of the quota\n- **1 August 2024:** a larger bench, 6 to 1, allowed states to divide it\n- **April 2025:** Andhra did so, and made it law later that year\n\n| Group | Castes | Share |\n|---|---|---|\n| 1, with the Rellis | 12 | 1% |\n| 2, with the Madigas | 18 | 6.5% |\n| 3, with the Malas | 29 | 7.5% |\n",
+   "linked_from": [
+    "andhra-christians",
+    "andhra-communities",
+    "andhra-pradesh",
+    "dappu"
    ]
   },
   {
@@ -17951,6 +19054,52 @@
    "body": "A former princely kingdom; since May 2023 it has been through serious ethnic conflict between Meitei and Kuki-Zo communities.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "indian-national-army"
+   ]
+  },
+  {
+   "id": "mantralayam",
+   "path": "content/traditions/faith/andhra-pradesh/mantralayam.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Mantralayam",
+   "type": "sacred-place",
+   "summary": "The resting place of Raghavendra Swami, teacher, writer and player of the veena.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Madhva",
+    "saint",
+    "philosophy"
+   ],
+   "related": [
+    "udupi-krishna-matha",
+    "kurnool"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "On the Tungabhadra, [[kurnool]] district",
+    "Tradition": "Madhva Vaishnavism"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Raghavendra Tirtha",
+     "url": "https://en.wikipedia.org/wiki/Raghavendra_Tirtha"
+    },
+    {
+     "title": "Wikipedia — Mantralayam",
+     "url": "https://en.wikipedia.org/wiki/Mantralayam"
+    }
+   ],
+   "body": "**Raghavendra Tirtha** (about 1595–1671) was born as Venkatanatha at Bhuvanagiri in the Tamil country, to a Kannada-speaking family of scholars and musicians. He married, then gave up home life and became head of a monastery at Kumbakonam.\n\nHe followed **Madhva**, who taught that the soul and God are not one but two: see [[udupi-krishna-matha]]. About 45 Sanskrit works are credited to him. They are loved for making hard ideas plain.\n\nHe travelled all over the south and settled here. In **1671** he entered his *brindavana*, the tomb in which devotees believe he is still present and listening. Lakhs come each year.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places"
    ]
   },
   {
@@ -19041,6 +20190,62 @@
    ]
   },
   {
+   "id": "andhra-muslims",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-muslims.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Muslims of Andhra Pradesh",
+   "type": "community",
+   "summary": "Traders, soldiers, Sufis and a ballad singer: one person in fourteen.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Islam",
+    "Urdu",
+    "reservation"
+   ],
+   "related": [
+    "islam-in-india",
+    "ameen-peer-dargah",
+    "rottela-panduga"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Burra katha",
+     "url": "https://en.wikipedia.org/wiki/Burra_katha"
+    },
+    {
+     "title": "Business Standard — Supreme Court allows the 4% quota for now (2010)",
+     "url": "https://www.business-standard.com/article/economy-policy/sc-upholds-ap-quota-order-110032600074_1.html"
+    },
+    {
+     "title": "The Federal — Ameen Peer Dargah",
+     "url": "https://thefederal.com/category/features/amin-peer-dargah-kadapa-urs-ar-rahman-261319"
+    }
+   ],
+   "body": "They were 7.3% of the state in 2011. Many speak **Urdu** at home, and many Telugu. [[golconda-and-the-coast|Golconda]], the Nawabs of Kadapa and Kurnool, and the Nizams ruled here in turn.\n\n## Shared ground\nAt [[ameen-peer-dargah]] and in the lake at [[rottela-panduga|Nellore]], Hindus and Muslims ask for blessings side by side. In the other direction, **Shaik Nazar**, a Muslim, became the father of modern [[burrakatha]].\n\n## The 4%\nIn 2007 the state set aside 4% of jobs and college places for Muslim groups it judged to be backward. The High Court struck this down in 2010. The Supreme Court let it go on for 14 groups until it could decide the larger question. We found no final ruling.\n\nSupporters say that the quota goes by poverty and work, and not by faith. Critics say that it is a quota by religion, which the Constitution does not allow.\n\nSee [[islam-in-india]].\n",
+   "linked_from": [
+    "ameen-peer-dargah",
+    "andhra-communities",
+    "andhra-pradesh",
+    "burrakatha"
+   ]
+  },
+  {
    "id": "muthulakshmi-reddy",
    "path": "content/people/tamil-nadu/muthulakshmi-reddy.md",
    "theme": "people",
@@ -19511,6 +20716,7 @@
     "andhra-pradesh-government",
     "andhra-village-volunteers",
     "anti-arrack-movement",
+    "kammas",
     "nara-lokesh"
    ]
   },
@@ -19556,6 +20762,7 @@
     "andhra-politics",
     "andhra-pradesh",
     "anti-arrack-movement",
+    "kammas",
     "n-chandrababu-naidu",
     "nara-lokesh",
     "telugu-cinema",
@@ -19785,6 +20992,8 @@
    ],
    "body": "When the [[satavahana-dynasty|Satavahanas]] fell, the **Ikshvakus** made their capital here on the Krishna, for a little over a hundred years. The kings worshipped Shiva. Their queens built for the Buddha.\n\nMore than thirty monasteries stood in the valley. Students came from China, Gandhara, Bengal and Sri Lanka.\n\n## Nagarjuna\nThe name means 'Nagarjuna's hill'. **Nagarjuna** (about 150–250 CE) is often called the greatest Buddhist thinker after the Buddha. He taught *shunyata*, emptiness: nothing exists by itself alone, everything depends on something else. Tibetans, Chinese and Japanese still study him.\n\nSome scholars think that he wrote one of his works near Amaravati. But nothing dug up here proves that he lived on this hill.\n\n## The dam\nThe **Nagarjuna Sagar** dam was to bring water to dry fields. From 1954 to 1960 diggers worked against time. The finds were moved to the hilltop, which is now an island with a museum. The rest lies under water.\n",
    "linked_from": [
+    "amaravati-stupa",
+    "andhra-buddhist-sites",
     "andhra-history",
     "andhra-pradesh",
     "satavahana-dynasty"
@@ -20148,6 +21357,8 @@
    "linked_from": [
     "andhra-festivals",
     "durga-puja",
+    "kanaka-durga-temple",
+    "kondapalli-toys",
     "mysuru-dasara",
     "tamil-nadu",
     "tamil-nadu-festivals"
@@ -20234,7 +21445,8 @@
    "linked_from": [
     "anantapur",
     "andhra-politics",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "reddys"
    ]
   },
   {
@@ -20279,6 +21491,8 @@
    "body": "The name is often traced to *nellu*, the Tamil word for paddy. The town stands on the **Penna** river and had about 5 lakh people in 2011. It was once called Vikrama Simhapuri.\n\n- **Food:** *chepala pulusu*, sour fish curry, and the sweet *malai kaja*: see [[andhra-food]].\n- **Work:** rice, [[andhra-aquaculture|shrimp]], and the port of Krishnapatnam.\n- **Faith shared:** the [[rottela-panduga|festival of rotis]] at a Muslim shrine, where all exchange bread and wishes.\n\nFrom a village near here came the [[anti-arrack-movement|women who shut the liquor shops]]. So did [[potti-sriramulu|the man whose fast]] gave India its language states; the district now bears his name. [[venkaiah-naidu]] was born in it.\n",
    "linked_from": [
     "andhra-aquaculture",
+    "andhra-crafts",
+    "andhra-fishing-coast",
     "andhra-ports",
     "andhra-pradesh",
     "anti-arrack-movement"
@@ -21249,6 +22463,7 @@
     "andhra-pradesh",
     "andhra-pradesh-government",
     "jana-sena-party",
+    "kapus",
     "telugu-cinema",
     "uddanam-kidney-disease"
    ]
@@ -21295,6 +22510,77 @@
     "kerala-freedom-struggle",
     "kerala-tribal-peoples",
     "wayanad"
+   ]
+  },
+  {
+   "id": "andhra-hill-peoples",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-hill-peoples.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Peoples of the Andhra hills",
+   "type": "community",
+   "summary": "Koyas, Savaras, Gadabas and more: old languages, hard-won land, and a court case over who may teach.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Adivasi",
+    "hills",
+    "land"
+   ],
+   "related": [
+    "andhra-languages",
+    "araku",
+    "srikakulam-uprising",
+    "rampa-rebellion"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Koya (tribe)",
+     "url": "https://en.wikipedia.org/wiki/Koya_(tribe)"
+    },
+    {
+     "title": "Wikipedia — Sora people",
+     "url": "https://en.wikipedia.org/wiki/Sora_people"
+    },
+    {
+     "title": "Wikipedia — Gadaba people",
+     "url": "https://en.wikipedia.org/wiki/Gadaba_people"
+    },
+    {
+     "title": "Wikipedia — Konda Reddis",
+     "url": "https://en.wikipedia.org/wiki/Konda_Reddis"
+    },
+    {
+     "title": "Vajiram & Ravi — Tribes of Andhra Pradesh",
+     "url": "https://vajiramandravi.com/current-affairs/tribes-of-andhra-pradesh/"
+    },
+    {
+     "title": "Deccan Chronicle — A promise on teaching posts and land (2026)",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-committed-to-restoring-go-3-through-legally-sustainable-framework-sandhya-rani-1973155"
+    },
+    {
+     "title": "The South First — What the lost order did (May 2025)",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-government-mulls-reinstating-100-percent-st-quota-for-teachers-posts-in-tribal-areas-amid-sc-hurdles/"
+    }
+   ],
+   "body": "About 27.4 lakh people here belonged to Scheduled Tribes in 2011, some 5.5% of the state.\n\n| People | Where | Of note |\n|---|---|---|\n| **Koya** | The Godavari hills | They call themselves *Koitur*. Many of their villages lie in the path of [[polavaram]] |\n| **Savara**, or Sora | Srikakulam and Vizianagaram | In trance a shaman, usually a woman, lets the dead speak and argue with the living |\n| **Gadaba** | Around [[araku]] | Famous for the [[dhimsa]]. Women traditionally wore heavy neck rings for life |\n| **Konda Reddi** | The Godavari hills | No relation to the [[reddys]] of the plains |\n| **Konda Dora, Bagata, Jatapu, Khond** | The northern hills | |\n| **Lambadi**, or Sugali | The dry south | Once traders with bullock trains: see [[lambani-dress]] |\n| **Yanadi** | Rivers and coast of the south | Fishers and farm workers |\n\nSee also [[chenchus]], [[yerukalas]] and [[andhra-languages]].\n\n## Land\nUnder a rule of 1959, made stricter in **1970** and known as **1/70**, land in the hill areas may not pass to outsiders. In 2026 the government had to deny that it meant to weaken the rule. Land and forest were behind the [[rampa-rebellion]] and the [[srikakulam-uprising]].\n\n## Who teaches\nFrom 1986, and again from 2000, all teaching posts in hill schools went to local tribal people. The Supreme Court struck down the order, known as **GO 3**, in **2020**. The government now promises a law that would stand up in court. We found no report that it has been passed (January 2027).\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-pradesh",
+    "chenchus",
+    "dhimsa",
+    "reddys",
+    "yerukalas"
    ]
   },
   {
@@ -21719,6 +23005,7 @@
    ],
    "body": "| When | What |\n|---|---|\n| 1941 | Engineers of the [[madras-presidency]] propose it |\n| 1980 | The foundation stone |\n| 2014 | Made a national project when the state is divided: the Union is to pay |\n| 2018–20 | The wall under the dam is finished in 2018, then damaged in the floods of 2020 |\n| 2026 | The left canal is put to use. ₹6,105 crore in the state's budget |\n| May 2027 | The latest date promised |\n\n## What it is for\nWater for the coastal districts and the north, drinking water and industry for [[visakhapatnam]], 960 megawatts of power, and Godavari water sent to the thirsty Krishna.\n\n## Who pays\nBy one count **276 villages and 44,574 families**, about half of them **tribal people**, will lose their homes over the whole project. In the first stage 35,037 families must go. In December 2026, 12,635 had yet to be moved.\n\nOdisha and Chhattisgarh fear that the lake will flood their land too, and have gone to court. Part of Papikonda's forest will go under.\n\nIts supporters answer that a river should not run to waste while fields are dry. The quarrel is over who gains, and who is asked to give.\n",
    "linked_from": [
+    "andhra-hill-peoples",
     "andhra-pradesh",
     "andhra-pradesh-government",
     "rajahmundry"
@@ -21844,11 +23131,13 @@
    ],
    "body": "For a generation the [[indian-national-congress|Congress]] ruled without a break. Then a film star ended it in nine months. Today the contest is between parties built round families.\n\n| Party | Led by | Seats in 2024, of 175 |\n|---|---|---|\n| [[telugu-desam-party|Telugu Desam]] | [[n-chandrababu-naidu]] and his son [[nara-lokesh]] | 135 |\n| [[jana-sena-party|Jana Sena]] | [[pawan-kalyan]] | 21 |\n| [[ysr-congress-party|YSR Congress]] | [[y-s-jagan-mohan-reddy]] | 11 |\n| [[bjp]] | Junior partner to the first two | 8 |\n| [[indian-national-congress|Congress]] | [[y-s-sharmila]], Jagan's sister | 0 |\n\n## How power moved\n| When | Who |\n|---|---|\n| 1956–82 | Congress chief ministers, beginning with [[neelam-sanjiva-reddy]] and [[damodaram-sanjivayya]] |\n| 1983–89 | [[n-t-rama-rao]], the first from outside the Congress |\n| 1989–94 | Congress |\n| 1994–2004 | NTR, and from 1995 his son-in-law Naidu |\n| 2004–14 | Congress: [[y-s-rajasekhara-reddy]] until his death in 2009, then two others |\n| 2014–19 | Naidu, in the smaller state left by the [[andhra-telangana-division|division]] |\n| 2019–24 | Jagan Mohan Reddy, with 151 seats |\n| 2024– | Naidu again: see [[andhra-pradesh-government]] |\n\n## What shapes a vote\n- **Caste.** Two landowning groups, **Kammas** and **Reddys**, have long been prominent in politics. People tend to link the Telugu Desam with the first and the YSR family with the second. **Kapus**, a large farming group, have looked for a leader of their own. No group votes as one. See [[caste]].\n- **Cash in hand.** Each side promises more help than the last: see [[andhra-economy]].\n- **Region.** The dry south and the northern hills feel left behind by the deltas: see [[andhra-regions]].\n\n## The winner takes the towns too\nIn 2021 the YSR Congress won the mayor's post in all 13 city corporations. In November 2026 the alliance swept the same towns. Councils here tend to go with whoever rules the state.\n\n## Blood in it\nOn 26 December 1988 **Vangaveeti Mohana Ranga**, a Congress member of the Assembly and a Kapu leader, was murdered at a protest camp in Vijayawada. Riots followed in which 42 people died, and the city was under curfew for 40 days. See also [[andhra-regions|the feuds of Rayalaseema]].\n",
    "linked_from": [
+    "andhra-communities",
     "andhra-economy",
     "andhra-pradesh",
     "andhra-village-volunteers",
     "jana-sena-party",
     "neelam-sanjiva-reddy",
+    "reddys",
     "telugu-desam-party",
     "vijayawada",
     "y-s-jagan-mohan-reddy",
@@ -22124,6 +23413,7 @@
    "body": "Both the spinning and the weaving are done by hand, and the thread is very fine.\n\nIn 1942 a freedom fighter, Chowdary Satyanarayana, gave [[mahatma-gandhi]] a dhoti made here. Gandhi was so struck by it that he sent his son **Devdas** to the village to study the work.\n\nFew still know the craft, and in 2011 it was said to be dying out. In January 2026 its name was given legal protection.\n\nSee [[khadi]] for what this cloth meant to the freedom struggle.\n",
    "linked_from": [
     "andhra-clothing",
+    "andhra-crafts",
     "andhra-handlooms",
     "andhra-pradesh",
     "khadi"
@@ -23364,6 +24654,52 @@
    ]
   },
   {
+   "id": "reddys",
+   "path": "content/land-and-people/communities/andhra-pradesh/reddys.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Reddys",
+   "type": "community",
+   "summary": "A title for village headmen that became a caste, a kingdom, and a line of Chief Ministers.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "caste",
+    "landowners"
+   ],
+   "related": [
+    "reddy-kingdom",
+    "andhra-politics",
+    "andhra-communities"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Reddy",
+     "url": "https://en.wikipedia.org/wiki/Reddy"
+    },
+    {
+     "title": "Wikipedia — Reddi kingdom",
+     "url": "https://en.wikipedia.org/wiki/Reddi_kingdom"
+    }
+   ],
+   "body": "The word grew out of *rattakudi*, the headman who saw that a village's fields were sown and its taxes paid. Under the [[kakatiya-dynasty|Kakatiyas]] it was still a title that men of different families could hold.\n\nWhen Delhi broke the Kakatiyas in 1323, some Reddi chiefs went their own way. Their [[reddy-kingdom|kingdom]] held much of the coast for about a hundred years.\n\nSince then they have been landowners, above all in Rayalaseema and Telangana. Brahmins counted them as *Shudras* of a high kind. Ruling castes of the south never accepted that order.\n\nIn politics people tend to link them with the Congress of old and now with the [[ysr-congress-party]]. [[neelam-sanjiva-reddy]], [[y-s-rajasekhara-reddy]] and [[y-s-jagan-mohan-reddy]] all came from here. So did the rebel [[uyyalawada-narasimha-reddy]].\n\nThe **Konda Reddis** of the hills are a different people altogether: see [[andhra-hill-peoples]].\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-hill-peoples",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "razia-sultan",
    "path": "content/history/events/razia-sultan.md",
    "theme": "history",
@@ -23614,7 +24950,9 @@
    ],
    "body": "Twelve martyrs are buried in the shrine. *Bara Shaheed* means just that. Their day of remembrance falls in the month of Muharram.\n\nPeople wade into the lake beside it and swap **rotis**, flat breads. Each bread stands for a wish: a job, a child, a marriage, good health. You take the bread for the wish you have. If it comes true, you return in another year and give that bread to someone else.\n\nHindus come as well as Muslims. Compare [[velankanni-and-nagore]].\n",
    "linked_from": [
+    "ameen-peer-dargah",
     "andhra-festivals",
+    "andhra-muslims",
     "andhra-pradesh",
     "nellore"
    ]
@@ -23834,6 +25172,67 @@
     "kerala-festivals",
     "kerala-government",
     "kerala-sacred-places"
+   ]
+  },
+  {
+   "id": "andhra-sacred-places",
+   "path": "content/traditions/faith/andhra-pradesh/andhra-sacred-places.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Sacred places of Andhra Pradesh",
+   "type": "practice",
+   "summary": "The god of seven hills, Shiva in the forest, a lion under sandalwood, a Sufi, a Mary on a hill, and the Buddha before them all.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "temples",
+    "pilgrimage"
+   ],
+   "related": [
+    "hinduism",
+    "buddhism",
+    "andhra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Arasavalli Sun Temple",
+     "url": "https://en.wikipedia.org/wiki/Arasavalli_Sun_Temple"
+    },
+    {
+     "title": "Wikipedia — Annavaram Satyanarayana Temple",
+     "url": "https://en.wikipedia.org/wiki/Annavaram_Satyanarayana_Temple"
+    },
+    {
+     "title": "Wikipedia — Yaganti Temple",
+     "url": "https://en.wikipedia.org/wiki/Yaganti_Temple"
+    },
+    {
+     "title": "The Tribune — Three temple tragedies of 2025",
+     "url": "https://www.tribuneindia.com/news/india/3-major-temple-tragedies-kill-22-injure-nearly-100-across-andhra-in-2025"
+    },
+    {
+     "title": "The South First — After the Kasibugga deaths (November 2025)",
+     "url": "https://thesouthfirst.com/news/outrage-fades-grief-and-questions-linger-after-kasibugga-temple-stampede/"
+    }
+   ],
+   "body": "In the 2011 census about 91% of people here were Hindu, 7.3% Muslim and 1.4% Christian.\n\n| Place | Who is honoured | What stands out |\n|---|---|---|\n| [[tirumala]] | Venkateswara | Over 60,000 pilgrims on an ordinary day |\n| [[srisailam]] | Shiva and the Goddess | Both are counted among their holiest places, side by side |\n| [[srikalahasti]] | Shiva as wind | A hunter who gave his eyes |\n| [[simhachalam]], [[visakhapatnam]] | Vishnu as boar and lion | Seen without his sandalwood on one day a year |\n| [[kanaka-durga-temple|Kanaka Durga]], [[vijayawada]] | Durga | A hill above the Krishna |\n| [[ahobilam]] | Narasimha, the man-lion | Nine shrines in a forest gorge |\n| [[pancharama|The five Pancharamas]] | Shiva | One lingam, by legend, in five towns |\n| [[mantralayam]] | Raghavendra Swami | The tomb of a philosopher |\n| **Annavaram**, near [[kakinada]] | Satyanarayana | A temple shaped like a chariot, on a hill |\n| **Arasavalli**, Srikakulam | The Sun | Twice a year the first light is said to reach the god's feet |\n| **Yaganti**, Nandyal | Shiva, Parvati and the bull | Spring water runs from a stone bull's mouth all year |\n| [[ameen-peer-dargah]], [[kadapa]] | A Sufi saint | People of every faith bring a cloth |\n| [[gunadala]], Vijayawada | Mary | Three days in February |\n| [[amaravati-stupa]] and [[andhra-buddhist-sites|the hill monasteries]] | The Buddha | Older than every temple above |\n\nFor the festivals see [[andhra-festivals]].\n\n## When crowds kill\nIn 2025 **22 people** died in three disasters: six in a crush for tokens at Tirupati in January, seven under a fallen wall at Simhachalam in April, and nine at a private temple at **Kasibugga** in Srikakulam on 1 November, where a railing gave way. The government promised to make temples safe. A week after the last one, reporters found that little had yet been done.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -24508,7 +25907,10 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
-    "battle-of-palnadu"
+    "battle-of-palnadu",
+    "burrakatha",
+    "harikatha",
+    "kondapalli-toys"
    ]
   },
   {
@@ -24903,10 +26305,14 @@
     "hinduism",
     "kadalekai-parishe",
     "karthigai-deepam",
+    "lepakshi",
     "meenakshi-temple",
+    "pancharama",
     "rajaraja-chola",
     "rameswaram",
     "sabarimala",
+    "srikalahasti",
+    "srisailam",
     "tamil-nadu-sacred-places",
     "thrissur-pooram",
     "tiruvannamalai",
@@ -25111,6 +26517,7 @@
    "body": "Drive out of **Bhimavaram** and the paddy gives way to ponds: over 42,000 in this belt alone. Most of India's farmed shrimp comes from this state.\n\n| When | What |\n|---|---|\n| Early 1980s | Brackish-water shrimp farming begins |\n| 1990s | Delta farmers dig up rice land. White spot disease wipes out whole crops |\n| 1996 | The Supreme Court orders farms off the protected coast, and stops farmland and mangrove being turned into ponds |\n| 2005 | A law and an authority to regulate them |\n| 2009 | A new kind of shrimp from abroad, **vannamei**, brings the second boom |\n\n## Living by far-off news\nThe United States buys more than anyone. In 2025 it raised its duties steeply; then it cut them, and changed them again. In March 2026 war in West Asia shut the Gulf markets to which traders had turned. In two weeks the price of one common size fell by ₹45 a kilo.\n\n\"If we sell now, we will incur losses. If we store, the maintenance costs are unbearable,\" a farmer at Nagayalanka told a reporter.\n\n## The other bill\nResearchers report that groundwater is getting worse where farms mix well water with water from the creeks. Farmers themselves say that perhaps one crop in two will fail.\n",
    "linked_from": [
     "andhra-economy",
+    "andhra-fishing-coast",
     "andhra-pradesh",
     "nellore"
    ]
@@ -25522,6 +26929,58 @@
     "kanchipuram-silk",
     "karnataka",
     "karnataka-economy"
+   ]
+  },
+  {
+   "id": "simhachalam",
+   "path": "content/traditions/faith/andhra-pradesh/simhachalam.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Simhachalam, the hill of the lion",
+   "type": "sacred-place",
+   "summary": "All year the god is hidden under sandalwood paste. On one day he is seen as he is.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Vishnu"
+   ],
+   "related": [
+    "vishnu",
+    "eastern-gangas-and-konark",
+    "visakhapatnam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[visakhapatnam]], [[andhra-pradesh]]",
+    "Tradition": "[[vishnu|Vishnu]] as Varaha Narasimha",
+    "Built": "Consecrated 1268"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Simhachalam Temple",
+     "url": "https://en.wikipedia.org/wiki/Simhachalam_Temple"
+    },
+    {
+     "title": "The News Minute — Contractor says the wall was rushed (May 2025)",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-temple-wall-collapse-contractor-claims-construction-was-rushed-for-festival"
+    },
+    {
+     "title": "The Tribune — Three temple tragedies of 2025",
+     "url": "https://www.tribuneindia.com/news/india/3-major-temple-tragedies-kill-22-injure-nearly-100-across-andhra-in-2025"
+    }
+   ],
+   "body": "Vishnu came once as a boar to lift the earth, and once as half lion to save the boy **Prahlada** from his father. Here he is both in one body.\n\nHe is covered with **sandalwood** paste until he looks like a rounded stone. On **Akshaya Tritiya**, in April or May, it is taken off for a day, and great crowds come. The festival is called **Chandanotsavam**.\n\n## The building\nIt was rebuilt under Narasimha I of the [[eastern-gangas-and-konark|Eastern Gangas]], the king of Konark, and consecrated in 1268 by his son. From outside it looks like a fort. It faces west, which is rare. Krishnadevaraya put up a pillar of victory here in his war with Kalinga.\n\n## 30 April 2025\nBefore dawn on the day of the festival, in wind and rain, a new wall fell on people in the ticket queue. **Seven** died. The contractor told the inquiry that he had been pressed to finish it in four days, without drawings.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "visakhapatnam"
    ]
   },
   {
@@ -26047,6 +27506,53 @@
    ]
   },
   {
+   "id": "srikalahasti",
+   "path": "content/traditions/faith/andhra-pradesh/srikalahasti.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Srikalahasti",
+   "type": "sacred-place",
+   "summary": "Shiva as the wind, a hunter who gave up his eyes, and a tower that fell down and was built again.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Shiva"
+   ],
+   "related": [
+    "shiva",
+    "kalamkari",
+    "tirupati"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "36 km from [[tirupati]], [[andhra-pradesh]]",
+    "Tradition": "[[shiva|Shiva]] as Vayu, the wind"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Srikalahasteeswara temple",
+     "url": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple"
+    },
+    {
+     "title": "Wikipedia — Chenchu people",
+     "url": "https://en.wikipedia.org/wiki/Chenchu_people"
+    }
+   ],
+   "body": "Five temples of the south honour Shiva as the five elements. This is **wind**. [[chidambaram]] is space and [[tiruvannamalai]] is fire.\n\nThe lingam is tall and pale. Devotees see in it a spider, a snake and the tusks of an elephant.\n\n## Kannappa\nA hunter loved Shiva without knowing any rules of worship. One day the lingam's eye began to bleed. He cut out his own eye and set it there. Then the other bled, and he raised his arrow again. Shiva caught his hand. Kannappa is one of the 63 saints of Tamil Shaivism, and the [[chenchus]] of the forest count him as their own.\n\n## The tower\nKrishnadevaraya's great gateway tower of 1516 was some 37 metres high. It fell on **26 May 2010**. Its foundation was about a foot and a half deep, and a crack had been growing for years. A copy was opened in January **2017**.\n\n## For what people come\nMany come for rites to calm **Rahu and Ketu**, the shadow planets of astrology. The town is also the home of hand-drawn [[kalamkari]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "chenchus"
+   ]
+  },
+  {
    "id": "sringeri",
    "path": "content/traditions/faith/karnataka/sringeri.md",
    "theme": "traditions",
@@ -26180,6 +27686,55 @@
    "linked_from": [
     "tamil-nadu",
     "tamil-nadu-sacred-places"
+   ]
+  },
+  {
+   "id": "srisailam",
+   "path": "content/traditions/faith/andhra-pradesh/srisailam.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Srisailam",
+   "type": "sacred-place",
+   "summary": "Deep in a forest above the Krishna, Shiva and the Goddess share one of their holiest hills.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Shiva",
+    "Goddess",
+    "forest"
+   ],
+   "related": [
+    "shiva",
+    "chenchus",
+    "kurnool"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Nandyal district, [[andhra-pradesh]]",
+    "Tradition": "[[shiva|Shiva]] as Mallikarjuna; the Goddess as Bhramaramba"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mallikarjuna Temple, Srisailam",
+     "url": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam"
+    },
+    {
+     "title": "Wikipedia — Chenchu people",
+     "url": "https://en.wikipedia.org/wiki/Chenchu_people"
+    }
+   ],
+   "body": "This is one of the twelve **jyotirlingas**, where Shiva is said to have stood as a column of light. The Goddess's shrine is one of the **Shakti Pithas**. Few places are both.\n\n*Mallika* is jasmine: the god is said to have been worshipped here with its flowers.\n\n## The place\nWalls up to 8.5 metres high close in the temple, with four gateway towers. Inscriptions of the [[satavahana-dynasty|Satavahanas]] suggest a holy place here by the second century. Much of what stands now was added under the [[reddy-kingdom|Reddi kings]] and [[vijayanagara-empire|Vijayanagara]].\n\n852 steps go down to the Krishna, which is called **Patala Ganga** here. Its water is poured over the lingam.\n\nOn the way up, pilgrims stop at the **Shikharesvara** shrine. To see the temple from there is said to free you from being born again.\n\n## The forest\nAll around is the **Nallamala**, home of the [[chenchus]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "chenchus"
    ]
   },
   {
@@ -26413,6 +27968,49 @@
    "linked_from": [
     "constitution-of-india",
     "reservation"
+   ]
+  },
+  {
+   "id": "surabhi-theatre",
+   "path": "content/traditions/arts/andhra-pradesh/surabhi-theatre.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Surabhi, the theatre family",
+   "type": "art-form",
+   "summary": "One wedding show in 1885, and the family never stopped.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "theatre",
+    "family"
+   ],
+   "related": [
+    "tholu-bommalata",
+    "andhra-arts",
+    "telugu-cinema"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Travelling theatre",
+    "Region": "Began in [[kadapa]] district; now based in Hyderabad"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Surabhi (theatre group)",
+     "url": "https://en.wikipedia.org/wiki/Surabhi_(theatre_group)"
+    }
+   ],
+   "body": "In **1885** the elders of **Surabhi**, a village in Kadapa, asked **Vanarasa Govinda Rao** for a show at a wedding. His family worked [[tholu-bommalata|leather puppets]]. This time he used living actors, and among them were women, which was unheard of.\n\nHe had three sons and ten daughters. As the daughters married they set up companies of their own, until there were about fifty. They lived together, travelled with their stage, and stayed months in one town. One daughter, **Subhadramma**, was known for playing men.\n\nTheir plays are of gods and heroes.\n\nBy 2003 only five companies were left. In the 1990s the director **B. V. Karanth** made new plays with them, one of them from Bertolt Brecht. **R. Nageswara Rao** of the family received the Padma Shri in 2013.\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-pradesh",
+    "tholu-bommalata"
    ]
   },
   {
@@ -27613,10 +29211,13 @@
     "andhra-pradesh",
     "andhra-telangana-division",
     "bahmani-sultanate",
+    "burrakatha",
+    "dappu",
     "golconda-and-the-coast",
     "indian-national-congress",
     "jana-sena-party",
     "kakatiya-dynasty",
+    "kapus",
     "krishnadevaraya",
     "n-t-rama-rao",
     "navaratri",
@@ -27746,8 +29347,10 @@
    ],
    "body": "**Raghupathi Venkaiah Naidu**, a photographer in Madras, showed short films from 1909. In 1921 he and his son made the first Telugu feature.\n\n| When | What |\n|---|---|\n| 1931–32 | Sound. *Bhakta Prahlada* is counted as the first full Telugu talking film |\n| 1936 | The first studio on Andhra soil, at [[rajahmundry]] |\n| 1938–39 | *Mala Pilla* takes on untouchability, *Raithu Bidda* the landlords |\n| 1950s–60s | The golden age. *Mayabazar* (1957) is still loved. [[n-t-rama-rao]] and Akkineni Nageswara Rao become idols |\n| 1970s–90s | The industry moves from Madras to Hyderabad |\n| 1996 | **Ramoji Rao**, of the newspaper *Eenadu*, opens the world's largest studio grounds |\n| 2017 | *Baahubali 2* earns over ₹1,000 crore, the first Indian film to do so |\n| 2023 | \"**Naatu Naatu**\", from *RRR*, wins the Academy Award |\n\nIt sells more tickets than any other Indian film industry did in 2022: 23.3 crore.\n\n## Film and power\nNTR went from playing gods to ruling. [[pawan-kalyan]] has followed.\n",
    "linked_from": [
+    "andhra-arts",
     "andhra-pradesh",
-    "pawan-kalyan"
+    "pawan-kalyan",
+    "surabhi-theatre"
    ]
   },
   {
@@ -27800,6 +29403,7 @@
     "andhra-politics",
     "andhra-pradesh",
     "andhra-pradesh-election-2024",
+    "kammas",
     "n-chandrababu-naidu",
     "nara-lokesh"
    ]
@@ -28252,8 +29856,11 @@
    ],
    "body": "Two neighbouring rulers, of **Vizianagaram** and **Bobbili**, had long been enemies. The French general **Bussy** needed Vizianagaram's help to hold the coast. He marched with its king against Bobbili.\n\nThe fort held out for hours against French guns. When all was lost, its lord, **Ranga Rao**, had the women and children killed, sooner than let the enemy take them. The defenders died fighting.\n\n**Tandra Paparayudu**, brother of the queen, came too late. He slipped into the enemy camp, killed the king of Vizianagaram in his tent, and then killed himself. People call him the Tiger of Bobbili.\n\nThe story is still told, and the grief on the other side has its own festival: [[sirimanotsavam]].\n\nIt was a small war, but it was French guns that settled it.\n",
    "linked_from": [
+    "andhra-communities",
     "andhra-history",
     "andhra-pradesh",
+    "bobbili-veena",
+    "kapus",
     "northern-circars",
     "vizianagaram"
    ]
@@ -28355,6 +29962,51 @@
     "karnataka-legislature",
     "karnataka-politics",
     "kerala-languages"
+   ]
+  },
+  {
+   "id": "bobbili-veena",
+   "path": "content/traditions/crafts/andhra-pradesh/bobbili-veena.md",
+   "theme": "traditions",
+   "folder": "crafts/andhra-pradesh",
+   "title": "The Bobbili veena",
+   "type": "craft",
+   "summary": "A whole lute, bowl and neck, out of one piece of jackwood.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "music",
+    "wood",
+    "GI"
+   ],
+   "related": [
+    "carnatic-music",
+    "battle-of-bobbili",
+    "andhra-crafts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Gollapalli, near Bobbili, [[vizianagaram]] district",
+    "Material": "Jackwood",
+    "GI tag": 2011
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bobbili Veena",
+     "url": "https://en.wikipedia.org/wiki/Bobbili_Veena"
+    }
+   ],
+   "body": "The veena is one of the old instruments of [[carnatic-music]], and the one in the hands of Saraswati. Here the bowl and the neck, about 51 inches long, are cut from a **single block**. It has seven strings.\n\nThe work began in the 1600s. The rulers of **Bobbili** loved music and many of them played. Their craftsmen, the **Sarwasiddi** community of Gollapalli, have made veenas ever since.\n\nIt is the same Bobbili as in the [[battle-of-bobbili]].\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-crafts",
+    "andhra-pradesh"
    ]
   },
   {
@@ -28481,6 +30133,77 @@
     "kerala-history",
     "kerala-old-mosques",
     "muziris"
+   ]
+  },
+  {
+   "id": "andhra-communities",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-communities.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "The communities of Andhra Pradesh",
+   "type": "community",
+   "summary": "Who the main communities are, where they live, and what each is known for.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "caste"
+   ],
+   "related": [
+    "caste",
+    "andhra-politics",
+    "andhra-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Komati (caste)",
+     "url": "https://en.wikipedia.org/wiki/Komati_(caste)"
+    },
+    {
+     "title": "Wikipedia — Raju",
+     "url": "https://en.wikipedia.org/wiki/Raju"
+    },
+    {
+     "title": "Wikipedia — Velama",
+     "url": "https://en.wikipedia.org/wiki/Velama"
+    },
+    {
+     "title": "Wikipedia — Padmasali (caste)",
+     "url": "https://en.wikipedia.org/wiki/Padmasali_(caste)"
+    },
+    {
+     "title": "The News Minute — What the fishing community asks for",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/aps-fishing-community-says-dbt-schemes-insufficient-seeks-infrastructure-support"
+    },
+    {
+     "title": "Deccan Herald — Small groups dominate the seat lists (2024)",
+     "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Fcaste-power-play-numerically-small-groups-reddys-kammas-dominate-seats-lists-in-andhra-pradesh-2962644"
+    },
+    {
+     "title": "Telangana Today — Sharmila asks for a caste survey",
+     "url": "https://telanganatoday.com/y-s-sharmila-wants-andhra-pradesh-to-conduct-caste-survey-similar-to-telangana"
+    }
+   ],
+   "body": "| Community | Known for |\n|---|---|\n| [[reddys]] | Village headmen and landowners, strongest in Rayalaseema |\n| [[kammas]] | Delta farmers who moved into business, cinema and newspapers |\n| [[kapus]] | Farmers and soldiers of the coast; larger in number, and asking for a larger share |\n| **Rajus** | Landed families of the coast, once linked to royal houses |\n| **Velamas** | Warriors and zamindars: [[battle-of-bobbili|Bobbili]], Venkatagiri, Pithapuram |\n| **Komatis**, or Arya Vysyas | Traders and shopkeepers, mostly vegetarian. Their goddess is **Vasavi**, at Penugonda |\n| **Padmasalis and Devangas** | Weavers. By tradition once a single caste, parted by faith: one kept to Vishnu, the other to the Goddess. See [[andhra-handlooms]] |\n| [[andhra-fishing-coast|Vada Balijas, Pallis and others]] | The fishing castes |\n| [[andhra-dalits|Madigas and Malas]] | The two large Dalit communities |\n| [[andhra-hill-peoples|Hill peoples]], [[chenchus]] and [[yerukalas]] | Scheduled Tribes of hill, forest and plain |\n| [[andhra-muslims]] | 7.3% in 2011, many of them in the old towns |\n| [[andhra-christians]] | 1.4% in the census; the true number is thought to be higher |\n\n## Who holds power\nReddys and Kammas are small in number, and have had most of the Chief Ministers. See [[andhra-politics]].\n\n## How many of each?\nNobody can say officially. The state counted every caste in a survey just before the election of 2024. **The results were never published.** Figures you see online are guesses.\n\nA community's name tells you about history. It does not tell you what any one person thinks or does.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "kammas",
+    "kapus",
+    "reddys"
    ]
   },
   {
@@ -28706,6 +30429,7 @@
    ],
    "body": "The storm came ashore near Chirala. At the low island of **Diviseema** the sea rose about seven metres and ran far inland. At Avanigadda a memorial marks where it stopped.\n\nThe government counted about **10,000** dead or missing. The Janata Party put it at 50,000 or more. Some 34 lakh people lost their homes.\n\nAfterwards came weather stations along the coast, and cyclone shelters.\n\nIt was not the first: in 1864 Machilipatnam had lost perhaps 30,000. Cyclones still come. But people are now warned.\n",
    "linked_from": [
+    "andhra-fishing-coast",
     "andhra-pradesh"
    ]
   },
@@ -28831,6 +30555,7 @@
    "linked_from": [
     "andhra-history",
     "andhra-pradesh",
+    "pancharama",
     "rajahmundry"
    ]
   },
@@ -29040,11 +30765,13 @@
      "url": "https://en.wikipedia.org/wiki/Golu_(festival)"
     }
    ],
-   "body": "| When | Festival | What it is |\n|---|---|---|\n| January | [[andhra-sankranti|Sankranti]] | The biggest family festival: four days of fire, patterns and cattle |\n| March or April | [[ugadi]] | Telugu new year, and a chutney of six tastes |\n| May | [[tirupati-gangamma-jatara]] | Men dress as women for the goddess |\n| In Muharram | [[rottela-panduga]], Nellore | People swap flatbreads and wishes in a lake |\n| September or October | [[tirumala-brahmotsavam]] | Nine days of processions on the hill |\n| Dasara | **Kanaka Durga**, Vijayawada | Crowds climb the hill above the Krishna and bathe in the river |\n| Dasara night | [[devaragattu-banni]] | A stick fight for the god's image |\n| October | [[sirimanotsavam]], Vizianagaram | A priest rides the tip of a 60-foot pole |\n| After the October full moon | **Atla Tadde** | Women fast for their husbands, or for a good one to come, and eat small pancakes |\n\nEvery twelfth year comes the [[godavari-pushkaralu|Pushkaram]] of the Godavari, next in **2027**.\n\nSome families put out steps of dolls at Sankranti, and not only at [[navaratri]].\n",
+   "body": "| When | Festival | What it is |\n|---|---|---|\n| January | [[andhra-sankranti|Sankranti]] | The biggest family festival: four days of fire, patterns and cattle |\n| March or April | [[ugadi]] | Telugu new year, and a chutney of six tastes |\n| May | [[tirupati-gangamma-jatara]] | Men dress as women for the goddess |\n| In Muharram | [[rottela-panduga]], Nellore | People swap flatbreads and wishes in a lake |\n| September or October | [[tirumala-brahmotsavam]] | Nine days of processions on the hill |\n| Dasara | [[kanaka-durga-temple|Kanaka Durga]], Vijayawada | Crowds climb the hill above the Krishna and bathe in the river |\n| Dasara night | [[devaragattu-banni]] | A stick fight for the god's image |\n| October | [[sirimanotsavam]], Vizianagaram | A priest rides the tip of a 60-foot pole |\n| After the October full moon | **Atla Tadde** | Women fast for their husbands, or for a good one to come, and eat small pancakes |\n\nEvery twelfth year comes the [[godavari-pushkaralu|Pushkaram]] of the Godavari, next in **2027**.\n\nSome families put out steps of dolls at Sankranti, and not only at [[navaratri]].\n",
    "linked_from": [
     "andhra-pradesh",
+    "andhra-sacred-places",
     "devaragattu-banni",
     "godavari-pushkaralu",
+    "kanaka-durga-temple",
     "rottela-panduga",
     "sirimanotsavam",
     "tirumala-brahmotsavam",
@@ -29381,9 +31108,59 @@
    ],
    "body": "Old Tamil poems have a word for this country: *neithal*, the seashore, whose mood is waiting for someone to come home.\n\n## Paravars\nPearl divers and boatmen around [[thoothukudi]]. In the 1530s, attacked by rivals at sea, their leaders sought Portuguese protection and were baptised in great numbers. **Francis Xavier** came to teach them in 1542. A prayer book in Tamil, made with the help of three Paravar men, was printed in Lisbon in **1554**, in Roman letters.\n\n## Others\n**Mukkuvars** live around Kanyakumari, and many are Catholic. **Pattanavars** fish the northern coast and have long governed themselves through their own councils.\n\n## Living with the sea\n- The tsunami of **26 December 2004** killed thousands on this coast.\n- Trawlers and small boats compete for fewer fish.\n- Men are often arrested across the strait: see [[palk-strait-fishermen]].\n",
    "linked_from": [
+    "andhra-fishing-coast",
     "kerala-fishing-coast",
     "tamil-nadu",
     "tamil-nadu-communities"
+   ]
+  },
+  {
+   "id": "andhra-fishing-coast",
+   "path": "content/land-and-people/communities/andhra-pradesh/andhra-fishing-coast.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "The fishing coast of Andhra",
+   "type": "community",
+   "summary": "Some 555 villages on a long shore, and a quarrel over a net.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "fishing",
+    "coast"
+   ],
+   "related": [
+    "andhra-aquaculture",
+    "andhra-ports",
+    "tamil-fishing-coast"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "The coast, from Srikakulam to Nellore"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — What the fishing community asks for",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/aps-fishing-community-says-dbt-schemes-insufficient-seeks-infrastructure-support"
+    },
+    {
+     "title": "Telangana Today — Panel on the ring net quarrel",
+     "url": "https://telanganatoday.com/panel-to-resolve-ring-net-row-in-andhra-pradesh"
+    },
+    {
+     "title": "The South First — Boats seized off Nellore",
+     "url": "https://thesouthfirst.com/andhrapradesh/seized-boats-disappear-overnight-as-andhra-tn-fishing-clash-flares-again-off-nellore/"
+    }
+   ],
+   "body": "About 1.5 lakh fishing families live along 974 km of coast. They belong to several castes, among them **Vada Balija**, **Palli**, **Jalari** and **Agnikula Kshatriya**. All are listed as Backward Classes. They ask to be counted among the most backward.\n\nFor two months each year boats must stay ashore while the fish breed, and the state pays families something to live on.\n\n## What they say\nFarmers have rich landowners to speak for them; fishers do not. Harbours are announced again and again, and few are built.\n\nSo men leave. Some **35,000** go each year from the north coast to work on boats in Gujarat and other states. In 2018 twenty-two of them strayed over the sea border and were taken by Pakistan. Twenty came home in 2020, after 15 months in prison.\n\n## Two quarrels\n- **Ring nets** close round whole shoals. They are barred within eight kilometres of the shore. At [[visakhapatnam]] those who use them and those who do not have come to blows, and boats have been burnt\n- Off [[nellore]], people accuse big boats from Tamil Nadu and Puducherry of fishing in their waters and tearing their nets\n\nSee [[andhra-aquaculture]] for shrimp, and [[diviseema-cyclone-1977]] for what the sea can do. Compare [[tamil-fishing-coast]].\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-pradesh"
    ]
   },
   {
@@ -29503,6 +31280,49 @@
     "karnataka-politics",
     "siddaramaiah",
     "tamil-nadu-welfare"
+   ]
+  },
+  {
+   "id": "pancharama",
+   "path": "content/traditions/faith/andhra-pradesh/pancharama.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "The five Pancharamas",
+   "type": "sacred-place",
+   "summary": "One lingam, by legend, in five towns of the delta.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Shiva",
+    "Godavari"
+   ],
+   "related": [
+    "shiva",
+    "eastern-chalukyas",
+    "kakinada"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Draksharamam, Samarlakota, Palakollu, Bhimavaram and Amaravati",
+    "Tradition": "[[shiva]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pancharama Kshetras",
+     "url": "https://en.wikipedia.org/wiki/Pancharama_Kshetras"
+    }
+   ],
+   "body": "Five old Shiva temples. Four are in the Godavari country and one, **Amaravati**, is on the Krishna. Legend says that their lingams are pieces of a single one.\n\nThey are thought to date from the 10th and 11th centuries. People have spoken of them as a group since the 12th.\n\n**Samarlakota** was most likely built by **Bhima I** of the [[eastern-chalukyas]], who is said to have won 360 battles. Some say that he built them all. There is no proof of that.\n\n**Draksharamam** has inscriptions going back to 1081 and earlier mentions.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places"
    ]
   },
   {
@@ -30036,6 +31856,52 @@
    ]
   },
   {
+   "id": "amaravati-stupa",
+   "path": "content/traditions/architecture/andhra-pradesh/amaravati-stupa.md",
+   "theme": "traditions",
+   "folder": "architecture/andhra-pradesh",
+   "title": "The Great Stupa of Amaravati",
+   "type": "architecture",
+   "summary": "It was among the wonders of Buddhist Asia. Its stones are now in Chennai and London.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Buddhism",
+    "sculpture",
+    "museum"
+   ],
+   "related": [
+    "buddhism",
+    "satavahana-dynasty",
+    "nagarjunakonda",
+    "amaravati-capital"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Amaravathi, Palnadu district, [[andhra-pradesh]]",
+    "Period": "About 3rd century BCE to 250 CE",
+    "Style": "The Amaravati or Andhra school"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Amaravati Stupa",
+     "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa"
+    }
+   ],
+   "body": "A stupa is a solid dome over something holy. This one had a stone railing about 59 metres across and three metres high. Slabs of carved limestone covered it. Some of them show the stupa itself, and so we know how it once looked.\n\nPeople of its own time called it the **Mahachaitya**, the great sanctuary. It may have been begun in the time of [[ashoka]], though that is not proved. Its best years came under the [[satavahana-dynasty|Satavahanas]].\n\n## One of three\nScholars speak of three great schools of early Indian art: Mathura, Gandhara and **Amaravati**. This one went by sea to Sri Lanka and South-East Asia.\n\n## How it was lost\nThe Chinese monk **Xuanzang** stayed here about 640. Repairs were still being made in the 1300s. Then it was forgotten, and became a mound that people called the hill of lights.\n\n**Colin Mackenzie** saw the ruins in 1797. When he came back in 1816 a local landlord had dug into it, and its stones had gone into houses. What was left was later taken away. The largest groups are in the **Government Museum, Chennai**, the **British Museum**, London, and the small museum on the spot.\n\n## Since then\nIn 2006 the **Dalai Lama** gave the *Kalachakra* teaching here to over a lakh people. The state's new capital has taken its name from this place: see [[amaravati-capital]].\n",
+   "linked_from": [
+    "andhra-buddhist-sites",
+    "andhra-pradesh",
+    "andhra-sacred-places"
+   ]
+  },
+  {
    "id": "brihadisvara-temple",
    "path": "content/traditions/architecture/tamil-nadu/brihadisvara-temple.md",
    "theme": "traditions",
@@ -30378,7 +32244,8 @@
    "linked_from": [
     "andhra-history",
     "andhra-pradesh",
-    "reddy-kingdom"
+    "reddy-kingdom",
+    "reddys"
    ]
   },
   {
@@ -30603,6 +32470,7 @@
    ],
    "body": "Nearly nine in ten people speak **[[telugu]]** at home. About one in fifteen speaks **Urdu**, mostly Muslims. Along the borders there are Tamil, Kannada and Odia. (These shares come from older census figures. We have not found an official count for the state as it has been since 2014.)\n\n## In the hills\n- **Savara**, or Sora, belongs to another family altogether, the **Munda** languages of central India. It has about 4 lakh speakers, mostly in [[odisha]]. UNESCO calls it vulnerable\n- **Koya**, **Konda** and **Kuvi** are Dravidian, and distant cousins of Telugu\n- **Sugali** or Lambadi is the speech of the Lambanis: see [[lambani-dress]]\n\nHill children often met Telugu for the first time at school. In June **2022** the state brought out first schoolbooks in six tribal languages: Savara, Sugali, Adivasi Odia, Konda, Kuvi and Koya.\n",
    "linked_from": [
+    "andhra-hill-peoples",
     "andhra-pradesh",
     "araku",
     "telugu"
@@ -30814,6 +32682,63 @@
     "tamil-nadu",
     "tamil-nadu-nayaks",
     "tamil-nadu-regions"
+   ]
+  },
+  {
+   "id": "andhra-buddhist-sites",
+   "path": "content/traditions/architecture/andhra-pradesh/andhra-buddhist-sites.md",
+   "theme": "traditions",
+   "folder": "architecture/andhra-pradesh",
+   "title": "The monasteries on the hills",
+   "type": "architecture",
+   "summary": "Above the sea at Visakhapatnam monks lit lamps, kept cisterns, and left Roman coins behind.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Buddhism",
+    "caves",
+    "archaeology"
+   ],
+   "related": [
+    "buddhism",
+    "roman-trade",
+    "visakhapatnam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Around [[visakhapatnam]] and the Krishna delta",
+    "Period": "3rd century BCE to 9th century CE"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Thotlakonda",
+     "url": "https://en.wikipedia.org/wiki/Thotlakonda"
+    },
+    {
+     "title": "Wikipedia — Bavikonda",
+     "url": "https://en.wikipedia.org/wiki/Bavikonda"
+    },
+    {
+     "title": "Wikipedia — Bojjannakonda",
+     "url": "https://en.wikipedia.org/wiki/Bojjannakonda"
+    },
+    {
+     "title": "Wikipedia — Undavalli Caves",
+     "url": "https://en.wikipedia.org/wiki/Undavalli_Caves"
+    }
+   ],
+   "body": "Long before the great temples, this was Buddhist country.\n\n| Place | What is there |\n|---|---|\n| **Thotlakonda**, by the sea | The hill of cisterns. Monks lived here about 2,000 years ago. Satavahana and **Roman coins** were found. The Navy saw it from the air while looking for a base; it was dug in 1988–93 |\n| **Bavikonda**, near it | The hill of wells. An urn held a piece of bone that some take to be a relic of the Buddha |\n| **Bojjannakonda**, Anakapalli | Two hills cut into stupas, caves and cells, in use till about the ninth century. The village name, Sankaram, comes from *sangharama*, a monastery |\n| [[amaravati-stupa|Amaravati]] and [[nagarjunakonda]] | The great centres on the Krishna |\n| **Undavalli**, near [[vijayawada]] | Four storeys cut from a sandstone hill, usually dated to the 4th or 5th century. It seems to have begun as a home for monks. It is now known for a huge Vishnu lying asleep |\n\nNo king seems to have paid for Thotlakonda. Traders and ordinary believers did.\n\nSee [[roman-trade]] for the ships.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "vijayawada",
+    "visakhapatnam"
    ]
   },
   {
@@ -31118,6 +33043,7 @@
    ],
    "body": "| Port | What to know |\n|---|---|\n| **Visakhapatnam** | Opened in 1933 to ship manganese. Owned by the Union. A long headland, the Dolphin's Nose, keeps cyclones off |\n| **Gangavaram** | Deep water beside the [[visakhapatnam-steel-plant|steel plant]]. Opened 2009. Fishing villages lost their landing place to it |\n| **Kakinada** | Rice, fertiliser, and supplies for the gas fields |\n| **Krishnapatnam** | South of [[nellore]]; tradition links it to [[krishnadevaraya]] |\n| **Machilipatnam** | The great port of [[golconda-and-the-coast|Golconda]], ruined by a giant wave in 1864. A new one has been under construction since 2023 |\n\n**Adani Ports** took full control of Krishnapatnam in 2021 and Gangavaram by 2022.\n\n## Ships\nAt Visakhapatnam **Walchand Hirachand** built a shipyard during the Second World War. It launched **Jal Usha**, the first ship built wholly in independent India, in 1948. The yard was nationalised in 1961 and is now **Hindustan Shipyard**, which also refits submarines.\n",
    "linked_from": [
+    "andhra-fishing-coast",
     "andhra-pradesh",
     "kakinada",
     "visakhapatnam"
@@ -31235,6 +33161,7 @@
    "body": "The hill people lived by **podu**: they cleared a patch of forest, farmed it, and moved on. The Madras Forest Act of 1882 stopped them. They were also made to work on a road without choice.\n\n**Alluri Sitarama Raju**, born in 1897 or 1898, was not one of them. He had become a wandering holy man at eighteen. They trusted him.\n\n## The war\nBetween 22 and 24 August **1922**, with about 500 people, he raided three police stations, at Chintapalli, Krishnadevipeta and Rajavommangi. He took 26 muskets and 2,500 rounds.\n\nThe British brought in the Malabar Special Police, trained for jungle war, and put ₹10,000 on his head.\n\nHe admired [[mahatma-gandhi|Gandhi]], but said that violence was needed. Most Congress leaders stood aside. Gandhi did not accept his methods but praised his courage, and so did Nehru.\n\nOn **7 May 1924** he was caught, tied to a tree at Koyyuru and shot, without a trial.\n\nThe people call him *Manyam Veerudu*, hero of the forest. A district and the airport at Visakhapatnam bear his name. The film *RRR* (2022) made a made-up story of him.\n\nWhat he fought over, who owns the forest, is still a live question for hill people.\n",
    "linked_from": [
     "andhra-freedom-struggle",
+    "andhra-hill-peoples",
     "andhra-history",
     "andhra-pradesh",
     "araku",
@@ -31287,8 +33214,11 @@
    ],
    "body": "After Warangal fell, local chiefs threw off Delhi. On the coast **Prolaya Vema Reddy** founded a kingdom in about 1325.\n\nTheir hill fort at **Kondavidu**, near Guntur, can still be climbed.\n\nThe [[telugu-epic-poets|last part of the Telugu Mahabharata]] was finished at their court. Later came **Srinatha**, called the king of poets, who moved from patron to patron.\n\nThe [[vijayanagara-empire]] took Kondavidu in 1424, and the Gajapatis of Odisha took Rajahmundry about 25 years later.\n",
    "linked_from": [
+    "ahobilam",
     "andhra-history",
     "guntur",
+    "reddys",
+    "srisailam",
     "telugu-epic-poets"
    ]
   },
@@ -31482,12 +33412,15 @@
    ],
    "body": "After the [[maurya-empire|Mauryas]], this family ruled much of the Deccan for some three centuries. Ancient texts call them the **Andhras**. Where they first came from is still argued over.\n\nThe greatest was **Gautamiputra Satakarni**. His name means 'son of Gautami', and we know his deeds because his mother, **Gautami Balashri**, had them cut in stone at Nashik.\n\nThey held to Vedic rites and gave to Buddhists too.\n\n## Amaravati\nNear their eastern capital stood a huge domed stupa, built in stages from perhaps the 3rd century BCE to about 250 CE. Its limestone slabs were richly carved. Scholars count it, with Mathura and Gandhara, as one of the three great schools of early Indian art.\n\nIn 1797 an officer named **Colin Mackenzie** came to see the ruins. When he returned in 1816, a local landlord's digging had wrecked it, and the stones had been used for building. What was saved is now in Chennai, London and the museum on the spot. Very little still stands where it was made.\n\nIts name lives on in the new [[amaravati-capital|capital]].\n",
    "linked_from": [
+    "amaravati-stupa",
     "andhra-history",
     "andhra-pradesh",
     "guntur",
     "kharavela",
     "nagarjunakonda",
-    "shunga-dynasty"
+    "shunga-dynasty",
+    "srisailam",
+    "tholu-bommalata"
    ]
   },
   {
@@ -31618,6 +33551,7 @@
    ],
    "body": "In the hills of the far north the **Girijans**, hill people, were poor, and at odds with landlords. From the 1950s two teachers, **Vempatapu Satyanarayana** and **Adibhatla Kailasam**, both communists, organised them.\n\nOn **31 October 1967** landlords killed two of their number, Koranna and Manganna, on the way to a meeting. People began to seize grain and fields.\n\nThat year Naxalbari, in Bengal, had set off an armed movement. The Srikakulam leaders joined it. Their squads attacked landlords and police; in December 1968 some 500 of them fought the police at one village. The poet **Subbarao Panigrahi**, whose songs had carried the message, was killed by police in 1969. By **July 1970** the two teachers had been killed too, and the revolt with them.\n\nPeople still judge it differently: as a just fight for land, or as a turn to killing that could only end badly.\n",
    "linked_from": [
+    "andhra-hill-peoples",
     "andhra-pradesh",
     "polavaram"
    ]
@@ -31834,6 +33768,7 @@
    "body": "| Land | Where | What to know |\n|---|---|---|\n| **The deltas** (Kostha) | The lower Krishna and Godavari, and the coast to Nellore | Canals, rice, old wealth, and much of the political power |\n| **Uttarandhra** | Srikakulam, Vizianagaram, Visakhapatnam | Hills with many tribal peoples; a big port city; villages that send workers away |\n| **Rayalaseema** | The dry south-west | Little rain, old forts, and the great temples of Tirumala and Srisailam |\n\n## Water decides\nIn 1852 a [[arthur-cotton|dam on the Godavari]] turned a land of famine into a rice bowl. Rayalaseema is dry. Its leaders made the coast promise a fair share in the Sri Bagh Pact of 1937: see [[andhra-state-movement]].\n\n## Feuds\nIn Rayalaseema powerful families have fought blood feuds, **faction** wars, often tied to parties. Police once counted more than 8,000 dead in 35 years. There has been less of it since the 2000s.\n",
    "linked_from": [
     "anantapur",
+    "andhra-communities",
     "andhra-farming",
     "andhra-history",
     "andhra-languages",
@@ -31903,6 +33838,7 @@
     "andhra-pradesh",
     "andhra-pradesh-government",
     "andhra-sweets",
+    "tirumala",
     "tirumala-brahmotsavam",
     "tirupati"
    ]
@@ -32318,6 +34254,69 @@
     "kerala-tourism",
     "thumba",
     "vizhinjam-port"
+   ]
+  },
+  {
+   "id": "tholu-bommalata",
+   "path": "content/traditions/arts/andhra-pradesh/tholu-bommalata.md",
+   "theme": "traditions",
+   "folder": "arts/andhra-pradesh",
+   "title": "Tholu Bommalata, the dance of leather puppets",
+   "type": "art-form",
+   "summary": "Painted skins, a lamp and a white cloth: the epics, all night long.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "theatre",
+    "puppets",
+    "GI",
+    "Ramayana"
+   ],
+   "related": [
+    "surabhi-theatre",
+    "andhra-arts",
+    "andhra-crafts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Shadow puppet theatre",
+    "Region": "Nimmalakunta, Sri Sathya Sai district",
+    "GI tag": 2008
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tholu bommalata",
+     "url": "https://en.wikipedia.org/wiki/Tholu_bommalata"
+    },
+    {
+     "title": "30 Stades — The puppet makers of Nimmalakunta",
+     "url": "https://30stades.com/2022/07/06/tholu-bommalata-andhra-pradesh-leather-puppet-makers-breathe-new-life-into-craft-paintings-homedecor"
+    },
+    {
+     "title": "Deccan Chronicle — Tracing the roots of the leather puppets",
+     "url": "https://www.deccanchronicle.com/nation/current-affairs/170618/tracing-the-roots-of-the-dancing-leather-puppets.html"
+    },
+    {
+     "title": "Wikipedia — Dalavai Chalapathi Rao",
+     "url": "https://en.wikipedia.org/wiki/Dalavai_Chalapathi_Rao"
+    },
+    {
+     "title": "Outlook Traveller — GI-tagged treasures of Andhra Pradesh",
+     "url": "https://www.outlooktraveller.com/experiences/heritage/timeless-traditions-exploring-andhra-pradeshs-gi-tagged-treasures"
+    }
+   ],
+   "body": "Goat or sheep skin is worked until light passes through it, then cut and painted in bright colours. The figures are three to six feet tall. Arms, heads and legs move on sticks.\n\nBehind the cloth the puppeteers speak, sing and play. Gods talk in fine verse. Every few minutes the **jesters** break in with slang and rude jokes.\n\nIt is often said to go back to the [[satavahana-dynasty|Satavahanas]], and to be the parent of Indonesia's *wayang*. Neither is proved.\n\n## The people\nSome 60 families in **Nimmalakunta** still make puppets. They tell that their forebears came from Maharashtra about 200 years ago, after the British took them for spies. Many still speak Marathi at home.\n\nVillages used to pay them in grain for a night's play. That has all but ended. Most now make lampshades and wall pictures. **Dalavai Chalapathi Rao**, who began as a boy, received the Padma Shri in 2020.\n\n[[surabhi-theatre]] grew out of this art.\n",
+   "linked_from": [
+    "andhra-arts",
+    "andhra-crafts",
+    "andhra-pradesh",
+    "surabhi-theatre"
    ]
   },
   {
@@ -32745,6 +34744,67 @@
    ]
   },
   {
+   "id": "tirumala",
+   "path": "content/traditions/faith/andhra-pradesh/tirumala.md",
+   "theme": "traditions",
+   "folder": "faith/andhra-pradesh",
+   "title": "Tirumala, the temple of the seven hills",
+   "type": "sacred-place",
+   "summary": "A god on a hilltop, a hill that never sleeps, and a budget of over ₹5,000 crore.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "Vishnu",
+    "pilgrimage"
+   ],
+   "related": [
+    "vishnu",
+    "tirupati-laddu",
+    "tirumala-brahmotsavam",
+    "annamacharya",
+    "tirupati"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Tirumala, above [[tirupati]], [[andhra-pradesh]]",
+    "Tradition": "Venkateswara, a form of [[vishnu]]",
+    "Also called": "Balaji, Srinivasa, Govinda",
+    "Run by": "Tirumala Tirupati Devasthanams (TTD)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Venkateswara Temple, Tirumala",
+     "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+    },
+    {
+     "title": "Deccan Chronicle — Temple budget for 2026–27",
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ttd-approves-5456-crore-budget-for-202627-1940534"
+    },
+    {
+     "title": "Telangana Today — Over 12 lakh offer hair in May 2026",
+     "url": "https://telanganatoday.com/over-12-lakh-devotees-offer-hair-at-tirumala-in-may"
+    },
+    {
+     "title": "The Tribune — Three temple tragedies of 2025",
+     "url": "https://www.tribuneindia.com/news/india/3-major-temple-tragedies-kill-22-injure-nearly-100-across-andhra-in-2025"
+    }
+   ],
+   "body": "Seven peaks stand for the seven heads of **Shesha**, the serpent on whom Vishnu rests. The temple is on the seventh, about 980 metres up, beside a holy tank. About **2.4 crore** people come in a year.\n\n## Why he is here\nOne story says that the sage **Bhrigu**, testing the gods, kicked Vishnu on the chest. Vishnu only asked whether the sage's foot was hurt. But Lakshmi lives on that chest. She was angry, and left. Vishnu wandered the earth after her and came to rest on this hill. She was born again as **Padmavati**, and they were married.\n\nBelievers call him the god one can see in this dark age, the *Kali Yuga*.\n\n## What people do here\n- **Wait.** Two great halls hold the queues, for a few moments before the god\n- **Give their hair.** It is a vow, and a giving up of vanity. Between 1 and 27 May 2026, 12.4 lakh people did so, before 1,152 barbers\n- **Eat.** Free meals are served in a hall named after the poet **Tarigonda Vengamamba**\n- **Carry home a laddu:** see [[tirupati-laddu]]\n\nThe great festival is the [[tirumala-brahmotsavam]].\n\n## Its long story\n- An old Tamil epic, the *Silappathikaram*, already praises the god on this hill\n- **966:** the first gift on record. **Samavai**, a Pallava queen, gave jewels and land\n- **11th and 12th centuries:** by tradition **Ramanuja** came three times. Followers of Shiva and of Vishnu disagreed over whose image it was; he is said to have settled it\n- **1500s:** the emperor **Krishnadevaraya** gave gold for the roof over the shrine. His statue still stands inside: see [[vijayanagara-empire]]\n- **[[annamacharya]]** made songs to this god all his life\n- **1843:** the East India Company handed the temple to the heads of a monastery, the Hathiramji Math. They ran it until **1933**, when the TTD was made by law\n\n## Money and power\nThe budget for 2026–27 is **₹5,456 crore**. Some ₹1,880 crore of it is expected from the offering-box and like receipts, ₹1,205 crore from interest and ₹175 crore from hair. It pays for hospitals, schools and a university as well as the temple.\n\nThe state government names the head of the trust, so each change of government reaches the hill. The [[tirupati-laddu|quarrel over ghee]] is one example.\n\nOn **8 January 2025** six people were crushed to death in Tirupati, waiting for tokens.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sacred-places",
+    "tirumala-brahmotsavam",
+    "tirupati"
+   ]
+  },
+  {
    "id": "tirunelveli",
    "path": "content/economy-development/cities/tamil-nadu/tirunelveli.md",
    "theme": "economy-development",
@@ -32836,11 +34896,13 @@
      "url": "https://www.newsonair.gov.in/6-killed-29-injured-in-stampede-in-tirupati/"
     }
    ],
-   "body": "Pilgrims on their way to Lord Venkateswara at **Tirumala** pass through here, day and night. The town grew around the Govindaraja temple, which was consecrated about 1130. In the time of the teacher **Ramanuja** it became a great centre of Vishnu worship.\n\n2.87 lakh people lived in the town in 2011, 4.6 lakh with its suburbs.\n\n- **Learning:** Sri Venkateswara University (1954), a women's university, an IIT and a national science institute\n- **Work:** phone and electronics factories, and Sri City an hour or so away: see [[andhra-factories]]\n- **Forest:** the Seshachalam hills, home of the [[red-sanders]] tree and of a golden gecko\n\nSee also [[tirupati-laddu]], [[tirupati-gangamma-jatara]] and [[tirumala-brahmotsavam]].\n\n## The cost of crowds\nOn 8 January 2025 six people were crushed to death in a queue for tokens to enter the temple on a holy day.\n",
+   "body": "Pilgrims on their way to Lord Venkateswara at [[tirumala]] pass through here, day and night. The town grew around the Govindaraja temple, which was consecrated about 1130. In the time of the teacher **Ramanuja** it became a great centre of Vishnu worship.\n\n2.87 lakh people lived in the town in 2011, 4.6 lakh with its suburbs.\n\n- **Learning:** Sri Venkateswara University (1954), a women's university, an IIT and a national science institute\n- **Work:** phone and electronics factories, and Sri City an hour or so away: see [[andhra-factories]]\n- **Forest:** the Seshachalam hills, home of the [[red-sanders]] tree and of a golden gecko\n\nSee also [[tirupati-laddu]], [[tirupati-gangamma-jatara]] and [[tirumala-brahmotsavam]].\n\n## The cost of crowds\nOn 8 January 2025 six people were crushed to death in a queue for tokens to enter the temple on a holy day.\n",
    "linked_from": [
     "andhra-factories",
     "andhra-pradesh",
-    "red-sanders"
+    "red-sanders",
+    "srikalahasti",
+    "tirumala"
    ]
   },
   {
@@ -32937,6 +34999,7 @@
    "body": "The story: Brahma and Vishnu argued over who was greater. Shiva appeared as a pillar of fire with no top and no bottom. Neither could find its end. The hill **Arunachala** is that fire, cooled to stone.\n\n- **Karthigai Deepam.** Each year a huge flame is lit on the summit and seen for miles. See [[karthigai-deepam]].\n- **Girivalam.** At full moon great crowds walk 14 km around the hill, many barefoot.\n\n## Ramana Maharshi\nIn 1896 a schoolboy from [[madurai]] left home and came here. He sat in silence, first in the temple and then in caves on the hill. He taught one question: *Who am I?* Ramana Maharshi (1879–1950) never left. His ashram still draws seekers from many countries.\n",
    "linked_from": [
     "chidambaram",
+    "srikalahasti",
     "tamil-nadu",
     "tamil-nadu-sacred-places"
    ]
@@ -33089,7 +35152,9 @@
     }
    ],
    "body": "After Rome took Egypt in 30 BCE, ships began to cross from the Red Sea with the monsoon wind. The writer Strabo says that as many as 120 a year set out for India.\n\nThey came for pepper, ivory, fine cotton, silk and stones. They called at **Bharuch** in Gujarat, [[muziris]] in Kerala and **Arikamedu** near Puducherry, and [[sangam-literature|Tamil poems]] describe their fine ships arriving with gold and leaving with pepper.\n\nIn Rome, Pliny grumbled that India, China and Arabia drained the empire of a hundred million sesterces every year.\n",
-   "linked_from": []
+   "linked_from": [
+    "andhra-buddhist-sites"
+   ]
   },
   {
    "id": "travancore",
@@ -33640,6 +35705,7 @@
    "linked_from": [
     "karnataka",
     "karnataka-sacred-places",
+    "mantralayam",
     "udupi"
    ]
   },
@@ -33958,7 +36024,8 @@
    "body": "He came from a family of *palegars*, local chiefs, who now lived on a small Company pension. He was refused a share that he claimed. The Company was also taking back land long held by village watchmen and others.\n\nIn **1846** he led them in attacks on the treasury at Koilkuntla and on other posts. About 5,000 joined. For months he moved about the Nallamala hills, till soldiers caught him.\n\nHe was put to death at Koilkuntla in **February 1847**, before more than two thousand people. The Company left his head on the fort wall until **1877**.\n\nHis own grievance was partly his family's pension. His followers had their own. Compare [[palaiyakkarar-wars]] and the [[revolt-of-1857]].\n",
    "linked_from": [
     "andhra-history",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "reddys"
    ]
   },
   {
@@ -34467,6 +36534,7 @@
    ],
    "body": "## Velankanni\nThe shrine of **Our Lady of Good Health** began as a small chapel, by tradition after three events: a vision seen by a shepherd boy, the healing of a disabled buttermilk seller, and Portuguese sailors saved from a storm. Mary stands here in a **saree**. Some pilgrims walk for days, and the festival opens with the hoisting of a flag, much as at a Hindu temple. Millions come, by no means all of them Christian.\n\n## Nagore\nA short way north is the 16th-century dargah of the Sufi saint **Shahul Hamid**. By tradition he cured the king of Thanjavur, who gave land in thanks; a later Hindu king, Pratap Singh, built the tallest of its five minarets. Hindus are a large part of the crowd at the fourteen-day *kanduri*, which marks the saint's death.\n\n## 26 December 2004\nThe Indian Ocean **tsunami** struck this coast while pilgrims were at Mass. The water did not enter the shrine, but it swept away hundreds of people on the beach and in the streets around it.\n\n## Why it is here\nNot all sharing is grand. A family with a sick child goes where help has been found before. See [[christianity-in-india]].\n",
    "linked_from": [
+    "gunadala",
     "kerala-christian-shrines",
     "rottela-panduga",
     "tamil-fishing-coast",
@@ -34617,6 +36685,7 @@
    "body": "Every Telugu child learns some Vemana by heart. Each verse is tiny and ends with the same call: *listen, Vema*.\n\nHe writes of wisdom, right living and yoga.\n\nScholars cannot agree when he lived. He is said to have been born a Reddy, and to have died at Katarupalli, near Kadiri. He was buried there, as a yogi is, and not burned.\n\nA British official, **C.P. Brown**, collected the verses from the 1820s and printed 693 of them in 1829. See [[telugu]].\n\nCompare [[basavanna]], who also put hard truths into short, plain [[kannada]].\n",
    "linked_from": [
     "andhra-pradesh",
+    "gandikota",
     "kadapa"
    ]
   },
@@ -34756,6 +36825,7 @@
    ],
    "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under [[krishnadevaraya]] (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
    "linked_from": [
+    "ahobilam",
     "anantapur",
     "andhra-history",
     "bahmani-sultanate",
@@ -34764,14 +36834,17 @@
     "bengaluru",
     "bijapur-sultanate",
     "carnatic-music",
+    "gandikota",
     "hampi",
     "hoysala-kingdom",
     "kalamkari",
+    "kammas",
     "karnataka",
     "karnataka-history",
     "keladi-nayakas",
     "kempegowda",
     "krishnadevaraya",
+    "lepakshi",
     "mysore-kingdom",
     "mysore-painting",
     "mysore-silk",
@@ -34780,8 +36853,10 @@
     "purandara-dasa",
     "reddy-kingdom",
     "sringeri",
+    "srisailam",
     "tamil-nadu-history",
-    "tamil-nadu-nayaks"
+    "tamil-nadu-nayaks",
+    "tirumala"
    ]
   },
   {
@@ -34887,11 +36962,16 @@
      "url": "https://thesouthfirst.com/andhrapradesh/wages-of-greed-choked-budameru-pays-back-vijayawada-with-rare-deluge-destruction-and-death/"
     }
    ],
-   "body": "Also called **Bezawada**. It had 10.2 lakh people in 2011, and is packed tightly between hills and river. Trade, newspapers and politics run through it. The new capital is just across the water: see [[amaravati-capital]].\n\n- **Kanaka Durga**, on the Indrakeeladri hill: the great days are at Dasara.\n- **Prakasam Barrage.** A dam of 1855 was replaced in 1957 by this long bridge of gates. It waters some 12 lakh acres.\n- **Undavalli caves**, across the river: four storeys cut from a hill, with a huge Vishnu lying asleep.\n- Mangoes from the **Nunna** market, and the wooden toys of **Kondapalli**.\n\n## The flood of 2024\nOn 31 August and 1 September the **Budameru**, a small stream, burst its banks. About 2.76 lakh people were caught, many in the poor quarter of **Ajit Singh Nagar**. At least 35 died in the district. Houses had been built where the stream used to spread.\n",
+   "body": "Also called **Bezawada**. It had 10.2 lakh people in 2011, and is packed tightly between hills and river. Trade, newspapers and politics run through it. The new capital is just across the water: see [[amaravati-capital]].\n\n- [[kanaka-durga-temple|Kanaka Durga]], on the Indrakeeladri hill: the great days are at Dasara.\n- **Prakasam Barrage.** A dam of 1855 was replaced in 1957 by this long bridge of gates. It waters some 12 lakh acres.\n- [[andhra-buddhist-sites|Undavalli caves]], across the river: four storeys cut from a hill, with a huge Vishnu lying asleep.\n- Mangoes from the **Nunna** market, and the wooden toys of [[kondapalli-toys|Kondapalli]].\n\n## The flood of 2024\nOn 31 August and 1 September the **Budameru**, a small stream, burst its banks. About 2.76 lakh people were caught, many in the poor quarter of **Ajit Singh Nagar**. At least 35 died in the district. Houses had been built where the stream used to spread.\n",
    "linked_from": [
+    "andhra-buddhist-sites",
+    "andhra-crafts",
     "andhra-farming",
     "andhra-pradesh",
-    "guntur"
+    "andhra-sacred-places",
+    "gunadala",
+    "guntur",
+    "kanaka-durga-temple"
    ]
   },
   {
@@ -35095,13 +37175,17 @@
      "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Refinery"
     }
    ],
-   "body": "**Vizag** lies between green hills and the sea. It is the state's largest city: 17.28 lakh people in 2011.\n\n## What made it\n- **The harbour**, opened in 1933: see [[andhra-ports]].\n- **The Navy.** The Eastern Naval Command has its headquarters here, and its submarines. One old boat, INS *Kursura*, stands on the beach as a museum.\n- **Oil and steel.** The refinery of 1957 was the first on the east coast. Then came the [[visakhapatnam-steel-plant]].\n- **Learning.** Andhra University dates from 1926.\n\n## What is changing\nA new **railway zone** has its office here since 1 June 2026. The **Alluri Sitarama Raju airport**, 45 km north, opened to flights on 17 August 2026. Google is building [[visakhapatnam-data-centres|data centres]].\n\n## What to see\n**Simhachalam**, the hill temple of Narasimha; the Buddhist sites of Thotlakonda and Bavikonda; Kailasagiri; the road to [[araku]].\n\n## Trouble\nCyclone **Hudhud** struck the city head-on on 12 October 2014. People remember [[visakhapatnam-gas-leak-2020|the gas leak of 2020]].\n",
+   "body": "**Vizag** lies between green hills and the sea. It is the state's largest city: 17.28 lakh people in 2011.\n\n## What made it\n- **The harbour**, opened in 1933: see [[andhra-ports]].\n- **The Navy.** The Eastern Naval Command has its headquarters here, and its submarines. One old boat, INS *Kursura*, stands on the beach as a museum.\n- **Oil and steel.** The refinery of 1957 was the first on the east coast. Then came the [[visakhapatnam-steel-plant]].\n- **Learning.** Andhra University dates from 1926.\n\n## What is changing\nA new **railway zone** has its office here since 1 June 2026. The **Alluri Sitarama Raju airport**, 45 km north, opened to flights on 17 August 2026. Google is building [[visakhapatnam-data-centres|data centres]].\n\n## What to see\n[[simhachalam]], the hill temple of Narasimha; the [[andhra-buddhist-sites|Buddhist sites]] of Thotlakonda and Bavikonda; Kailasagiri; the road to [[araku]].\n\n## Trouble\nCyclone **Hudhud** struck the city head-on on 12 October 2014. People remember [[visakhapatnam-gas-leak-2020|the gas leak of 2020]].\n",
    "linked_from": [
+    "andhra-buddhist-sites",
     "andhra-factories",
+    "andhra-fishing-coast",
     "andhra-ports",
     "andhra-pradesh",
+    "andhra-sacred-places",
     "araku",
     "polavaram",
+    "simhachalam",
     "visakhapatnam-data-centres",
     "visakhapatnam-gas-leak-2020",
     "visakhapatnam-steel-plant"
@@ -35218,6 +37302,7 @@
    ],
    "body": "Vishnu maintains cosmic order (*dharma*). When it is threatened he descends as an **avatar**; the best-known list of ten includes Matsya (fish), Kurma (tortoise), Varaha (boar), Narasimha, Vamana (see [[onam]]), Parashurama, **Rama** (hero of the Ramayana), **Krishna** (of the Mahabharata and the [[bhagavad-gita]]), the Buddha (in many lists) and Kalki, still to come.\n\nMany of India's most-visited temples are Vishnu's: Venkateswara at Tirumala, Jagannath at Puri, Ranganatha at Srirangam. The [[bhakti-movement]] made devotion to Rama and Krishna central to popular religion.\n",
    "linked_from": [
+    "ahobilam",
     "andal",
     "bhagavad-gita",
     "chithirai-festival",
@@ -35230,8 +37315,10 @@
     "rameswaram",
     "sabarimala",
     "shiva",
+    "simhachalam",
     "srirangam",
     "tamil-nadu-sacred-places",
+    "tirumala",
     "tirumala-brahmotsavam",
     "travancore",
     "udupi-cuisine",
@@ -35428,7 +37515,9 @@
    ],
    "body": "About 2.28 lakh people in 2011. The **Pusapati** rajas ruled from a fort that still stands. They were on the winning side at [[battle-of-bobbili]].\n\nThe court loved books and music. [[gurajada-apparao]] worked for it, and wrote *Kanyasulkam* here in the 1890s, in the Telugu that people spoke.\n\nEach autumn the whole town follows a man swung high on a pole: see [[sirimanotsavam]].\n\nThe name sounds like Vijayanagara. It is a different place.\n",
    "linked_from": [
-    "andhra-pradesh"
+    "andhra-arts",
+    "andhra-pradesh",
+    "harikatha"
    ]
   },
   {
@@ -36056,6 +38145,7 @@
     "andhra-pradesh-government",
     "andhra-village-volunteers",
     "kadapa",
+    "reddys",
     "y-s-rajasekhara-reddy",
     "y-s-sharmila",
     "ysr-congress-party"
@@ -36102,6 +38192,7 @@
     "andhra-politics",
     "andhra-pradesh",
     "kadapa",
+    "reddys",
     "y-s-jagan-mohan-reddy",
     "y-s-sharmila",
     "ysr-congress-party"
@@ -36196,6 +38287,7 @@
     "daiva-kola",
     "karnataka",
     "karnataka-performing-arts",
+    "kuchipudi",
     "mangaluru",
     "rani-abbakka",
     "shivaram-karanth",
@@ -36295,6 +38387,57 @@
    "linked_from": [
     "andhra-pradesh",
     "c-r-rao"
+   ]
+  },
+  {
+   "id": "yerukalas",
+   "path": "content/land-and-people/communities/andhra-pradesh/yerukalas.md",
+   "theme": "land-and-people",
+   "folder": "communities/andhra-pradesh",
+   "title": "Yerukalas and the village of Stuartpuram",
+   "type": "community",
+   "summary": "The British called a whole people criminal. Their grandchildren won gold medals.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Adivasi",
+    "colonial law",
+    "stigma"
+   ],
+   "related": [
+    "andhra-hill-peoples",
+    "andhra-christians",
+    "british-raj"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Coast and Rayalaseema, [[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Yerukala people",
+     "url": "https://en.wikipedia.org/wiki/Yerukala_people"
+    },
+    {
+     "title": "Wikipedia — Stuartpuram",
+     "url": "https://en.wikipedia.org/wiki/Stuartpuram"
+    },
+    {
+     "title": "Christianity Today — The story of Stuartpuram (October 2025)",
+     "url": "https://www.christianitytoday.com/2025/10/india-christian-stuartpuram-transformation-dacoit-thieves/"
+    }
+   ],
+   "body": "The Yerukalas were a wandering people with a language of their own; most now speak Telugu. About 5.2 lakh were counted in Andhra and Telangana in 2011. Fewer than half could read.\n\n## Born criminals, said the law\nUnder the **Criminal Tribes Act** of 1871 the British listed whole communities as criminal by birth. Wandering itself looked suspicious. In fact Yerukalas were fewer among criminals than their numbers would suggest.\n\nIn **1913** a village was built near Bapatla to hold them, and the **Salvation Army** was asked to run it. It was named after an official, Harold Stuart. By the account of a Christian magazine, people had to answer a roll call by day and night and could not leave. The Army also brought teaching and medicine.\n\nSome families did live by robbery. Police came knocking after every big theft, and films made the village a byword.\n\n## Now\nThe law was scrapped after independence; the name has been harder to lose. Most of the village is Christian. It has sent out doctors, teachers and officers, and medal-winning weightlifters. In 2023 it put up a banner to protest at how films show it.\n",
+   "linked_from": [
+    "andhra-communities",
+    "andhra-hill-peoples",
+    "andhra-pradesh"
    ]
   },
   {
@@ -36398,6 +38541,7 @@
     "andhra-pradesh-election-2024",
     "andhra-pradesh-government",
     "andhra-village-volunteers",
+    "reddys",
     "y-s-jagan-mohan-reddy",
     "y-s-rajasekhara-reddy"
    ]
