@@ -94,6 +94,11 @@
 - [ ] Sankranti cockfights, January 2027: what did the courts and police do?
 - [ ] Devaragattu: one toll for 2025; reports say two dead, or four.
 - [ ] Festivals and food: replace Wikipedia with books and local accounts, above all for Gangamma Jatara and the north coast.
+- [ ] Mother tongues in the state as it has been since 2014: find the 2011 census district tables, or 2027 census figures.
+- [ ] Tsundur: what has the Supreme Court actually ordered since 2014? Reports differ; look for the court record.
+- [ ] English or Telugu in schools: a stronger source for the April–May 2026 order, and where the Supreme Court appeal stands.
+- [ ] Palnadu, Bobbili, Vemana and Molla: replace Wikipedia with histories and editions of the ballads and poems.
+- [ ] Dokka Seethamma and the coronation: is there any record from the time?
 
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?

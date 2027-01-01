@@ -35,5 +35,13 @@ On **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What 
 - **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]
 - **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]
 
+- **History:** [[andhra-history|ruler by ruler]], [[satavahana-dynasty]], [[nagarjunakonda]], [[eastern-chalukyas]], [[kakatiya-dynasty]], [[battle-of-palnadu]], [[golconda-and-the-coast]], [[battle-of-bobbili]], [[northern-circars]]
+- **Revolts, freedom and the state:** [[uyyalawada-narasimha-reddy]], [[rampa-rebellion]], [[andhra-freedom-struggle]], [[andhra-state-movement]], [[andhra-telangana-division]]
+- **Hard chapters:** [[srikakulam-uprising]], [[diviseema-cyclone-1977]], [[karamchedu-and-tsundur]]
+- **Lands and languages:** [[andhra-regions|three lands]], [[telugu]], [[telugu-script]], [[andhra-languages]]
+- **Poets and reformers:** [[telugu-epic-poets]], [[annamacharya]], [[molla]], [[vemana]], [[kandukuri-veeresalingam]], [[gurajada-apparao]], [[gurram-jashuva]], [[sri-sri]]
+- **Public life:** [[potti-sriramulu]], [[tanguturi-prakasam]], [[pingali-venkayya]], [[durgabai-deshmukh]], [[damodaram-sanjivayya]], [[n-t-rama-rao]], [[dokka-seethamma]], [[arthur-cotton]]
+- **Thought, music, science, sport:** [[jiddu-krishnamurti]], [[sathya-sai-baba]], [[m-balamuralikrishna]], [[yellapragada-subbarow]], [[c-r-rao]], [[karnam-malleswari]]
+
 ## Still to write
-History from the Satavahanas on, the Telugu language, and the state's people; its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.
+Its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.

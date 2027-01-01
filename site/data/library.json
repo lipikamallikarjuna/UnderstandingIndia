@@ -870,7 +870,8 @@
     "banu-mushtaq",
     "kalyani-chalukyas",
     "kannada",
-    "karnataka"
+    "karnataka",
+    "molla"
    ]
   },
   {
@@ -1126,7 +1127,9 @@
    "body": "When the state was divided in 2014, Hyderabad went to [[telangana]]. Andhra Pradesh had to build a capital of its own.\n\n| When | What happened |\n|---|---|\n| 2014–15 | The place is chosen. Farmers pool about 33,000 acres; in return they are to get back smaller, developed plots |\n| 2019–20 | The new Chief Minister, **Jagan Mohan Reddy**, wants three capitals: Amaravati, Visakhapatnam and Kurnool. Work stops, and farmers protest |\n| 2021 | The three-capitals law is withdrawn |\n| 2022 | The High Court tells the state to build Amaravati |\n| 2024 | **Chandrababu Naidu** returns, and work starts again |\n| 2–7 April 2026 | Parliament passes a law: \"Amaravati shall be the new capital\". The President agrees |\n\n## The argument\n**For:** the farmers gave their land on a promise. A state needs one settled capital, and a planned city brings work.\n\n**Against:** Jagan says that ₹2 lakh crore is far too much. He would build up the three towns already there, Machilipatnam, Vijayawada and Guntur, for a tenth of the price. His party walked out of the Lok Sabha debate, and says that farmers are pressed to give land. He alleges corruption; Naidu denies it.\n\nA second round began in January 2026, for about 16,700 acres more. Critics say that promises from the first round are still unpaid, and tenants and labourers, who own no land, fear for their work. In December 2026 the state agreed to go on paying yearly rent to the first farmers for ten more years.\n\n## The old Amaravati\nThe name comes from a much older town close by, a seat of the **Satavahana** kings and a great centre of [[buddhism]].\n",
    "linked_from": [
     "andhra-pradesh",
-    "andhra-pradesh-government"
+    "andhra-pradesh-government",
+    "andhra-telangana-division",
+    "satavahana-dynasty"
    ]
   },
   {
@@ -1275,6 +1278,72 @@
    "linked_from": []
   },
   {
+   "id": "andhra-freedom-struggle",
+   "path": "content/history/movements/andhra-pradesh/andhra-freedom-struggle.md",
+   "theme": "history",
+   "folder": "movements/andhra-pradesh",
+   "title": "Andhra in the freedom struggle",
+   "type": "movement",
+   "summary": "A town that walked out of its own houses, a man who bared his chest to the guns, and the first design for the flag.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "freedom struggle",
+    "tax"
+   ],
+   "related": [
+    "freedom-struggle",
+    "rampa-rebellion",
+    "tanguturi-prakasam"
+   ],
+   "start": 1905,
+   "end": 1947,
+   "facts": {
+    "Period": "1905 to 1947",
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Duggirala Gopalakrishnayya",
+     "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya"
+    },
+    {
+     "title": "Wikipedia — Kanneganti Hanumanthu",
+     "url": "https://en.wikipedia.org/wiki/Kanneganti_Hanumanthu"
+    },
+    {
+     "title": "Wikipedia — Tanguturi Prakasam",
+     "url": "https://en.wikipedia.org/wiki/Tanguturi_Prakasam"
+    },
+    {
+     "title": "Wikipedia — Pingali Venkayya",
+     "url": "https://en.wikipedia.org/wiki/Pingali_Venkayya"
+    },
+    {
+     "title": "Wikipedia — Durgabai Deshmukh",
+     "url": "https://en.wikipedia.org/wiki/Durgabai_Deshmukh"
+    },
+    {
+     "title": "The Hans India — Chirala-Perala movement",
+     "url": "https://thehansindia.com/life-style/chirala-perala-movement-was-led-by-the-pride-of-andhra-duggirala-gopalakrishnayya-815807"
+    }
+   ],
+   "body": "## The town that left\nIn 1919 the British joined the villages of **Chirala** and **Perala** into one town. Yearly taxes were to go from ₹4,000 in all to ₹40,000. People would not pay.\n\n**Duggirala Gopalakrishnayya**, a poet, singer and former teacher, proposed an answer. In 1921 about 13,000 of the 15,000 people left their homes and built a camp of huts outside the limits, **Ramnagar**. A town with nobody in it cannot be taxed. They held out for **eleven months**, till money ran short and he was jailed.\n\n## The forest tax\nIn the Palnadu hills villagers were made to pay for grazing and firewood. **Kanneganti Hanumanthu** had them refuse, and refuse all service to officials. On 22 February 1922 police surrounded his village and shot him more than twenty times.\n\nIn the northern hills that same year a real war began: [[rampa-rebellion]].\n\n## Names to know\n- [[tanguturi-prakasam]], who dared the police to fire\n- [[pingali-venkayya]], who drew the flag\n- [[durgabai-deshmukh]], who led women in the salt protest\n- [[potti-sriramulu]], jailed again and again before the fast that made him famous\n\nCompare [[freedom-struggle]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "durgabai-deshmukh",
+    "pingali-venkayya",
+    "rampa-rebellion",
+    "tanguturi-prakasam",
+    "uyyalawada-narasimha-reddy"
+   ]
+  },
+  {
    "id": "andhra-pradesh",
    "path": "content/land-and-people/states/andhra-pradesh.md",
    "theme": "land-and-people",
@@ -1316,32 +1385,76 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.\n\n## How the state was made\nIt was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.\n\nOn **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].\n\n## Government now (as of Jan 2027)\n**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].\n\n## Start here\n- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]\n- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]\n- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]\n- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]\n\n## Still to write\nHistory from the Satavahanas on, the Telugu language, and the state's people; its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.\n",
+   "body": "Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.\n\n## How the state was made\nIt was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.\n\nOn **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].\n\n## Government now (as of Jan 2027)\n**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].\n\n## Start here\n- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]\n- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]\n- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]\n- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]\n\n- **History:** [[andhra-history|ruler by ruler]], [[satavahana-dynasty]], [[nagarjunakonda]], [[eastern-chalukyas]], [[kakatiya-dynasty]], [[battle-of-palnadu]], [[golconda-and-the-coast]], [[battle-of-bobbili]], [[northern-circars]]\n- **Revolts, freedom and the state:** [[uyyalawada-narasimha-reddy]], [[rampa-rebellion]], [[andhra-freedom-struggle]], [[andhra-state-movement]], [[andhra-telangana-division]]\n- **Hard chapters:** [[srikakulam-uprising]], [[diviseema-cyclone-1977]], [[karamchedu-and-tsundur]]\n- **Lands and languages:** [[andhra-regions|three lands]], [[telugu]], [[telugu-script]], [[andhra-languages]]\n- **Poets and reformers:** [[telugu-epic-poets]], [[annamacharya]], [[molla]], [[vemana]], [[kandukuri-veeresalingam]], [[gurajada-apparao]], [[gurram-jashuva]], [[sri-sri]]\n- **Public life:** [[potti-sriramulu]], [[tanguturi-prakasam]], [[pingali-venkayya]], [[durgabai-deshmukh]], [[damodaram-sanjivayya]], [[n-t-rama-rao]], [[dokka-seethamma]], [[arthur-cotton]]\n- **Thought, music, science, sport:** [[jiddu-krishnamurti]], [[sathya-sai-baba]], [[m-balamuralikrishna]], [[yellapragada-subbarow]], [[c-r-rao]], [[karnam-malleswari]]\n\n## Still to write\nIts parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.\n",
    "linked_from": [
     "amaravati-capital",
     "andhra-clothing",
     "andhra-festivals",
     "andhra-food",
+    "andhra-freedom-struggle",
     "andhra-handlooms",
+    "andhra-history",
+    "andhra-languages",
     "andhra-pradesh-election-2024",
     "andhra-pradesh-government",
+    "andhra-regions",
     "andhra-sankranti",
+    "andhra-state-movement",
     "andhra-sweets",
+    "andhra-telangana-division",
+    "annamacharya",
+    "arthur-cotton",
     "avakaya",
+    "battle-of-bobbili",
+    "battle-of-palnadu",
+    "c-r-rao",
+    "damodaram-sanjivayya",
     "devaragattu-banni",
+    "diviseema-cyclone-1977",
+    "dokka-seethamma",
+    "durgabai-deshmukh",
+    "eastern-chalukyas",
     "godavari-pushkaralu",
+    "golconda-and-the-coast",
+    "gurajada-apparao",
+    "gurram-jashuva",
+    "jiddu-krishnamurti",
+    "kakatiya-dynasty",
     "kalamkari",
+    "kandukuri-veeresalingam",
+    "karamchedu-and-tsundur",
+    "karnam-malleswari",
     "krishnadevaraya",
+    "m-balamuralikrishna",
+    "molla",
+    "n-t-rama-rao",
+    "nagarjunakonda",
     "navaratri",
+    "northern-circars",
+    "pingali-venkayya",
     "ponduru-khadi",
+    "potti-sriramulu",
+    "rampa-rebellion",
     "rayalaseema-food",
+    "reddy-kingdom",
     "rottela-panduga",
+    "satavahana-dynasty",
+    "sathya-sai-baba",
     "sirimanotsavam",
+    "sri-sri",
+    "srikakulam-uprising",
+    "tanguturi-prakasam",
+    "telugu",
+    "telugu-epic-poets",
+    "telugu-script",
     "tirumala-brahmotsavam",
     "tirupati-gangamma-jatara",
     "tirupati-laddu",
     "ugadi",
-    "vijayanagara-empire"
+    "uyyalawada-narasimha-reddy",
+    "vemana",
+    "vijayanagara-empire",
+    "yellapragada-subbarow"
    ]
   },
   {
@@ -1490,6 +1603,49 @@
    "linked_from": []
   },
   {
+   "id": "annamacharya",
+   "path": "content/people/andhra-pradesh/annamacharya.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Annamacharya",
+   "type": "person",
+   "summary": "He wrote songs to one god all his life. Centuries later they were found in a small closed room.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "music",
+    "bhakti",
+    "Vishnu"
+   ],
+   "related": [
+    "tirumala-brahmotsavam",
+    "bhakti-movement",
+    "carnatic-music"
+   ],
+   "start": 1408,
+   "end": 1503,
+   "facts": {
+    "Lived": "1408–1503",
+    "Field": "Composer, saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Annamacharya",
+     "url": "https://en.wikipedia.org/wiki/Annamacharya"
+    }
+   ],
+   "body": "He was born at **Tallapaka** in Kadapa, and gave his life to Venkateswara, the god of Tirumala. He is said to have made **32,000 songs**, in simple Telugu. Some are prayers. Some are love songs, in which the goddess pines for her lord.\n\nOne of the best known says that *there is but one God*, and that before him no one's caste, colour or money counts.\n\nHis family had the songs cut on **copper plates**. They were put away in a small room in the temple, opposite the offering-box, and forgotten for centuries. Some 12,000 to 15,000 are left.\n\nLater composers of [[carnatic-music]] learned from him.\n\nHis wife **Timmakka** wrote a long poem of her own, and is often called the first woman poet in Telugu. See [[bhakti-movement]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "m-balamuralikrishna"
+   ]
+  },
+  {
    "id": "arthashastra",
    "path": "content/philosophy/texts/arthashastra.md",
    "theme": "philosophy",
@@ -1525,6 +1681,52 @@
    "linked_from": [
     "maurya-empire",
     "sanskrit"
+   ]
+  },
+  {
+   "id": "arthur-cotton",
+   "path": "content/people/andhra-pradesh/arthur-cotton.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Arthur Cotton",
+   "type": "person",
+   "summary": "Delta farmers still offer prayers for the soul of this English engineer.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "water",
+    "engineer"
+   ],
+   "related": [
+    "andhra-regions",
+    "godavari-pushkaralu",
+    "keres-tank-cascades"
+   ],
+   "start": 1803,
+   "end": 1899,
+   "facts": {
+    "Lived": "15 May 1803 – 24 July 1899",
+    "Field": "Engineer"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Arthur Cotton",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Cotton"
+    },
+    {
+     "title": "Wikipedia — Dowleswaram Barrage",
+     "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage"
+    }
+   ],
+   "body": "Cotton found the Godavari delta ravaged by famine and cyclones, while a great river ran past the fields to the sea.\n\nHe was a British army engineer, and had studied the ancient Kallanai dam of the [[chola-dynasty|Cholas]] and learned from it how to build on sand. He put up a long, low dam at **Dowleswaram**, near Rajahmundry. Work began in 1847 and was done in **1852**. Canals spread the water, and the delta became one of the richest rice lands in India.\n\nHis superiors disliked him, and at one point began proceedings to dismiss him.\n\nHe served an empire that taxed the new crops. Yet few of its servants are remembered like this. He has a museum at the barrage and a statue in Hyderabad. At the [[godavari-pushkaralu|Pushkaram]] of 2015 a local politician made the offering for him that a Hindu makes for his own father.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-regions"
    ]
   },
   {
@@ -1932,7 +2134,9 @@
     "caste",
     "constitution-of-india",
     "dakshayani-velayudhan",
+    "damodaram-sanjivayya",
     "freedom-struggle",
+    "gurram-jashuva",
     "ilaiyaraaja",
     "iyothee-thass",
     "k-r-narayanan",
@@ -2339,7 +2543,8 @@
     "karnataka-communities",
     "karnataka-legislature",
     "lingayats",
-    "vachana-sahitya"
+    "vachana-sahitya",
+    "vemana"
    ]
   },
   {
@@ -2730,6 +2935,7 @@
    "linked_from": [
     "akka-mahadevi",
     "andal",
+    "annamacharya",
     "basavanna",
     "caste",
     "kanaka-dasa",
@@ -3075,7 +3281,8 @@
    ],
    "body": "Birsa Munda led the Munda people against the loss of their land and forced labour, and started a religious reform movement. The Ulgulan (1899–1900) was put down and he died in Ranchi jail at about 25. His struggle led to the **Chota Nagpur Tenancy Act (1908)**, which restricted transfer of tribal land. His birthday, 15 November, is Jharkhand's foundation day and is marked nationally as *Janjatiya Gaurav Divas*.\n",
    "linked_from": [
-    "freedom-struggle"
+    "freedom-struggle",
+    "rampa-rebellion"
    ]
   },
   {
@@ -3163,7 +3370,8 @@
    "linked_from": [
     "ashoka",
     "maurya-empire",
-    "tamil"
+    "tamil",
+    "telugu-script"
    ]
   },
   {
@@ -3211,6 +3419,7 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
+    "annamacharya",
     "tirupati-gangamma-jatara",
     "tirupati-laddu"
    ]
@@ -3292,6 +3501,8 @@
     "b-r-ambedkar",
     "caste",
     "iyothee-thass",
+    "nagarjunakonda",
+    "satavahana-dynasty",
     "silappatikaram"
    ]
   },
@@ -3515,6 +3726,47 @@
    ]
   },
   {
+   "id": "c-r-rao",
+   "path": "content/people/andhra-pradesh/c-r-rao.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "C.R. Rao",
+   "type": "person",
+   "summary": "If a doctor, a pollster or a bank tests a number, they are probably using something of his.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "mathematics",
+    "science"
+   ],
+   "related": [
+    "srinivasa-ramanujan",
+    "yellapragada-subbarow"
+   ],
+   "start": 1920,
+   "end": 2023,
+   "facts": {
+    "Lived": "10 September 1920 – 22 August 2023",
+    "Field": "Statistics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. R. Rao",
+     "url": "https://en.wikipedia.org/wiki/C._R._Rao"
+    }
+   ],
+   "body": "**Calyampudi Radhakrishna Rao** was the eighth of ten children in a Telugu family. He was born in what is now Karnataka, went to school in Andhra, and took his degree at **Andhra University** in Visakhapatnam.\n\nHe joined the Indian Statistical Institute in Calcutta. In **1945**, aged 25, he published a paper with two results that now carry his name. One of them says how good an estimate can ever be.\n\nHe became its director, and later taught in America.\n\nAt **102** he was given the International Prize in Statistics, for that paper of 1945. He died a few months later.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "yellapragada-subbarow"
+   ]
+  },
+  {
    "id": "carnatic-music",
    "path": "content/traditions/arts/carnatic-music.md",
    "theme": "traditions",
@@ -3554,6 +3806,7 @@
    ],
    "body": "Carnatic music is organised around the **raga** (melodic framework) and **tala** (rhythmic cycle). **Purandara Dasa** (1484–1564), a saint-poet of the [[vijayanagara-empire]], created the graded lessons still used to teach it and is called the 'father of Carnatic music'. The 18th–19th-century **Trinity** — Tyagaraja, Muthuswami Dikshitar and Syama Sastri — composed much of today's concert repertoire. Chennai's December music season is its biggest annual festival.\n\nCompare [[hindustani-music]], the northern system; the two shared roots until roughly the 13th–16th centuries.\n",
    "linked_from": [
+    "annamacharya",
     "bharatanatyam",
     "gangubai-hangal",
     "hindustani-music",
@@ -3561,12 +3814,14 @@
     "k-j-yesudas",
     "karnataka",
     "kerala-temple-drums",
+    "m-balamuralikrishna",
     "m-s-subbulakshmi",
     "margazhi",
     "purandara-dasa",
     "tamil-folk-arts",
     "tamil-nadu",
     "tamil-nadu-nayaks",
+    "telugu",
     "thanjavur",
     "thanjavur-marathas",
     "vijayanagara-empire"
@@ -3697,6 +3952,7 @@
     "honour-killings",
     "iyothee-thass",
     "kanaka-dasa",
+    "karamchedu-and-tsundur",
     "karnataka-caste-survey",
     "karnataka-communities",
     "kerala-communities",
@@ -3874,6 +4130,7 @@
    "body": "With the Chalukyas, the south moved from small kingdoms to large empires. At its widest theirs covered the land between the Kaveri and the Narmada.\n\n## Pulakeshin II\nThe best-known king of the line. He defeated **Harsha**, the most powerful ruler of the north, on the banks of the Narmada. The Chinese traveller Xuanzang visited his kingdom and praised how it was run, and envoys were exchanged with Persia.\n\nIt did not last. In 642 the Pallava king Narasimhavarman attacked and occupied Badami for a time.\n\n## Taking revenge without destroying\nAbout a century later, Vikramaditya II took the Pallava capital, Kanchi. He is remembered for being generous to its people and monuments. He left his record there as a Kannada inscription on a pillar of the Kailasanatha temple.\n\n## A valley of experiments\nNearly a hundred monuments survive in the Malaprabha valley, in reddish-gold sandstone:\n- **Badami:** cave temples cut into the cliff. Cave 3, for Vishnu, is dated to 578.\n- **Aihole:** early caves for Vedic, Jain and Buddhist worship.\n- **Pattadakal:** the coronation place. Northern and southern temple styles stand side by side here, and one temple, Papanatha, mixes the two. It is a UNESCO World Heritage Site.\n\n## The end\nIn 753 a vassal, Dantidurga, overthrew them and founded the [[rashtrakuta-empire]]. Their descendants returned two centuries later as the [[kalyani-chalukyas]].\n",
    "linked_from": [
     "badami-aihole-pattadakal",
+    "eastern-chalukyas",
     "kadamba-dynasty",
     "kalyani-chalukyas",
     "karnataka",
@@ -4381,8 +4638,10 @@
    ],
    "body": "The Cholas are named in [[ashoka]]'s edicts and sung of in the [[sangam-age|Sangam poems]]. Then they fade for centuries. Their imperial age began when **Vijayalaya** took Thanjavur, about 850. His son Aditya finished off the [[pallava-dynasty|Pallavas]].\n\n## Father and son\n- [[rajaraja-chola|Rajaraja I]] (985–1014) took most of the south and northern Sri Lanka, and built the great temple at **Thanjavur**, finished in 1010.\n- **Rajendra I** (1014–1044) sent an army to the Ganga and named his new capital, **Gangaikonda Cholapuram**, after it. In 1025 his fleet attacked the ports of **Srivijaya** in today's Indonesia and Malaysia.\n\n## How it worked\n- **Water.** Dams across the Kaveri, channels and huge tanks fed the rice that paid for everything.\n- **Temples as institutions.** They held land, lent money, fed people and employed musicians, dancers and accountants.\n- **Village councils.** Inscriptions at **Uttaramerur** describe choosing committee members by drawing named palm-leaf slips from a pot. Members served about a year, had to show their accounts and could be barred for wrongdoing. It is often called early democracy. It was real local self-rule, with limits: this council was for Brahmins who owned taxed land. A second assembly, the *Ur*, took in the other classes.\n\n## Art\nChola bronzes are among the finest ever cast. The dancing [[shiva]], **Nataraja**, took his classic form here. Three temples, at Thanjavur, Gangaikonda Cholapuram and Darasuram, are a World Heritage Site.\n\n## The other side\nConquest meant plunder: Anuradhapura in Sri Lanka was sacked, and Sri Lankan memory of the Cholas is not fond. Their neighbours the [[kalyani-chalukyas|Chalukyas]] fought them for generations.\n\n## The end\nFrom about 1215 the [[pandya-dynasty|Pandyas]] rose again. The last known Chola emperor, Rajendra III, was defeated in **1279**.\n",
    "linked_from": [
+    "arthur-cotton",
     "brihadisvara-temple",
     "chidambaram",
+    "eastern-chalukyas",
     "indian-navy",
     "kalyani-chalukyas",
     "kambar",
@@ -4897,6 +5156,7 @@
     "b-r-ambedkar",
     "dakshayani-velayudhan",
     "delimitation-2026",
+    "durgabai-deshmukh",
     "first-communist-government",
     "hindi",
     "how-government-is-layered",
@@ -5373,6 +5633,7 @@
    ],
    "body": "She was born a **Pulaya** on Mulavukad island at Kochi. She was the first girl of her people to wear an upper cloth, and the first Scheduled Caste woman in India to finish a degree. It was in science.\n\nHer wedding was held at Gandhi's ashram at Wardha, with [[mahatma-gandhi|Gandhi]] and Kasturba as witnesses and a man with leprosy as the priest.\n\nIn **1946** she entered the **Constituent Assembly**, which wrote the [[constitution-of-india|Constitution]]. She was 34. There she argued against separate electorates, a demand that [[b-r-ambedkar]] had given up. She asked instead for \"moral safeguards\" and for an immediate end to what held her people down.\n",
    "linked_from": [
+    "durgabai-deshmukh",
     "kerala-dalits"
    ]
   },
@@ -5429,6 +5690,46 @@
    "linked_from": [
     "kerala",
     "kerala-communities"
+   ]
+  },
+  {
+   "id": "damodaram-sanjivayya",
+   "path": "content/people/andhra-pradesh/damodaram-sanjivayya.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Damodaram Sanjivayya",
+   "type": "person",
+   "summary": "India's first Dalit Chief Minister.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Dalit",
+    "Chief Minister"
+   ],
+   "related": [
+    "b-r-ambedkar",
+    "karamchedu-and-tsundur"
+   ],
+   "start": 1921,
+   "end": 1972,
+   "facts": {
+    "Lived": "14 February 1921 – 7 May 1972",
+    "Field": "Politician"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Damodaram Sanjivayya",
+     "url": "https://en.wikipedia.org/wiki/Damodaram_Sanjivayya"
+    }
+   ],
+   "body": "He was born to a **Mala** family near Kurnool, and lost his father when he was a child. He studied at the town school and became a lawyer.\n\nIn **January 1960** he became Chief Minister of Andhra Pradesh, at 38, and held the post for two years. He began **pensions** for old people and widows.\n\nLater he was Labour Minister in Delhi, and the first Dalit to be president of the [[indian-national-congress|Congress]].\n\nHe also set up an office to fight corruption.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -5614,6 +5915,7 @@
     "delhi",
     "hindustani-music",
     "islam-in-india",
+    "kakatiya-dynasty",
     "mahmud-of-ghazni",
     "pandya-dynasty"
    ]
@@ -5785,6 +6087,46 @@
     "karthigai-deepam",
     "sivakasi-fireworks",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "dokka-seethamma",
+   "path": "content/people/andhra-pradesh/dokka-seethamma.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Dokka Seethamma",
+   "type": "person",
+   "summary": "For forty years nobody who came to her door went away hungry.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "women",
+    "food",
+    "charity"
+   ],
+   "related": [
+    "andhra-food"
+   ],
+   "start": 1841,
+   "end": 1909,
+   "facts": {
+    "Lived": "October 1841 – 28 April 1909",
+    "Field": "Feeding the hungry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dokka Seethamma",
+     "url": "https://en.wikipedia.org/wiki/Dokka_Seethamma"
+    }
+   ],
+   "body": "She lived at **Lankala Gannavaram**, in the Godavari delta. She cooked for whoever came, at any hour, and did not ask their caste. She kept at it for more than forty years.\n\nPeople called her *Annapurna*, the goddess who gives food.\n\nWord reached London. The story is told that she was invited to King Edward VII's coronation and would not go, and that her photograph was put up in the palace instead. We have not seen this in any record from the time.\n\nAn aqueduct over the river is named after her, and now the state's **school meals** are too.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -6048,6 +6390,48 @@
    "body": "Durga, riding a lion, is shown slaying Mahishasura — the victory of divine power (*shakti*) over destructive force (see [[durga]]). She is also welcomed as a daughter returning to her parents' home with her children (Lakshmi, Saraswati, Ganesha, Kartikeya).\n\nIn Kolkata the festival is a city-wide art festival: neighbourhood committees build themed *pandals* and idols made by artisans of Kumartuli. The idols are immersed in the river on **Vijaya Dashami**. UNESCO inscribed *Durga Puja in Kolkata* on its list of Intangible Cultural Heritage in December 2021.\n",
    "linked_from": [
     "navaratri"
+   ]
+  },
+  {
+   "id": "durgabai-deshmukh",
+   "path": "content/people/andhra-pradesh/durgabai-deshmukh.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Durgabai Deshmukh",
+   "type": "person",
+   "summary": "At fourteen she stopped Nehru at the door for not having a ticket. Later she helped to write the Constitution.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "women",
+    "Constitution"
+   ],
+   "related": [
+    "constitution-of-india",
+    "andhra-freedom-struggle",
+    "dakshayani-velayudhan"
+   ],
+   "start": 1909,
+   "end": 1981,
+   "facts": {
+    "Lived": "15 July 1909 – 9 May 1981",
+    "Field": "Lawyer, social work"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Durgabai Deshmukh",
+     "url": "https://en.wikipedia.org/wiki/Durgabai_Deshmukh"
+    }
+   ],
+   "body": "She was married at **eight**. When she was old enough to understand, she refused to live with him, and her father and brother stood by her.\n\nIn **1923** the Congress met at Kakinada. She was a volunteer at the khadi exhibition, with orders to let nobody in without a ticket. So she turned away [[jawaharlal-nehru]]. He praised her for it, once someone had bought him one.\n\nShe led women in the salt protests, and went to prison. Then she went back to her books, took her degrees and became a lawyer.\n\nIn **1937** she founded the **Andhra Mahila Sabha** for women. She sat in the assembly that wrote the [[constitution-of-india]], the only woman on its panel of chairmen. She later headed India's first welfare board.\n\nIn 1953 she married the Finance Minister, C.D. Deshmukh. Nehru was a witness.\n",
+   "linked_from": [
+    "andhra-freedom-struggle",
+    "andhra-pradesh"
    ]
   },
   {
@@ -6759,6 +7143,56 @@
    ]
   },
   {
+   "id": "golconda-and-the-coast",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/golconda-and-the-coast.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "Golconda, diamonds and the port of Machilipatnam",
+   "type": "dynasty-or-empire",
+   "summary": "Muslim kings who called themselves Telugu sultans, and the port where Europe came to shop.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "trade",
+    "diamonds",
+    "Islam"
+   ],
+   "related": [
+    "kalamkari",
+    "mughal-empire",
+    "northern-circars"
+   ],
+   "start": 1518,
+   "end": 1687,
+   "facts": {
+    "Period": "1518 to 1687",
+    "Region": "[[telangana]] and coastal [[andhra-pradesh]]",
+    "Dynasty": "Qutb Shahi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Golconda Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Golconda_Sultanate"
+    },
+    {
+     "title": "Wikipedia — Machilipatnam",
+     "url": "https://en.wikipedia.org/wiki/Machilipatnam"
+    }
+   ],
+   "body": "The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became Hyderabad. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.\n\n## Diamonds\nGolconda held a monopoly of its diamond mines, and grew rich on it. The **Kollur** mine lay on the Krishna, in today's Andhra Pradesh. Stones were sent to Hyderabad to be cut and sold.\n\n## Machilipatnam\nCloth and diamonds left from the port of **Machilipatnam**, also called *Bandar*, harbour. Portuguese, Dutch, English and French all had posts here. The printed cloth they came for is still made near by: see [[kalamkari]].\n\nIn **1687** the [[mughal-empire|Mughal]] emperor Aurangzeb took Golconda after a siege, and its last sultan died a prisoner. In 1864 a cyclone is said to have killed 30,000 people at Machilipatnam.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "northern-circars"
+   ]
+  },
+  {
    "id": "andhra-pradesh-government",
    "path": "content/polity/governments/andhra-pradesh-government.md",
    "theme": "polity",
@@ -6849,6 +7283,7 @@
     "andhra-pradesh",
     "andhra-pradesh-election-2024",
     "godavari-pushkaralu",
+    "n-t-rama-rao",
     "nda",
     "tirupati-laddu"
    ]
@@ -7331,6 +7766,96 @@
    "body": "Under rulers such as Samudragupta and Chandragupta II, the Guptas ruled much of north India. The period saw Kalidasa's poetry and plays, [[aryabhata]]'s astronomy, the decimal place-value system (see [[indian-mathematics]]), the Ajanta paintings (under the contemporary Vakatakas), and the growth of Nalanda. Raids by the Hunas (White Huns) weakened the empire in the late 5th century.\n",
    "linked_from": [
     "aryabhata"
+   ]
+  },
+  {
+   "id": "gurajada-apparao",
+   "path": "content/people/andhra-pradesh/gurajada-apparao.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Gurajada Apparao",
+   "type": "person",
+   "summary": "His play about selling little girls into marriage was the first Telugu play to take on a social wrong.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "drama",
+    "women",
+    "reform"
+   ],
+   "related": [
+    "kandukuri-veeresalingam",
+    "telugu",
+    "sri-sri"
+   ],
+   "start": 1862,
+   "end": 1915,
+   "facts": {
+    "Lived": "21 September 1862 – 30 November 1915",
+    "Field": "Drama, poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gurajada Apparao",
+     "url": "https://en.wikipedia.org/wiki/Gurajada_Apparao"
+    },
+    {
+     "title": "Wikipedia — Kanyasulkam",
+     "url": "https://en.wikipedia.org/wiki/Kanyasulkam"
+    }
+   ],
+   "body": "He lived in **Vizianagaram**, and worked for its maharaja.\n\nBrahmin fathers there were selling young girls to old men as brides. His play ***Kanyasulkam***, 'Bride Price' (1892), makes a comedy of it. A glib, English-speaking rogue tries every trick, and a courtesan turns out to have the best morals in the town. He wrote it in the speech of the street, and called the literary dialect doubly dead.\n\nIn 1910 he wrote a song that many Telugu children know:\n\n> Love your country... a country is not its soil; a country is its people.\n\nWith Gidugu Ramamurthy he fought to have schools use living Telugu. See [[telugu]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "kandukuri-veeresalingam",
+    "sri-sri"
+   ]
+  },
+  {
+   "id": "gurram-jashuva",
+   "path": "content/people/andhra-pradesh/gurram-jashuva.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Gurram Jashuva",
+   "type": "person",
+   "summary": "Kept out of the temple, he sent a bat in with his message to God.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Dalit",
+    "poet"
+   ],
+   "related": [
+    "karamchedu-and-tsundur",
+    "kumaran-asan",
+    "b-r-ambedkar"
+   ],
+   "start": 1895,
+   "end": 1971,
+   "facts": {
+    "Lived": "28 September 1895 – 24 July 1971",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gurram Jashuva",
+     "url": "https://en.wikipedia.org/wiki/Gurram_Jashuva"
+    }
+   ],
+   "body": "He was born at **Vinukonda** to parents of two different castes. His mother was a **Madiga**, a people treated as untouchable, and he was raised a Christian. He had to fight for his schooling.\n\nIn his great poem ***Gabbilam***, 'The Bat', a poor Dalit man lies awake at night. No one in the human world will listen. But a bat flies into his hut, and he thinks: *you* may go into the temple, and I may not. So he asks it to carry his message to Shiva, when the priest is not about.\n\nHe won the national Sahitya Akademi award in 1964.\n\nMany Dalits honour him as the first modern Dalit poet in Telugu. Compare [[kumaran-asan]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "karamchedu-and-tsundur"
    ]
   },
   {
@@ -7856,7 +8381,8 @@
    "linked_from": [
     "carnatic-music",
     "gangubai-hangal",
-    "hubballi-dharwad"
+    "hubballi-dharwad",
+    "m-balamuralikrishna"
    ]
   },
   {
@@ -8150,6 +8676,57 @@
     "kerala-old-mosques",
     "nairs",
     "vadakkunnathan-temple"
+   ]
+  },
+  {
+   "id": "northern-circars",
+   "path": "content/history/eras/andhra-pradesh/northern-circars.md",
+   "theme": "history",
+   "folder": "eras/andhra-pradesh",
+   "title": "How the coast became British",
+   "type": "era",
+   "summary": "No great battle: a grant, two treaties and, in the end, a purchase.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "East India Company"
+   ],
+   "related": [
+    "madras-presidency",
+    "golconda-and-the-coast",
+    "battle-of-bobbili"
+   ],
+   "start": 1758,
+   "end": 1823,
+   "facts": {
+    "Period": "1758 to 1823",
+    "Region": "Coastal [[andhra-pradesh]] and southern [[odisha]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Northern Circars",
+     "url": "https://en.wikipedia.org/wiki/Northern_Circars"
+    },
+    {
+     "title": "Wikipedia — Rayalaseema",
+     "url": "https://en.wikipedia.org/wiki/Rayalaseema"
+    },
+    {
+     "title": "Wikipedia — Dowleswaram Barrage",
+     "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage"
+    }
+   ],
+   "body": "After Golconda fell, the coast came under the **Nizam** of Hyderabad. He gave its districts, the **Northern Circars**, to the French in return for soldiers. Then the English pushed the French out.\n\n- **1768:** by the Treaty of Masulipatnam the Nizam gives the coast to the English Company, for a yearly payment.\n- **1788:** Guntur follows.\n- **1823:** the Company buys up what rights he had left.\n\nSo Hyderabad lost its sea.\n\nThe dry south had been handed over too, as the price of British protection. The British called it the **Ceded Districts**. In 1928 a teacher, Chilukuri Narayana Rao, called that name an insult and offered a better one: **Rayalaseema**, land of the Rayas, the kings of Vijayanagara.\n\nBoth became part of the [[madras-presidency]], with a capital where Tamil was the main language. Out of that grew the [[andhra-state-movement]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "battle-of-bobbili",
+    "golconda-and-the-coast"
    ]
   },
   {
@@ -8488,6 +9065,7 @@
    ],
    "body": "British India was partitioned along religious-majority lines; [[punjab]] and Bengal were themselves divided by the Radcliffe Line, drawn in five weeks. Around **15 million people** were displaced, and estimates of the dead range from about 200,000 to 2 million. Over 560 princely states had to join India or Pakistan; [[sardar-vallabhbhai-patel]] led their integration. The accession of [[jammu-and-kashmir]] led to the [[first-kashmir-war]].\n",
    "linked_from": [
+    "andhra-state-movement",
     "british-raj",
     "freedom-struggle",
     "indian-union-muslim-league",
@@ -8723,6 +9301,7 @@
    "linked_from": [
     "assembly-elections-2026",
     "d-k-shivakumar",
+    "damodaram-sanjivayya",
     "dmk",
     "freedom-struggle",
     "general-election-2024",
@@ -9471,6 +10050,8 @@
    ],
    "body": "A leader of the Congress and of the [[freedom-struggle]], Nehru was Prime Minister for 17 years. He favoured parliamentary democracy, secularism, state-led industrialisation through five-year plans, and science (founding the IITs and supporting atomic and space research — see [[homi-bhabha]]). He co-founded the **Non-Aligned Movement**. The defeat in the [[sino-indian-war-1962]] badly damaged his standing. His legacy is central to today's political debates.\n",
    "linked_from": [
+    "andhra-state-movement",
+    "durgabai-deshmukh",
     "first-communist-government",
     "indian-national-congress",
     "k-m-cariappa",
@@ -9519,6 +10100,45 @@
    "body": "Born out of a long Adivasi movement for a separate state; its name means 'land of forests'.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "birsa-munda"
+   ]
+  },
+  {
+   "id": "jiddu-krishnamurti",
+   "path": "content/people/andhra-pradesh/jiddu-krishnamurti.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Jiddu Krishnamurti",
+   "type": "person",
+   "summary": "Raised to be the saviour of the world, he told his followers to go home and think for themselves.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "thinker",
+    "schools"
+   ],
+   "related": [
+    "vedanta"
+   ],
+   "start": 1895,
+   "end": 1986,
+   "facts": {
+    "Lived": "11 May 1895 – 17 February 1986",
+    "Field": "Philosophy"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Jiddu Krishnamurti",
+     "url": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    }
+   ],
+   "body": "He was born at **Madanapalle**. His father took work with the **Theosophists** near Madras. In **1909** one of them saw the boy on the beach and declared that he was to be the next World Teacher. They brought him up in England and built an order around him.\n\nIn **August 1929** he stood before them in Holland and dissolved it. *Truth is a pathless land*, he said: no religion, no sect and no guru can take you there, and that included him.\n\nFor nearly sixty years more he talked with people all over the world about fear, thought and freedom. He wanted no disciples.\n\nHis schools go on. The oldest is **Rishi Valley**, near his birthplace.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -10169,7 +10789,8 @@
    "body": "*Kalam* is pen, *kari* is work, both from Persian. There are two kinds.\n\n| | Srikalahasti | Machilipatnam (Pedana) |\n|---|---|---|\n| **How** | Drawn freehand with a bamboo pen | Printed with carved wooden blocks |\n| **What** | Gods and scenes from the epics | Patterns |\n| **For** | Temple hangings, scrolls, chariot banners | Cloth to wear and use |\n\nBoth use only dyes from plants and minerals. The work goes slowly, through many rounds of washing, drawing and dyeing: as many as 23 steps.\n\nThe Srikalahasti craft grew around temples, and goes back to the time of the [[vijayanagara-empire]].\n",
    "linked_from": [
     "andhra-clothing",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "golconda-and-the-coast"
    ]
   },
   {
@@ -10707,6 +11328,47 @@
    ]
   },
   {
+   "id": "kandukuri-veeresalingam",
+   "path": "content/people/andhra-pradesh/kandukuri-veeresalingam.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Kandukuri Veeresalingam",
+   "type": "person",
+   "summary": "He went looking for young men willing to marry widows.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "reformer",
+    "women"
+   ],
+   "related": [
+    "savitribai-phule",
+    "gurajada-apparao"
+   ],
+   "start": 1848,
+   "end": 1919,
+   "facts": {
+    "Lived": "16 April 1848 – 27 May 1919",
+    "Field": "Social reform, writing"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kandukuri Veeresalingam",
+     "url": "https://en.wikipedia.org/wiki/Kandukuri_Veeresalingam"
+    }
+   ],
+   "body": "In his day girls were married as children, and many were soon widows. Society did not allow a widow to marry again.\n\nHe was a teacher at and near **Rajahmundry**. In 1874 he opened a school at Dowleswaram, and from 1876 his magazine took up women's causes.\n\nFew men would marry a widow, so he sent people all over the Telugu country to find some. On **11 December 1881** he held the first wedding. Later he opened a home for widows.\n\nHe also wrote what is often called the first **novel** in Telugu, *Rajasekhara Charitramu*, in 1880.\n\nPeople call him the father of the Telugu renaissance. Compare [[savitribai-phule]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "gurajada-apparao"
+   ]
+  },
+  {
    "id": "kannada",
    "path": "content/land-and-people/languages/kannada.md",
    "theme": "land-and-people",
@@ -10779,8 +11441,11 @@
     "siddis",
     "tamil",
     "tamil-nadu-languages",
+    "telugu",
+    "telugu-script",
     "tulu",
     "vachana-sahitya",
+    "vemana",
     "yakshagana"
    ]
   },
@@ -10980,6 +11645,58 @@
    ]
   },
   {
+   "id": "karamchedu-and-tsundur",
+   "path": "content/history/events/andhra-pradesh/karamchedu-and-tsundur.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "Karamchedu and Tsundur",
+   "type": "event",
+   "summary": "Two villages where Dalits were killed for standing up, and two cases that show how hard justice is.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Dalit",
+    "caste",
+    "justice"
+   ],
+   "related": [
+    "caste",
+    "kilvenmani-1968",
+    "gurram-jashuva"
+   ],
+   "start": 1985,
+   "end": null,
+   "facts": {
+    "Date": "17 July 1985; 6 August 1991",
+    "Where": "Bapatla district; near Tenali"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Karamchedu massacre",
+     "url": "https://en.wikipedia.org/wiki/Karamchedu_massacre"
+    },
+    {
+     "title": "Wikipedia — Tsundur massacre",
+     "url": "https://en.wikipedia.org/wiki/Tsundur_massacre"
+    },
+    {
+     "title": "The Mooknayak — 35 years after Tsunduru (August 2026)",
+     "url": "https://en.themooknayak.com/discussion-interview/35-years-after-tsunduru-are-we-still-living-with-the-conditions-that-killed-eight-dalits"
+    }
+   ],
+   "body": "## Karamchedu, 1985\nA Kamma boy washed his buffalo by the tank from which **Madiga** Dalits drank. A Madiga boy and girl objected, and were whipped. The next morning hundreds of armed men of the landowning caste attacked the Madiga quarter. **Six men were killed** and three women raped.\n\nHundreds left and would not go back. Out of their camp grew the **Dalit Mahasabha**, which changed Dalit politics in the state.\n\nIn **2008**, twenty-three years later, the Supreme Court gave one man life imprisonment and thirty others three years.\n\n## Tsundur, 1991\nA young Dalit man was beaten because his foot had brushed a Reddy woman in a cinema. Landowners stopped giving Dalits work. On **6 August** they hunted down and killed **eight** men who had fled into the fields. Survivors say that the police helped.\n\nA special court was set up, and in 2007 it found 56 people guilty. In **2014** the High Court freed them all, for want of proof. The Supreme Court has since stayed that order, by one account from 2026, and there the case is stuck. We could not confirm this from the court itself.\n\nSee [[caste]] and [[kilvenmani-1968]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "damodaram-sanjivayya",
+    "gurram-jashuva"
+   ]
+  },
+  {
    "id": "kargil-war",
    "path": "content/defence/wars-and-operations/kargil-war.md",
    "theme": "defence",
@@ -11014,6 +11731,45 @@
    "linked_from": [
     "indian-air-force",
     "indian-army"
+   ]
+  },
+  {
+   "id": "karnam-malleswari",
+   "path": "content/people/andhra-pradesh/karnam-malleswari.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Karnam Malleswari",
+   "type": "person",
+   "summary": "The first Indian woman to win an Olympic medal.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "sport",
+    "women"
+   ],
+   "related": [
+    "p-t-usha"
+   ],
+   "start": 1975,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1 June 1975",
+    "Field": "Weightlifting"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Karnam Malleswari",
+     "url": "https://en.wikipedia.org/wiki/Karnam_Malleswari"
+    }
+   ],
+   "body": "She comes from **Srikakulam**, in the far north of the state. She began lifting at twelve.\n\nShe won the world title in 1994 and 1995.\n\nAt **Sydney in 2000** she lifted 110 kg and then 130 kg, and took **bronze**. It was India's only medal of those Games, and the first ever by an Indian woman.\n\nSince 2021 she has headed the Delhi Sports University. Compare [[p-t-usha]].\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -11309,6 +12065,7 @@
    ],
    "body": "Under British rule, today's [[karnataka]] was split among as many as 20 administrations. About two-thirds of it lay outside Mysore. Kannada speakers in the Bombay Presidency dealt with offices that worked in Marathi, and those under the Nizam with offices in Urdu.\n\n## It began with a language\n- **1890:** the Karnataka Vidyavardhaka Sangha was founded at Dharwad to support [[kannada]].\n- **Early 1900s:** **Aluru Venkata Rao** called for all Kannada regions to be joined. His book *Karnataka Gatha Vaibhava* retold the region's past to give people pride in it.\n- **1915:** the Kannada Sahitya Parishat was founded in Bengaluru.\n- **1924:** at the Belagavi Congress, Huilgol Narayana Rao's song *Udayavagali namma cheluva Kannada nadu* (\"Let our lovely Kannada land dawn\") was first sung.\n\n## Not everyone agreed\nSome politicians in Mysore were against it. They argued that their state was more developed and would have to carry the poorer, drier north. That worry about north and south has not fully gone; see [[kalyana-karnataka]].\n\n## After 1947\nIndependence did not bring the state at once, and early committees recommended waiting. In 1953 A.J. Doddameti gave up his Assembly seat and went on hunger strike, and there were riots in Hubballi. The government then set up the States Reorganisation Commission.\n\n- **1 November 1956:** the enlarged Mysore State was formed.\n- **1 November 1973:** it was renamed **Karnataka** under Chief Minister Devaraj Urs.\n\nThe date is celebrated as [[kannada-rajyotsava]]. Kasaragod, a centre of the movement, went to [[kerala]], which some still regret.\n",
    "linked_from": [
+    "andhra-state-movement",
     "ballari",
     "belagavi-border-dispute",
     "d-r-bendre",
@@ -12315,8 +13072,10 @@
    ],
    "body": "On the dry Deccan plateau, rulers, temples and village communities built **keres** (tanks) in chains along the slope of the land, so that overflow from one filled the next. They stored water for irrigation, drinking and cattle, recharged wells and supported fisheries. Inscriptions record kings and local donors building and repairing them, and villages organised labour (often called *shramadana*) to desilt them.\n\n[[bengaluru]] was built around such cascades by [[kempegowda]] and his successors; many of its lakes were later encroached, polluted or built over. Their revival is a theme of the author's Bengaluru FEW-Nexus Model.\n",
    "linked_from": [
+    "arthur-cotton",
     "bengaluru",
     "cauvery-dispute",
+    "kakatiya-dynasty",
     "karnataka",
     "kempegowda",
     "saalumarada-thimmakka"
@@ -12415,6 +13174,7 @@
    "linked_from": [
     "caste-conflict-tamil-nadu",
     "dravidian-movement",
+    "karamchedu-and-tsundur",
     "tamil-nadu"
    ]
   },
@@ -13193,11 +13953,15 @@
    ],
    "body": "He ruled the [[vijayanagara-empire]] for only twenty years, but they are the years people remember.\n\n## In war\nHe took the Raichur land between the rivers, defeated the Gajapati kings of Odisha, and won a major battle against [[bijapur-sultanate|Bijapur]] in 1520. The Portuguese visitor Domingo Paes described a ruler who led from the front and looked after the wounded. The Mughal emperor Babur thought him the most powerful king in India.\n\n## In letters\nHe wrote **Amuktamalyada**, a long poem in **Telugu**, about the poet-saint Andal. Eight celebrated Telugu poets, the Ashtadiggajas, are linked with his court. He also supported Kannada, Sanskrit and Tamil.\n\n## Whose king?\nHe held titles from both sides, as \"Bhoja of Andhra\" and \"lord of the Kannada kingdom\". [[andhra-pradesh]], [[telangana]] and [[karnataka]] all claim him with some reason. His empire did not have the language borders we have now.\n\n## Stories\nThe jester-poet Tenali Rama appears beside him in countless tales. Enjoy them as folklore.\n",
    "linked_from": [
+    "andhra-history",
     "hampi",
     "karnataka",
+    "molla",
     "raichur",
     "rajkumar",
     "sambar",
+    "telugu",
+    "telugu-epic-poets",
     "vijayanagara-empire"
    ]
   },
@@ -13356,6 +14120,7 @@
    "body": "He came to [[narayana-guru]] as a young man and became the first secretary of the SNDP Yogam.\n\n**Veena Poovu** (\"The Fallen Flower\", 1907) looks at a flower lying on the ground and thinks about a life. With it [[malayalam]] poetry turned from gods and kings to feeling.\n\n**Duravastha** (1922) tells of a Nambudiri woman who loses her home in the [[malabar-rebellion-1921|rebellion of 1921]] and makes a life with a Pulaya man. It warns the upper castes to drop their old rules before the rules ruin them.\n\n**Chandalabhikshuki** and **Karuna** use Buddhist stories to ask who is pure.\n\nHe drowned at 50 when a river boat named *Redeemer* sank near Alappuzha.\n\nHe, Ulloor and Vallathol are remembered as the three great modern poets. Vallathol also founded **Kerala Kalamandalam** in 1930, which revived Kathakali.\n",
    "linked_from": [
     "ezhavas",
+    "gurram-jashuva",
     "kerala",
     "malayalam",
     "narayana-guru"
@@ -13540,6 +14305,7 @@
    ],
    "body": "The Lambanis, also called Banjaras or Lambadis, were carriers who moved grain and salt across India with their cattle. Many now live in settlements called *tandas* in Karnataka, Telangana, Andhra Pradesh and Maharashtra.\n\n## The dress\n- **Phetiya:** a full, gathered skirt.\n- **Kanchali:** an embroidered, open-backed blouse.\n- **Head-cloth:** a long veil with a heavily worked border.\n\nReds and blues dominate, covered in geometric stitching and small mirrors.\n\n## What the pieces mean\nIn the accounts we found, **cowrie shells** stand for Lakshmi, goddess of prosperity, and **coins** are believed to ward off evil. Embroidered clothes and bags also formed part of a bride's trousseau. We have not found a reliable source for what the mirrors mean, so that is left open.\n\n## The craft\nAbout 14 kinds of stitch are used, along with patchwork. Women learn from older women, often sewing in groups. In Sandur, the Sandur Kushala Kala Kendra helps them sell their work, which earned a Geographical Indication in 2010.\n\n## A note on history\nWhere the community came from, and when it reached the Deccan, is debated. Accounts mention Rajasthan, and supply work for Mughal or Maratha armies.\n",
    "linked_from": [
+    "andhra-languages",
     "karnataka",
     "karnataka-clothing",
     "karnataka-communities",
@@ -13645,6 +14411,45 @@
     "karnataka",
     "karnataka-communities",
     "tumakuru"
+   ]
+  },
+  {
+   "id": "m-balamuralikrishna",
+   "path": "content/people/andhra-pradesh/m-balamuralikrishna.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "M. Balamuralikrishna",
+   "type": "person",
+   "summary": "A concert at eight, all 72 parent scales by fifteen, and then some of his own.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "music"
+   ],
+   "related": [
+    "carnatic-music",
+    "annamacharya"
+   ],
+   "start": 1930,
+   "end": 2016,
+   "facts": {
+    "Lived": "6 July 1930 – 22 November 2016",
+    "Field": "Carnatic music"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. Balamuralikrishna",
+     "url": "https://en.wikipedia.org/wiki/M._Balamuralikrishna"
+    }
+   ],
+   "body": "He was born at **Sankaraguptam**, in the Godavari delta. His father was a musician and his mother played the veena.\n\nAt **eight** he gave a full concert at Vijayawada. By fifteen he had mastered all **72** parent scales of [[carnatic-music]] and written songs in each.\n\nHe also made new ragas, some with only three or four notes. He sang for films, played the viola, and sang duets with the masters of [[hindustani-music|the north]].\n\nHe received the Padma Vibhushan in 1991, and an honour from France in 2005.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -13858,6 +14663,7 @@
     "dmk",
     "jayalalithaa",
     "m-karunanidhi",
+    "n-t-rama-rao",
     "tamil-cinema",
     "tamil-nadu",
     "tamil-nadu-legislature",
@@ -14104,7 +14910,9 @@
    ],
    "body": "In 1639 an English trader obtained a grant to build at **Madraspatnam**, a village on an open beach. **Fort St George** went up there. Europeans lived inside the walls in \"White Town\", and Indians outside in \"Black Town\", later renamed George Town.\n\n## How it grew\nWars with the French, with Mysore ([[anglo-mysore-wars]]) and with local chiefs ([[palaiyakkarar-wars]]) gave the Company the south. In 1801 it took over the Carnatic, most of today's Tamil Nadu, from the Nawab of Arcot. At its largest the Presidency held all of today's Tamil Nadu and Andhra Pradesh and parts of Kerala, Karnataka, Odisha and Telangana.\n\n## The cost\nIn the **Great Famine of 1876–78** and the deaths and migration around it, the Presidency's population fell, from 31.2 million in 1871 to 30.8 million in 1881. Many Tamils left to work on plantations and in ports overseas.\n\n## New politics\nIn **1920** the Presidency's first direct elections were won not by nationalists, who stayed away, but by the **Justice Party**. It spoke for non-Brahmins and introduced reserved shares in government jobs. That is the start of the story told in [[dravidian-movement]].\n\nAfter Independence the Presidency was cut along language lines: Andhra left in 1953, and the rest was redrawn in 1956.\n",
    "linked_from": [
+    "andhra-state-movement",
     "chennai",
+    "northern-circars",
     "ooty",
     "tamil-nadu",
     "tamil-nadu-history",
@@ -14304,6 +15112,7 @@
     "general-election-2024",
     "maratha-empire",
     "rashtrakuta-empire",
+    "satavahana-dynasty",
     "savitribai-phule"
    ]
   },
@@ -14356,7 +15165,10 @@
     "khadi",
     "malabar-rebellion-1921",
     "narayana-guru",
+    "pingali-venkayya",
     "ponduru-khadi",
+    "potti-sriramulu",
+    "rampa-rebellion",
     "vaikom-satyagraha"
    ]
   },
@@ -15321,7 +16133,8 @@
     "alexanders-invasion",
     "arthashastra",
     "ashoka",
-    "bihar"
+    "bihar",
+    "satavahana-dynasty"
    ]
   },
   {
@@ -15604,6 +16417,47 @@
    ]
   },
   {
+   "id": "molla",
+   "path": "content/people/andhra-pradesh/molla.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Molla",
+   "type": "person",
+   "summary": "A potter's daughter who wrote the Ramayana in plain Telugu.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "poet",
+    "women"
+   ],
+   "related": [
+    "telugu-epic-poets",
+    "akka-mahadevi"
+   ],
+   "start": 1500,
+   "end": null,
+   "facts": {
+    "Lived": "Probably 16th century",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Molla (poet)",
+     "url": "https://en.wikipedia.org/wiki/Molla_(poet)"
+    }
+   ],
+   "body": "**Atukuri Molla** was the daughter of Kesana, a potter in Nellore country and a devotee of Shiva. Almost everything else about her is legend, even her century.\n\nHer Ramayana is short, and uses the words of ordinary people. Poetry, she held, should be like honey on the tongue: nobody should need a dictionary. Others had told the story before her, she wrote, but does a man stop eating because he ate yesterday?\n\nA later story says that she recited it before [[krishnadevaraya]], and that the court poets put her to the test.\n\nWomen and potters were not expected to write epics. Hers is still read.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "telugu-epic-poets"
+   ]
+  },
+  {
    "id": "mughal-empire",
    "path": "content/history/dynasties-and-empires/mughal-empire.md",
    "theme": "history",
@@ -15638,6 +16492,7 @@
    "body": "**Babur** won the first battle of Panipat (1526). **Akbar** (1556–1605) built a centralised state, included Rajput nobles, abolished the *jizya* tax on non-Muslims and promoted dialogue between religions. **Shah Jahan** built the Taj Mahal and Red Fort. **Aurangzeb** (1658–1707) expanded the empire to its largest extent but reimposed *jizya*, destroyed temples, and faced long wars with the Marathas, Sikhs and Rajputs.\n\nAfter his death the empire broke up; the last emperor, Bahadur Shah Zafar, was exiled by the British after the [[revolt-of-1857]]. The Mughals' legacy — in architecture, Urdu, cuisine, painting and administration — is large, and how to remember them is among India's most contested questions.\n",
    "linked_from": [
     "delhi",
+    "golconda-and-the-coast",
     "hindustani-music",
     "islam-in-india"
    ]
@@ -16261,6 +17116,48 @@
    ]
   },
   {
+   "id": "n-t-rama-rao",
+   "path": "content/people/andhra-pradesh/n-t-rama-rao.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "N.T. Rama Rao",
+   "type": "person",
+   "summary": "He played gods on screen for thirty years. Nine months after founding a party, he was Chief Minister.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "cinema",
+    "Chief Minister",
+    "TDP"
+   ],
+   "related": [
+    "andhra-pradesh-government",
+    "m-g-ramachandran"
+   ],
+   "start": 1923,
+   "end": 1996,
+   "facts": {
+    "Lived": "28 May 1923 – 18 January 1996",
+    "Field": "Actor, politician"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — N. T. Rama Rao",
+     "url": "https://en.wikipedia.org/wiki/N._T._Rama_Rao"
+    }
+   ],
+   "body": "**NTR** acted in about 300 films. He played Krishna and Rama again and again, and many saw the gods in him.\n\nIn March **1982** he founded the **Telugu Desam Party**. His cry was *the self-respect of the Telugu people*. He toured the whole state in a converted van, sleeping and bathing by the road. In January **1983** he won 202 of 294 seats. It was the first government here not led by the Congress.\n\n- **Rice at ₹2 a kilo** for the poor\n- An equal share for **daughters** in family property, in 1985; the rest of India followed in 2005\n- Reserved seats for women and backward classes in local councils\n\nIn 1984 the Governor dismissed him, soon after heart surgery, in favour of a rival. Parties across the country protested, and within about a month he was back.\n\nIn **August 1995** his own party turned on him, led by his son-in-law **Chandrababu Naidu**. The quarrel was over the influence of his second wife, Lakshmi Parvathi. He died five months later. Naidu leads the party, and [[andhra-pradesh-government|the state]], today.\n\nCompare [[m-g-ramachandran]].\n",
+   "linked_from": [
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "nadars",
    "path": "content/land-and-people/communities/tamil-nadu/nadars.md",
    "theme": "land-and-people",
@@ -16399,6 +17296,59 @@
    ]
   },
   {
+   "id": "nagarjunakonda",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/nagarjunakonda.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "Nagarjunakonda, the university under the lake",
+   "type": "dynasty-or-empire",
+   "summary": "Monks came here from China and Sri Lanka. In 1960 a dam drowned the valley.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Buddhism",
+    "philosophy",
+    "dam"
+   ],
+   "related": [
+    "satavahana-dynasty",
+    "buddhism",
+    "andhra-history"
+   ],
+   "start": 220,
+   "end": 350,
+   "facts": {
+    "Period": "3rd and 4th centuries CE",
+    "Rulers": "The Ikshvakus of Vijayapuri",
+    "Region": "Palnadu district, [[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nagarjunakonda",
+     "url": "https://en.wikipedia.org/wiki/Nagarjunakonda"
+    },
+    {
+     "title": "Wikipedia — Andhra Ikshvaku",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Ikshvaku"
+    },
+    {
+     "title": "Wikipedia — Nagarjuna",
+     "url": "https://en.wikipedia.org/wiki/Nagarjuna"
+    }
+   ],
+   "body": "When the [[satavahana-dynasty|Satavahanas]] fell, the **Ikshvakus** made their capital here on the Krishna, for a little over a hundred years. The kings worshipped Shiva. Their queens built for the Buddha.\n\nMore than thirty monasteries stood in the valley. Students came from China, Gandhara, Bengal and Sri Lanka.\n\n## Nagarjuna\nThe name means 'Nagarjuna's hill'. **Nagarjuna** (about 150–250 CE) is often called the greatest Buddhist thinker after the Buddha. He taught *shunyata*, emptiness: nothing exists by itself alone, everything depends on something else. Tibetans, Chinese and Japanese still study him.\n\nSome scholars think that he wrote one of his works near Amaravati. But nothing dug up here proves that he lived on this hill.\n\n## The dam\nThe **Nagarjuna Sagar** dam was to bring water to dry fields. From 1954 to 1960 diggers worked against time. The finds were moved to the hilltop, which is now an island with a museum. The rest lies under water.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "satavahana-dynasty"
+   ]
+  },
+  {
    "id": "nairs",
    "path": "content/land-and-people/communities/kerala/nairs.md",
    "theme": "land-and-people",
@@ -16500,6 +17450,63 @@
     "kerala",
     "kerala-communities",
     "nairs"
+   ]
+  },
+  {
+   "id": "telugu-epic-poets",
+   "path": "content/people/andhra-pradesh/telugu-epic-poets.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Nannaya, Tikkana and Errana",
+   "type": "person",
+   "summary": "Three poets, three centuries, one Mahabharata: the beginning of Telugu literature.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "poet",
+    "overview"
+   ],
+   "related": [
+    "telugu",
+    "molla"
+   ],
+   "start": 1022,
+   "end": 1350,
+   "facts": {
+    "Lived": "11th to 14th centuries",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nannaya",
+     "url": "https://en.wikipedia.org/wiki/Nannaya"
+    },
+    {
+     "title": "Wikipedia — Tikkana",
+     "url": "https://en.wikipedia.org/wiki/Tikkana"
+    },
+    {
+     "title": "Wikipedia — Reddy Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Reddy_Kingdom"
+    },
+    {
+     "title": "Wikipedia — Telugu literature",
+     "url": "https://en.wikipedia.org/wiki/Telugu_literature"
+    }
+   ],
+   "body": "Telugu people call them the **Kavitrayam**, the trinity of poets. Between them they turned the Mahabharata into Telugu.\n\n- **Nannaya** (11th century) began it for King Rajaraja Narendra at Rajahmundry. He mixed verse with prose, and borrowed richly from Sanskrit. He is called the *first poet*. He stopped part-way through the third book.\n- **Tikkana** (1205–1288), a minister at Nellore, wrote the last fifteen books. His Telugu is plainer, closer to speech. He tried to make peace between the worshippers of Shiva and Vishnu, who were fighting.\n- **Errana** (14th century), at the [[reddy-kingdom|Reddy]] court, filled the gap in the middle.\n\nNone of them merely translated. They made the story Telugu.\n\n## Who came after\n**Pothana** put the life of Krishna into verse loved for its devotion. **Srinatha** went from court to court. Then came the age of [[krishnadevaraya]], with eight great poets around him and a poem of his own. See also [[molla]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "eastern-chalukyas",
+    "molla",
+    "reddy-kingdom",
+    "telugu"
    ]
   },
   {
@@ -16689,6 +17696,7 @@
    ],
    "body": "Ancient Kalinga, whose conquest turned Emperor [[ashoka]] towards Buddhism. 1 April is celebrated as Utkala Dibasa.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "andhra-languages",
     "maurya-empire"
    ]
   },
@@ -16793,6 +17801,62 @@
     "onam-sadya",
     "vallam-kali",
     "vishnu"
+   ]
+  },
+  {
+   "id": "andhra-telangana-division",
+   "path": "content/history/movements/andhra-pradesh/andhra-telangana-division.md",
+   "theme": "history",
+   "folder": "movements/andhra-pradesh",
+   "title": "One language, two states: 1956 to 2014",
+   "type": "movement",
+   "summary": "Both sides spoke Telugu. It was not enough.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "states",
+    "Hyderabad"
+   ],
+   "related": [
+    "telangana",
+    "andhra-state-movement",
+    "amaravati-capital"
+   ],
+   "start": 1956,
+   "end": 2014,
+   "facts": {
+    "Period": "1956 to 2014",
+    "Region": "[[andhra-pradesh]] and [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana movement",
+     "url": "https://en.wikipedia.org/wiki/Telangana_movement"
+    },
+    {
+     "title": "Wikipedia — Jai Andhra movement",
+     "url": "https://en.wikipedia.org/wiki/Jai_Andhra_movement"
+    },
+    {
+     "title": "Wikipedia — Andhra Pradesh Reorganisation Act, 2014",
+     "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Reorganisation_Act,_2014"
+    },
+    {
+     "title": "Wikipedia — Samaikyandhra Movement",
+     "url": "https://en.wikipedia.org/wiki/Samaikyandhra_Movement"
+    }
+   ],
+   "body": "In 1956 Telangana, once ruled by the Nizam, joined the former British districts. People there had had less schooling, and feared that the coast would take their jobs, water and land. They were promised safeguards.\n\n| When | What |\n|---|---|\n| **1969** | Students in Telangana say that the promises are broken. Protest, and police firing |\n| **1972** | Courts uphold the rule that keeps some Hyderabad jobs for locals. Now the *other* side rises: **Jai Andhra**, asking to leave. Police kill eight. Ministers resign, and the state comes under President's rule |\n| **1973** | Indira Gandhi's six-point formula calms both |\n| **2009–13** | The demand for Telangana returns with fasts, strikes and suicides. The coast and Rayalaseema march to stay united |\n| **February 2014** | The state assembly has said no. Parliament says yes, amid shouting. One member lets off pepper spray |\n| **2 June 2014** | Two states |\n\n## What each side says\n**Telangana:** we joined on conditions, they were not kept, and we had a right to govern ourselves.\n\n**Andhra:** we all built Hyderabad, and it went to one side. The division was forced through without our assembly's consent.\n\n## What was left undone\nHyderabad was to be shared for up to ten years. Andhra was also told that it would get **special category status**, with extra central money. It never came, and still stirs anger. And it had to find a capital: see [[amaravati-capital]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "andhra-state-movement"
    ]
   },
   {
@@ -17006,6 +18070,7 @@
    ],
    "body": "She grew up at **Payyoli**, near Kozhikode.\n\nAt Los Angeles in **1984**, in the women's 400 metres hurdles, she came fourth in 55.42 seconds. The bronze went by **one hundredth of a second**.\n\nTwo years later in Seoul she won four gold medals and a silver at the Asian Games. Across her career she took four golds and seven silvers there.\n\nShe opened the Usha School of Athletics to train girls after her.\n\nSince 2022 she has been in the Rajya Sabha, named by the President, and president of the Indian Olympic Association.\n",
    "linked_from": [
+    "karnam-malleswari",
     "kerala"
    ]
   },
@@ -17648,6 +18713,47 @@
    ]
   },
   {
+   "id": "pingali-venkayya",
+   "path": "content/people/andhra-pradesh/pingali-venkayya.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Pingali Venkayya",
+   "type": "person",
+   "summary": "In three hours he gave Gandhi the flag from which India's grew.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "flag",
+    "freedom struggle"
+   ],
+   "related": [
+    "andhra-freedom-struggle",
+    "mahatma-gandhi"
+   ],
+   "start": 1876,
+   "end": 1963,
+   "facts": {
+    "Lived": "2 August 1876 or 1878 – 4 July 1963",
+    "Field": "Flag designer, geologist"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pingali Venkayya",
+     "url": "https://en.wikipedia.org/wiki/Pingali_Venkayya"
+    }
+   ],
+   "body": "At 19 he joined the British Indian Army and was sent to fight in South Africa. There Indian soldiers had to salute the British flag. He never forgot it.\n\nHe thought about it for years. In **1921** the Congress met at Vijayawada. Gandhi asked for a design, and he brought one in three hours: **red and green**, for Hindus and Muslims. Gandhi asked for a **white** band, for everybody else.\n\nIn 1931 the Congress changed the red to orange and the order of the stripes. The flag was settled in its present form in **July 1947**. So the flag we have is not exactly his, but it began with him.\n\nHe also hunted for diamonds, bred cotton and gave a speech in Japanese, and earned a nickname for each. A stamp came in 2009.\n",
+   "linked_from": [
+    "andhra-freedom-struggle",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "plachimada",
    "path": "content/society/kerala/plachimada.md",
    "theme": "society",
@@ -18121,6 +19227,49 @@
    ]
   },
   {
+   "id": "potti-sriramulu",
+   "path": "content/people/andhra-pradesh/potti-sriramulu.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Potti Sriramulu",
+   "type": "person",
+   "summary": "He had already fasted for Dalits to enter temples. Then he fasted for a state, and did not stop.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "fast",
+    "Dalit rights",
+    "states"
+   ],
+   "related": [
+    "andhra-state-movement",
+    "mahatma-gandhi"
+   ],
+   "start": 1901,
+   "end": 1952,
+   "facts": {
+    "Lived": "16 March 1901 – 15 December 1952",
+    "Field": "Freedom fighter"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Potti Sreeramulu",
+     "url": "https://en.wikipedia.org/wiki/Potti_Sreeramulu"
+    }
+   ],
+   "body": "He was a railway worker in Bombay. In 1929 his wife and new-born child died. Two years later he gave up his job and went to live in Gandhi's ashram.\n\nHe was jailed in the salt protest and after. Gandhi is said to have remarked that with eleven more like him he could win freedom in a year.\n\nBetween 1946 and 1948 he fasted three times for the rights of **Dalits**, and a temple at Nellore was opened to them. He walked about Nellore barefoot in the sun with a placard, and some thought him mad.\n\nOn 19 October **1952**, in Madras, he began a fast for a Telugu state. The government made no clear answer. He died on the **58th day**. See [[andhra-state-movement]].\n\nNellore district bears his name. Within four years most of India had been redrawn by language. People still argue about whether a government should yield to such a fast.\n",
+   "linked_from": [
+    "andhra-freedom-struggle",
+    "andhra-pradesh",
+    "andhra-state-movement"
+   ]
+  },
+  {
    "id": "puducherry",
    "path": "content/land-and-people/union-territories/puducherry.md",
    "theme": "land-and-people",
@@ -18357,7 +19506,8 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
-    "andhra-pradesh-government"
+    "andhra-pradesh-government",
+    "arthur-cotton"
    ]
   },
   {
@@ -19995,7 +21145,8 @@
    "body": "Telugu people call it simply *Pedda Panduga*, the big festival. Those who work in the cities go home for it.\n\n| Day | What happens |\n|---|---|\n| **Bhogi** | Before dawn, old wood and broken furniture go on a bonfire |\n| **Pedda Panduga** | The main day: new clothes, a feast, prayers |\n| **Kanuma** | Thanks to the farm's cattle |\n| **Mukkanuma** | The last day, for family and friends |\n\nWomen draw **muggulu**, patterns in rice flour, before the door. It is the same turn of the sun as [[pongal]] and [[makar-sankranti]].\n\n## The cockfights\nIn the delta districts birds are set to fight, often with blades, and large sums are bet. The law forbids it. The High Court banned it in 2016, and in 2018 the Supreme Court left the ban in place. Some organisers say that only fights with blades are barred; lawyers and animal groups say that is wrong. It goes on all the same. In January 2026 fights ran into the night under floodlights, with politicians in the crowd, and one man was reported to have won ₹1.53 crore.\n\nOrganisers call it tradition. Animal welfare groups call it cruelty and a crime.\n",
    "linked_from": [
     "andhra-festivals",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "battle-of-palnadu"
    ]
   },
   {
@@ -20188,6 +21339,46 @@
    ]
   },
   {
+   "id": "sathya-sai-baba",
+   "path": "content/people/andhra-pradesh/sathya-sai-baba.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Sathya Sai Baba",
+   "type": "person",
+   "summary": "To millions a living god who built hospitals. To others a conjuror who should have been questioned.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "religion",
+    "charity",
+    "controversy"
+   ],
+   "related": [
+    "andhra-regions"
+   ],
+   "start": 1926,
+   "end": 2011,
+   "facts": {
+    "Lived": "23 November 1926 – 24 April 2011",
+    "Field": "Religious teacher"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sathya Sai Baba",
+     "url": "https://en.wikipedia.org/wiki/Sathya_Sai_Baba"
+    }
+   ],
+   "body": "He was born at **Puttaparthi**, then a tiny village in the dry south. At 14 he said that he was the saint Sai Baba of Shirdi, born again, and left home.\n\nHe taught love and service, and told people to keep their own religions. Devotees believed that he could make holy ash and rings appear from the air. His organisation lists centres in over a hundred countries.\n\n## What he built\nFree hospitals, schools and a university. In 1995 his trust began bringing **drinking water** to over ten lakh people in Anantapur, a district of droughts.\n\n## What he was accused of\nRationalists said that the miracles were tricks. A university head, H. Narasimhaiah, wrote three times asking for a test. He did not answer. Several former followers said that he had **sexually abused** them as boys or young men; a BBC film carried some of their accounts in 2004. He said that people were being paid to speak against him. He was never charged.\n\nIn 1993 four men entered his house and stabbed two of his helpers to death. Police then shot all four. Accounts of that night differ.\n\nA district is now named after him.\n",
+   "linked_from": [
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "savitribai-phule",
    "path": "content/people/savitribai-phule.md",
    "theme": "people",
@@ -20224,7 +21415,8 @@
    ],
    "body": "With Jyotirao Phule she opened a school for girls in Pune in 1848, faced people throwing dung and stones at her on the way, and went on to run many schools for girls and for lower-caste children. They founded a home for widows and their children and the **Satyashodhak Samaj** (1873) against caste. She was also a poet in Marathi. She died in 1897 while caring for plague patients.\n",
    "linked_from": [
-    "caste"
+    "caste",
+    "kandukuri-veeresalingam"
    ]
   },
   {
@@ -20871,6 +22063,7 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
+    "battle-of-bobbili",
     "devaragattu-banni"
    ]
   },
@@ -21175,6 +22368,46 @@
    ]
   },
   {
+   "id": "sri-sri",
+   "path": "content/people/andhra-pradesh/sri-sri.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Sri Sri",
+   "type": "person",
+   "summary": "He took Telugu poetry from the gods and gave it to the common people.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "poet"
+   ],
+   "related": [
+    "gurajada-apparao",
+    "telugu"
+   ],
+   "start": 1910,
+   "end": 1983,
+   "facts": {
+    "Lived": "30 April 1910 – 15 June 1983",
+    "Field": "Poetry, film songs"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sri Sri (writer)",
+     "url": "https://en.wikipedia.org/wiki/Sri_Sri_(writer)"
+    }
+   ],
+   "body": "His name was **Srirangam Srinivasa Rao**, of Visakhapatnam. Everyone knows him as Sri Sri.\n\nOlder Telugu verse had strict metres, and its subjects came from myth. He broke with both, and brought in free verse. His book ***Maha Prasthanam***, 'The Great Journey' (1950), speaks of ordinary people and their daily struggle, and calls them to a new world.\n\nHe led the Revolutionary Writers Association, and a civil liberties group. He also wrote songs for films, and won a National Film Award for one.\n\nAnother Telugu writer put it this way: the older poet's pain was the world's pain, while the world's pain became Sri Sri's own.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "gurajada-apparao"
+   ]
+  },
+  {
    "id": "sringeri",
    "path": "content/traditions/faith/karnataka/sringeri.md",
    "theme": "traditions",
@@ -21257,6 +22490,7 @@
    ],
    "body": "Born in **Erode** and raised in **Kumbakonam**, where his father was a clerk in a sari shop. He was so absorbed in mathematics that he failed his other subjects, twice, and lost his chance of a degree. He lived close to hunger, filling notebooks with results and few proofs.\n\nIn 1912 he got a clerk's post at the Madras Port Trust for ₹30 a month. His superiors saw what he was and gave him time.\n\n## Cambridge\nIn **1913** he wrote to the mathematician **G.H. Hardy**, who said some of the theorems \"defeated me completely\". Ramanujan went to England the next year. He was elected a Fellow of the Royal Society, and in 1918 became the first Indian Fellow of Trinity College.\n\nWar, cold and a strict vegetarian diet did him no good. He came home ill in 1919 and died the next year, aged **32**. He was still sending Hardy new ideas from his bed.\n\n## Why he matters\nHe worked on numbers, infinite series and fractions that never end. Nearly all of his thousands of results have been proved right. A \"lost notebook\" turned up in 1976. 22 December, his birthday, is National Mathematics Day. See [[indian-mathematics]].\n\nHe said his ideas came from his family goddess, Namagiri. Hardy, an atheist, did not agree, but never doubted the results.\n",
    "linked_from": [
+    "c-r-rao",
     "c-v-raman",
     "indian-mathematics",
     "madhava",
@@ -22526,6 +23760,52 @@
    ]
   },
   {
+   "id": "tanguturi-prakasam",
+   "path": "content/people/andhra-pradesh/tanguturi-prakasam.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Tanguturi Prakasam",
+   "type": "person",
+   "summary": "Police levelled their guns. He opened his shirt and told them to shoot.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "freedom struggle",
+    "Chief Minister"
+   ],
+   "related": [
+    "andhra-freedom-struggle",
+    "andhra-state-movement"
+   ],
+   "start": 1872,
+   "end": 1957,
+   "facts": {
+    "Lived": "23 August 1872 – 20 May 1957",
+    "Field": "Freedom fighter, politician"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tanguturi Prakasam",
+     "url": "https://en.wikipedia.org/wiki/Tanguturi_Prakasam"
+    },
+    {
+     "title": "Wikipedia — Andhra State",
+     "url": "https://en.wikipedia.org/wiki/Andhra_State"
+    }
+   ],
+   "body": "He studied law in England and practised in Madras. Then he gave up the law for Gandhi's movement, and started a newspaper, *Swarajya*.\n\nIn **1928** a British commission with no Indian member came to Madras. At the protest, police shot a man and said that they would shoot anyone who went near the body. Prakasam walked up, **bared his chest** and dared them. Since then he has been *Andhra Kesari*, the Lion of Andhra.\n\nHe was Premier of Madras in 1946–47, and the first Chief Minister of [[andhra-state-movement|Andhra State]] in 1953. Neither government lasted long.\n\nA district has been named after him since 1972.\n",
+   "linked_from": [
+    "andhra-freedom-struggle",
+    "andhra-pradesh",
+    "andhra-state-movement"
+   ]
+  },
+  {
    "id": "munnar-tea",
    "path": "content/economy-development/industries/kerala/munnar-tea.md",
    "theme": "economy-development",
@@ -22686,10 +23966,89 @@
    "linked_from": [
     "amaravati-capital",
     "andhra-pradesh",
+    "andhra-telangana-division",
+    "golconda-and-the-coast",
     "indian-national-congress",
+    "kakatiya-dynasty",
     "krishnadevaraya",
+    "n-t-rama-rao",
     "navaratri",
+    "satavahana-dynasty",
+    "telugu",
+    "telugu-epic-poets",
+    "telugu-script",
     "ugadi"
+   ]
+  },
+  {
+   "id": "telugu",
+   "path": "content/land-and-people/languages/andhra-pradesh/telugu.md",
+   "theme": "land-and-people",
+   "folder": "languages/andhra-pradesh",
+   "title": "Telugu",
+   "type": "language",
+   "summary": "The most spoken of the Dravidian languages, in which nearly every word ends in a vowel.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "classical language"
+   ],
+   "related": [
+    "telugu-epic-poets",
+    "telugu-script",
+    "andhra-languages",
+    "kannada"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian (South-Central)",
+    "Speakers": "About 8.3 crore as first language (2011)",
+    "Official in": "[[andhra-pradesh]], [[telangana]]",
+    "Classical status": 2008
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telugu language",
+     "url": "https://en.wikipedia.org/wiki/Telugu_language"
+    },
+    {
+     "title": "Wikipedia — Telugu script",
+     "url": "https://en.wikipedia.org/wiki/Telugu_script"
+    },
+    {
+     "title": "Wikipedia — Gidugu Venkata Ramamurthy",
+     "url": "https://en.wikipedia.org/wiki/Gidugu_Venkata_Ramamurthy"
+    },
+    {
+     "title": "Wikipedia — Charles Philip Brown",
+     "url": "https://en.wikipedia.org/wiki/Charles_Philip_Brown"
+    },
+    {
+     "title": "The Hans India — High Court quashes English medium orders (April 2020)",
+     "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-high-court-quashes-english-medium-gos-617565"
+    },
+    {
+     "title": "GKToday — High Court closes case on English-only order (May 2026)",
+     "url": "https://www.gktoday.in/andhra-pradesh-high-court-closes-pil-after-government-removes-english-only-clause-from-school-proceedings/"
+    }
+   ],
+   "body": "In the 1400s an Italian traveller, Niccolò de' Conti, noticed that Telugu words end in vowels, as his own did. He is the source of its nickname, *the Italian of the East*.\n\n## How old?\nSingle Telugu words appear in inscriptions more than 2,000 years old, at **Bhattiprolu** near Guntur. The first long inscription wholly in Telugu, by a Renati Choda king in Kadapa, is dated to **575**.\n\nThe [[telugu-script|script]] is a cousin of the one used for [[kannada]]. The two parted by about 1300.\n\nIt is a language of the south, not of one state. [[krishnadevaraya]] wrote in it at Hampi. Tyagaraja, the greatest composer of [[carnatic-music]], wrote in it while living among Tamils at Thiruvaiyaru.\n\n## Two people who saved it\n- **C.P. Brown** (1798–1884), a British official in Kadapa, found that the old books were being lost. He collected and had them copied, sometimes with borrowed money, and made a great dictionary.\n- **Gidugu Ramamurthy** (1863–1940) fought for books in the language people really speak, not the scholars' old one. His birthday, **29 August**, is Telugu Language Day. He also made a script and a grammar for [[andhra-languages|Savara]], a tribal tongue.\n\n## Three ways to speak it\nThe coast, Rayalaseema and Telangana each have their own. The 'standard' taught in school is based on the educated speech of the middle coast.\n\n## English or Telugu?\nIn 2019–20 the state ordered all its schools to teach in **English**. The Chief Minister, Jagan Mohan Reddy, said that the poor deserved what the rich buy. Opponents, Chandrababu Naidu among them, spoke for the mother tongue. In April 2020 the High Court struck the order down: children and parents must choose. The state went to the Supreme Court.\n\nIt came back. In April **2026**, now under Naidu, an official order again named only English, by one report. After a case was filed, the state took those words out.\n",
+   "linked_from": [
+    "andhra-languages",
+    "andhra-pradesh",
+    "eastern-chalukyas",
+    "gurajada-apparao",
+    "sri-sri",
+    "telugu-epic-poets",
+    "telugu-script",
+    "vemana"
    ]
   },
   {
@@ -23104,6 +24463,89 @@
    ]
   },
   {
+   "id": "battle-of-bobbili",
+   "path": "content/history/events/andhra-pradesh/battle-of-bobbili.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "The battle of Bobbili",
+   "type": "event",
+   "summary": "A fort that would not yield, a terrible choice within its walls, and a revenge in the night.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "French",
+    "fort"
+   ],
+   "related": [
+    "sirimanotsavam",
+    "northern-circars"
+   ],
+   "start": 1757,
+   "end": null,
+   "facts": {
+    "Date": "24 January 1757",
+    "Where": "Bobbili, Vizianagaram district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Battle of Bobbili",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Bobbili"
+    }
+   ],
+   "body": "Two neighbouring rulers, of **Vizianagaram** and **Bobbili**, had long been enemies. The French general **Bussy** needed Vizianagaram's help to hold the coast. He marched with its king against Bobbili.\n\nThe fort held out for hours against French guns. When all was lost, its lord, **Ranga Rao**, had the women and children killed, sooner than let the enemy take them. The defenders died fighting.\n\n**Tandra Paparayudu**, brother of the queen, came too late. He slipped into the enemy camp, killed the king of Vizianagaram in his tent, and then killed himself. People call him the Tiger of Bobbili.\n\nThe story is still told, and the grief on the other side has its own festival: [[sirimanotsavam]].\n\nIt was a small war, but it was French guns that settled it.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "northern-circars"
+   ]
+  },
+  {
+   "id": "battle-of-palnadu",
+   "path": "content/history/events/andhra-pradesh/battle-of-palnadu.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "The battle of Palnadu",
+   "type": "event",
+   "summary": "Two half-brothers, a minister who ate with the untouchable, a woman who out-thought him, and a fight between two cocks.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "ballad",
+    "caste"
+   ],
+   "related": [
+    "andhra-history",
+    "andhra-sankranti"
+   ],
+   "start": 1178,
+   "end": 1182,
+   "facts": {
+    "Date": "About 1178–1182",
+    "Where": "Karempudi, Palnadu district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Battle of Palnadu",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Palnadu"
+    }
+   ],
+   "body": "It is a tale of a family at war, like the Mahabharata. Inscriptions support much of it. The rest comes from song and story, and from a poem by Srinatha.\n\nKing **Nalagama** ruled at Gurazala. His half-brother **Malideva** had a smaller kingdom at Macherla.\n\n- **Brahmanaidu** stood with Malideva. He was a follower of Vishnu who had people of every caste eat together, and gave command of his army to **Kannama**, born untouchable.\n- **Nagamma** stood with Nalagama. She was a woman and a minister. Those who hated Brahmanaidu's ideas were with her.\n\nThe two sides wagered on a **cockfight**. Malideva's side lost, and had to go into exile for seven years. When they sent to ask for their land back, the messenger was poisoned. So came the war.\n\nPeople still tell it, for its heroes and for what it says about caste. And [[andhra-sankranti|cockfights]] are still fought.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "belagavi-border-dispute",
    "path": "content/society/karnataka/belagavi-border-dispute.md",
    "theme": "society",
@@ -23470,6 +24912,50 @@
    ]
   },
   {
+   "id": "diviseema-cyclone-1977",
+   "path": "content/history/events/andhra-pradesh/diviseema-cyclone-1977.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "The cyclone of 1977",
+   "type": "event",
+   "summary": "A wall of sea seven metres high went over the island of Diviseema. India learned to warn its coast.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "disaster",
+    "sea"
+   ],
+   "related": [
+    "andhra-history",
+    "kerala-floods-and-landslides"
+   ],
+   "start": 1977,
+   "end": null,
+   "facts": {
+    "Date": "19 November 1977",
+    "Where": "The Krishna delta"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 1977 Andhra Pradesh cyclone",
+     "url": "https://en.wikipedia.org/wiki/1977_Andhra_Pradesh_cyclone"
+    },
+    {
+     "title": "Wikipedia — Machilipatnam",
+     "url": "https://en.wikipedia.org/wiki/Machilipatnam"
+    }
+   ],
+   "body": "The storm came ashore near Chirala. At the low island of **Diviseema** the sea rose about seven metres and ran far inland. At Avanigadda a memorial marks where it stopped.\n\nThe government counted about **10,000** dead or missing. The Janata Party put it at 50,000 or more. Some 34 lakh people lost their homes.\n\nAfterwards came weather stations along the coast, and cyclone shelters.\n\nIt was not the first: in 1864 Machilipatnam had lost perhaps 30,000. Cyclones still come. But people are now warned.\n",
+   "linked_from": [
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "dravidian-movement",
    "path": "content/history/movements/tamil-nadu/dravidian-movement.md",
    "theme": "history",
@@ -23545,6 +25031,52 @@
     "tamil-nadu-freedom-struggle",
     "tamil-nadu-history",
     "tamil-nadu-politics"
+   ]
+  },
+  {
+   "id": "eastern-chalukyas",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/eastern-chalukyas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "The Eastern Chalukyas of Vengi",
+   "type": "dynasty-or-empire",
+   "summary": "Sent out as governors, they stayed as kings, and at their court Telugu found its first great poet.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Telugu"
+   ],
+   "related": [
+    "badami-chalukyas",
+    "telugu-epic-poets",
+    "telugu"
+   ],
+   "start": 624,
+   "end": 1130,
+   "facts": {
+    "Period": "7th to 12th centuries",
+    "Region": "The Godavari and Krishna deltas",
+    "Capitals": "Pithapuram, Vengi, Rajahmundry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Eastern Chalukyas",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas"
+    },
+    {
+     "title": "Wikipedia — Nannaya",
+     "url": "https://en.wikipedia.org/wiki/Nannaya"
+    }
+   ],
+   "body": "**Pulakeshin II** of the [[badami-chalukyas]] took this coast in the early 600s and left his brother to govern it. The brother's line became kings in their own right.\n\nThey lived between two stronger powers, the Deccan kings and the [[chola-dynasty|Cholas]], and married into the Chola family.\n\nJains did well under them, and cut cave temples near Vijayawada.\n\nWhat lasted was the language. Telugu writing flowered under them. In the middle of the 11th, King **Rajaraja Narendra** of Rajahmundry wanted ordinary people to have the Mahabharata in their own tongue, and asked **Nannaya** to write it. See [[telugu-epic-poets]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh"
    ]
   },
   {
@@ -23878,6 +25410,61 @@
    ]
   },
   {
+   "id": "andhra-state-movement",
+   "path": "content/history/movements/andhra-pradesh/andhra-state-movement.md",
+   "theme": "history",
+   "folder": "movements/andhra-pradesh",
+   "title": "The fight for a Telugu state",
+   "type": "movement",
+   "summary": "One man's 58-day fast redrew the map of India.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "language",
+    "states"
+   ],
+   "related": [
+    "potti-sriramulu",
+    "andhra-telangana-division",
+    "karnataka-ekikarana"
+   ],
+   "start": 1913,
+   "end": 1956,
+   "facts": {
+    "Period": "1910s to 1956",
+    "Region": "Coastal Andhra and Rayalaseema"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra State",
+     "url": "https://en.wikipedia.org/wiki/Andhra_State"
+    },
+    {
+     "title": "Wikipedia — Potti Sreeramulu",
+     "url": "https://en.wikipedia.org/wiki/Potti_Sreeramulu"
+    },
+    {
+     "title": "Wikipedia — Rayalaseema",
+     "url": "https://en.wikipedia.org/wiki/Rayalaseema"
+    }
+   ],
+   "body": "In the [[madras-presidency]] Telugu speakers were many, and felt second to Tamils in schools, jobs and offices. From the 1910s they asked for a province of their own.\n\n**Rayalaseema** feared that the richer coast would run everything. In **1937** leaders of both met and signed the **Sri Bagh Pact**, named after the house in Madras where they sat. It promised the south a fair share.\n\nAfter freedom the Congress, which had once favoured language states, drew back. [[partition-of-india|Partition]] had just torn the country, and [[jawaharlal-nehru|Nehru]] feared more division.\n\n## The fast\nOn 19 October 1952 [[potti-sriramulu]] stopped eating. He died on **15 December**. There were strikes and protests in town after town. Seven people died in clashes with the police. Within days Nehru gave way.\n\n**Andhra State** began on **1 October 1953**, with 11 districts and its capital at **Kurnool**, in Rayalaseema. [[tanguturi-prakasam]] was its first Chief Minister. Madras city, which many had hoped for, stayed with the Tamils.\n\n## What followed\nOthers now asked for the same. In **1956** most of India was redrawn by language. Andhra was joined with the Telugu part of Hyderabad, and the capital moved there. [[andhra-telangana-division|That marriage did not last]].\n\nCompare [[karnataka-ekikarana]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "andhra-regions",
+    "andhra-telangana-division",
+    "northern-circars",
+    "potti-sriramulu",
+    "tanguturi-prakasam"
+   ]
+  },
+  {
    "id": "first-communist-government",
    "path": "content/history/events/kerala/first-communist-government.md",
    "theme": "history",
@@ -24152,6 +25739,7 @@
    ],
    "body": "## August 2018\nIt was the worst flood since 1924. More than 480 people died and about a million left their homes. The gates of 35 dams were opened, among them all five at Idukki.\n\nHelp came from the sea. Over **4,500 fishermen** came with 669 boats to pull people out.\n\nWas it only rain? An adviser to the High Court blamed bad handling of the dams. Studies by several institutes found that heavy rain and the way the dams were run both played a part.\n\n## 30 July 2024\nBefore dawn, after days of rain, a hillside in **Wayanad** came down on the villages of Mundakkai and Chooralmala. Reports count about 420 dead and over 100 missing.\n\nScientists point to heavier bursts of rain, cleared forest, and building on weak slopes. Papers of 2020 had already listed these villages as at risk.\n\nA new township is being built at Elstone estate. The first 178 houses were handed over in March 2026. Another 149 were due to be finished on 31 December, with keys in January.\n\n## The argument\nA panel led by the ecologist **Madhav Gadgil** had put all of Wayanad in the strictest zone and asked for a stop to new building and mining there. Only 32 resorts and villas were registered in the district; over 3,000 were on offer online. How much of the hills should be closed to building, and who pays for that, is still not settled.\n",
    "linked_from": [
+    "diviseema-cyclone-1977",
     "kerala-fishing-coast",
     "malayalam-cinema",
     "pinarayi-vijayan",
@@ -24218,6 +25806,7 @@
     "andhra-pradesh",
     "andhra-sweets",
     "avakaya",
+    "dokka-seethamma",
     "rayalaseema-food"
    ]
   },
@@ -24323,7 +25912,8 @@
    "body": "Little rain falls here, and ragi, a hardy millet, has long stood beside rice.\n\n**Ragi sangati** is ragi flour cooked with rice and rolled into a soft ball. You break off a piece, dip it and swallow it. It goes with lentils, chutney or a hot stew of **country chicken** (*natu kodi pulusu*). Across the border in Karnataka it is [[ragi-mudde]].\n\nChilli goes into nearly everything.\n\nThere are sweets for feast days: **ariselu**, fried cakes of rice and jaggery, and *pakam undalu*, balls of rice flour, groundnut and jaggery.\n",
    "linked_from": [
     "andhra-food",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "andhra-regions"
    ]
   },
   {
@@ -24361,6 +25951,7 @@
    ],
    "body": "**Phases**\n- **Early nationalism:** founding of the [[indian-national-congress]] (1885); moderates such as Dadabhai Naoroji ('drain of wealth'); then the swadeshi movement against the 1905 partition of Bengal, led by Lal–Bal–Pal (Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal).\n- **Gandhian mass movements:** Non-Cooperation (1920–22), the **Salt March** (1930) and Civil Disobedience, and **Quit India** (1942). See [[mahatma-gandhi]], [[khadi]].\n- **Revolutionaries:** [[bhagat-singh]] and the HSRA, the Chittagong armoury raid, and many others.\n- **Armed struggle abroad:** [[subhas-chandra-bose]]'s Indian National Army (1943–45); the 1946 Royal Indian Navy mutiny.\n- **Regional and social struggles:** tribal revolts such as [[birsa-munda]]'s Ulgulan, peasant movements, and Ambedkar's fight against caste (see [[b-r-ambedkar]]).\n\nHistorians differ on how much weight each strand deserves; most agree it was their combination, together with Britain's exhaustion after the Second World War, that ended the Raj.\n",
    "linked_from": [
+    "andhra-freedom-struggle",
     "bhagat-singh",
     "birsa-munda",
     "british-raj",
@@ -24683,6 +26274,78 @@
    ]
   },
   {
+   "id": "andhra-history",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/andhra-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "The history of Andhra Pradesh, ruler by ruler",
+   "type": "dynasty-or-empire",
+   "summary": "Two rich river deltas that everyone wanted, a dry upland behind them, and one language that came to matter more than any king.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview"
+   ],
+   "related": [
+    "satavahana-dynasty",
+    "kakatiya-dynasty",
+    "andhra-state-movement",
+    "andhra-regions"
+   ],
+   "start": -200,
+   "end": null,
+   "facts": {
+    "Period": "About 200 BCE to today",
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — History of Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/History_of_Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Satavahana dynasty",
+     "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+    },
+    {
+     "title": "Wikipedia — Eastern Chalukyas",
+     "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas"
+    },
+    {
+     "title": "Wikipedia — Kakatiya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Reddy Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Reddy_Kingdom"
+    },
+    {
+     "title": "Wikipedia — Northern Circars",
+     "url": "https://en.wikipedia.org/wiki/Northern_Circars"
+    },
+    {
+     "title": "Wikipedia — Andhra State",
+     "url": "https://en.wikipedia.org/wiki/Andhra_State"
+    }
+   ],
+   "body": "The Krishna and the Godavari made the coast rich, and rulers from every side came for it. The dry south was harder to live in, and harder to rule.\n\n| When | What |\n|---|---|\n| About 100 BCE–200s CE | The [[satavahana-dynasty|Satavahanas]] rule the Deccan. A great stupa rises at Amaravati |\n| 200s–300s | The Ikshvakus at [[nagarjunakonda]], a Buddhist centre known across Asia |\n| 600s–1100s | The [[eastern-chalukyas|Eastern Chalukyas]] hold the coast. Telugu becomes a written literature |\n| About 1180 | [[battle-of-palnadu]], remembered in song |\n| 1163–1323 | The [[kakatiya-dynasty|Kakatiyas]] join upland and coast |\n| 1325–1448 | The [[reddy-kingdom]] on the coast |\n| 1400s–1565 | The [[vijayanagara-empire]]; [[krishnadevaraya]] writes in Telugu |\n| 1518–1687 | [[golconda-and-the-coast|Golconda]], diamonds and the port of Machilipatnam |\n| 1757 | [[battle-of-bobbili]] |\n| 1768–1823 | [[northern-circars|The coast passes to the English Company]] |\n| 1847, 1922 | Two revolts: [[uyyalawada-narasimha-reddy]] and [[rampa-rebellion]] |\n| 1 October 1953 | [[andhra-state-movement|Andhra State]], the first made for a language |\n| 1 November 1956 | Joined with Telangana: Andhra Pradesh |\n| 2 June 2014 | [[andhra-telangana-division|Divided again]] |\n\n## Three lands\n**Coastal Andhra**, **Rayalaseema** and the northern hills have had different rulers and different luck. See [[andhra-regions]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-regions",
+    "battle-of-palnadu",
+    "diviseema-cyclone-1977",
+    "kakatiya-dynasty",
+    "nagarjunakonda",
+    "satavahana-dynasty",
+    "srikakulam-uprising"
+   ]
+  },
+  {
    "id": "kerala-history",
    "path": "content/history/dynasties-and-empires/kerala/kerala-history.md",
    "theme": "history",
@@ -24796,6 +26459,59 @@
     "kerala-communities",
     "kochi",
     "paradesi-synagogue"
+   ]
+  },
+  {
+   "id": "kakatiya-dynasty",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/kakatiya-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "The Kakatiyas and Rudrama Devi",
+   "type": "dynasty-or-empire",
+   "summary": "They joined the Telugu uplands to the coast, dug thousands of tanks, and were ruled for a generation by a woman.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "queen",
+    "tanks"
+   ],
+   "related": [
+    "andhra-history",
+    "delhi-sultanate",
+    "keres-tank-cascades"
+   ],
+   "start": 1163,
+   "end": 1323,
+   "facts": {
+    "Period": "1163 to 1323 as independent kings",
+    "Region": "[[telangana]] and [[andhra-pradesh]]",
+    "Capital": "Warangal (Orugallu)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kakatiya dynasty",
+     "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+    },
+    {
+     "title": "Wikipedia — Rudrama Devi",
+     "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+    },
+    {
+     "title": "Wikipedia — Prataparudra",
+     "url": "https://en.wikipedia.org/wiki/Prataparudra"
+    }
+   ],
+   "body": "Their capital was at **Warangal**, now in [[telangana]]. In the 1200s King **Ganapati** won the deltas as well, and for the first time most Telugu speakers had one ruler.\n\nThe uplands are dry. The Kakatiyas and their chiefs dammed streams to make **tanks**, and many still water fields today. Compare [[keres-tank-cascades]].\n\nA man of any birth could rise to be a *nayaka*, a military chief. Judging by inscriptions, caste counted for little.\n\n## Rudrama Devi\nGanapati had no son. He made his daughter **Rudrama** his partner on the throne, and she ruled alone from about **1263**, under a king's name, Rudra-deva. She beat back the Yadavas and the Gajapatis, but lost much of the south to a rebel chief. She died in **1289**, perhaps at about eighty, probably while out with her army against him.\n\n**Marco Polo**, who came soon after, praised her rule.\n\n## The end\nArmies of the [[delhi-sultanate]] came again and again. In **1323** Warangal fell. Her grandson **Prataparudra** was led away to Delhi and died on the road, on the bank of the Narmada. It seems likely that he took his own life.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "reddy-kingdom"
    ]
   },
   {
@@ -24972,6 +26688,56 @@
    "linked_from": [
     "murugan-six-abodes",
     "tamil-nadu"
+   ]
+  },
+  {
+   "id": "andhra-languages",
+   "path": "content/land-and-people/languages/andhra-pradesh/andhra-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/andhra-pradesh",
+   "title": "The languages of Andhra Pradesh",
+   "type": "region",
+   "summary": "Telugu nearly everywhere, Urdu in the old towns, and older tongues in the hills.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "tribal",
+    "Urdu"
+   ],
+   "related": [
+    "telugu",
+    "andhra-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]",
+    "Official": "[[telugu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ethnic groups in Andhra Pradesh",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_groups_in_Andhra_Pradesh"
+    },
+    {
+     "title": "Wikipedia — Sora language",
+     "url": "https://en.wikipedia.org/wiki/Sora_language"
+    },
+    {
+     "title": "Deccan Chronicle — First texts in six tribal languages (June 2022)",
+     "url": "https://www.deccanchronicle.com/jobs-education/250622/andhra-pradesh-releases-texts-for-six-girijan-languages.html"
+    }
+   ],
+   "body": "Nearly nine in ten people speak **[[telugu]]** at home. About one in fifteen speaks **Urdu**, mostly Muslims. Along the borders there are Tamil, Kannada and Odia. (These shares come from older census figures. We have not found an official count for the state as it has been since 2014.)\n\n## In the hills\n- **Savara**, or Sora, belongs to another family altogether, the **Munda** languages of central India. It has about 4 lakh speakers, mostly in [[odisha]]. UNESCO calls it vulnerable\n- **Koya**, **Konda** and **Kuvi** are Dravidian, and distant cousins of Telugu\n- **Sugali** or Lambadi is the speech of the Lambanis: see [[lambani-dress]]\n\nHill children often met Telugu for the first time at school. In June **2022** the state brought out first schoolbooks in six tribal languages: Savara, Sugali, Adivasi Odia, Konda, Kuvi and Koya.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "telugu"
    ]
   },
   {
@@ -25364,6 +27130,7 @@
     "tamil-nadu-history",
     "tamil-nadu-nayaks",
     "tirunelveli",
+    "uyyalawada-narasimha-reddy",
     "vellore-mutiny-1806",
     "velu-nachiyar"
    ]
@@ -25490,6 +27257,105 @@
    ]
   },
   {
+   "id": "rampa-rebellion",
+   "path": "content/history/events/andhra-pradesh/rampa-rebellion.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "The Rampa rebellion and Alluri Sitarama Raju",
+   "type": "event",
+   "summary": "For two years a young ascetic and a few hundred hill people with captured muskets held off the police of an empire.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "tribal",
+    "forest",
+    "revolt"
+   ],
+   "related": [
+    "andhra-freedom-struggle",
+    "birsa-munda",
+    "mahatma-gandhi"
+   ],
+   "start": 1922,
+   "end": 1924,
+   "facts": {
+    "Date": "August 1922 – May 1924",
+    "Where": "The Eastern Ghats, now Alluri Sitharama Raju district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rampa Rebellion of 1922",
+     "url": "https://en.wikipedia.org/wiki/Rampa_Rebellion_of_1922"
+    },
+    {
+     "title": "Wikipedia — Alluri Sitarama Raju",
+     "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju"
+    }
+   ],
+   "body": "The hill people lived by **podu**: they cleared a patch of forest, farmed it, and moved on. The Madras Forest Act of 1882 stopped them. They were also made to work on a road without choice.\n\n**Alluri Sitarama Raju**, born in 1897 or 1898, was not one of them. He had become a wandering holy man at eighteen. They trusted him.\n\n## The war\nBetween 22 and 24 August **1922**, with about 500 people, he raided three police stations, at Chintapalli, Krishnadevipeta and Rajavommangi. He took 26 muskets and 2,500 rounds.\n\nThe British brought in the Malabar Special Police, trained for jungle war, and put ₹10,000 on his head.\n\nHe admired [[mahatma-gandhi|Gandhi]], but said that violence was needed. Most Congress leaders stood aside. Gandhi did not accept his methods but praised his courage, and so did Nehru.\n\nOn **7 May 1924** he was caught, tied to a tree at Koyyuru and shot, without a trial.\n\nThe people call him *Manyam Veerudu*, hero of the forest. A district and the airport at Visakhapatnam bear his name. The film *RRR* (2022) made a made-up story of him.\n\nWhat he fought over, who owns the forest, is still a live question for hill people.\n",
+   "linked_from": [
+    "andhra-freedom-struggle",
+    "andhra-history",
+    "andhra-pradesh",
+    "srikakulam-uprising"
+   ]
+  },
+  {
+   "id": "reddy-kingdom",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/reddy-kingdom.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "The Reddy kingdom",
+   "type": "dynasty-or-empire",
+   "summary": "Kings who held the coast for a century and loved poets.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "fort"
+   ],
+   "related": [
+    "kakatiya-dynasty",
+    "telugu-epic-poets",
+    "vijayanagara-empire"
+   ],
+   "start": 1325,
+   "end": 1448,
+   "facts": {
+    "Period": "1325 to 1448",
+    "Region": "Coastal [[andhra-pradesh]]",
+    "Strongholds": "Addanki, Kondavidu, Rajahmundry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Reddy Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Reddy_Kingdom"
+    },
+    {
+     "title": "Wikipedia — Kondaveedu Fort",
+     "url": "https://en.wikipedia.org/wiki/Kondaveedu_Fort"
+    },
+    {
+     "title": "Wikipedia — Srinatha",
+     "url": "https://en.wikipedia.org/wiki/Srinatha"
+    }
+   ],
+   "body": "After Warangal fell, local chiefs threw off Delhi. On the coast **Prolaya Vema Reddy** founded a kingdom in about 1325.\n\nTheir hill fort at **Kondavidu**, near Guntur, can still be climbed.\n\nThe [[telugu-epic-poets|last part of the Telugu Mahabharata]] was finished at their court. Later came **Srinatha**, called the king of poets, who moved from patron to patron.\n\nThe [[vijayanagara-empire]] took Kondavidu in 1424, and the Gajapatis of Odisha took Rajahmundry about 25 years later.\n",
+   "linked_from": [
+    "andhra-history",
+    "telugu-epic-poets"
+   ]
+  },
+  {
    "id": "republic-of-india",
    "path": "content/history/eras/republic-of-india.md",
    "theme": "history",
@@ -25561,6 +27427,7 @@
     "british-raj",
     "mughal-empire",
     "rani-lakshmibai",
+    "uyyalawada-narasimha-reddy",
     "vellore-mutiny-1806"
    ]
   },
@@ -25627,6 +27494,60 @@
    ]
   },
   {
+   "id": "satavahana-dynasty",
+   "path": "content/history/dynasties-and-empires/andhra-pradesh/satavahana-dynasty.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/andhra-pradesh",
+   "title": "The Satavahanas and the great stupa",
+   "type": "dynasty-or-empire",
+   "summary": "Kings of the Deccan who named themselves after their mothers, in whose time Amaravati became one of the glories of Buddhist art.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana",
+    "maharashtra"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Buddhism",
+    "art"
+   ],
+   "related": [
+    "andhra-history",
+    "nagarjunakonda",
+    "buddhism"
+   ],
+   "start": -120,
+   "end": 225,
+   "facts": {
+    "Period": "Late 2nd century BCE to early 3rd century CE",
+    "Region": "Much of [[andhra-pradesh]], [[telangana]] and [[maharashtra]]",
+    "Capitals": "Paithan, Dhanyakataka (near Amaravati)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Satavahana dynasty",
+     "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+    },
+    {
+     "title": "Wikipedia — Gautamiputra Satakarni",
+     "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+    },
+    {
+     "title": "Wikipedia — Amaravati Stupa",
+     "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa"
+    }
+   ],
+   "body": "After the [[maurya-empire|Mauryas]], this family ruled much of the Deccan for some three centuries. Ancient texts call them the **Andhras**. Where they first came from is still argued over.\n\nThe greatest was **Gautamiputra Satakarni**. His name means 'son of Gautami', and we know his deeds because his mother, **Gautami Balashri**, had them cut in stone at Nashik.\n\nThey held to Vedic rites and gave to Buddhists too.\n\n## Amaravati\nNear their eastern capital stood a huge domed stupa, built in stages from perhaps the 3rd century BCE to about 250 CE. Its limestone slabs were richly carved. Scholars count it, with Mathura and Gandhara, as one of the three great schools of early Indian art.\n\nIn 1797 an officer named **Colin Mackenzie** came to see the ruins. When he returned in 1816, a local landlord's digging had wrecked it, and the stones had been used for building. What was saved is now in Chennai, London and the museum on the spot. Very little still stands where it was made.\n\nIts name lives on in the new [[amaravati-capital|capital]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh",
+    "nagarjunakonda"
+   ]
+  },
+  {
    "id": "siddis",
    "path": "content/land-and-people/communities/karnataka/siddis.md",
    "theme": "land-and-people",
@@ -25665,6 +27586,47 @@
     "karnataka",
     "karnataka-communities",
     "karnataka-forest-peoples"
+   ]
+  },
+  {
+   "id": "srikakulam-uprising",
+   "path": "content/history/movements/andhra-pradesh/srikakulam-uprising.md",
+   "theme": "history",
+   "folder": "movements/andhra-pradesh",
+   "title": "The Srikakulam uprising",
+   "type": "movement",
+   "summary": "Two schoolteachers, the land of the hill people, and a revolt that ended in graves.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Naxalite",
+    "tribal",
+    "land"
+   ],
+   "related": [
+    "rampa-rebellion",
+    "andhra-history"
+   ],
+   "start": 1967,
+   "end": 1970,
+   "facts": {
+    "Period": "1967 to 1970",
+    "Region": "The hills of Srikakulam"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Srikakulam peasant uprising",
+     "url": "https://en.wikipedia.org/wiki/Srikakulam_peasant_uprising"
+    }
+   ],
+   "body": "In the hills of the far north the **Girijans**, hill people, were poor, and at odds with landlords. From the 1950s two teachers, **Vempatapu Satyanarayana** and **Adibhatla Kailasam**, both communists, organised them.\n\nOn **31 October 1967** landlords killed two of their number, Koranna and Manganna, on the way to a meeting. People began to seize grain and fields.\n\nThat year Naxalbari, in Bengal, had set off an armed movement. The Srikakulam leaders joined it. Their squads attacked landlords and police; in December 1968 some 500 of them fought the police at one village. The poet **Subbarao Panigrahi**, whose songs had carried the message, was killed by police in 1969. By **July 1970** the two teachers had been killed too, and the revolt with them.\n\nPeople still judge it differently: as a just fight for land, or as a turn to killing that could only end badly.\n",
+   "linked_from": [
+    "andhra-pradesh"
    ]
   },
   {
@@ -25715,6 +27677,52 @@
     "andhra-festivals",
     "andhra-pradesh",
     "sirimanotsavam"
+   ]
+  },
+  {
+   "id": "telugu-script",
+   "path": "content/land-and-people/scripts/telugu-script.md",
+   "theme": "land-and-people",
+   "folder": "scripts",
+   "title": "The Telugu script",
+   "type": "script",
+   "summary": "Round letters, a cousin of Kannada's, and both are children of Brahmi.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh",
+    "telangana"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "writing"
+   ],
+   "related": [
+    "telugu",
+    "brahmi",
+    "kannada"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "[[brahmi|Brahmi]]",
+    "Used for": "[[telugu]], Sanskrit, and to some extent Gondi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telugu script",
+     "url": "https://en.wikipedia.org/wiki/Telugu_script"
+    },
+    {
+     "title": "Wikipedia — Telugu language",
+     "url": "https://en.wikipedia.org/wiki/Telugu_language"
+    }
+   ],
+   "body": "Buddhists carried [[brahmi]] to the Krishna delta. An urn found at **Bhattiprolu**, said to hold relics of the Buddha, has a local form of it. From such forms came the old script shared by Telugu and [[kannada]].\n\nUp to about **1300** the two were one. They still look so alike that a reader of one can often make out the other.\n\nLike its cousins, it writes a consonant with an *a* built in, and hangs marks on it for the other vowels.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "telugu"
    ]
   },
   {
@@ -25779,6 +27787,63 @@
    "linked_from": [
     "tamil-nadu",
     "thoothukudi"
+   ]
+  },
+  {
+   "id": "andhra-regions",
+   "path": "content/land-and-people/regions/andhra-pradesh/andhra-regions.md",
+   "theme": "land-and-people",
+   "folder": "regions/andhra-pradesh",
+   "title": "The three lands of Andhra Pradesh",
+   "type": "region",
+   "summary": "Delta, upland and hill coast: one language, very different chances.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "Rayalaseema",
+    "water"
+   ],
+   "related": [
+    "andhra-history",
+    "rayalaseema-food",
+    "arthur-cotton"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rayalaseema",
+     "url": "https://en.wikipedia.org/wiki/Rayalaseema"
+    },
+    {
+     "title": "Wikipedia — Andhra State",
+     "url": "https://en.wikipedia.org/wiki/Andhra_State"
+    },
+    {
+     "title": "Wikipedia — Arthur Cotton",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Cotton"
+    },
+    {
+     "title": "Wikipedia — Andhra cuisine",
+     "url": "https://en.wikipedia.org/wiki/Andhra_cuisine"
+    }
+   ],
+   "body": "| Land | Where | What to know |\n|---|---|---|\n| **The deltas** (Kostha) | The lower Krishna and Godavari, and the coast to Nellore | Canals, rice, old wealth, and much of the political power |\n| **Uttarandhra** | Srikakulam, Vizianagaram, Visakhapatnam | Hills with many tribal peoples; a big port city; villages that send workers away |\n| **Rayalaseema** | The dry south-west | Little rain, old forts, and the great temples of Tirumala and Srisailam |\n\n## Water decides\nIn 1852 a [[arthur-cotton|dam on the Godavari]] turned a land of famine into a rice bowl. Rayalaseema is dry. Its leaders made the coast promise a fair share in the Sri Bagh Pact of 1937: see [[andhra-state-movement]].\n\n## Feuds\nIn Rayalaseema powerful families have fought blood feuds, **faction** wars, often tied to parties. Police once counted more than 8,000 dead in 35 years. There has been less of it since the 2000s.\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-languages",
+    "andhra-pradesh",
+    "arthur-cotton",
+    "sathya-sai-baba"
    ]
   },
   {
@@ -27571,6 +29636,48 @@
    ]
   },
   {
+   "id": "uyyalawada-narasimha-reddy",
+   "path": "content/history/events/andhra-pradesh/uyyalawada-narasimha-reddy.md",
+   "theme": "history",
+   "folder": "events/andhra-pradesh",
+   "title": "Uyyalawada Narasimha Reddy's revolt",
+   "type": "event",
+   "summary": "Ten years before 1857, a landholder of Rayalaseema rose against the Company. His head stayed on the wall for thirty years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "revolt",
+    "Rayalaseema"
+   ],
+   "related": [
+    "palaiyakkarar-wars",
+    "revolt-of-1857",
+    "andhra-freedom-struggle"
+   ],
+   "start": 1846,
+   "end": 1847,
+   "facts": {
+    "Date": "1846–1847",
+    "Where": "Koilkuntla, Nandyal district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Uyyalawada Narasimha Reddy",
+     "url": "https://en.wikipedia.org/wiki/Uyyalawada_Narasimha_Reddy"
+    }
+   ],
+   "body": "He came from a family of *palegars*, local chiefs, who now lived on a small Company pension. He was refused a share that he claimed. The Company was also taking back land long held by village watchmen and others.\n\nIn **1846** he led them in attacks on the treasury at Koilkuntla and on other posts. About 5,000 joined. For months he moved about the Nallamala hills, till soldiers caught him.\n\nHe was put to death at Koilkuntla in **February 1847**, before more than two thousand people. The Company left his head on the fort wall until **1877**.\n\nHis own grievance was partly his family's pension. His followers had their own. Compare [[palaiyakkarar-wars]] and the [[revolt-of-1857]].\n",
+   "linked_from": [
+    "andhra-history",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "v-o-chidambaram-pillai",
    "path": "content/people/tamil-nadu/v-o-chidambaram-pillai.md",
    "theme": "people",
@@ -27938,6 +30045,7 @@
     "adi-shankaracharya",
     "bhagavad-gita",
     "hinduism",
+    "jiddu-krishnamurti",
     "narayana-guru",
     "swami-vivekananda",
     "vedic-period",
@@ -28138,6 +30246,50 @@
    ]
   },
   {
+   "id": "vemana",
+   "path": "content/people/andhra-pradesh/vemana.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Vemana",
+   "type": "person",
+   "summary": "Four short lines, and no scholar's words.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "poet",
+    "yogi"
+   ],
+   "related": [
+    "telugu",
+    "basavanna"
+   ],
+   "start": 1652,
+   "end": null,
+   "facts": {
+    "Lived": "Not known; 15th to 18th century",
+    "Field": "Poet, yogi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vemana",
+     "url": "https://en.wikipedia.org/wiki/Vemana"
+    },
+    {
+     "title": "Wikipedia — Charles Philip Brown",
+     "url": "https://en.wikipedia.org/wiki/Charles_Philip_Brown"
+    }
+   ],
+   "body": "Every Telugu child learns some Vemana by heart. Each verse is tiny and ends with the same call: *listen, Vema*.\n\nHe writes of wisdom, right living and yoga.\n\nScholars cannot agree when he lived. He is said to have been born a Reddy, and to have died at Katarupalli, near Kadiri. He was buried there, as a yogi is, and not burned.\n\nA British official, **C.P. Brown**, collected the verses from the 1820s and printed 693 of them in 1829. See [[telugu]].\n\nCompare [[basavanna]], who also put hard truths into short, plain [[kannada]].\n",
+   "linked_from": [
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "veshti",
    "path": "content/traditions/textiles-and-clothing/tamil-nadu/veshti.md",
    "theme": "traditions",
@@ -28273,6 +30425,7 @@
    ],
    "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under [[krishnadevaraya]] (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
    "linked_from": [
+    "andhra-history",
     "ballari",
     "bengaluru",
     "bijapur-sultanate",
@@ -28291,6 +30444,7 @@
     "mysuru-dasara",
     "pandya-dynasty",
     "purandara-dasa",
+    "reddy-kingdom",
     "sringeri",
     "tamil-nadu-history",
     "tamil-nadu-nayaks"
@@ -29333,6 +31487,46 @@
    "linked_from": [
     "karnataka",
     "karnataka-sacred-places"
+   ]
+  },
+  {
+   "id": "yellapragada-subbarow",
+   "path": "content/people/andhra-pradesh/yellapragada-subbarow.md",
+   "theme": "people",
+   "folder": "andhra-pradesh",
+   "title": "Yellapragada Subbarow",
+   "type": "person",
+   "summary": "His work gave the world an early cancer drug, folic acid and a drug for filaria. Harvard never gave him a permanent post.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "science",
+    "medicine"
+   ],
+   "related": [
+    "c-r-rao"
+   ],
+   "start": 1895,
+   "end": 1948,
+   "facts": {
+    "Lived": "12 January 1895 – 8 August 1948",
+    "Field": "Biochemistry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Yellapragada Subbarow",
+     "url": "https://en.wikipedia.org/wiki/Yellapragada_Subbarow"
+    }
+   ],
+   "body": "He came from **Bhimavaram**. Within eight days two of his brothers died of a wasting disease of the gut. He became a doctor, and in the 1920s went to America.\n\nAt Harvard, with Cyrus Fiske, he found out how cells store energy, in a molecule called **ATP**. It is in every biology book. Harvard never gave him a permanent post.\n\nAt a drug company near New York his team\n\n- made **folic acid**, which treats the disease that had killed his brothers\n- made **methotrexate**, one of the first drugs against cancer, still in daily use\n- found a drug for **filariasis**, the swelling sickness of the tropics\n- was the place where one of the first wide antibiotics was discovered\n\nHe died at 53. A writer said of him: *because he lived, you may live longer*.\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "c-r-rao"
    ]
   },
   {
