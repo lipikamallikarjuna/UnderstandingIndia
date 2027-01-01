@@ -9,7 +9,7 @@ Built from openly available sources (government records, census and survey data,
 - **On GitHub:** every entry is a plain text file in [`content/`](content/), readable right here.
 - **On your own computer:** run `python3 tools/build.py`, then `cd site && python3 -m http.server 8000` and open http://localhost:8000.
 
-The website opens on a **map of India**: click any state or union territory to see it at a glance, colour the map by region, year formed or how much has been written, and open a page for each state with everything about it grouped by theme. State boundaries are traced from the Survey of India's Political Map of India (January 2026); see `tools/map/`. There is also a **timeline** of six eras with a lane for each kind of entry, a page per theme and per entry (key facts, sources, related entries), search, and a **Help wanted** list.
+The website opens on a **map of India**: click any state or union territory to see it at a glance, colour the map by region, year formed or how much has been written, and open a page for each state with everything about it grouped by theme. State boundaries are traced from the Survey of India's Political Map of India (January 2026); see `tools/map/`. There is also a **timeline**: an overview of every age, then six eras up close with each kingdom and turning point named, and the states' own histories at a switch, a page per theme and per entry (key facts, sources, related entries), search, and a **Help wanted** list.
 
 ## What's in it
 

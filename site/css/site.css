@@ -188,21 +188,24 @@ aside.side li:last-child { border-bottom: 0; }
 
 /* ---------------------------------------------------------------- timeline */
 .tl-wrap { padding: 16px 18px 12px; }
-.eras { display: grid; gap: 4px; margin-bottom: 6px; }
-.era { border: 0; border-radius: 8px; padding: 8px 10px 7px; text-align: left; cursor: pointer; font: inherit; color: var(--text); background: var(--surface-2); }
+.eras { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 0 0 12px; }
+.era { border-radius: 8px; padding: 8px 10px 7px; color: var(--text); background: var(--surface); border: 1px solid var(--surface-3); text-decoration: none; }
 .era b { display: block; font-size: 13.5px; } .era span { display: block; font-size: 11.5px; color: var(--text-2); }
 .era:hover { background: var(--surface-3); } .era.on { background: var(--head); color: var(--head-text); } .era.on span { color: var(--head-text); opacity: .75; }
-svg.lanes { width: 100%; height: auto; display: block; }
-.lane-bg { fill: var(--surface-2); } .lane-label { font: 600 11px var(--sans); fill: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
-.era-sep { stroke: var(--border); stroke-width: 1; }
+.tl-switch { display: flex; justify-content: flex-end; gap: 7px; align-items: center; font-size: 13px; color: var(--text-2); cursor: pointer; margin-bottom: 6px; }
+svg.lanes { display: block; max-width: 100%; }
+.lane-label { font: 600 11px var(--sans); fill: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.era-sep { stroke: var(--border); stroke-width: 1; opacity: .7; }
 .tick { font: 10.5px var(--sans); fill: var(--text-2); }
-.mark { cursor: pointer; } .mark:hover circle, .mark:hover rect { stroke: var(--text); stroke-width: 1.5; }
-.era-shade { fill: var(--head); opacity: .06; }
+.mark { cursor: pointer; } .mark:hover rect { fill-opacity: .42; } .mark:hover .mark-name { text-decoration: underline; }
+.mark-name { font: 600 12px var(--sans); fill: var(--text); }
+.tl-group { margin-top: 22px; } .tl-group summary { font-size: 19px; font-weight: 700; cursor: pointer; }
 .tl-list { columns: 2 380px; column-gap: 28px; margin-top: 8px; }
 .tl-row { break-inside: avoid; display: grid; grid-template-columns: 108px 1fr; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--surface-3); }
 .tl-row .yr { font-weight: 650; font-size: 13px; color: var(--ink); padding-top: 1px; font-variant-numeric: tabular-nums; }
 .tl-row a { font-weight: 600; color: var(--text); } .tl-row span { display: block; font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
 
+@media (max-width: 760px) { .eras { grid-template-columns: repeat(2, 1fr); } .tl-wrap { padding: 12px; } }
 @media (max-width: 1000px) {
   .home, .page, .hero-split { grid-template-columns: minmax(0, 1fr); }
   .panel { position: static; }

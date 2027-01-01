@@ -36,7 +36,7 @@ window.CONFIG = {
     "andaman-and-nicobar-islands": ["AN", 6, 7]
   },
 
-  // Eras for the timeline. Each gets equal width, so dense recent centuries stay readable.
+  // Eras for the timeline. Each gets equal width in the overview.
   ERAS: [
     { id: "ancient",   title: "Ancient",        span: "to 600 BCE",  from: -3300, to: -600, about: "Indus cities and the Vedic age" },
     { id: "classical", title: "Classical",      span: "600 BCE–600", from: -600,  to: 600,  about: "Buddha and Mahavira, Mauryas, Guptas" },
@@ -45,13 +45,18 @@ window.CONFIG = {
     { id: "colonial",  title: "Colonial",       span: "1700–1947",   from: 1700,  to: 1947, about: "Company rule, the Raj, the freedom struggle" },
     { id: "republic",  title: "Republic",       span: "1947–today",  from: 1947,  to: 2027, about: "Partition, the Constitution, wars, reforms" }
   ],
-  // Timeline lanes: which themes go in which row.
-  LANES: [
-    { title: "Kingdoms & events", themes: ["history"] },
-    { title: "People (lifespans)", themes: ["people"], slim: true },
-    { title: "Culture & ideas", themes: ["traditions", "philosophy", "land-and-people"] },
-    { title: "State & politics", themes: ["polity", "current-affairs", "society"] },
-    { title: "Defence", themes: ["defence"] },
-    { title: "Economy & science", themes: ["economy-development"] }
+  // The timeline chart shows these themes. State histories are hidden until asked for,
+  // except these southern kingdoms, which shaped the whole country.
+  TIMELINE_THEMES: ["history", "defence"],
+  TIMELINE_ALSO: ["satavahana-dynasty", "pandya-dynasty", "pallava-dynasty", "badami-chalukyas", "rashtrakuta-empire",
+    "hoysala-kingdom", "kakatiya-dynasty", "anglo-mysore-wars"],
+  // The list under the chart, grouped.
+  TIMELINE_GROUPS: [
+    { title: "History", themes: ["history", "defence"], states: false, open: true },
+    { title: "History in the states", themes: ["history", "defence"], states: true },
+    { title: "People", themes: ["people"] },
+    { title: "Culture, land and ideas", themes: ["traditions", "philosophy", "land-and-people"] },
+    { title: "Politics and society", themes: ["polity", "current-affairs", "society"] },
+    { title: "Economy and science", themes: ["economy-development"] }
   ]
 };

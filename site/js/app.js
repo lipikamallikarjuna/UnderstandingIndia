@@ -190,26 +190,35 @@
   }
 
   // ---------------------------------------------------------------- timeline
+  var tlStates = false;
   function timeline(eraId) {
-    var era = C.ERAS.filter(function (e) { return e.id === eraId; })[0] || C.ERAS[0];
-    var inEra = L.entries.filter(function (e) {
-      if (e.start == null) return false;
-      var end = e.end != null ? e.end : e.start;
-      return e.start < era.to && end >= era.from;
-    }).sort(function (a, b) { return a.start - b.start; });
+    var era = C.ERAS.filter(function (e) { return e.id === eraId; })[0] || null;
+    var all = L.entries.filter(function (e) { return e.start != null && !isPlace(e) && e.type !== "month-log"; });
+    function tab(id, title, sub) {
+      return '<a class="era' + ((era ? era.id : "") === id ? " on" : "") + '" href="#/timeline' + (id ? "/" + id : "") + '"><b>' + title + "</b><span>" + sub + "</span></a>";
+    }
     app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › Timeline</p><h1>Timeline</h1>' +
-      '<p class="lead">Five thousand years in six eras. Each era gets equal width, so the crowded recent centuries stay readable. Bars are periods, dots are moments; hover for the name, click to open.</p>' +
-      '<div class="card tl-wrap" id="tl"></div>' +
-      '<div class="section-h"><h2>' + esc(era.title) + ' <span class="muted small">' + esc(era.span) + "</span></h2></div><p class=muted>" + esc(era.about) + " · " + inEra.length + " entries</p>" +
-      '<div class="tl-list">' + inEra.map(function (e) {
-        return '<div class="tl-row"' + tstyle(e.theme) + '><span class="yr">' + Timeline.span(e) + '</span><div><a href="#/e/' + e.id + '">' + esc(e.title) + "</a><span>" + esc(plain(e.summary)) + "</span></div></div>";
-      }).join("") + "</div>";
-    Timeline.draw(document.getElementById("tl"), {
-      entries: L.entries.filter(function (e) { return !isPlace(e) && e.type !== "month-log"; }), themes: L.themes, era: era.id,
-      onEra: function (id) { location.hash = "#/timeline/" + id; },
-      onOpen: function (id) { location.hash = "#/e/" + id; }
-    });
+      '<p class="lead">' + (era ? esc(era.about) + "." : "The long story on one page. Pick an era to see its turning points.") + "</p>" +
+      '<div class="eras">' + tab("", "Overview", "all ages") + C.ERAS.map(function (e) { return tab(e.id, e.title, e.span); }).join("") + "</div>" +
+      '<div class="card tl-wrap"><label class="tl-switch"><input type="checkbox" id="tlstates"' + (tlStates ? " checked" : "") + "> Add the states’ own histories</label>" + '<div id="tl"></div></div>' +
+      (era ? C.TIMELINE_GROUPS.map(function (g) {
+        var items = all.filter(function (e) {
+          return g.themes.indexOf(e.theme) >= 0 && Timeline.inEra(e, era) && (g.states == null || g.states !== Timeline.national(e));
+        }).sort(function (a, b) { return a.start - b.start; });
+        return !items.length ? "" : '<details class="tl-group"' + (g.open ? " open" : "") + "><summary>" + esc(g.title) + ' <span class="muted small">' + items.length + '</span></summary><div class="tl-list">' +
+          items.map(function (e) {
+            return '<div class="tl-row"' + tstyle(e.theme) + '><span class="yr">' + Timeline.span(e) + '</span><div><a href="#/e/' + e.id + '">' + esc(e.title) + "</a><span>" + esc(plain(e.summary)) + "</span></div></div>";
+          }).join("") + "</div></details>";
+      }).join("") : "");
+    drawTimeline = function () {
+      var host = document.getElementById("tl");
+      if (host) Timeline.draw(host, { entries: all, themes: L.themes, era: era, states: tlStates, onOpen: function (id) { location.hash = "#/e/" + id; } });
+    };
+    drawTimeline();
+    document.getElementById("tlstates").addEventListener("change", function (ev) { tlStates = ev.target.checked; drawTimeline(); });
   }
+  var drawTimeline = function () {}, tlTimer;
+  window.addEventListener("resize", function () { clearTimeout(tlTimer); tlTimer = setTimeout(function () { drawTimeline(); }, 120); });
 
   function about() {
     app.innerHTML = '<p class="crumbs"><a href="#/">Map</a> › About</p><div class="page"><div class="prose"><h1>About</h1>' +
