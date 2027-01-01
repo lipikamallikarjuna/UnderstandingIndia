@@ -33,8 +33,11 @@ On **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What 
 - **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]
 - **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]
 - **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]
-- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]
-
+- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-politics|how politics works here]], [[andhra-pradesh-election-2024]], [[amaravati-capital]], [[andhra-village-volunteers]]
+- **Parties and leaders:** [[telugu-desam-party]], [[ysr-congress-party]], [[jana-sena-party]]; [[n-chandrababu-naidu]], [[y-s-jagan-mohan-reddy]], [[pawan-kalyan]], [[y-s-rajasekhara-reddy]], [[y-s-sharmila]], [[nara-lokesh]], [[neelam-sanjiva-reddy]], [[venkaiah-naidu]]
+- **Work and money:** [[andhra-economy|the economy]], [[andhra-farming]], [[andhra-aquaculture]], [[guntur-chilli]], [[visakhapatnam-steel-plant]], [[andhra-ports]], [[andhra-factories]], [[visakhapatnam-data-centres]], [[polavaram]], [[telugu-cinema]], [[sriharikota]]
+- **Cities and towns:** [[visakhapatnam]], [[vijayawada]], [[guntur]], [[tirupati]], [[nellore]], [[kurnool]], [[rajahmundry]], [[kakinada]], [[kadapa]], [[anantapur]], [[vizianagaram]], [[araku]]
+- **Hard questions:** [[uddanam-kidney-disease]], [[visakhapatnam-gas-leak-2020]], [[red-sanders]], [[anti-arrack-movement]]
 - **History:** [[andhra-history|ruler by ruler]], [[satavahana-dynasty]], [[nagarjunakonda]], [[eastern-chalukyas]], [[kakatiya-dynasty]], [[battle-of-palnadu]], [[golconda-and-the-coast]], [[battle-of-bobbili]], [[northern-circars]]
 - **Revolts, freedom and the state:** [[uyyalawada-narasimha-reddy]], [[rampa-rebellion]], [[andhra-freedom-struggle]], [[andhra-state-movement]], [[andhra-telangana-division]]
 - **Hard chapters:** [[srikakulam-uprising]], [[diviseema-cyclone-1977]], [[karamchedu-and-tsundur]]
@@ -44,4 +47,4 @@ On **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What 
 - **Thought, music, science, sport:** [[jiddu-krishnamurti]], [[sathya-sai-baba]], [[m-balamuralikrishna]], [[yellapragada-subbarow]], [[c-r-rao]], [[karnam-malleswari]]
 
 ## Still to write
-Its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.
+Tirumala and other sacred places, communities, Kuchipudi and the crafts.

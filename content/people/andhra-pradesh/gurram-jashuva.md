@@ -19,7 +19,7 @@ sources:
 
 He was born at **Vinukonda** to parents of two different castes. His mother was a **Madiga**, a people treated as untouchable, and he was raised a Christian. He had to fight for his schooling.
 
-In his great poem ***Gabbilam***, 'The Bat', a poor Dalit man lies awake at night. No one in the human world will listen. But a bat flies into his hut, and he thinks: *you* may go into the temple, and I may not. So he asks it to carry his message to Shiva, when the priest is not about.
+In his great poem *Gabbilam*, 'The Bat', a poor Dalit man lies awake at night. No one in the human world will listen. But a bat flies into his hut, and he thinks: *you* may go into the temple, and I may not. So he asks it to carry his message to Shiva, when the priest is not about.
 
 He won the national Sahitya Akademi award in 1964.
 

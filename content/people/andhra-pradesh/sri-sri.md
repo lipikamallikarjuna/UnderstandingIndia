@@ -19,7 +19,7 @@ sources:
 
 His name was **Srirangam Srinivasa Rao**, of Visakhapatnam. Everyone knows him as Sri Sri.
 
-Older Telugu verse had strict metres, and its subjects came from myth. He broke with both, and brought in free verse. His book ***Maha Prasthanam***, 'The Great Journey' (1950), speaks of ordinary people and their daily struggle, and calls them to a new world.
+Older Telugu verse had strict metres, and its subjects came from myth. He broke with both, and brought in free verse. His book *Maha Prasthanam*, 'The Great Journey' (1950), speaks of ordinary people and their daily struggle, and calls them to a new world.
 
 He led the Revolutionary Writers Association, and a civil liberties group. He also wrote songs for films, and won a National Film Award for one.
 

@@ -32,13 +32,13 @@ sources:
 *As of 1 January 2027.*
 
 ## Who governs
-The [[andhra-pradesh-election-2024|2024 election]] gave the alliance 164 of 175 seats. **Chandrababu Naidu** is Chief Minister for the fourth time. He first held the post in 1995, when the state still included Hyderabad.
+The [[andhra-pradesh-election-2024|2024 election]] gave the alliance 164 of 175 seats. [[n-chandrababu-naidu|Chandrababu Naidu]] is Chief Minister for the fourth time. He first held the post in 1995, when the state still included Hyderabad.
 
-- **Pawan Kalyan**, film star and founder of the Jana Sena, is Deputy Chief Minister.
-- **Nara Lokesh**, the Chief Minister's son, has education and technology, and is working president of the party.
+- [[pawan-kalyan|Pawan Kalyan]], film star and founder of the Jana Sena, is Deputy Chief Minister.
+- [[nara-lokesh|Nara Lokesh]], the Chief Minister's son, has education and technology, and is working president of the party.
 - **Payyavula Keshav** has Finance.
 
-**Y.S. Jagan Mohan Reddy** of the YSR Congress, Chief Minister from 2019 to 2024, leads what is left of the opposition.
+[[y-s-jagan-mohan-reddy|Y.S. Jagan Mohan Reddy]] of the [[ysr-congress-party]], Chief Minister from 2019 to 2024, leads what is left of the opposition.
 
 ## The capital
 In April 2026 Parliament made **Amaravati** the only capital, by law: see [[amaravati-capital]].
@@ -63,10 +63,10 @@ The opposition says the promises have not been kept. Y.S. Sharmila, who leads th
 | Fiscal deficit | 3.8% of the economy |
 
 ## Work and investment
-Companies signed promises worth over ₹9.8 lakh crore at one summit. Of 714 active proposals made before it, work had begun on 303. On 24 December 2026 the cabinet cleared two very large **data centre** sites in Anakapalli district, worth about ₹1.03 lakh crore. In June a new railway zone, based in Visakhapatnam, began work. In August an airport named after the freedom fighter Alluri Sitarama Raju opened.
+Companies signed promises worth over ₹9.8 lakh crore at one summit. Of 714 active proposals made before it, work had begun on 303. On 24 December 2026 the cabinet cleared two very large [[visakhapatnam-data-centres|data centre]] sites in Anakapalli district, worth about ₹1.03 lakh crore. In June a new railway zone, based in Visakhapatnam, began work. In August an airport named after the freedom fighter Alluri Sitarama Raju opened.
 
 ## Polavaram
-This dam on the Godavari has been promised for generations. The government now says **May 2027**, after missing earlier dates. In the first stage 35,037 families must move. In December 2026, 12,635 of them were still waiting. About half of all those who will lose their homes to the dam are tribal people.
+[[polavaram|This dam]] on the Godavari has been promised for generations. The government now says **May 2027**, after missing earlier dates. In the first stage 35,037 families must move. In December 2026, 12,635 of them were still waiting. About half of all those who will lose their homes to the dam are tribal people.
 
 ## Votes and weather
 In the local elections of autumn 2026 the alliance took nearly everything, as Jagan's party had in 2021. Here councils tend to follow whoever rules the state.

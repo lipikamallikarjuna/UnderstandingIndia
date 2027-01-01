@@ -99,6 +99,21 @@
 - [ ] English or Telugu in schools: a stronger source for the April–May 2026 order, and where the Supreme Court appeal stands.
 - [ ] Palnadu, Bobbili, Vemana and Molla: replace Wikipedia with histories and editions of the ballads and poems.
 - [ ] Dokka Seethamma and the coronation: is there any record from the time?
+- [ ] 6 January 2027: what did the CBI court rule on the discharge petitions in the cases against Jagan Mohan Reddy?
+- [ ] The murder of Y. S. Vivekananda Reddy: where does the trial stand?
+- [ ] Visakhapatnam steel plant: did the cabinet approve the second package (₹8,097 crore)?
+- [ ] LG Polymers gas leak: has the trial ended, and has everyone been paid?
+- [ ] Uddanam kidney disease: has any study named the cause?
+- [ ] Village volunteers: were they ever formally dismissed?
+- [ ] Red sanders: what became of the case over the killings of 2015?
+- [ ] Shrimp: one agreed figure for Andhra's share of India's exports; sources differ.
+- [ ] Urban polls of November 2026: totals differ between sources; use the State Election Commission.
+
+## Timeline, ancient to colonial: gaps found while writing
+- [ ] Nearly all these pages rest on Wikipedia. Replace with the Archaeological Survey, UNESCO, and standard histories, starting with the contested ones: Nalanda, Tarain, Talikota, the famines.
+- [ ] Mehrgarh: how widely are the later dates published in 2025 accepted?
+- [ ] Death tolls (1770, 1876–78, 1943, Jallianwala Bagh): cite the studies behind the lowest and highest figures.
+- [ ] Still missing: Aurangzeb and Shivaji's wars as events, Guru Nanak, Kabir, Mirabai, Akbar as people, the Sena and Yadava kings, Mewar before Pratap, the Anglo-Sikh wars, the 1946 naval mutiny.
 
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?

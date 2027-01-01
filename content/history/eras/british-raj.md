@@ -16,4 +16,4 @@ sources:
 
 After the [[revolt-of-1857]], the British Crown took over from the East India Company. India was ruled by a Viceroy, with about two-fifths of its area left to **princely states** under British overlordship. The Raj built railways, telegraphs, universities and a unified administration — mainly to serve imperial trade and control.
 
-It is also remembered for economic drain, the decline of Indian handicraft industries, and **famines** in which millions died (including the Bengal famine of 1943), as well as the Jallianwala Bagh massacre (1919). It ended with independence and [[partition-of-india]] in 1947. See [[freedom-struggle]].
+It is also remembered for economic drain, the decline of Indian handicraft industries, and **famines** in which millions died (including the [[bengal-famine-1943|Bengal famine of 1943]]), as well as the [[jallianwala-bagh|Jallianwala Bagh massacre]] (1919). It ended with independence and [[partition-of-india]] in 1947. See [[freedom-struggle]].

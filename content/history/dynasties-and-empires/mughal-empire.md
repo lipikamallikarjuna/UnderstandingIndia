@@ -17,6 +17,6 @@ sources:
   - Wikipedia — Mughal Empire — https://en.wikipedia.org/wiki/Mughal_Empire
 ---
 
-**Babur** won the first battle of Panipat (1526). **Akbar** (1556–1605) built a centralised state, included Rajput nobles, abolished the *jizya* tax on non-Muslims and promoted dialogue between religions. **Shah Jahan** built the Taj Mahal and Red Fort. **Aurangzeb** (1658–1707) expanded the empire to its largest extent but reimposed *jizya*, destroyed temples, and faced long wars with the Marathas, Sikhs and Rajputs.
+**Babur** won the [[first-battle-of-panipat|first battle of Panipat]] (1526). **Akbar** (1556–1605) built a centralised state, included Rajput nobles, abolished the *jizya* tax on non-Muslims and promoted dialogue between religions. **Shah Jahan** built the Taj Mahal and Red Fort. **Aurangzeb** (1658–1707) expanded the empire to its largest extent but reimposed *jizya*, destroyed temples, and faced long wars with the Marathas, Sikhs and Rajputs.
 
 After his death the empire broke up; the last emperor, Bahadur Shah Zafar, was exiled by the British after the [[revolt-of-1857]]. The Mughals' legacy — in architecture, Urdu, cuisine, painting and administration — is large, and how to remember them is among India's most contested questions.

@@ -20,7 +20,7 @@ sources:
 
 He lived in **Vizianagaram**, and worked for its maharaja.
 
-Brahmin fathers there were selling young girls to old men as brides. His play ***Kanyasulkam***, 'Bride Price' (1892), makes a comedy of it. A glib, English-speaking rogue tries every trick, and a courtesan turns out to have the best morals in the town. He wrote it in the speech of the street, and called the literary dialect doubly dead.
+Brahmin fathers there were selling young girls to old men as brides. His play *Kanyasulkam*, 'Bride Price' (1892), makes a comedy of it. A glib, English-speaking rogue tries every trick, and a courtesan turns out to have the best morals in the town. He wrote it in the speech of the street, and called the literary dialect doubly dead.
 
 In 1910 he wrote a song that many Telugu children know:
 

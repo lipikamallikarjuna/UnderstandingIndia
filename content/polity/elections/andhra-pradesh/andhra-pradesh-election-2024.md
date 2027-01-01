@@ -21,11 +21,11 @@ sources:
 
 | Party | Seats fought | Seats won |
 |---|---|---|
-| Telugu Desam (TDP) | 144 | **135** |
-| Jana Sena | 21 | **21** |
+| [[telugu-desam-party]] (TDP) | 144 | **135** |
+| [[jana-sena-party]] | 21 | **21** |
 | [[bjp]] | 10 | **8** |
 | *Alliance* | *175* | *164* |
-| YSR Congress | All | **11** |
+| [[ysr-congress-party]] | All | **11** |
 
 The losing side still had nearly 40% of the vote. Our way of voting turns a clear lead into a landslide: see [[how-government-is-layered]].
 

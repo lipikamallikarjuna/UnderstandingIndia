@@ -16,4 +16,4 @@ sources:
   - Wikipedia — Ashoka — https://en.wikipedia.org/wiki/Ashoka
 ---
 
-Ashoka's own **Rock Edict XIII** describes his remorse after the Kalinga war (about 261 BCE), in which, it says, 100,000 were killed. He then promoted *dhamma* — tolerance, non-violence, care for people and animals — and sent Buddhist missions as far as Sri Lanka. His edicts in [[brahmi]] are among India's earliest written records. His Lion Capital is India's national emblem and the **Ashoka Chakra** is on the national flag.
+Ashoka's own **Rock Edict XIII** describes his remorse after the [[kalinga-war|Kalinga war]] (about 261 BCE), in which, it says, 100,000 were killed. He then promoted *dhamma* — tolerance, non-violence, care for people and animals — and sent Buddhist missions as far as Sri Lanka. His edicts in [[brahmi]] are among India's earliest written records. His Lion Capital is India's national emblem and the **Ashoka Chakra** is on the national flag.
