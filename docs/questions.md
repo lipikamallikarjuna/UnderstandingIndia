@@ -84,6 +84,17 @@
 - [ ] Kunjali Marakkar IV: a firm source for his death at Goa.
 - [ ] Food and dress pages: need cookbooks, GI Registry entries and family accounts.
 
+## Andhra Pradesh: gaps found while writing
+- [ ] Is the promised ₹3,000 a month for jobless young people being paid?
+- [ ] Liquor case: what has happened in court since the charge sheets of 2025?
+- [ ] Tirumala ghee case: when does the trial begin, and what did the state's own inquiry find?
+- [ ] Polavaram: did it finish by the end of May 2027, and were all the families moved first?
+- [ ] Godavari Pushkaralu 2027: exact dates and safety plans, after the deaths of 2015.
+- [ ] Amaravati: what are first-round farmers still owed? Look for figures from the farmers as well as the state.
+- [ ] Sankranti cockfights, January 2027: what did the courts and police do?
+- [ ] Devaragattu: one toll for 2025; reports say two dead, or four.
+- [ ] Festivals and food: replace Wikipedia with books and local accounts, above all for Gangamma Jatara and the north coast.
+
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?
 - [ ] Will women's seats be ready for the 2029 Lok Sabha election?

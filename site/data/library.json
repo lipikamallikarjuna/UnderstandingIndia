@@ -1068,6 +1068,68 @@
    ]
   },
   {
+   "id": "amaravati-capital",
+   "path": "content/polity/concepts/andhra-pradesh/amaravati-capital.md",
+   "theme": "polity",
+   "folder": "concepts/andhra-pradesh",
+   "title": "Amaravati, the capital that took twelve years",
+   "type": "concept",
+   "summary": "Farmers gave up their fields for it, one government dropped it, and in 2026 Parliament wrote it into law.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "capital",
+    "land",
+    "city"
+   ],
+   "related": [
+    "andhra-pradesh-government",
+    "telangana"
+   ],
+   "start": 2014,
+   "end": null,
+   "facts": {
+    "Where": "South bank of the Krishna, near Vijayawada",
+    "Law": "Andhra Pradesh Reorganisation (Amendment) Act, 2026"
+   },
+   "sources": [
+    {
+     "title": "South Matters — Cabinet decisions, 24 December 2026",
+     "url": "https://www.southmatters.com/andhrapradesh/ap-cabinet-data-centres-anakapalli-decisions-december-2026/"
+    },
+    {
+     "title": "Wikipedia — Amaravati",
+     "url": "https://en.wikipedia.org/wiki/Amaravati"
+    },
+    {
+     "title": "SCC Online — The Amendment Act explained (April 2026)",
+     "url": "https://www.scconline.com/blog/post/2026/04/07/amaravati-as-capital-andhra-pradesh-reorganisation-amendment-act-2026-explained/"
+    },
+    {
+     "title": "News on AIR — Parliament passes the Bill (April 2026)",
+     "url": "https://www.newsonair.gov.in/parliament-passes-andhra-pradesh-reorganisation-amendment-bill-2026"
+    },
+    {
+     "title": "Telangana Today — Naidu and Jagan on Amaravati (2026)",
+     "url": "https://telanganatoday.com/andhra-cm-naidu-criticises-jagan-on-amaravati-project"
+    },
+    {
+     "title": "The South First — Second round of land pooling",
+     "url": "https://thesouthfirst.com/andhrapradesh/despite-opposition-andhra-pradesh-government-launches-second-phase-of-amaravati-land-pooling/"
+    }
+   ],
+   "body": "When the state was divided in 2014, Hyderabad went to [[telangana]]. Andhra Pradesh had to build a capital of its own.\n\n| When | What happened |\n|---|---|\n| 2014–15 | The place is chosen. Farmers pool about 33,000 acres; in return they are to get back smaller, developed plots |\n| 2019–20 | The new Chief Minister, **Jagan Mohan Reddy**, wants three capitals: Amaravati, Visakhapatnam and Kurnool. Work stops, and farmers protest |\n| 2021 | The three-capitals law is withdrawn |\n| 2022 | The High Court tells the state to build Amaravati |\n| 2024 | **Chandrababu Naidu** returns, and work starts again |\n| 2–7 April 2026 | Parliament passes a law: \"Amaravati shall be the new capital\". The President agrees |\n\n## The argument\n**For:** the farmers gave their land on a promise. A state needs one settled capital, and a planned city brings work.\n\n**Against:** Jagan says that ₹2 lakh crore is far too much. He would build up the three towns already there, Machilipatnam, Vijayawada and Guntur, for a tenth of the price. His party walked out of the Lok Sabha debate, and says that farmers are pressed to give land. He alleges corruption; Naidu denies it.\n\nA second round began in January 2026, for about 16,700 acres more. Critics say that promises from the first round are still unpaid, and tenants and labourers, who own no land, fear for their work. In December 2026 the state agreed to go on paying yearly rent to the first farmers for ten more years.\n\n## The old Amaravati\nThe name comes from a much older town close by, a seat of the **Satavahana** kings and a great centre of [[buddhism]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-pradesh-government"
+   ]
+  },
+  {
    "id": "ambur-biryani",
    "path": "content/traditions/food/tamil-nadu/ambur-biryani.md",
    "theme": "traditions",
@@ -1221,17 +1283,21 @@
    "type": "state",
    "summary": "Capital: Amaravati. Known for Tirumala–Tirupati, Kuchipudi dance, Kalamkari, the Godavari–Krishna rice deltas.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "region": "South",
    "states": [],
    "tags": [
     "South"
    ],
-   "related": [],
+   "related": [
+    "andhra-pradesh-government",
+    "andhra-food",
+    "amaravati-capital"
+   ],
    "start": 1956,
    "end": null,
    "facts": {
-    "Capital": "Amaravati",
+    "Capital": "[[amaravati-capital|Amaravati]]",
     "Formed": "1 Nov 1956 as Andhra Pradesh (Andhra State from 1 Oct 1953); divided on 2 Jun 2014",
     "Official language(s)": "Telugu",
     "Known for": "Tirumala–Tirupati, Kuchipudi dance, Kalamkari, the Godavari–Krishna rice deltas"
@@ -1250,12 +1316,87 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "The first state created on a linguistic basis: Andhra State was carved out of Madras State in 1953 after Potti Sriramulu died fasting for it. In 2014 its north-western part became [[telangana]].\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
+   "body": "Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.\n\n## How the state was made\nIt was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.\n\nOn **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].\n\n## Government now (as of Jan 2027)\n**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].\n\n## Start here\n- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]\n- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]\n- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]\n- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]\n\n## Still to write\nHistory from the Satavahanas on, the Telugu language, and the state's people; its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.\n",
    "linked_from": [
+    "amaravati-capital",
+    "andhra-clothing",
+    "andhra-festivals",
+    "andhra-food",
+    "andhra-handlooms",
+    "andhra-pradesh-election-2024",
+    "andhra-pradesh-government",
+    "andhra-sankranti",
+    "andhra-sweets",
+    "avakaya",
+    "devaragattu-banni",
+    "godavari-pushkaralu",
+    "kalamkari",
     "krishnadevaraya",
     "navaratri",
+    "ponduru-khadi",
+    "rayalaseema-food",
+    "rottela-panduga",
+    "sirimanotsavam",
+    "tirumala-brahmotsavam",
+    "tirupati-gangamma-jatara",
+    "tirupati-laddu",
     "ugadi",
     "vijayanagara-empire"
+   ]
+  },
+  {
+   "id": "andhra-pradesh-election-2024",
+   "path": "content/polity/elections/andhra-pradesh/andhra-pradesh-election-2024.md",
+   "theme": "polity",
+   "folder": "elections/andhra-pradesh",
+   "title": "Andhra Pradesh Assembly election 2024",
+   "type": "election",
+   "summary": "From 151 seats to 11: voters threw out one giant majority and made another.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "election",
+    "TDP",
+    "YSRCP"
+   ],
+   "related": [
+    "andhra-pradesh-government",
+    "general-election-2024",
+    "nda"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Date": "13 May 2024; counted 4 June",
+    "Turnout": "81.86%"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2024 Andhra Pradesh Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2024_Andhra_Pradesh_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Y. S. Jagan Mohan Reddy",
+     "url": "https://en.wikipedia.org/wiki/Y._S._Jagan_Mohan_Reddy"
+    },
+    {
+     "title": "Wikipedia — Jana Sena Party",
+     "url": "https://en.wikipedia.org/wiki/Jana_Sena_Party"
+    },
+    {
+     "title": "The Hans India — Vote shares compared (November 2026)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/local-polls-verdict-reflects-ysrcps-decline-naidu-1144568"
+    }
+   ],
+   "body": "| Party | Seats fought | Seats won |\n|---|---|---|\n| Telugu Desam (TDP) | 144 | **135** |\n| Jana Sena | 21 | **21** |\n| [[bjp]] | 10 | **8** |\n| *Alliance* | *175* | *164* |\n| YSR Congress | All | **11** |\n\nThe losing side still had nearly 40% of the vote. Our way of voting turns a clear lead into a landslide: see [[how-government-is-layered]].\n\nIn 2019 it was the other way round: the YSR Congress won 151.\n\n## What it was about\n- **Jagan Mohan Reddy** ran on his welfare schemes, strongest in villages and tribal areas.\n- **Chandrababu Naidu** had been jailed for 52 days in 2023 and came out with his party behind him. His side spoke of prices, jobs and development, and of finishing the capital.\n- **Pawan Kalyan** brought the two parties together, and won every seat that he fought.\n\nAfter the vote there was violence between the two big parties, in Palnadu, Anantapur and Tirupati above all.\n\nThe TDP's 16 members in the Lok Sabha also made it a pillar of the Union government: see [[nda]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-pradesh-government"
    ]
   },
   {
@@ -1606,6 +1747,54 @@
     "kerala-festivals",
     "kerala-goddess-festivals",
     "thiruvananthapuram"
+   ]
+  },
+  {
+   "id": "avakaya",
+   "path": "content/traditions/food/andhra-pradesh/avakaya.md",
+   "theme": "traditions",
+   "folder": "food/andhra-pradesh",
+   "title": "Avakaya and the art of pickle",
+   "type": "food",
+   "summary": "Green mango, mustard, chilli and oil: a summer's work that lasts the year.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "pickle",
+    "mango"
+   ],
+   "related": [
+    "andhra-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]",
+    "Main ingredients": "Green mango, mustard powder, red chilli, salt, sesame oil"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Avakaya",
+     "url": "https://en.wikipedia.org/wiki/Avakaya"
+    },
+    {
+     "title": "Wikipedia — Gongura",
+     "url": "https://en.wikipedia.org/wiki/Gongura"
+    },
+    {
+     "title": "Wikipedia — Andhra cuisine",
+     "url": "https://en.wikipedia.org/wiki/Andhra_cuisine"
+    }
+   ],
+   "body": "*Ava* is mustard. *Kaya* is the unripe fruit. In summer, when green mangoes are plentiful, they are cut up, stone and all, and mixed with mustard powder, chilli, salt, fenugreek and sesame oil.\n\nIt began as a way to keep a short season's fruit for the whole year.\n\nEat it with hot rice and plain lentils, *mudda pappu*. Pickle comes back at the end of the meal too, with the curd.\n\n## Two words to know\n- **Uragaya** keeps for months: mango, lime, gongura.\n- **Pachadi** is fresh and soon eaten: tomato, coconut, ginger, cucumber.\n",
+   "linked_from": [
+    "andhra-food",
+    "andhra-pradesh"
    ]
   },
   {
@@ -2421,7 +2610,8 @@
    "linked_from": [
     "bengaluru",
     "karnataka",
-    "karnataka-festivals"
+    "karnataka-festivals",
+    "tirupati-gangamma-jatara"
    ]
   },
   {
@@ -2643,6 +2833,8 @@
     "a-k-antony",
     "aap",
     "aiadmk",
+    "andhra-pradesh",
+    "andhra-pradesh-election-2024",
     "assembly-elections-2026",
     "b-s-yediyurappa",
     "coastal-karnataka-tension",
@@ -2975,6 +3167,55 @@
    ]
   },
   {
+   "id": "tirumala-brahmotsavam",
+   "path": "content/traditions/festivals/andhra-pradesh/tirumala-brahmotsavam.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Brahmotsavam at Tirumala",
+   "type": "festival",
+   "summary": "For nine days the lord of the seven hills comes out to ride.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Vishnu",
+    "temple",
+    "procession"
+   ],
+   "related": [
+    "vishnu",
+    "tirupati-laddu",
+    "andhra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "September or October, nine days",
+    "Where": "Tirumala, Tirupati district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tirumala Brahmotsavam",
+     "url": "https://en.wikipedia.org/wiki/Tirumala_Brahmotsavam"
+    },
+    {
+     "title": "Wikipedia — Venkateswara Temple, Tirumala",
+     "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+    }
+   ],
+   "body": "**Venkateswara**, a form of [[vishnu]], stands on the last of seven hills, which are seen as the seven heads of the serpent Shesha. About 60,000 people climb to him on an ordinary day, and far more at this time. Few temples on earth are richer or more visited. Many pilgrims shave their heads and leave him their hair.\n\nThe festival is named after **Brahma**, who is said to have held the first. A small empty chariot goes ahead for him.\n\nThe stone god does not leave his room. A metal image, **Malayappa**, goes out in his place with two goddesses, morning and evening, through the four streets around the temple.\n\nThe temple will have its own page later. For its famous sweet, and the trouble over it, see [[tirupati-laddu]].\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
+    "tirupati-gangamma-jatara",
+    "tirupati-laddu"
+   ]
+  },
+  {
    "id": "british-raj",
    "path": "content/history/eras/british-raj.md",
    "theme": "history",
@@ -3046,6 +3287,7 @@
    ],
    "body": "The Buddha taught the **Four Noble Truths** (suffering, its cause in craving, its end, and the path to end it) and the **Eightfold Path**. He attained enlightenment at Bodh Gaya and taught first at Sarnath. Emperor [[ashoka]] spread Buddhism across and beyond India; Nalanda was a great Buddhist university until its destruction around 1200 CE.\n\nBuddhism faded in most of India by the medieval period, but revived in 1956 when [[b-r-ambedkar]] and hundreds of thousands of followers converted, rejecting caste. Himalayan Buddhism continues in [[ladakh]], [[sikkim]] and [[arunachal-pradesh]].\n",
    "linked_from": [
+    "amaravati-capital",
     "ashoka",
     "b-r-ambedkar",
     "caste",
@@ -4298,6 +4540,58 @@
     "karnataka-festivals",
     "kerala-festivals",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "andhra-clothing",
+   "path": "content/traditions/textiles-and-clothing/andhra-pradesh/andhra-clothing.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/andhra-pradesh",
+   "title": "Clothing of Andhra Pradesh",
+   "type": "textile-and-clothing",
+   "summary": "The way most of India now ties a saree, the half-saree of girlhood, and a loom in town after town.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "saree"
+   ],
+   "related": [
+    "saree",
+    "kalamkari",
+    "andhra-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sari",
+     "url": "https://en.wikipedia.org/wiki/Sari"
+    },
+    {
+     "title": "Wikipedia — Langa voni",
+     "url": "https://en.wikipedia.org/wiki/Langa_voni"
+    },
+    {
+     "title": "Wikipedia — Kalamkari",
+     "url": "https://en.wikipedia.org/wiki/Kalamkari"
+    }
+   ],
+   "body": "## The saree\nThe commonest way to wear a [[saree]] in India today, pleats in front and the end over the left shoulder, is called **nivi** and comes from Andhra.\n\n## Half-saree\nBetween childhood and marriage a girl wears a **langa voni**: long skirt, blouse, and a light cloth draped across. Families often hold a feast when she first puts one on. Now many keep it for festivals and weddings.\n\n## Cloth by town\n| Cloth | Town | Known for |\n|---|---|---|\n| [[kalamkari]] | Srikalahasti, Pedana | Cloth drawn with a pen or printed with blocks |\n| [[andhra-handlooms|Mangalagiri]] | Near Guntur | Crisp cotton, plain body, gold border |\n| [[andhra-handlooms|Uppada]] | Near Kakinada | Light silk, patterns woven by hand |\n| [[andhra-handlooms|Venkatagiri]] | Tirupati district | Fine cotton once made for queens |\n| [[andhra-handlooms|Dharmavaram]] | Rayalaseema | Heavy wedding silk |\n| [[ponduru-khadi]] | Srikakulam | Very fine hand-spun cotton |\n",
+   "linked_from": [
+    "andhra-handlooms",
+    "andhra-pradesh",
+    "kalamkari",
+    "ponduru-khadi",
+    "saree"
    ]
   },
   {
@@ -6286,6 +6580,53 @@
    ]
   },
   {
+   "id": "tirupati-gangamma-jatara",
+   "path": "content/traditions/festivals/andhra-pradesh/tirupati-gangamma-jatara.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Gangamma Jatara of Tirupati",
+   "type": "festival",
+   "summary": "The goddess hunted a cruel chief in disguise. Her worshippers put on the disguises too.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "goddess",
+    "women",
+    "folk"
+   ],
+   "related": [
+    "andhra-festivals",
+    "tirumala-brahmotsavam",
+    "bengaluru-karaga"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "May, seven days",
+    "Where": "Tirupati"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tirupati Ganga Jatara",
+     "url": "https://en.wikipedia.org/wiki/Tirupati_Ganga_Jatara"
+    },
+    {
+     "title": "The South First — The jatara and its critics (2024)",
+     "url": "https://thesouthfirst.com/andhrapradesh/gangamma-jatara-turns-tirupati-feminine-but-scholars-devotees-feel-shakti-is-sacrificed-at-altar-of-upper-caste-hegemony/"
+    }
+   ],
+   "body": "Long ago, the story goes, a chief named **Palegondulu** ruled Tirupati and attacked women as he pleased. The goddess **Gangamma** was born in a nearby village. When he came for her, he saw who she was and hid. She searched for him in one disguise after another, and at last, dressed as a prince, drew him out and killed him.\n\nFor a week people act this out. Each day has its own costume and body paint. On the last day **men come in sarees**, with jewels and flowers, to pray to her as women.\n\nGangamma is the guardian goddess of the old town, and is called the sister of Venkateswara on the hill.\n\nScholars and some devotees say that a fierce village goddess is being made gentler, and her rites remade in upper-caste style. Others note that a hit film, *Pushpa 2*, brought the sarees new fame.\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "gangubai-hangal",
    "path": "content/people/karnataka/gangubai-hangal.md",
    "theme": "people",
@@ -6366,6 +6707,7 @@
    ],
    "body": "Held in **seven phases from 19 April to 1 June 2024**, counted on 4 June. About 640 million people voted (turnout about 66%).\n\n| Party / alliance | Seats |\n|---|---|\n| [[nda]] | 293 |\n| — [[bjp]] | 240 |\n| — TDP | 16 |\n| — JD(U) | 12 |\n| [[india-bloc]] | 234 |\n| — [[indian-national-congress]] | 99 |\n| — [[samajwadi-party]] | 37 |\n| — [[trinamool-congress]] | 29 |\n| — [[dmk]] | 22 |\n\nMajority mark: 272 of 543. The BJP's losses were heaviest in [[uttar-pradesh]], [[maharashtra]] and [[rajasthan]]. Modi was sworn in on 9 June 2024.\n",
    "linked_from": [
+    "andhra-pradesh-election-2024",
     "election-commission-of-india",
     "india-bloc",
     "nda",
@@ -6414,6 +6756,101 @@
    "body": "Ruled by Portugal for about 450 years until Indian forces took it in 1961 (Operation Vijay); India's smallest state by area.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "konkani"
+   ]
+  },
+  {
+   "id": "andhra-pradesh-government",
+   "path": "content/polity/governments/andhra-pradesh-government.md",
+   "theme": "polity",
+   "folder": "governments",
+   "title": "Government of Andhra Pradesh",
+   "type": "government",
+   "summary": "Chandrababu Naidu's alliance at halfway: a capital settled by law, costly promises and a weak opposition.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "government",
+    "politics"
+   ],
+   "related": [
+    "andhra-pradesh-election-2024",
+    "amaravati-capital",
+    "nda"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Head": "Chief Minister N. Chandrababu Naidu (Telugu Desam Party)",
+    "Since": "12 June 2024",
+    "Front": "[[nda|NDA]]: Telugu Desam, Jana Sena, BJP"
+   },
+   "sources": [
+    {
+     "title": "Matrix News, after The Hindu — The government at its halfway point (December 2026)",
+     "url": "https://web.matrixnews.in/news/kymkailogs36i/andhra-pradesh-nda-government-marks-halfway-point-after-mixed-year"
+    },
+    {
+     "title": "PRS — Andhra Pradesh Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27"
+    },
+    {
+     "title": "The Hans India — The bill for the Super Six",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/super-six-bill-mounts-as-ap-expands-free-travel-farm-education-support-1121009"
+    },
+    {
+     "title": "The Hans India — Naidu on the local polls (November 2026)",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/local-polls-verdict-reflects-ysrcps-decline-naidu-1144568"
+    },
+    {
+     "title": "The South First — Local bodies follow the ruling party (November 2026)",
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-pattern-local-governance-follows-the-ruling-party-from-ysrcp-in-2021-to-nda-alliance-in-2026/"
+    },
+    {
+     "title": "The South First — Polavaram to be ready by May 2027",
+     "url": "https://thesouthfirst.com/andhrapradesh/polavaram-project-to-be-ready-by-may-2027-modi-to-inaugurate-it-in-june-minister-ramanaidu/"
+    },
+    {
+     "title": "South Matters — What the cabinet cleared, 24 December 2026",
+     "url": "https://www.southmatters.com/andhrapradesh/ap-cabinet-data-centres-anakapalli-decisions-december-2026/"
+    },
+    {
+     "title": "ThePrint — The Super Six and its critics",
+     "url": "https://theprint.in/politics/in-2nd-year-of-rule-naidu-sets-welfare-agenda-with-super-six-rollout-vow-amid-fund-strain-ysrcp-barbs/2656842"
+    },
+    {
+     "title": "Wikipedia — Polavaram Project",
+     "url": "https://en.wikipedia.org/wiki/Polavaram_Project"
+    },
+    {
+     "title": "South Asia Network on Dams, Rivers and People — Polavaram in 2025",
+     "url": "https://sandrp.in/2025/12/16/2025-polavaram-project-developments/"
+    },
+    {
+     "title": "The News Minute — Liquor case charge sheet (July 2025)",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-liquor-scam-chargesheet-mentions-jagan-as-recipient-of-kickbacks"
+    },
+    {
+     "title": "Wikipedia — Fourth N. Chandrababu Naidu ministry",
+     "url": "https://en.wikipedia.org/wiki/Fourth_N._Chandrababu_Naidu_ministry"
+    },
+    {
+     "title": "Wikipedia — N. Chandrababu Naidu",
+     "url": "https://en.wikipedia.org/wiki/N._Chandrababu_Naidu"
+    }
+   ],
+   "body": "*As of 1 January 2027.*\n\n## Who governs\nThe [[andhra-pradesh-election-2024|2024 election]] gave the alliance 164 of 175 seats. **Chandrababu Naidu** is Chief Minister for the fourth time. He first held the post in 1995, when the state still included Hyderabad.\n\n- **Pawan Kalyan**, film star and founder of the Jana Sena, is Deputy Chief Minister.\n- **Nara Lokesh**, the Chief Minister's son, has education and technology, and is working president of the party.\n- **Payyavula Keshav** has Finance.\n\n**Y.S. Jagan Mohan Reddy** of the YSR Congress, Chief Minister from 2019 to 2024, leads what is left of the opposition.\n\n## The capital\nIn April 2026 Parliament made **Amaravati** the only capital, by law: see [[amaravati-capital]].\n\n## The promises\nThe alliance won on six promises, the \"Super Six\". What they had cost by the second half of 2026:\n\n| Promise | Figures the government gives |\n|---|---|\n| Aid to farm families | ₹12,111 crore since 2025; 46.86 lakh families |\n| Money to mothers of schoolchildren | ₹9,715 crore; 64.76 lakh students |\n| Free buses for women, from August 2025 | ₹3,267 crore; about 24 lakh women a day |\n| Cooking gas | ₹3,942 crore |\n\nThe opposition says the promises have not been kept. Y.S. Sharmila, who leads the Congress in the state and is Jagan's sister, called them a \"super flop\". One of the six was ₹3,000 a month for jobless young people. We could not confirm that it is being paid.\n\n## Money\n| | |\n|---|---|\n| Size of the state economy (projected, 2026-27) | ₹19.75 lakh crore |\n| Spending, without debt repayment | ₹3.10 lakh crore |\n| Fiscal deficit | 3.8% of the economy |\n\n## Work and investment\nCompanies signed promises worth over ₹9.8 lakh crore at one summit. Of 714 active proposals made before it, work had begun on 303. On 24 December 2026 the cabinet cleared two very large **data centre** sites in Anakapalli district, worth about ₹1.03 lakh crore. In June a new railway zone, based in Visakhapatnam, began work. In August an airport named after the freedom fighter Alluri Sitarama Raju opened.\n\n## Polavaram\nThis dam on the Godavari has been promised for generations. The government now says **May 2027**, after missing earlier dates. In the first stage 35,037 families must move. In December 2026, 12,635 of them were still waiting. About half of all those who will lose their homes to the dam are tribal people.\n\n## Votes and weather\nIn the local elections of autumn 2026 the alliance took nearly everything, as Jagan's party had in 2021. Here councils tend to follow whoever rules the state.\n\nDrought and two cyclones ruined crops in 2026. About 15 people died in the storms.\n\n## In the courts\n- **Liquor.** The police allege a ₹3,500 crore fraud, run on bribes, under the last government. Their papers of 2025 name Jagan as receiving money, but did not list him as an accused. He calls it invented. We found no later ruling.\n- **Skills.** Naidu himself spent 52 days in custody in 2023 over a training scheme. In February 2026 a central agency cleared him.\n- **The temple ghee:** see [[tirupati-laddu]].\n\n## Watch next\nPolavaram in May, the [[godavari-pushkaralu|Godavari festival]] in July, the budget, and the building of Amaravati.\n",
+   "linked_from": [
+    "amaravati-capital",
+    "andhra-pradesh",
+    "andhra-pradesh-election-2024",
+    "godavari-pushkaralu",
+    "nda",
+    "tirupati-laddu"
    ]
   },
   {
@@ -7085,6 +7522,70 @@
    ]
   },
   {
+   "id": "andhra-handlooms",
+   "path": "content/traditions/textiles-and-clothing/andhra-pradesh/andhra-handlooms.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/andhra-pradesh",
+   "title": "Handlooms of Andhra Pradesh",
+   "type": "craft",
+   "summary": "Mangalagiri, Uppada, Venkatagiri and Dharmavaram: four towns and their sarees.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "weaving",
+    "silk",
+    "cotton"
+   ],
+   "related": [
+    "andhra-clothing",
+    "ponduru-khadi",
+    "kanchipuram-silk"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]",
+    "Material": "Cotton, silk, zari"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mangalagiri Sarees and Fabrics",
+     "url": "https://en.wikipedia.org/wiki/Mangalagiri_Sarees_and_Fabrics"
+    },
+    {
+     "title": "Wikipedia — Uppada Jamdani Sari",
+     "url": "https://en.wikipedia.org/wiki/Uppada_Jamdani_Sari"
+    },
+    {
+     "title": "Wikipedia — Venkatagiri Sari",
+     "url": "https://en.wikipedia.org/wiki/Venkatagiri_Sari"
+    },
+    {
+     "title": "Wikipedia — Dharmavaram handloom pattu sarees",
+     "url": "https://en.wikipedia.org/wiki/Dharmavaram_handloom_pattu_sarees_and_paavadas"
+    },
+    {
+     "title": "Wikipedia — List of geographical indications in India",
+     "url": "https://en.wikipedia.org/wiki/List_of_geographical_indications_in_India"
+    },
+    {
+     "title": "PRS — Andhra Pradesh Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27"
+    }
+   ],
+   "body": "- **Mangalagiri.** Cotton with no pattern on the body and a zari border. It is woven on looms set in a pit. Pilgrims to the town's Narasimha temple buy it too.\n- **Uppada.** Light silk with *jamdani* patterns, a skill that came from Bengal. Two or three weavers may take from 10 to 60 days over one saree. About 3,000 looms work in the area.\n- **Venkatagiri.** Fine cotton with zari, first woven in the 1700s for queens and great landlords.\n- **Dharmavaram.** Mulberry silk, for brides.\n\nAll four names are protected by law. That has not always helped: weavers of Venkatagiri said so in 2015.\n\nSince April 2026 the state has given handloom weavers 200 units of free electricity a month.\n",
+   "linked_from": [
+    "andhra-clothing",
+    "andhra-pradesh",
+    "kalamkari"
+   ]
+  },
+  {
    "id": "haryana",
    "path": "content/land-and-people/states/haryana.md",
    "theme": "land-and-people",
@@ -7581,6 +8082,7 @@
    ],
    "body": "India is a **union of states** with parliamentary government at two levels, plus elected local bodies.\n\n| Level | Law-makers | Formal head | Real executive | Examples of what it controls |\n|---|---|---|---|---|\n| **Union** | [[parliament-of-india]]: Lok Sabha (directly elected) + Rajya Sabha (elected by state legislators) | President | Prime Minister + Council of Ministers ([[union-government]]) | Defence, foreign affairs, railways, currency, income tax |\n| **State** | Legislative Assembly (some states also have a Council) | Governor (appointed by the Centre) | Chief Minister + cabinet | Police, land, agriculture, water, health, most school education |\n| **City** | Municipal corporation / council | Mayor | Commissioner + elected council | Roads, drains, waste, property tax |\n| **Village** | Panchayats (village → block → district) | Sarpanch / President | Panchayat bodies | Local works, rural schemes |\n\n**Three lists** (Seventh Schedule of the [[constitution-of-india]]) decide who may make laws on what: the Union List, the State List and the Concurrent List (both; Union law wins in a clash). Local bodies got constitutional status in 1992 (73rd and 74th Amendments), but their real money and power depend on each state.\n\n**Ministers** come in three ranks: Cabinet Ministers, Ministers of State (Independent Charge), and Ministers of State. A council of ministers may not exceed 15% of the lower house (91st Amendment, 2003).\n\n**Reading the news:** 'the government' could mean any of these levels. Bengaluru's water, for example, involves the state of [[karnataka]], the state water board (BWSSB), the city corporations, and interstate tribunals and courts for the Cauvery.\n",
    "linked_from": [
+    "andhra-pradesh-election-2024",
     "constitution-of-india",
     "greater-bengaluru-authority",
     "parliament-of-india",
@@ -7851,6 +8353,7 @@
    ],
    "body": "One batter makes two dishes. Steamed, it becomes a soft white **idli**. Spread on a hot pan, it becomes a **dosa**. Leaving it overnight lets natural yeasts and bacteria raise it, and makes it easier to digest.\n\n## Whose is it?\nBoth Tamil Nadu and [[karnataka]] claim them. What the books show:\n- A word like idli, *iddalige*, appears in a **Kannada** work of about **920 CE**, but that dish was made from black gram alone.\n- The food historian K.T. Achaya noted that the modern method, with rice, long fermenting and steaming, is recorded only after about 1250. He guessed that it came from Indonesia. That is a theory, not a settled fact.\n- For dosa, Achaya pointed to Tamil **Sangam** poems, nearly 2,000 years old. Another historian places its birth in Udupi.\n\nThe Tamil dosa was traditionally soft and thick. The thin, crisp one now eaten everywhere was first made in what is now Karnataka.\n\n## At the table\nWith coconut chutney, [[sambar]], or *milagai podi*, a dry chilli-and-lentil powder mixed with oil.\n",
    "linked_from": [
+    "andhra-food",
     "coimbatore",
     "puttu-and-appam",
     "sambar",
@@ -8497,7 +9000,8 @@
     "malabar-food",
     "malabar-rebellion-1921",
     "mappila-muslims",
-    "muziris"
+    "muziris",
+    "rottela-panduga"
    ]
   },
   {
@@ -8837,6 +9341,7 @@
    ],
    "body": "A bull is let out through a narrow gate, the *vadi vasal*. One person at a time may try to hold its hump with both arms for a set distance or time. No weapon, no rope, and the bull is not killed. Often the bull wins.\n\nThe name comes from *salli* (coins) and *kattu* (a bundle): prize money was once tied to the horns. Sangam poems call it *eru thazhuvuthal*, **embracing the bull**.\n\n## The argument\n- **Those who defend it** say it honours the bull, keeps native breeds such as the Pulikulam and Kangayam alive, and belongs to village life.\n- **Those who oppose it** say the animals are frightened and hurt, and that people die. On one day in January 2025 alone, seven people were killed at events across the state.\n\n## In court and on the beach\n- **2014:** the Supreme Court bans it as cruelty.\n- **January 2017:** huge, mostly peaceful crowds, many of them students, gather at Chennai's Marina beach and across the state. For many it is about Tamil identity as much as bulls. The Assembly changes the law to allow it, with rules.\n- **May 2023:** five Supreme Court judges uphold that law, and with it Karnataka's [[kambala]]. They say the rules must be strictly enforced.\n\n## Who takes part\nThe sport is strongest among certain landholding communities. Dalit villagers near Madurai have complained of being kept out or treated unequally; organisers have denied it. The High Court has told organisers not to announce the caste of a bull's owner, and has said that the state, not private committees, runs the best-known events. That is part of the story too.\n",
    "linked_from": [
+    "andhra-sankranti",
     "pongal",
     "tamil-nadu",
     "tamil-nadu-festivals",
@@ -9617,6 +10122,57 @@
    ]
   },
   {
+   "id": "kalamkari",
+   "path": "content/traditions/textiles-and-clothing/andhra-pradesh/kalamkari.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/andhra-pradesh",
+   "title": "Kalamkari",
+   "type": "craft",
+   "summary": "Gods drawn on cotton with a bamboo pen, and flowers printed for the ships of the world.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "painting",
+    "GI",
+    "dyes"
+   ],
+   "related": [
+    "andhra-clothing",
+    "andhra-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Srikalahasti; Pedana and Machilipatnam",
+    "Material": "Cotton, natural dyes",
+    "GI tag": "Srikalahasti 2005; Machilipatnam 2008"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kalamkari",
+     "url": "https://en.wikipedia.org/wiki/Kalamkari"
+    },
+    {
+     "title": "Wikipedia — Srikalahasti Kalamkari",
+     "url": "https://en.wikipedia.org/wiki/Srikalahasti_Kalamkari"
+    },
+    {
+     "title": "Wikipedia — Machilipatnam Kalamkari",
+     "url": "https://en.wikipedia.org/wiki/Machilipatnam_Kalamkari"
+    }
+   ],
+   "body": "*Kalam* is pen, *kari* is work, both from Persian. There are two kinds.\n\n| | Srikalahasti | Machilipatnam (Pedana) |\n|---|---|---|\n| **How** | Drawn freehand with a bamboo pen | Printed with carved wooden blocks |\n| **What** | Gods and scenes from the epics | Patterns |\n| **For** | Temple hangings, scrolls, chariot banners | Cloth to wear and use |\n\nBoth use only dyes from plants and minerals. The work goes slowly, through many rounds of washing, drawing and dyeing: as many as 23 steps.\n\nThe Srikalahasti craft grew around temples, and goes back to the time of the [[vijayanagara-empire]].\n",
+   "linked_from": [
+    "andhra-clothing",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "kalaripayattu",
    "path": "content/traditions/arts/kerala/kalaripayattu.md",
    "theme": "traditions",
@@ -10096,6 +10652,7 @@
    ],
    "body": "Kanchipuram was the capital of the Pallavas and is still a city of temples and looms.\n\n## What makes it special\nThe body and the border are **woven as separate parts and locked together** on the loom, often in strongly contrasting colours. Two people work side by side, with three shuttles. The *mundhi* (the end that hangs from the shoulder) may be woven apart and joined too; look for the zigzag line. The join is said to be so firm that the cloth may tear before the border comes away.\n\nDesigns are often taken from temples: lines of peaks along the border, birds, leaves, checks.\n\n## What it means\nIt is the wedding saree across much of the south, kept for decades and handed down.\n\n## The weavers\nAbout 5,000 families were at work in 2008. The film *Kanchivaram* (2008) tells of a weaver who cannot afford silk for his own daughter's wedding. Power looms and cheap copies are the pressure now. The GI tag protects the name; it does not by itself raise a weaver's wage.\n\nThe silk often comes from [[karnataka-silk|Karnataka's farms]].\n",
    "linked_from": [
+    "andhra-handlooms",
     "kanchipuram",
     "kasavu-saree",
     "pallava-dynasty",
@@ -11782,6 +12339,7 @@
     "freedom struggle"
    ],
    "related": [
+    "ponduru-khadi",
     "mahatma-gandhi",
     "freedom-struggle",
     "saree"
@@ -11807,6 +12365,7 @@
     "freedom-struggle",
     "kamaladevi-chattopadhyay",
     "mahatma-gandhi",
+    "ponduru-khadi",
     "saree",
     "veshti"
    ]
@@ -13797,6 +14356,7 @@
     "khadi",
     "malabar-rebellion-1921",
     "narayana-guru",
+    "ponduru-khadi",
     "vaikom-satyagraha"
    ]
   },
@@ -13835,6 +14395,7 @@
    ],
    "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n",
    "linked_from": [
+    "andhra-sankranti",
     "bihu",
     "pongal",
     "sankranti-in-karnataka"
@@ -14892,6 +15453,7 @@
     "karnataka-food",
     "m-s-swaminathan",
     "ragi-mudde",
+    "rayalaseema-food",
     "tamil-nadu-food"
    ]
   },
@@ -15973,10 +16535,12 @@
      "url": "https://www.eci.gov.in/"
     }
    ],
-   "body": "The NDA was formed in 1998 under Atal Bihari Vajpayee. It returned to power in 2014 under Narendra Modi, with the [[bjp]] winning a majority on its own in 2014 and 2019. In the [[general-election-2024]] the BJP won 240 seats, short of the 272 needed, so allies became essential — especially the **Telugu Desam Party** (TDP, 16 seats, Andhra Pradesh, led by Chandrababu Naidu) and the **Janata Dal (United)** (12 seats, Bihar, led by Nitish Kumar). Other allies include the Shiv Sena (Eknath Shinde), the NCP (Ajit Pawar), the [[janata-dal-secular]] and the Lok Janshakti Party (Ram Vilas).\n",
+   "body": "The NDA was formed in 1998 under Atal Bihari Vajpayee. It returned to power in 2014 under Narendra Modi, with the [[bjp]] winning a majority on its own in 2014 and 2019. In the [[general-election-2024]] the BJP won 240 seats, short of the 272 needed, so allies became essential — especially the **Telugu Desam Party** (TDP, 16 seats, Andhra Pradesh, led by Chandrababu Naidu; see [[andhra-pradesh-government]]) and the **Janata Dal (United)** (12 seats, Bihar, led by Nitish Kumar). Other allies include the Shiv Sena (Eknath Shinde), the NCP (Ajit Pawar), the [[janata-dal-secular]] and the Lok Janshakti Party (Ram Vilas).\n",
    "linked_from": [
     "aap",
     "aiadmk",
+    "andhra-pradesh-election-2024",
+    "andhra-pradesh-government",
     "bahujan-samaj-party",
     "bjp",
     "cpi-m",
@@ -16037,6 +16601,7 @@
    ],
    "body": "For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka.\n\n## Golu, or kolu\nIn Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.\n\nWomen and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas or lentils), betel leaves and a small gift.\n\n## Three goddesses, three days each\nDurga for strength, Lakshmi for well-being, Saraswati for learning. On the ninth day, books, instruments and tools are placed before the goddess and **not used**. In workshops, lorries and lathes are garlanded: *Ayudha Puja*. The tenth day, *Vijayadashami*, is a good day to begin learning something.\n",
    "linked_from": [
+    "andhra-festivals",
     "durga-puja",
     "mysuru-dasara",
     "tamil-nadu",
@@ -17458,6 +18023,55 @@
    ]
   },
   {
+   "id": "ponduru-khadi",
+   "path": "content/traditions/textiles-and-clothing/andhra-pradesh/ponduru-khadi.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/andhra-pradesh",
+   "title": "Ponduru khadi",
+   "type": "craft",
+   "summary": "Cotton spun so fine by hand that Gandhi sent his son to see how it was done.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "khadi",
+    "GI",
+    "freedom struggle"
+   ],
+   "related": [
+    "khadi",
+    "andhra-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Ponduru, Srikakulam district",
+    "Material": "Hand-spun cotton",
+    "GI tag": "Announced January 2026"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ponduru",
+     "url": "https://en.wikipedia.org/wiki/Ponduru"
+    },
+    {
+     "title": "The Week — Ponduru khadi gets its GI tag (January 2026)",
+     "url": "https://www.theweek.in/wire-updates/business/2026/01/16/andhras-ponduru-khadi-gets-geographical-indication-gi-tag.html"
+    }
+   ],
+   "body": "Both the spinning and the weaving are done by hand, and the thread is very fine.\n\nIn 1942 a freedom fighter, Chowdary Satyanarayana, gave [[mahatma-gandhi]] a dhoti made here. Gandhi was so struck by it that he sent his son **Devdas** to the village to study the work.\n\nFew still know the craft, and in 2011 it was said to be dying out. In January 2026 its name was given legal protection.\n\nSee [[khadi]] for what this cloth meant to the freedom struggle.\n",
+   "linked_from": [
+    "andhra-clothing",
+    "andhra-handlooms",
+    "andhra-pradesh",
+    "khadi"
+   ]
+  },
+  {
    "id": "pongal",
    "path": "content/traditions/festivals/tamil-nadu/pongal.md",
    "theme": "traditions",
@@ -17498,6 +18112,7 @@
    "body": "*Pongal* means \"boiling over\". New rice is cooked with milk and jaggery in a decorated pot, in the open, facing the sun. When it spills over, everyone calls out \"**Pongalo Pongal!**\" The overflow is the point: may there be more than enough.\n\n## The four days\n1. **Bhogi.** The house is cleaned, and old things are thrown out, often on a bonfire.\n2. **Thai Pongal.** The pot, sugarcane, turmeric plants, kolams, thanks to the sun.\n3. **Mattu Pongal.** For cattle: they are washed, their horns painted, and they are garlanded and fed. In some southern districts this is the season of [[jallikattu]].\n4. **Kaanum Pongal.** \"Kaanum\" is about seeing: visits, outings, family.\n\n## How old is it?\nAn inscription of the Chola king Kulottunga I (1070–1122) gives land to a temple for the yearly Pongal. See [[chola-dynasty]].\n\n## Shared by more than one faith\nIt is a Hindu festival in its rites, but its heart is the harvest. Many Tamils of other faiths keep it as a Tamil festival. Others see it as Hindu and do not. Both are true to people's lives.\n\nThe same turn of the sun is [[makar-sankranti]] elsewhere and [[sankranti-in-karnataka|Sankranti]] next door.\n",
    "linked_from": [
     "aadi-perukku",
+    "andhra-sankranti",
     "attukal-pongala",
     "jallikattu",
     "puthandu",
@@ -17697,6 +18312,55 @@
    ]
   },
   {
+   "id": "godavari-pushkaralu",
+   "path": "content/traditions/festivals/andhra-pradesh/godavari-pushkaralu.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Pushkaralu of the Godavari",
+   "type": "festival",
+   "summary": "Once in twelve years the river is at its holiest, and millions come to bathe.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "river",
+    "pilgrimage"
+   ],
+   "related": [
+    "andhra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Every twelfth year; next July 2027",
+    "Where": "The banks of the Godavari"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pushkaram",
+     "url": "https://en.wikipedia.org/wiki/Pushkaram"
+    },
+    {
+     "title": "Wikipedia — Godavari Pushkaram (2015)",
+     "url": "https://en.wikipedia.org/wiki/Godavari_Pushkaram"
+    },
+    {
+     "title": "Deccan Chronicle — Polavaram and the 2027 Pushkaram (December 2026)",
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/polavaram-targeted-for-completion-by-2027-godavari-pushkarams-2017228"
+    }
+   ],
+   "body": "Twelve great rivers each have a turn, one a year. The Godavari's comes when Jupiter enters Leo. People bathe, and remember their dead.\n\nThe last was in July **2015**. On its first morning a crush at a bathing place killed at least 27 pilgrims.\n\nThe next is in **July 2027**. The state wants the Polavaram dam on the same river ready by then: see [[andhra-pradesh-government]].\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
+    "andhra-pradesh-government"
+   ]
+  },
+  {
    "id": "puthandu",
    "path": "content/traditions/festivals/tamil-nadu/puthandu.md",
    "theme": "traditions",
@@ -17863,7 +18527,7 @@
    "start": null,
    "end": null,
    "facts": {
-    "Region": "[[karnataka]], also Andhra Pradesh and Tamil Nadu",
+    "Region": "[[karnataka]], also [[rayalaseema-food|Andhra Pradesh]] and Tamil Nadu",
     "Main ingredients": "Ragi (finger millet) flour, water"
    },
    "sources": [
@@ -17878,7 +18542,8 @@
     "kanaka-dasa",
     "karnataka",
     "karnataka-food",
-    "millets"
+    "millets",
+    "rayalaseema-food"
    ]
   },
   {
@@ -18429,6 +19094,55 @@
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
     "tamil-nadu-communities"
+   ]
+  },
+  {
+   "id": "rottela-panduga",
+   "path": "content/traditions/festivals/andhra-pradesh/rottela-panduga.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Rottela Panduga, the festival of flatbreads",
+   "type": "festival",
+   "summary": "At a Muslim shrine in Nellore, people of every faith stand in a lake and trade bread for a wish.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Islam",
+    "shared faith"
+   ],
+   "related": [
+    "andhra-festivals",
+    "islam-in-india"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Muharram, by the Islamic calendar",
+    "Where": "Bara Shaheed Dargah, Nellore"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rottela Panduga",
+     "url": "https://en.wikipedia.org/wiki/Rottela_Panduga"
+    },
+    {
+     "title": "Incredible India — Rottela Panduga 2026",
+     "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/rottela-panduga-2026"
+    },
+    {
+     "title": "Siasat — The festival where rotis carry prayers",
+     "url": "https://www.siasat.com/rottela-panduga-the-nellore-festival-where-rotis-carry-prayers-3489007/amp/"
+    }
+   ],
+   "body": "Twelve martyrs are buried in the shrine. *Bara Shaheed* means just that. Their day of remembrance falls in the month of Muharram.\n\nPeople wade into the lake beside it and swap **rotis**, flat breads. Each bread stands for a wish: a job, a child, a marriage, good health. You take the bread for the wish you have. If it comes true, you return in another year and give that bread to someone else.\n\nHindus come as well as Muslims. Compare [[velankanni-and-nagore]].\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh"
    ]
   },
   {
@@ -19227,6 +19941,64 @@
    ]
   },
   {
+   "id": "andhra-sankranti",
+   "path": "content/traditions/festivals/andhra-pradesh/andhra-sankranti.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Sankranti in Andhra Pradesh",
+   "type": "festival",
+   "summary": "The big festival: bonfires, rice-flour patterns, thanks to the cattle, and cockfights that no court has stopped.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "harvest",
+    "cockfight"
+   ],
+   "related": [
+    "pongal",
+    "makar-sankranti",
+    "jallikattu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Mid-January, four days",
+    "Where": "[[andhra-pradesh]] and [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Makar Sankranti",
+     "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+    },
+    {
+     "title": "Wikipedia — Bhogi",
+     "url": "https://en.wikipedia.org/wiki/Bhogi"
+    },
+    {
+     "title": "Wikipedia — Cockfighting in India",
+     "url": "https://en.wikipedia.org/wiki/Cockfighting_in_India"
+    },
+    {
+     "title": "NewsMeter — Cockfights held despite the ban (January 2026)",
+     "url": "https://newsmeter.in/regional/andhra-pradesh/sankranti-despite-ban-bloodied-cockfights-held-in-andhra-districts-bettor-walks-away-with-153-cr-bounty-761445"
+    },
+    {
+     "title": "The News Minute — Supreme Court leaves the ban in place (2018)",
+     "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/cockfight-ban-andhra-telangana-stay-sc-upholds-high-court-order-55359"
+    }
+   ],
+   "body": "Telugu people call it simply *Pedda Panduga*, the big festival. Those who work in the cities go home for it.\n\n| Day | What happens |\n|---|---|\n| **Bhogi** | Before dawn, old wood and broken furniture go on a bonfire |\n| **Pedda Panduga** | The main day: new clothes, a feast, prayers |\n| **Kanuma** | Thanks to the farm's cattle |\n| **Mukkanuma** | The last day, for family and friends |\n\nWomen draw **muggulu**, patterns in rice flour, before the door. It is the same turn of the sun as [[pongal]] and [[makar-sankranti]].\n\n## The cockfights\nIn the delta districts birds are set to fight, often with blades, and large sums are bet. The law forbids it. The High Court banned it in 2016, and in 2018 the Supreme Court left the ban in place. Some organisers say that only fights with blades are barred; lawyers and animal groups say that is wrong. It goes on all the same. In January 2026 fights ran into the night under floodlights, with politicians in the crowd, and one man was reported to have won ₹1.53 crore.\n\nOrganisers call it tradition. Animal welfare groups call it cruelty and a crime.\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh"
+   ]
+  },
+  {
    "id": "sankranti-in-karnataka",
    "path": "content/traditions/festivals/karnataka/sankranti-in-karnataka.md",
    "theme": "traditions",
@@ -19401,8 +20173,9 @@
      "url": "https://en.wikipedia.org/wiki/Sari"
     }
    ],
-   "body": "The saree is one of the oldest garments still in daily use. Being unstitched, it was traditionally seen as pure and suitable for ritual. How it is draped says where someone is from: the *nivi* drape of Andhra (now the most common), the nine-yard *nauvari* of Maharashtra, the back-pleated Kodava (Coorg) style, the Bengali drape with keys tied to the *pallu*, and the two-piece *mundum neriyathum* of Kerala.\n\n**What clothing represents.** Weaves carry regional identity (Banarasi, Kanjeevaram, [[mysore-silk]], [[ilkal-saree]], Patola, Muga). Colour often marks the occasion — red and gold for weddings in much of India, white for mourning in many communities, white and gold for Kerala festivals. In the freedom movement, handspun [[khadi]] turned clothing into politics.\n",
+   "body": "The saree is one of the oldest garments still in daily use. Being unstitched, it was traditionally seen as pure and suitable for ritual. How it is draped says where someone is from: the *nivi* drape of [[andhra-clothing|Andhra]] (now the most common), the nine-yard *nauvari* of Maharashtra, the back-pleated Kodava (Coorg) style, the Bengali drape with keys tied to the *pallu*, and the two-piece *mundum neriyathum* of Kerala.\n\n**What clothing represents.** Weaves carry regional identity (Banarasi, Kanjeevaram, [[mysore-silk]], [[ilkal-saree]], Patola, Muga). Colour often marks the occasion — red and gold for weddings in much of India, white for mourning in many communities, white and gold for Kerala festivals. In the freedom movement, handspun [[khadi]] turned clothing into politics.\n",
    "linked_from": [
+    "andhra-clothing",
     "ilkal-saree",
     "kanchipuram-silk",
     "karnataka-clothing",
@@ -20053,6 +20826,52 @@
     "mysore-kingdom",
     "mysore-sandal-soap",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "sirimanotsavam",
+   "path": "content/traditions/festivals/andhra-pradesh/sirimanotsavam.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "Sirimanotsavam of Vizianagaram",
+   "type": "festival",
+   "summary": "A priest swings through the streets on the tip of a tree trunk, for a princess who died of grief.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "goddess",
+    "Uttarandhra"
+   ],
+   "related": [
+    "andhra-festivals",
+    "devaragattu-banni"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "October, the Tuesday after Dasara",
+    "Where": "Vizianagaram"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sirimanothsavam",
+     "url": "https://en.wikipedia.org/wiki/Sirimanothsavam"
+    },
+    {
+     "title": "Incredible India — Pydithalli Ammavari Jatara",
+     "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/pydithalli-ammavari-jatara"
+    }
+   ],
+   "body": "In **1757** the kings of Vizianagaram and Bobbili went to war. The king of Vizianagaram was killed. Legend says that his sister **Pydithalli** had begged him not to fight, and died of sorrow. Her image was found in a lake, and she became the town's goddess.\n\nA *sirimanu* is a long, thin trunk, about 60 feet. The priest is said to learn in a dream where the tree stands, and the owner must agree to give it. Mounted on a cart, it rises high in the air with the priest seated at its tip. It goes three times between the fort and the temple, and he blesses the crowd below.\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
+    "devaragattu-banni"
    ]
   },
   {
@@ -20800,6 +21619,63 @@
     "chidambaram",
     "tamil-nadu",
     "tamil-nadu-crafts"
+   ]
+  },
+  {
+   "id": "andhra-sweets",
+   "path": "content/traditions/food/andhra-pradesh/andhra-sweets.md",
+   "theme": "traditions",
+   "folder": "food/andhra-pradesh",
+   "title": "Sweets of Andhra Pradesh",
+   "type": "food",
+   "summary": "Sugar wrapped in paper made of rice, and other small towns' claims to fame.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "sweets",
+    "GI"
+   ],
+   "related": [
+    "andhra-food",
+    "tirupati-laddu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pootharekulu",
+     "url": "https://en.wikipedia.org/wiki/Pootharekulu"
+    },
+    {
+     "title": "Wikipedia — Kakinada Khaja",
+     "url": "https://en.wikipedia.org/wiki/Kakinada_Khaja"
+    },
+    {
+     "title": "Wikipedia — Bandar laddu",
+     "url": "https://en.wikipedia.org/wiki/Bandar_laddu"
+    },
+    {
+     "title": "Wikipedia — Banganapalle (mango)",
+     "url": "https://en.wikipedia.org/wiki/Banganapalle_(mango)"
+    },
+    {
+     "title": "Wikipedia — List of geographical indications in India",
+     "url": "https://en.wikipedia.org/wiki/List_of_geographical_indications_in_India"
+    }
+   ],
+   "body": "| Sweet | Town | What it is |\n|---|---|---|\n| **Pootharekulu** | Atreyapuram, in the Godavari delta | Sheets of rice starch as thin as paper, folded round sugar, ghee and nuts. About 400 families live by it. It now has a protected name |\n| **Kaja** | Kakinada | A crisp hollow roll full of syrup, sold by **Kotaiah**'s shop since 1891. Tapeswaram makes a flat, layered one |\n| **Bandar laddu** | Machilipatnam, once called Bandar | Gram flour, jaggery and ghee |\n| **Bobbatlu** | Everywhere, at festivals | Flat bread filled with sweet lentils |\n| [[tirupati-laddu]] | Tirumala | The best-known sweet of all |\n\n## And a mango\nThe **Banganapalle**, yellow and smooth, is the state fruit. It is named after a town in Nandyal district and has been a protected name since 2017.\n",
+   "linked_from": [
+    "andhra-food",
+    "andhra-pradesh",
+    "tirupati-laddu"
    ]
   },
   {
@@ -21808,6 +22684,7 @@
    ],
    "body": "India's youngest state, formed after a decades-long movement. Hyderabad was the capital of the Nizam's princely state until 1948.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "amaravati-capital",
     "andhra-pradesh",
     "indian-national-congress",
     "krishnadevaraya",
@@ -22776,6 +23653,65 @@
    ]
   },
   {
+   "id": "andhra-festivals",
+   "path": "content/traditions/festivals/andhra-pradesh/andhra-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "The festival year in Andhra Pradesh",
+   "type": "festival",
+   "summary": "Harvest bonfires, a goddess who disguised herself, wishes made on flatbread, and a river that is holy once in twelve years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview"
+   ],
+   "related": [
+    "andhra-sankranti",
+    "ugadi",
+    "tirumala-brahmotsavam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year",
+    "Where": "[[andhra-pradesh]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ugadi",
+     "url": "https://en.wikipedia.org/wiki/Ugadi"
+    },
+    {
+     "title": "Wikipedia — Atla Tadde",
+     "url": "https://en.wikipedia.org/wiki/Atla_Tadde"
+    },
+    {
+     "title": "Wikipedia — Kanaka Durga Temple",
+     "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple"
+    },
+    {
+     "title": "Wikipedia — Golu (festival)",
+     "url": "https://en.wikipedia.org/wiki/Golu_(festival)"
+    }
+   ],
+   "body": "| When | Festival | What it is |\n|---|---|---|\n| January | [[andhra-sankranti|Sankranti]] | The biggest family festival: four days of fire, patterns and cattle |\n| March or April | [[ugadi]] | Telugu new year, and a chutney of six tastes |\n| May | [[tirupati-gangamma-jatara]] | Men dress as women for the goddess |\n| In Muharram | [[rottela-panduga]], Nellore | People swap flatbreads and wishes in a lake |\n| September or October | [[tirumala-brahmotsavam]] | Nine days of processions on the hill |\n| Dasara | **Kanaka Durga**, Vijayawada | Crowds climb the hill above the Krishna and bathe in the river |\n| Dasara night | [[devaragattu-banni]] | A stick fight for the god's image |\n| October | [[sirimanotsavam]], Vizianagaram | A priest rides the tip of a 60-foot pole |\n| After the October full moon | **Atla Tadde** | Women fast for their husbands, or for a good one to come, and eat small pancakes |\n\nEvery twelfth year comes the [[godavari-pushkaralu|Pushkaram]] of the Godavari, next in **2027**.\n\nSome families put out steps of dolls at Sankranti, and not only at [[navaratri]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "devaragattu-banni",
+    "godavari-pushkaralu",
+    "rottela-panduga",
+    "sirimanotsavam",
+    "tirumala-brahmotsavam",
+    "tirupati-gangamma-jatara",
+    "ugadi"
+   ]
+  },
+  {
    "id": "kerala-festivals",
    "path": "content/traditions/festivals/kerala/kerala-festivals.md",
    "theme": "traditions",
@@ -23224,6 +24160,68 @@
    ]
   },
   {
+   "id": "andhra-food",
+   "path": "content/traditions/food/andhra-pradesh/andhra-food.md",
+   "theme": "traditions",
+   "folder": "food/andhra-pradesh",
+   "title": "The food of Andhra Pradesh",
+   "type": "food",
+   "summary": "Rice, red chilli, sour leaves and pickle, and three regions that cook quite differently.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "overview",
+    "rice",
+    "chilli"
+   ],
+   "related": [
+    "avakaya",
+    "rayalaseema-food",
+    "andhra-sweets",
+    "tirupati-laddu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[andhra-pradesh]]",
+    "Main ingredients": "Rice, lentils, red chilli, tamarind, gongura"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra cuisine",
+     "url": "https://en.wikipedia.org/wiki/Andhra_cuisine"
+    },
+    {
+     "title": "Wikipedia — Pesarattu",
+     "url": "https://en.wikipedia.org/wiki/Pesarattu"
+    },
+    {
+     "title": "Wikipedia — Gongura",
+     "url": "https://en.wikipedia.org/wiki/Gongura"
+    },
+    {
+     "title": "Wikipedia — Guntur chilli",
+     "url": "https://en.wikipedia.org/wiki/Guntur_chilli"
+    },
+    {
+     "title": "Wikipedia — Bamboo chicken",
+     "url": "https://en.wikipedia.org/wiki/Bamboo_chicken"
+    }
+   ],
+   "body": "Andhra Pradesh leads India in growing both **rice** and **red chilli**, and the plate shows it. Food here is hot, and it is sour too: from tamarind, green mango and **gongura**, a red-stemmed leaf that grows sharper as the summer grows hotter.\n\n## A meal\nRice comes first, and everything else is for the rice.\n- **Pappu**, lentils cooked soft, often with greens, tomato or mango\n- **Kura**, a vegetable or meat curry\n- **Pachadi**, a fresh chutney\n- **Pulusu**, a sour stew, and a thin peppery *charu*\n- **Curd** to end, and to cool the tongue\n\nThe simplest favourite is plain lentils with mango pickle: see [[avakaya]].\n\n## Three regions\n| Region | The taste | Try |\n|---|---|---|\n| **Coastal deltas** | The hottest, above all around Guntur | Fish and prawns, gongura with mutton, horse-gram soup (*ulava charu*) |\n| **North coast** (Uttarandhra) | Sweeter | *Bellam pappu*, lentils with jaggery |\n| **Rayalaseema**, the dry south | Millet, chilli and meat | [[rayalaseema-food|Ragi balls with country chicken]] |\n\nIn the hills of Araku, tribal cooks seal chicken in green **bamboo** and roast it over a fire, with no oil.\n\n## Breakfast\n**Pesarattu** is a thin pancake of whole green gram, eaten with ginger chutney. Filled with *upma*, it becomes a full meal. Compare [[idli-dosa]].\n\nSweets have a page of their own: [[andhra-sweets]].\n",
+   "linked_from": [
+    "andhra-pradesh",
+    "andhra-sweets",
+    "avakaya",
+    "rayalaseema-food"
+   ]
+  },
+  {
    "id": "kerala-food",
    "path": "content/traditions/food/kerala/kerala-food.md",
    "theme": "traditions",
@@ -23280,6 +24278,52 @@
     "portuguese-in-kerala",
     "puttu-and-appam",
     "syrian-christian-food"
+   ]
+  },
+  {
+   "id": "rayalaseema-food",
+   "path": "content/traditions/food/andhra-pradesh/rayalaseema-food.md",
+   "theme": "traditions",
+   "folder": "food/andhra-pradesh",
+   "title": "The food of Rayalaseema",
+   "type": "food",
+   "summary": "Ragi balls, chilli and country chicken, from the driest part of the state.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "ragi",
+    "Rayalaseema"
+   ],
+   "related": [
+    "andhra-food",
+    "ragi-mudde",
+    "millets"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Rayalaseema, the south-west of the state",
+    "Main ingredients": "Ragi, rice, groundnut, chilli, meat"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Andhra cuisine",
+     "url": "https://en.wikipedia.org/wiki/Andhra_cuisine"
+    },
+    {
+     "title": "Wikipedia — Ragi mudde",
+     "url": "https://en.wikipedia.org/wiki/Ragi_mudde"
+    }
+   ],
+   "body": "Little rain falls here, and ragi, a hardy millet, has long stood beside rice.\n\n**Ragi sangati** is ragi flour cooked with rice and rolled into a soft ball. You break off a piece, dip it and swallow it. It goes with lentils, chutney or a hot stew of **country chicken** (*natu kodi pulusu*). Across the border in Karnataka it is [[ragi-mudde]].\n\nChilli goes into nearly everything.\n\nThere are sweets for feast days: **ariselu**, fried cakes of rice and jaggery, and *pakam undalu*, balls of rice flour, groundnut and jaggery.\n",
+   "linked_from": [
+    "andhra-food",
+    "andhra-pradesh"
    ]
   },
   {
@@ -24624,6 +25668,56 @@
    ]
   },
   {
+   "id": "devaragattu-banni",
+   "path": "content/traditions/festivals/andhra-pradesh/devaragattu-banni.md",
+   "theme": "traditions",
+   "folder": "festivals/andhra-pradesh",
+   "title": "The stick fight of Devaragattu",
+   "type": "festival",
+   "summary": "On Dasara night villages fight with staves for the images of Shiva and his bride. People are hurt every year, and some have died.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "Shiva",
+    "danger"
+   ],
+   "related": [
+    "andhra-festivals",
+    "sirimanotsavam"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Night of Dasara",
+    "Where": "Devaragattu, Kurnool district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Devaragutta Dasara festival",
+     "url": "https://en.wikipedia.org/wiki/Devaragutta_Dasara_festival"
+    },
+    {
+     "title": "Telangana Today — One killed, over 100 injured (October 2026)",
+     "url": "https://telanganatoday.com/one-killed-over-100-injured-in-devaragattu-dussehra-stick-fight-in-kurnool"
+    },
+    {
+     "title": "Outlook — Two dead, 90 injured (October 2025)",
+     "url": "https://www.outlookindia.com/national/two-dead-90-injured-in-devaragattu-banni-festival-stick-fight-in-kurnool"
+    }
+   ],
+   "body": "The temple of **Mala Malleswara** stands on a hill. Shiva is said to have beaten to death two demons here, Mani and Mallasura. Dying, they asked for a human life each year. He refused, and gave them a handful of blood. A priest still offers a little of his own.\n\nOn Dasara night the god and goddess are married at midnight, and their images are carried down the hill. Men from several villages form two sides, the god's and the demons', and fight with long bamboo staves to win them.\n\nInjuries come every year. In 2025 at least two people died; in October 2026 one died and over a hundred were hurt. The police forbid the fight every year. In 2026 more than a thousand of them were there, and it went ahead. Villagers say it is their tradition, and take a wound as a good sign.\n",
+   "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
+    "sirimanotsavam"
+   ]
+  },
+  {
    "id": "thoothukudi-2018",
    "path": "content/history/events/tamil-nadu/thoothukudi-2018.md",
    "theme": "history",
@@ -24685,6 +25779,66 @@
    "linked_from": [
     "tamil-nadu",
     "thoothukudi"
+   ]
+  },
+  {
+   "id": "tirupati-laddu",
+   "path": "content/traditions/food/andhra-pradesh/tirupati-laddu.md",
+   "theme": "traditions",
+   "folder": "food/andhra-pradesh",
+   "title": "The Tirupati laddu",
+   "type": "food",
+   "summary": "A temple sweet three hundred years old, and a scandal over the ghee in it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Andhra Pradesh",
+    "temple",
+    "sweets",
+    "court case"
+   ],
+   "related": [
+    "andhra-sweets",
+    "tirumala-brahmotsavam",
+    "andhra-pradesh-government"
+   ],
+   "start": 1715,
+   "end": null,
+   "facts": {
+    "Region": "Tirumala, [[andhra-pradesh]]",
+    "Main ingredients": "Gram flour, sugar, ghee, cashew, raisins, cardamom",
+    "First offered": "2 August 1715, by tradition",
+    "GI tag": 2009
+   },
+   "sources": [
+    {
+     "title": "Telangana Today — Temple staff and ghee suppliers named",
+     "url": "https://telanganatoday.com/tirupati-laddu-case-chargesheet-names-ttd-staff-ghee-suppliers"
+    },
+    {
+     "title": "Wikipedia — Tirupati Laddu",
+     "url": "https://en.wikipedia.org/wiki/Tirupati_Laddu"
+    },
+    {
+     "title": "Deccan Herald — Charge sheet names 36 (January 2026)",
+     "url": "https://www.deccanherald.com/india/andhra-pradesh/tirumala-laddu-row-cbi-led-sit-concludes-probe-submits-charge-sheet-in-adulteration-case-36-accused-named-3872519"
+    },
+    {
+     "title": "The Wire — Supreme Court on the second inquiry; no animal fat found (February 2026)",
+     "url": "https://thewire.in/law/sc-clears-administrative-probe-into-tirumala-laddu-adulteration-sit-rules-out-animal-fat"
+    }
+   ],
+   "body": "Pilgrims to the temple of Venkateswara at Tirumala bring home one thing for everyone: a laddu. It is *prasadam*, food first offered to the god.\n\nMore than 600 people make it in the temple's own kitchen. Each day they use about ten tonnes of gram flour and ten of sugar.\n\n## The ghee\nIn **September 2024** Chief Minister Chandrababu Naidu said that under the government before his, the ghee had contained beef and pig fat. Devotees were shaken. **Y.S. Jagan Mohan Reddy**, the former Chief Minister, called it false. The Supreme Court asked why it had been said in public without firm proof, and set up a special team led by the CBI.\n\nIn **January 2026** the team charged **36 people**, among them suppliers and temple staff. It said that for five years, from 2019 to 2024, the temple had been sold false ghee worth over ₹230 crore, made from **vegetable oil**. It did not find that beef or pig fat had been used, though some laboratory reports are said to have shown slight traces of animal fat.\n\nEach side claims to be proved right. Jagan's party points to the finding on animal fat. The government points to the fraud. The case is for the courts to decide.\n",
+   "linked_from": [
+    "andhra-food",
+    "andhra-pradesh",
+    "andhra-pradesh-government",
+    "andhra-sweets",
+    "tirumala-brahmotsavam"
    ]
   },
   {
@@ -26167,6 +27321,7 @@
    ],
    "related": [
     "karnataka-festivals",
+    "andhra-festivals",
     "sankranti-in-karnataka"
    ],
    "start": null,
@@ -26183,6 +27338,8 @@
    ],
    "body": "The name comes from *yuga* + *adi*, 'beginning of an age'. Families eat **bevu-bella** (neem and jaggery) — and in Andhra/Telangana a *pachadi* of six tastes — as a reminder that the coming year will bring both bitter and sweet. The *panchanga* (almanac) for the year is read aloud.\n",
    "linked_from": [
+    "andhra-festivals",
+    "andhra-pradesh",
     "karnataka-festivals",
     "puthandu",
     "sankranti-in-karnataka"
@@ -26873,6 +28030,7 @@
    "body": "## Velankanni\nThe shrine of **Our Lady of Good Health** began as a small chapel, by tradition after three events: a vision seen by a shepherd boy, the healing of a disabled buttermilk seller, and Portuguese sailors saved from a storm. Mary stands here in a **saree**. Some pilgrims walk for days, and the festival opens with the hoisting of a flag, much as at a Hindu temple. Millions come, by no means all of them Christian.\n\n## Nagore\nA short way north is the 16th-century dargah of the Sufi saint **Shahul Hamid**. By tradition he cured the king of Thanjavur, who gave land in thanks; a later Hindu king, Pratap Singh, built the tallest of its five minarets. Hindus are a large part of the crowd at the fourteen-day *kanduri*, which marks the saint's death.\n\n## 26 December 2004\nThe Indian Ocean **tsunami** struck this coast while pilgrims were at Mass. The water did not enter the shrine, but it swept away hundreds of people on the beach and in the streets around it.\n\n## Why it is here\nNot all sharing is grand. A family with a sick child goes where help has been found before. See [[christianity-in-india]].\n",
    "linked_from": [
     "kerala-christian-shrines",
+    "rottela-panduga",
     "tamil-fishing-coast",
     "tamil-nadu",
     "tamil-nadu-festivals",
@@ -27121,6 +28279,7 @@
     "carnatic-music",
     "hampi",
     "hoysala-kingdom",
+    "kalamkari",
     "karnataka",
     "karnataka-history",
     "keladi-nayakas",
@@ -27369,6 +28528,7 @@
     "shiva",
     "srirangam",
     "tamil-nadu-sacred-places",
+    "tirumala-brahmotsavam",
     "travancore",
     "udupi-cuisine",
     "udupi-krishna-matha"

@@ -8,7 +8,7 @@ tags: [Karnataka, millet]
 related: [millets, karnataka-food, jolada-rotti-oota]
 states: [karnataka]
 facts:
-  Region: [[karnataka]], also Andhra Pradesh and Tamil Nadu
+  Region: [[karnataka]], also [[rayalaseema-food|Andhra Pradesh]] and Tamil Nadu
   Main ingredients: Ragi (finger millet) flour, water
 sources:
   - Wikipedia — Ragi mudde — https://en.wikipedia.org/wiki/Ragi_mudde

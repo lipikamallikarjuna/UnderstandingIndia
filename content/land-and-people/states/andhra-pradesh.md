@@ -3,13 +3,13 @@ title: Andhra Pradesh
 type: state
 summary: Capital: Amaravati. Known for Tirumala–Tirupati, Kuchipudi dance, Kalamkari, the Godavari–Krishna rice deltas.
 status: secondary
-updated: 2026-12-18
+updated: 2027-01-01
 region: South
 start: 1956
 tags: [South]
-related: []
+related: [andhra-pradesh-government, andhra-food, amaravati-capital]
 facts:
-  Capital: Amaravati
+  Capital: [[amaravati-capital|Amaravati]]
   Formed: 1 Nov 1956 as Andhra Pradesh (Andhra State from 1 Oct 1953); divided on 2 Jun 2014
   Official language(s): Telugu
   Known for: Tirumala–Tirupati, Kuchipudi dance, Kalamkari, the Godavari–Krishna rice deltas
@@ -19,18 +19,21 @@ sources:
   - Ministry of Home Affairs — Zonal Councils (basis for the regions used here) — https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council
 ---
 
-The first state created on a linguistic basis: Andhra State was carved out of Madras State in 1953 after Potti Sriramulu died fasting for it. In 2014 its north-western part became [[telangana]].
+Two great rivers, the Godavari and the Krishna, reach the sea here through wide green rice deltas. Inland to the south lies **Rayalaseema**, dry and rocky. To the north are the hills of the Eastern Ghats. The language is **Telugu**.
 
-## Explore this state
-Each heading below will become its own set of entries over time.
+## How the state was made
+It was the first state made for a language. **Andhra State** was cut from Madras State in 1953, after **Potti Sriramulu** fasted to death for it. In 1956 it was joined with the Telugu part of Hyderabad and became Andhra Pradesh.
 
-- **Languages and people**
-- **Food**
-- **Festivals**
-- **Clothing, textiles and crafts**
-- **Music, dance and theatre**
-- **Faith and sacred places**
-- **History** — kingdoms, invasions, resistance, freedom fighters
-- **People** — thinkers, poets, leaders
-- **Economy and cities**
-- **Politics today**
+On **2 June 2014** it was divided again, and [[telangana]] took Hyderabad. What remained had to find a new capital: see [[amaravati-capital]].
+
+## Government now (as of Jan 2027)
+**N. Chandrababu Naidu** of the Telugu Desam has been Chief Minister since 12 June 2024, with the Jana Sena and the [[bjp]]. See [[andhra-pradesh-government]].
+
+## Start here
+- **Food:** [[andhra-food|three regions, three kitchens]], [[avakaya]], [[rayalaseema-food]], [[andhra-sweets]], [[tirupati-laddu]]
+- **Clothing:** [[andhra-clothing|what people wear]], [[kalamkari]], [[andhra-handlooms]], [[ponduru-khadi]]
+- **Festivals:** [[andhra-festivals|the festival year]], [[andhra-sankranti]], [[ugadi]], [[tirumala-brahmotsavam]], [[tirupati-gangamma-jatara]], [[sirimanotsavam]], [[devaragattu-banni]], [[rottela-panduga]], [[godavari-pushkaralu]]
+- **Politics:** [[andhra-pradesh-government|the government now]], [[andhra-pradesh-election-2024]], [[amaravati-capital]]
+
+## Still to write
+History from the Satavahanas on, the Telugu language, and the state's people; its parties, leaders, industries and cities; Tirumala and other sacred places, communities, Kuchipudi and the crafts.

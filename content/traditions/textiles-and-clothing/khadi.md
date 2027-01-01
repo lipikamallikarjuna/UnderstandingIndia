@@ -6,7 +6,7 @@ status: secondary
 updated: 2026-12-18
 start: 1920
 tags: [swadeshi, freedom struggle]
-related: [mahatma-gandhi, freedom-struggle, saree]
+related: [ponduru-khadi, mahatma-gandhi, freedom-struggle, saree]
 facts:
   Region: All of India
   Material: Hand-spun cotton, silk or wool

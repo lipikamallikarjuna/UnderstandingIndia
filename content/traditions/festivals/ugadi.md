@@ -5,7 +5,7 @@ summary: New Year's Day in Karnataka, Andhra Pradesh and Telangana, celebrated w
 status: secondary
 updated: 2026-12-30
 tags: [festival, new year]
-related: [karnataka-festivals, sankranti-in-karnataka]
+related: [karnataka-festivals, andhra-festivals, sankranti-in-karnataka]
 states: [karnataka, andhra-pradesh, telangana]
 facts:
   When: Chaitra Shukla Pratipada — March or April
