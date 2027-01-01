@@ -19,9 +19,9 @@ sources:
   - Wikipedia — Suresh Gopi — https://en.wikipedia.org/wiki/Suresh_Gopi
 ---
 
-The **Vadakkunnathan** temple stands on a low hill. A wide green surrounds it, and the town goes round the green. **Sakthan Thampuran**, a ruler of Cochin about 1800, laid it out so and began the [[thrissur-pooram]].
+The **[[vadakkunnathan-temple|Vadakkunnathan]]** temple stands on a low hill. A wide green surrounds it, and the town goes round the green. **Sakthan Thampuran**, a ruler of Cochin about 1800, laid it out so and began the [[thrissur-pooram]].
 
-It is called the cultural capital. The state academies of literature, of music and drama, and of art are here. Kerala Kalamandalam, the school of Kathakali, is in the district.
+It is called the cultural capital. The state academies of literature, of music and drama, and of art are here. Kerala Kalamandalam, the school of [[kathakali|Kathakali]], is in the district.
 
 It is also a money town. South Indian Bank, CSB Bank and Dhanlaxmi Bank have their head offices here. Kalyan Jewellers began with one shop in 1993 and had more than 500 by 2026.
 

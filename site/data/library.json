@@ -917,6 +917,7 @@
    "linked_from": [
     "kerala",
     "kerala-coir",
+    "kerala-crafts",
     "kerala-tourism",
     "palakkad"
    ]
@@ -1643,6 +1644,7 @@
    ],
    "body": "Ayurveda ('knowledge of life') sees health as a balance of three **doshas** — *vata*, *pitta* and *kapha* — and stresses diet, daily routine, herbs and prevention. The *Charaka Samhita* focuses on internal medicine; the *Sushruta Samhita* describes surgery, including early techniques of nose reconstruction.\n\nToday it is regulated by the **Ministry of AYUSH** (set up in 2014). Its scientific evidence base is uneven: some herbs and practices have been studied, many have not, and there have been safety concerns about heavy metals in some preparations.\n",
    "linked_from": [
+    "ezhavas",
     "sanskrit"
    ]
   },
@@ -1692,6 +1694,8 @@
     "dakshayani-velayudhan",
     "k-r-narayanan",
     "kerala",
+    "kerala-communities",
+    "kerala-dalits",
     "kerala-renaissance",
     "narayana-guru"
    ]
@@ -2590,6 +2594,7 @@
     "carnatic-music",
     "chidambaram",
     "margazhi",
+    "mohiniyattam",
     "muthulakshmi-reddy",
     "saundatti-yellamma",
     "t-balasaraswati",
@@ -3313,6 +3318,7 @@
     "ilaiyaraaja",
     "k-j-yesudas",
     "karnataka",
+    "kerala-temple-drums",
     "m-s-subbulakshmi",
     "margazhi",
     "purandara-dasa",
@@ -3451,6 +3457,8 @@
     "kanaka-dasa",
     "karnataka-caste-survey",
     "karnataka-communities",
+    "kerala-communities",
+    "kerala-dalits",
     "kerala-renaissance",
     "kilvenmani-1968",
     "reservation",
@@ -4150,6 +4158,66 @@
    ]
   },
   {
+   "id": "kerala-christian-shrines",
+   "path": "content/traditions/faith/kerala/kerala-christian-shrines.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Christian shrines of Keralam",
+   "type": "sacred-place",
+   "summary": "A hill where St Thomas is said to have prayed, and the tombs of two saints born here.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "church",
+    "pilgrimage",
+    "saints"
+   ],
+   "related": [
+    "christianity-in-india",
+    "saint-thomas-christians",
+    "syrian-christian-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Central [[kerala|Keralam]]",
+    "Tradition": "Catholic, Orthodox, Jacobite, Mar Thoma"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Malayattoor",
+     "url": "https://en.wikipedia.org/wiki/Malayattoor"
+    },
+    {
+     "title": "Wikipedia — Saint Alphonsa",
+     "url": "https://en.wikipedia.org/wiki/Saint_Alphonsa"
+    },
+    {
+     "title": "Wikipedia — Geevarghese Gregorios of Parumala",
+     "url": "https://en.wikipedia.org/wiki/Geevarghese_Gregorios_of_Parumala"
+    },
+    {
+     "title": "Wikipedia — Manarcad",
+     "url": "https://en.wikipedia.org/wiki/Manarcad"
+    },
+    {
+     "title": "Wikipedia — Maramon Convention",
+     "url": "https://en.wikipedia.org/wiki/Maramon_Convention"
+    }
+   ],
+   "body": "| Place | What draws people |\n|---|---|\n| **Malayattoor** | A church on a hill 609 metres high, where **St Thomas** is believed to have prayed. Pilgrims are shown his footprints in the rock |\n| **Bharananganam** | The tomb of **St Alphonsa** (1910–46), a teacher and nun who was ill for much of her life. In 2008 she became the first Indian woman declared a saint by the Catholic Church |\n| **Parumala** | The tomb of Bishop **Gregorios**, made a saint by the Orthodox church here in 1947 |\n| **Manarcad** | An eight-day fast for Mary, 1 to 8 September, with a very large procession |\n| **Maramon** | Every year the Mar Thoma church holds a great meeting on the sands of the Pampa river |\n\nSee [[velankanni-and-nagore]] for the coast next door, and [[saint-thomas-christians]] for the story behind them.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-sacred-places",
+    "saint-thomas-christians"
+   ]
+  },
+  {
    "id": "christianity-in-india",
    "path": "content/traditions/faith/christianity-in-india.md",
    "theme": "traditions",
@@ -4185,8 +4253,11 @@
    "linked_from": [
     "christmas-in-india",
     "coastal-karnataka-tension",
+    "kerala-christian-shrines",
+    "kerala-sacred-places",
     "muziris",
     "portuguese-in-kerala",
+    "saint-thomas-christians",
     "syrian-christian-food",
     "velankanni-and-nagore"
    ]
@@ -4271,6 +4342,7 @@
    ],
    "body": "The yard at [[kochi]] belongs to the Union government. Its most famous ship is **INS Vikrant**, the first aircraft carrier designed and built in India, which joined the Navy on 2 September 2022: see [[indian-navy]].\n\nIt also builds tankers and supply ships, and sells to Europe. It made the quiet electric boats of the **Kochi Water Metro**. In September 2026 it began work on battery-powered harbour tugs for a foreign buyer.\n",
    "linked_from": [
+    "beypore-uru",
     "kerala",
     "kerala-economy",
     "kochi"
@@ -4431,6 +4503,7 @@
    "linked_from": [
     "alappuzha",
     "kerala",
+    "kerala-crafts",
     "kerala-economy"
    ]
   },
@@ -4588,6 +4661,64 @@
    "linked_from": [
     "bidriware",
     "karnataka"
+   ]
+  },
+  {
+   "id": "kerala-crafts",
+   "path": "content/traditions/crafts/kerala/kerala-crafts.md",
+   "theme": "traditions",
+   "folder": "crafts/kerala",
+   "title": "Crafts of Keralam",
+   "type": "craft",
+   "summary": "A mirror of metal, ships of teak, mats that shine, and walls painted in five colours.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "handmade"
+   ],
+   "related": [
+    "aranmula-mirror",
+    "kerala-murals",
+    "kerala-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Aranmula kannadi",
+     "url": "https://en.wikipedia.org/wiki/Aranmula_kannadi"
+    },
+    {
+     "title": "Wikipedia — Uru (boat)",
+     "url": "https://en.wikipedia.org/wiki/Uru_(boat)"
+    },
+    {
+     "title": "Wikipedia — Kerala mural painting",
+     "url": "https://en.wikipedia.org/wiki/Kerala_mural_painting"
+    },
+    {
+     "title": "Onmanorama — Kannadippaya gets its GI tag (June 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/06/12/kannadippaya-gi-tag-idukki-tribal-mat.amp.html"
+    },
+    {
+     "title": "IP India — Brass-broidered coconut shell crafts",
+     "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/57"
+    }
+   ],
+   "body": "| Craft | Where | What stands out |\n|---|---|---|\n| [[aranmula-mirror]] | Aranmula | A mirror with no glass |\n| [[beypore-uru|Uru]] | Beypore, [[kozhikode]] | Big wooden ships, still sold to the Gulf |\n| [[kerala-murals|Murals]] | Temples and palaces | Five colours; white is the bare wall |\n| **Kannadippaya** | Idukki | A reed mat woven by tribal peoples. It shines like a mirror, rolls up small and takes a month to weave. In 2025 it became the state's first tribal product with a protected name |\n| **Coconut shell with brass** | | Another protected craft |\n| [[kerala-handlooms|Handlooms]] | Balaramapuram, Chendamangalam, Kuthampully | White cloth, gold border |\n| [[kerala-coir|Coir]] | [[alappuzha]] | Rope and mats from coconut husk |\n\nStill to write: bell metal lamps and vessels, screw pine mats, and the painted jewel box called *nettur petti*.\n",
+   "linked_from": [
+    "aranmula-mirror",
+    "beypore-uru",
+    "kerala"
    ]
   },
   {
@@ -4947,7 +5078,64 @@
     }
    ],
    "body": "She was born a **Pulaya** on Mulavukad island at Kochi. She was the first girl of her people to wear an upper cloth, and the first Scheduled Caste woman in India to finish a degree. It was in science.\n\nHer wedding was held at Gandhi's ashram at Wardha, with [[mahatma-gandhi|Gandhi]] and Kasturba as witnesses and a man with leprosy as the priest.\n\nIn **1946** she entered the **Constituent Assembly**, which wrote the [[constitution-of-india|Constitution]]. She was 34. There she argued against separate electorates, a demand that [[b-r-ambedkar]] had given up. She asked instead for \"moral safeguards\" and for an immediate end to what held her people down.\n",
-   "linked_from": []
+   "linked_from": [
+    "kerala-dalits"
+   ]
+  },
+  {
+   "id": "kerala-dalits",
+   "path": "content/land-and-people/communities/kerala/kerala-dalits.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Dalits of Keralam",
+   "type": "community",
+   "summary": "They worked the rice fields as slaves. Their own leaders opened the roads and the schools.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Dalit",
+    "caste",
+    "slavery"
+   ],
+   "related": [
+    "ayyankali",
+    "caste",
+    "kerala-renaissance"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Largest groups": "Pulaya (Cheramar), Paraya (Sambavar)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pulayar",
+     "url": "https://en.wikipedia.org/wiki/Pulayar"
+    },
+    {
+     "title": "Wikipedia — Ayyankali",
+     "url": "https://en.wikipedia.org/wiki/Ayyankali"
+    },
+    {
+     "title": "Wikipedia — Poykayil Yohannan",
+     "url": "https://en.wikipedia.org/wiki/Poykayil_Yohannan"
+    },
+    {
+     "title": "Wikipedia — Ethnic groups in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_groups_in_Kerala"
+    }
+   ],
+   "body": "**Pulayas** and **Parayas** grew the rice that others ate. They were bound to landlords and could not own land, enter temples or walk freely on the road: see [[kerala-renaissance]].\n\n## Their own leaders\n- [[ayyankali]] drove a bullock cart down a forbidden road in 1893, and led farm workers out on strike for the right to go to school.\n- **Poykayil Yohannan** was born to a family of freed slaves. He joined a church, saw that it treated Dalits as lower, and left to found his own faith.\n- [[dakshayani-velayudhan]] was the only Dalit woman in the assembly that wrote India's Constitution.\n\n## Land\nLand reform gave rights to tenants: see [[kerala-model]]. Dalits had mostly been labourers, not tenants. In a survey of 1968, before the reform took full effect, just 0.1% of Scheduled Caste people owned more than five acres.\n\nThey are known for their music, crafts and masked dances.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-communities"
+   ]
   },
   {
    "id": "davanagere",
@@ -5613,7 +5801,8 @@
     "c-achutha-menon",
     "first-communist-government",
     "gouri-amma",
-    "kerala-politics"
+    "kerala-politics",
+    "nambudiris"
    ]
   },
   {
@@ -5819,6 +6008,57 @@
    "linked_from": [
     "tamil-nadu",
     "tamil-nadu-crafts"
+   ]
+  },
+  {
+   "id": "ezhavas",
+   "path": "content/land-and-people/communities/kerala/ezhavas.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Ezhavas and Thiyyas",
+   "type": "community",
+   "summary": "The largest Hindu community of Keralam, once kept thirty-six steps away, and the makers of its great reform.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "caste",
+    "reform"
+   ],
+   "related": [
+    "narayana-guru",
+    "kerala-renaissance",
+    "kumaran-asan"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Share of people": "About 23%"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Caste system in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Caste_system_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Ezhava",
+     "url": "https://en.wikipedia.org/wiki/Ezhava"
+    },
+    {
+     "title": "Wikipedia — Sree Narayana Dharma Paripalana Yogam",
+     "url": "https://en.wikipedia.org/wiki/Sree_Narayana_Dharma_Paripalana_Yogam"
+    }
+   ],
+   "body": "They are called **Ezhavas** in the south and **Thiyyas** in the north. Some Thiyyas hold that they are a separate people, and a state research institute has lately agreed.\n\nMany people link them only with tapping toddy from palms. In truth most worked on farms. Others wove cloth, practised [[ayurveda]] or taught [[kalaripayattu]]. Some were rich.\n\nHigher castes treated them as polluting and shut them out of temples. Some say that their forebears were Buddhists who would not give up their faith.\n\n## The turn\n[[narayana-guru]] came from this community. In **1903** he and the doctor **P. Palpu** set up the **SNDP Yogam**. It became one of the strongest forces for change in the state: see [[kerala-renaissance]].\n\nEzhavas count as an Other Backward Class: see [[reservation]].\n",
+   "linked_from": [
+    "kalaripayattu",
+    "kerala",
+    "kerala-communities"
    ]
   },
   {
@@ -6344,6 +6584,7 @@
     "kerala-model",
     "kerala-politics",
     "kerala-renaissance",
+    "kerala-tribal-peoples",
     "keralam-name",
     "palakkad",
     "v-d-satheesan",
@@ -6691,6 +6932,67 @@
    ]
   },
   {
+   "id": "guruvayur",
+   "path": "content/traditions/faith/kerala/guruvayur.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Guruvayur",
+   "type": "sacred-place",
+   "summary": "Krishna's great temple in Keralam: weddings, elephants, and a long fight over who could come in.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "temple",
+    "Krishna",
+    "elephants"
+   ],
+   "related": [
+    "vishnu",
+    "kathakali",
+    "kerala-murals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "Guruvayur, Thrissur district, [[kerala|Keralam]]",
+    "Tradition": "Krishna, a form of [[vishnu|Vishnu]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Guruvayur Temple",
+     "url": "https://en.wikipedia.org/wiki/Guruvayur_Temple"
+    },
+    {
+     "title": "Wikipedia — Guruvayur Satyagraha",
+     "url": "https://en.wikipedia.org/wiki/Guruvayur_Satyagraha"
+    },
+    {
+     "title": "Wikipedia — Guruvayur Keshavan",
+     "url": "https://en.wikipedia.org/wiki/Guruvayur_Keshavan"
+    },
+    {
+     "title": "Wikipedia — Krishnanattam",
+     "url": "https://en.wikipedia.org/wiki/Krishnanattam"
+    },
+    {
+     "title": "Bar and Bench — Court news on the Guruvayur Devaswom",
+     "url": "https://www.barandbench.com/topic/guruvayoor-devaswom-board"
+    }
+   ],
+   "body": "Tradition says that the image was worshipped in Krishna's own time, and saved when his city of Dwarka sank. The teacher of the gods, **Guru**, and the wind, **Vayu**, carried it south. Their two names make the town's.\n\n## What people do here\n- **Marry.** It is one of the busiest places for Hindu weddings in the state. No special hour is needed: any time the doors are open is good.\n- **Give elephants.** About 35, mostly gifts of worshippers, live in the temple's yard nearby. India's Animal Welfare Board has found fault with how they are kept. The best loved, **Keshavan**, served from 1922 to 1976.\n- **Watch Krishnanattam**, eight plays on Krishna's life made by a king of [[zamorins|Kozhikode]] in the 1600s. The temple keeps the troupe.\n\n## The door\nLow castes were shut out. In **1931–32** a protest was held at the gate, and **K. Kelappan** fasted. He stopped when Gandhi asked him to. See [[kerala-freedom-struggle]] and [[kerala-renaissance]].\n\n## Lately\nA fire in 1970 destroyed much of the outer building. Some of its old wall paintings were damaged and later restored.\n\nThe High Court keeps a close eye on the temple. It has banned video-making inside and ordered better handling of crowds. Auditors reported gaps in the accounts; the temple board denies wrongdoing.\n",
+   "linked_from": [
+    "kathakali",
+    "kerala",
+    "kerala-murals",
+    "kerala-sacred-places"
+   ]
+  },
+  {
    "id": "h-d-deve-gowda",
    "path": "content/people/karnataka/h-d-deve-gowda.md",
    "theme": "people",
@@ -7009,6 +7311,8 @@
     "ganesha",
     "holi",
     "karnataka-sacred-places",
+    "kerala-sacred-places",
+    "nambudiris",
     "shiva",
     "tamil-nadu-sacred-places",
     "vedanta",
@@ -7281,6 +7585,69 @@
     "greater-bengaluru-authority",
     "parliament-of-india",
     "union-government"
+   ]
+  },
+  {
+   "id": "kerala-architecture",
+   "path": "content/traditions/architecture/kerala/kerala-architecture.md",
+   "theme": "traditions",
+   "folder": "architecture/kerala",
+   "title": "How Keralam builds",
+   "type": "architecture",
+   "summary": "Steep tiled roofs, carved wood and an open court: one way of building, shared by temple, mosque and home.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "houses",
+    "temples",
+    "wood"
+   ],
+   "related": [
+    "kerala-old-mosques",
+    "vadakkunnathan-temple",
+    "nairs"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Materials": "Laterite, wood, clay tiles, lime"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — M. T. Vasudevan Nair",
+     "url": "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair"
+    },
+    {
+     "title": "Wikipedia — Architecture of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Architecture_of_Kerala"
+    },
+    {
+     "title": "Wikipedia — Nalukettu",
+     "url": "https://en.wikipedia.org/wiki/Nalukettu"
+    },
+    {
+     "title": "Wikipedia — Padmanabhapuram Palace",
+     "url": "https://en.wikipedia.org/wiki/Padmanabhapuram_Palace"
+    },
+    {
+     "title": "Wikipedia — Mattancherry Palace",
+     "url": "https://en.wikipedia.org/wiki/Mattancherry_Palace"
+    }
+   ],
+   "body": "Rain decides the shape. Roofs are steep, with deep eaves that keep water off the walls. Walls stand on a raised base, away from damp. Gaps in the gable let hot air out.\n\n## The temple\nThe shrine may be square or **round**, a shape rare elsewhere in India. Its sloping roof ends in a copper spire. Very big temples are rare. [[vadakkunnathan-temple]] is a fine one. [[kerala-old-mosques|Old mosques]] use the same roofs.\n\n## The house\nA **nalukettu** has four halls around a courtyard open to the sky. The great houses had eight halls and two courts, or sixteen and four. M.T. Vasudevan Nair named a famous novel after it: see [[m-t-vasudevan-nair]].\n\n## Two palaces\n- **Padmanabhapuram**, the palace of the kings of [[travancore]] until 1795. It now lies in [[tamil-nadu]], but Keralam still owns and runs it.\n- **Mattancherry**, [[kochi]], called the Dutch Palace. The Portuguese built it as a gift to the king around 1545. Its walls carry scenes of the Ramayana: see [[kerala-murals]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-murals",
+    "kerala-old-mosques",
+    "nairs",
+    "vadakkunnathan-temple"
    ]
   },
   {
@@ -7972,7 +8339,8 @@
     "kerala",
     "kerala-assembly-election-2026",
     "kerala-politics",
-    "malappuram"
+    "malappuram",
+    "mappila-muslims"
    ]
   },
   {
@@ -8123,9 +8491,12 @@
     "coastal-karnataka-tension",
     "eid-al-fitr",
     "karnataka-sacred-places",
+    "kerala-old-mosques",
+    "kerala-sacred-places",
     "mahmud-of-ghazni",
     "malabar-food",
     "malabar-rebellion-1921",
+    "mappila-muslims",
     "muziris"
    ]
   },
@@ -9246,6 +9617,60 @@
    ]
   },
   {
+   "id": "kalaripayattu",
+   "path": "content/traditions/arts/kerala/kalaripayattu.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Kalaripayattu",
+   "type": "practice",
+   "summary": "The fighting art of Keralam: oil, sword, a long flexible blade, and healing hands.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "martial art",
+    "women",
+    "healing"
+   ],
+   "related": [
+    "kathakali",
+    "theyyam",
+    "pazhassi-raja"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Took shape": "From the wars of the 1000s and 1100s"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Urumi",
+     "url": "https://en.wikipedia.org/wiki/Urumi"
+    },
+    {
+     "title": "Wikipedia — Kalaripayattu",
+     "url": "https://en.wikipedia.org/wiki/Kalaripayattu"
+    },
+    {
+     "title": "Wikipedia — Meenakshi Amma",
+     "url": "https://en.wikipedia.org/wiki/Meenakshi_Amma"
+    }
+   ],
+   "body": "A **kalari** is the training ground. A student bows to its guardian deity, oils the body, and learns in steps: first the body, then sticks, then spear, dagger and sword. Last comes the **urumi**, a flexible blade like a whip.\n\n- **Northern style:** flowing movement, leaps, weapons.\n- **Southern style:** hard strikes with the hand, and pressure points.\n\nThe same teacher treats injuries with medicinal oils and massage.\n\n## Who trained\nThe historian A. Sreedhara Menon wrote that it trained young people of any caste or sex. It was especially common among [[nairs]] and [[ezhavas|Thiyyas]]. The ballads of north Malabar sing of their heroes and heroines.\n\n## Banned and kept\nThe British banned it after the war with [[pazhassi-raja]] in the early 1800s, and most training grounds closed. Some teachers went on in secret. In the 1900s **Kottakkal Kanaran Gurukkal** and his student **Chambadan Narayanan Nair** brought it back.\n\n**Meenakshi Amma** of Vadakara, born in 1942, began at seven and has taught for more than half a century. She received the Padma Shri in 2017.\n",
+   "linked_from": [
+    "ezhavas",
+    "kathakali",
+    "kerala",
+    "kerala-arts",
+    "nairs"
+   ]
+  },
+  {
    "id": "kalyana-karnataka",
    "path": "content/land-and-people/regions/karnataka/kalyana-karnataka.md",
    "theme": "land-and-people",
@@ -9510,6 +9935,7 @@
    "body": "Tradition places his birth at Therazhundur in the Kaveri delta, in the last great days of the [[chola-dynasty|Cholas]]. A chieftain, **Sadayappa Vallal**, fed and supported him. Kambar thanked him by name once in every thousand verses.\n\n## The Ramavataram\nKnown as the *Kamba Ramayanam*, it has more than 10,000 verses. It follows Valmiki's Sanskrit but is no translation: scenes, ideas and landscapes are changed, and Rama is more openly God. Tamils knew the story long before; there are hints of it in [[sangam-literature]].\n\n## Loved, and fought over\nHe was called *Kavichakravarti*, emperor of poets. In the 20th century some leaders of the [[dravidian-movement]] attacked the Ramayana as a tale of northern conquest. [[c-n-annadurai]] wrote a book against Kambar's version, while others went on holding yearly Kambar festivals. Both quarrels kept him read.\n",
    "linked_from": [
     "chola-dynasty",
+    "kerala-arts",
     "tamil",
     "tamil-nadu"
    ]
@@ -9945,7 +10371,8 @@
    "linked_from": [
     "kannur-political-violence",
     "kerala",
-    "kerala-cooperatives"
+    "kerala-cooperatives",
+    "kerala-sacred-places"
    ]
   },
   {
@@ -10859,6 +11286,68 @@
    ]
   },
   {
+   "id": "kathakali",
+   "path": "content/traditions/arts/kerala/kathakali.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Kathakali",
+   "type": "art-form",
+   "summary": "A play without spoken lines: the singers tell it, and the painted face and hands show it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "theatre",
+    "dance",
+    "make-up"
+   ],
+   "related": [
+    "koodiyattam",
+    "kalaripayattu",
+    "guruvayur"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Dance-drama",
+    "Region": "[[kerala|Keralam]]",
+    "Grew up": "1500s and 1600s"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kathakali",
+     "url": "https://en.wikipedia.org/wiki/Kathakali"
+    },
+    {
+     "title": "Wikipedia — Kalamandalam Hyderali",
+     "url": "https://en.wikipedia.org/wiki/Kalamandalam_Hyderali"
+    },
+    {
+     "title": "Wikipedia — Kalamandalam Gopi",
+     "url": "https://en.wikipedia.org/wiki/Kalamandalam_Gopi"
+    },
+    {
+     "title": "Wikipedia — Kerala Kalamandalam",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam"
+    }
+   ],
+   "body": "The name means *story-play*. Actors do not speak. Singers give the words in Malayalam thick with Sanskrit, and drums drive the action. The actor answers with hand signs, eyes and face.\n\nA show began at dusk and ran till dawn beside one great oil lamp. Shorter ones are now common.\n\n## How to read a face\n| Make-up | Who |\n|---|---|\n| **Green** (*pachcha*) | Noble heroes: Krishna, Rama, Arjuna |\n| **Knife** (*kathi*) | Green with red marks: a great man with evil in him |\n| **Red beard** | The truly wicked |\n| **Yellow, shining** (*minukku*) | Women, sages and monks |\n\nMaking up takes hours.\n\n## Where it came from\nLegend says that a prince of Kottarakkara asked for the Krishna plays of [[zamorins|Kozhikode]] and was refused. So he made his own, on Rama. They grew into Kathakali. The stories come mostly from the epics.\n\n## Who may perform\nAll parts were played by men, and women now perform too. **Kalamandalam Hyderali** (1946–2006), a Muslim, became one of the best singers of his time. He could not enter temples where the plays were held. One temple near Haripad pulled down part of its wall and built the stage out through it, so that he could sing. **Kalamandalam Gopi** is the best-known living actor of the art.\n",
+   "linked_from": [
+    "guruvayur",
+    "kalaripayattu",
+    "kerala",
+    "kerala-arts",
+    "kerala-murals",
+    "koodiyattam",
+    "mohiniyattam",
+    "thrissur"
+   ]
+  },
+  {
    "id": "keeladi",
    "path": "content/history/eras/tamil-nadu/keeladi.md",
    "theme": "history",
@@ -11017,28 +11506,33 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]\n- **Languages:** [[malayalam]], [[kerala-languages]]\n- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]\n- **Politics:** [[kerala-politics|how it works]], [[kerala-government|the government now]], [[kerala-assembly-election-2026]], [[kerala-local-government]], [[indian-union-muslim-league]], [[kerala-congress-parties]], [[cpi-m]], [[keralam-name]]\n- **Leaders:** [[v-d-satheesan]], [[pinarayi-vijayan]], [[v-s-achuthanandan]], [[oommen-chandy]], [[k-karunakaran]], [[a-k-antony]], [[c-achutha-menon]], [[k-k-shailaja]]\n- **Work and money:** [[kerala-economy|the economy]], [[kerala-rubber]], [[munnar-tea]], [[kerala-coir]], [[kollam-cashew]], [[kerala-tourism]], [[kerala-it]], [[vizhinjam-port]], [[cochin-shipyard]], [[thumba]], [[malayalam-cinema]], [[kudumbashree]], [[kerala-cooperatives]]\n- **Cities and districts:** [[thiruvananthapuram]], [[kochi]], [[kozhikode]], [[thrissur]], [[kollam]], [[alappuzha]], [[kannur]], [[palakkad]], [[kottayam]], [[malappuram]], [[wayanad]], [[munnar]]\n- **Hard questions:** [[kannur-political-violence]], [[hema-committee]], [[kerala-fishing-coast]], [[plachimada]], [[endosulfan-kasaragod]]\n\n## Still to write\nSacred places beyond Sabarimala; Kathakali, Kalaripayattu and the crafts; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.\n",
+   "body": "A narrow green strip between the Western Ghats and the sea. Pepper brought ships here from Rome, Arabia and China. Judaism, Christianity and Islam all came early, and by trade more than by war.\n\nIt has long led India in literacy, health and length of life, and has India's highest share of women. It also sends a great many of its people to work abroad, above all in the Gulf.\n\nA little over half the people are Hindu; Muslims and Christians make up most of the rest.\n\nSince **25 August 2026** its official name is **Keralam**: see [[keralam-name]].\n\n## How the state was made\nOn **1 November 1956** the Malayalam-speaking lands were joined: the old kingdoms of Travancore and Cochin, and Malabar from Madras State. Tamil-speaking [[kanyakumari]] went to Tamil Nadu.\n\n## Government now (as of Dec 2026)\n**V.D. Satheesan** of the [[indian-national-congress|Congress]] has been Chief Minister since 18 May 2026, after ten years of the Left. See [[kerala-government]].\n\n## Start here\n- **Food:** [[kerala-food|the three kitchens]], [[onam-sadya]], [[puttu-and-appam]], [[malabar-food]], [[syrian-christian-food]]\n- **Clothing:** [[kerala-clothing|what people wear and what it says]], [[kasavu-saree]], [[mundu]], [[kerala-handlooms]]\n- **Festivals:** [[kerala-festivals|the festival year]], [[onam]], [[vishu]], [[thrissur-pooram]], [[theyyam]], [[vallam-kali]], [[attukal-pongala]], [[kerala-goddess-festivals]]\n- **Sacred places:** [[sabarimala]]\n- **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]\n- **Languages:** [[malayalam]], [[kerala-languages]]\n- **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]\n- **Sacred places:** [[kerala-sacred-places|overview]], [[sabarimala]], [[guruvayur]], [[padmanabhaswamy-temple]], [[vadakkunnathan-temple]], [[kerala-snake-groves]], [[kerala-old-mosques]], [[kerala-christian-shrines]], [[paradesi-synagogue]]\n- **Communities:** [[kerala-communities|overview]], [[nairs]], [[ezhavas]], [[nambudiris]], [[kerala-dalits]], [[kerala-tribal-peoples]], [[mappila-muslims]], [[saint-thomas-christians]], [[cochin-jews]]\n- **Arts and crafts:** [[kerala-arts|the arts]], [[kathakali]], [[koodiyattam]], [[mohiniyattam]], [[kalaripayattu]], [[kerala-temple-drums]], [[margamkali-and-oppana]], [[kerala-crafts|the crafts]], [[aranmula-mirror]], [[beypore-uru]], [[kerala-murals]], [[kerala-architecture]]\n- **Politics:** [[kerala-politics|how it works]], [[kerala-government|the government now]], [[kerala-assembly-election-2026]], [[kerala-local-government]], [[indian-union-muslim-league]], [[kerala-congress-parties]], [[cpi-m]], [[keralam-name]]\n- **Leaders:** [[v-d-satheesan]], [[pinarayi-vijayan]], [[v-s-achuthanandan]], [[oommen-chandy]], [[k-karunakaran]], [[a-k-antony]], [[c-achutha-menon]], [[k-k-shailaja]]\n- **Work and money:** [[kerala-economy|the economy]], [[kerala-rubber]], [[munnar-tea]], [[kerala-coir]], [[kollam-cashew]], [[kerala-tourism]], [[kerala-it]], [[vizhinjam-port]], [[cochin-shipyard]], [[thumba]], [[malayalam-cinema]], [[kudumbashree]], [[kerala-cooperatives]]\n- **Cities and districts:** [[thiruvananthapuram]], [[kochi]], [[kozhikode]], [[thrissur]], [[kollam]], [[alappuzha]], [[kannur]], [[palakkad]], [[kottayam]], [[malappuram]], [[wayanad]], [[munnar]]\n- **Hard questions:** [[kannur-political-violence]], [[hema-committee]], [[kerala-fishing-coast]], [[plachimada]], [[endosulfan-kasaragod]]\n\n## Still to write\nBell metal, screw pine and other crafts; village and children's games; the remaining districts, among them Kasaragod, Idukki, Pathanamthitta and Ernakulam's hinterland; more writers, artists and scientists.\n",
    "linked_from": [
     "a-k-antony",
     "accamma-cherian",
     "adi-shankaracharya",
     "alappuzha",
+    "aranmula-mirror",
     "assembly-elections-2026",
     "attukal-pongala",
     "ayyankali",
+    "beypore-uru",
     "c-achutha-menon",
     "cauvery-dispute",
     "chera-perumals",
+    "cochin-jews",
     "cochin-shipyard",
     "colachel-1741",
     "cpi-m",
     "dakshayani-velayudhan",
     "ems-namboodiripad",
     "endosulfan-kasaragod",
+    "ezhavas",
     "ezhuthachan",
     "first-communist-government",
     "gouri-amma",
     "gulf-migration",
+    "guruvayur",
     "hema-committee",
     "indian-national-congress",
     "indian-union-muslim-league",
@@ -11046,17 +11540,25 @@
     "k-k-shailaja",
     "k-karunakaran",
     "k-r-narayanan",
+    "kalaripayattu",
     "kamala-das",
     "kannur",
     "kannur-political-violence",
     "kanyakumari",
     "karnataka-ekikarana",
     "kasavu-saree",
+    "kathakali",
+    "kerala-architecture",
+    "kerala-arts",
     "kerala-assembly-election-2026",
+    "kerala-christian-shrines",
     "kerala-clothing",
     "kerala-coir",
+    "kerala-communities",
     "kerala-congress-parties",
     "kerala-cooperatives",
+    "kerala-crafts",
+    "kerala-dalits",
     "kerala-economy",
     "kerala-festivals",
     "kerala-fishing-coast",
@@ -11071,15 +11573,22 @@
     "kerala-languages",
     "kerala-local-government",
     "kerala-model",
+    "kerala-murals",
+    "kerala-old-mosques",
     "kerala-politics",
     "kerala-renaissance",
     "kerala-rubber",
+    "kerala-sacred-places",
+    "kerala-snake-groves",
+    "kerala-temple-drums",
     "kerala-tourism",
+    "kerala-tribal-peoples",
     "kerala-women-judges",
     "keralam-name",
     "kochi",
     "kollam",
     "kollam-cashew",
+    "koodiyattam",
     "kottayam",
     "kozhikode",
     "kudumbashree",
@@ -11091,18 +11600,25 @@
     "malappuram",
     "malayalam",
     "malayalam-cinema",
+    "mappila-muslims",
+    "margamkali-and-oppana",
     "marumakkathayam",
+    "mohiniyattam",
     "mundu",
     "munnar",
     "munnar-tea",
     "muziris",
+    "nairs",
     "nambi-narayanan",
+    "nambudiris",
     "narayana-guru",
     "onam",
     "onam-sadya",
     "oommen-chandy",
     "p-t-usha",
+    "padmanabhaswamy-temple",
     "palakkad",
+    "paradesi-synagogue",
     "pazhassi-raja",
     "pinarayi-vijayan",
     "plachimada",
@@ -11111,6 +11627,7 @@
     "puttu-and-appam",
     "raja-ravi-varma",
     "sabarimala",
+    "saint-thomas-christians",
     "silent-valley",
     "syrian-christian-food",
     "tamil-nadu-food",
@@ -11124,6 +11641,7 @@
     "tulu",
     "v-d-satheesan",
     "v-s-achuthanandan",
+    "vadakkunnathan-temple",
     "vaikom-muhammad-basheer",
     "vaikom-satyagraha",
     "vallam-kali",
@@ -11519,13 +12037,18 @@
      "url": "https://en.wikipedia.org/wiki/Kochi-Muziris_Biennale"
     }
    ],
-   "body": "It is said that a great flood in **1341** choked [[muziris]] and opened a new harbour here. Arabs, Chinese, Jews, Portuguese, Dutch and British followed.\n\n## Old Kochi\n- **Fort Kochi:** the first European fort in India, 1503: see [[portuguese-in-kerala]].\n- **Mattancherry:** the Dutch palace, spice stores and the **Paradesi Synagogue** of 1568. Most of the Jews of Kochi left for Israel in the 1950s.\n- The big cantilevered **fishing nets**, called Chinese.\n\n## New Kochi\nErnakulam, across the water, is the business centre. The urban area had 21 lakh people in 2011, the state's largest. It has the [[cochin-shipyard|shipyard]], a refinery, [[kerala-it|Infopark]] and the High Court. Its airport was the first in the world to run fully on solar power.\n\nThe **Metro** opened in 2017. The **Water Metro** of electric boats, opened in 2023, will join ten islands to the city. It had carried 81 lakh people by November 2026.\n\n## Trouble\nIn March 2023 the rubbish mountain at **Brahmapuram** burned for about 12 days, and smoke covered the city.\n\nSince 2012 the **Kochi-Muziris Biennale**, a great art show, has filled old buildings and public places every few years.\n",
+   "body": "It is said that a great flood in **1341** choked [[muziris]] and opened a new harbour here. Arabs, Chinese, Jews, Portuguese, Dutch and British followed.\n\n## Old Kochi\n- **Fort Kochi:** the first European fort in India, 1503: see [[portuguese-in-kerala]].\n- **Mattancherry:** the Dutch palace, spice stores and the **[[paradesi-synagogue|Paradesi Synagogue]]** of 1568. Most of the [[cochin-jews|Jews of Kochi]] left for Israel in the 1950s.\n- The big cantilevered **fishing nets**, called Chinese.\n\n## New Kochi\nErnakulam, across the water, is the business centre. The urban area had 21 lakh people in 2011, the state's largest. It has the [[cochin-shipyard|shipyard]], a refinery, [[kerala-it|Infopark]] and the High Court. Its airport was the first in the world to run fully on solar power.\n\nThe **Metro** opened in 2017. The **Water Metro** of electric boats, opened in 2023, will join ten islands to the city. It had carried 81 lakh people by November 2026.\n\n## Trouble\nIn March 2023 the rubbish mountain at **Brahmapuram** burned for about 12 days, and smoke covered the city.\n\nSince 2012 the **Kochi-Muziris Biennale**, a great art show, has filled old buildings and public places every few years.\n",
    "linked_from": [
+    "cochin-jews",
     "cochin-shipyard",
     "kerala",
+    "kerala-architecture",
     "kerala-economy",
     "kerala-it",
-    "kerala-tourism"
+    "kerala-murals",
+    "kerala-sacred-places",
+    "kerala-tourism",
+    "paradesi-synagogue"
    ]
   },
   {
@@ -11786,8 +12309,10 @@
    ],
    "body": "Foreigners called it Quilon. The Malayalam calendar starts in **825**, and is said to count from the founding or rebuilding of this town. A Persian merchant of that century found great Chinese ships here. Ibn Battuta in the 1300s listed it among the five Indian ports he had seen.\n\nIt was the seat of **Venad**, the small kingdom that grew into [[travancore]].\n\nFor a hundred years it has lived by [[kollam-cashew|cashew]], and now watches the factories shut. The sea off it is rich in fish, and [[kerala-fishing-coast|fishing people fear sand mining]].\n\n**Ashtamudi**, the lake of eight arms, opens behind the town.\n",
    "linked_from": [
+    "cochin-jews",
     "kerala",
-    "kollam-cashew"
+    "kollam-cashew",
+    "saint-thomas-christians"
    ]
   },
   {
@@ -11900,6 +12425,64 @@
    ]
   },
   {
+   "id": "koodiyattam",
+   "path": "content/traditions/arts/kerala/koodiyattam.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Koodiyattam",
+   "type": "art-form",
+   "summary": "The old Sanskrit theatre, alive in the temples of Keralam, where one play can fill several nights.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "theatre",
+    "Sanskrit",
+    "UNESCO"
+   ],
+   "related": [
+    "kathakali",
+    "vadakkunnathan-temple",
+    "kerala-arts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Sanskrit theatre",
+    "Region": "[[kerala|Keralam]]",
+    "UNESCO": "Listed"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mizhavu",
+     "url": "https://en.wikipedia.org/wiki/Mizhavu"
+    },
+    {
+     "title": "Wikipedia — Koodiyattam",
+     "url": "https://en.wikipedia.org/wiki/Koodiyattam"
+    },
+    {
+     "title": "Wikipedia — Nangiar koothu",
+     "url": "https://en.wikipedia.org/wiki/Nangiar_koothu"
+    },
+    {
+     "title": "Wikipedia — Ammannur Madhava Chakyar",
+     "url": "https://en.wikipedia.org/wiki/Ammannur_Madhava_Chakyar"
+    }
+   ],
+   "body": "The plays are in Sanskrit, some by the ancient writer **Bhasa**. Elsewhere they are read. Here they are still acted.\n\nIt is slow on purpose. A full show runs from 12 to 150 hours, over several nights.\n\nThe stage is the **koothambalam**, a theatre inside the temple. The actors move to the beat of a big copper drum, the *mizhavu*.\n\n## Who plays\nFor centuries only two small communities did: **Chakyar** men and **Nangiar** women. The women also have a solo art, **nangiar koothu**, which tells the life of Krishna.\n\nIn 1955 **Mani Madhava Chakyar** performed outside a temple for the first time. His own people were furious, and some talked of throwing him out. Yet without that step it might have died. Later anyone could learn it.\n\nUNESCO has declared it a masterpiece of the world's living heritage.\n",
+   "linked_from": [
+    "kathakali",
+    "kerala",
+    "kerala-arts",
+    "vadakkunnathan-temple"
+   ]
+  },
+  {
    "id": "kottayam",
    "path": "content/economy-development/cities/kerala/kottayam.md",
    "theme": "economy-development",
@@ -11946,6 +12529,8 @@
    "linked_from": [
     "kerala",
     "kerala-congress-parties",
+    "kerala-murals",
+    "kerala-old-mosques",
     "kerala-rubber",
     "oommen-chandy"
    ]
@@ -11999,7 +12584,10 @@
    ],
    "body": "Europeans called it Calicut, and named *calico* cloth after it. Under the [[zamorins]] merchants from Arabia and China traded here. Vasco da Gama landed nearby in 1498: see [[portuguese-in-kerala]].\n\nIn **2023** UNESCO named it India's first **City of Literature**. [[vaikom-muhammad-basheer]] settled at Beypore nearby, and [[m-t-vasudevan-nair]] died in the city.\n\nIts food is a reason to visit: see [[malabar-food]]. Sweet Meat Street, *Mittai Theruvu*, sells its halwa.\n\nAt **Beypore**, the port to the south, carpenters still build the **uru**, a great wooden ship, for buyers in the Gulf.\n\nAbout 6.1 lakh people lived in the city limits (2011). It was the only big city that the Left kept in December 2025.\n",
    "linked_from": [
-    "kerala"
+    "beypore-uru",
+    "kerala",
+    "kerala-crafts",
+    "kerala-old-mosques"
    ]
   },
   {
@@ -12208,6 +12796,7 @@
    ],
    "body": "He came to [[narayana-guru]] as a young man and became the first secretary of the SNDP Yogam.\n\n**Veena Poovu** (\"The Fallen Flower\", 1907) looks at a flower lying on the ground and thinks about a life. With it [[malayalam]] poetry turned from gods and kings to feeling.\n\n**Duravastha** (1922) tells of a Nambudiri woman who loses her home in the [[malabar-rebellion-1921|rebellion of 1921]] and makes a life with a Pulaya man. It warns the upper castes to drop their old rules before the rules ruin them.\n\n**Chandalabhikshuki** and **Karuna** use Buddhist stories to ask who is pure.\n\nHe drowned at 50 when a river boat named *Redeemer* sank near Alappuzha.\n\nHe, Ulloor and Vallathol are remembered as the three great modern poets. Vallathol also founded **Kerala Kalamandalam** in 1930, which revived Kathakali.\n",
    "linked_from": [
+    "ezhavas",
     "kerala",
     "malayalam",
     "narayana-guru"
@@ -12820,6 +13409,7 @@
    ],
    "body": "\"MT\" grew up in Kudallur, by the Bharathapuzha river, as the great matrilineal houses were falling apart: see [[marumakkathayam]].\n\n- **Naalukettu** (1958): a boy shut out of his family's great house grows up in its shadow\n- **Randamoozham** (\"The Second Turn\", 1984): the Mahabharata as **Bhima** lived it. He is strong, he is hurt, and he waits his turn for everything\n\nHe also wrote films that gave Malayalam cinema its serious voice, and directed *Nirmalyam*, about a temple oracle whom the village no longer needs.\n\nHe won the Jnanpith Award in 1995. He died on Christmas Day 2024.\n",
    "linked_from": [
+    "kerala-architecture",
     "kozhikode",
     "malayalam",
     "malayalam-cinema",
@@ -13297,7 +13887,8 @@
     "kerala-freedom-struggle",
     "kerala-history",
     "kumaran-asan",
-    "malappuram"
+    "malappuram",
+    "mappila-muslims"
    ]
   },
   {
@@ -13350,7 +13941,8 @@
    "body": "About 13 in every 100 people of the state live in this one district. Most are Muslim. It was made on 16 June **1969** after a fierce debate. Opponents, [[kerala-freedom-struggle|K. Kelappan]] among them, did not want a district with a Muslim majority. Some still paint it in communal colours.\n\nMany families live on money from the Gulf: see [[gulf-migration]]. It now has four universities, among them Calicut.\n\n- **Football.** The district is known for it, with eight major grounds.\n- **Ayurveda.** P.S. Varier opened the **Arya Vaidya Sala** at Kottakkal in 1902.\n- **Letters.** [[ezhuthachan]] is remembered at Tirur, and Ponnani was an old seat of Islamic learning.\n- **Memory.** Much of the [[malabar-rebellion-1921]] took place here.\n\nPolitics: see [[indian-union-muslim-league]].\n",
    "linked_from": [
     "indian-union-muslim-league",
-    "kerala"
+    "kerala",
+    "mappila-muslims"
    ]
   },
   {
@@ -13489,7 +14081,8 @@
    "body": "It is known across India for stories about ordinary people, told without much fuss.\n\n## It began with a wound\n**J.C. Daniel** made the first film, *Vigathakumaran*, shown at Thiruvananthapuram in 1930. His heroine, **P.K. Rosy**, was a Dalit woman playing a Nair. Upper-caste men in the audience rioted, and her house was burned. She fled to Tamil Nadu and lived under another name. The state's highest film award is now named after Daniel.\n\n## Films to start with\n| Film | Why |\n|---|---|\n| *Neelakuyil* (1954) | Caste and a child left behind; won a national medal |\n| *Chemmeen* (1965) | Love in a fishing village; first southern film to win India's top award |\n| *Elippathayam* (1982) | Adoor Gopalakrishnan's landlord, trapped like a rat as his world ends |\n| *2018* (2023) | The [[kerala-floods-and-landslides|great flood]], and neighbours saving one another |\n| *Lokah* (2025) | A woman superhero out of Kerala legend; first Malayalam film to earn ₹300 crore |\n\n**Mammootty** and **Mohanlal** are its two great stars. Writers matter as much: [[m-t-vasudevan-nair]] wrote 54 scripts. Its best-loved voice is [[k-j-yesudas]].\n\nWhat women in the industry faced: see [[hema-committee]].\n",
    "linked_from": [
     "hema-committee",
-    "kerala"
+    "kerala",
+    "kerala-arts"
    ]
   },
   {
@@ -13746,7 +14339,60 @@
     "kerala",
     "kerala-festivals",
     "kerala-food",
-    "kozhikode"
+    "kozhikode",
+    "mappila-muslims"
+   ]
+  },
+  {
+   "id": "mappila-muslims",
+   "path": "content/land-and-people/communities/kerala/mappila-muslims.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Mappila Muslims",
+   "type": "community",
+   "summary": "A Muslim people made by the sea trade, with their own script, songs and kitchens.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Islam",
+    "Malabar",
+    "trade"
+   ],
+   "related": [
+    "islam-in-india",
+    "kerala-old-mosques",
+    "malappuram"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Malabar, [[kerala|Keralam]]; Lakshadweep"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mappila Muslims",
+     "url": "https://en.wikipedia.org/wiki/Mappila_Muslims"
+    },
+    {
+     "title": "Wikipedia — Mappila songs",
+     "url": "https://en.wikipedia.org/wiki/Mappila_songs"
+    },
+    {
+     "title": "Wikipedia — Ponnani",
+     "url": "https://en.wikipedia.org/wiki/Ponnani"
+    }
+   ],
+   "body": "Arab traders came for pepper long before Islam. After it, some settled and married here, and many local people converted, most of them from low castes by most accounts. Scholars call the Mappilas perhaps the oldest settled Muslim community in South Asia.\n\nThey speak Malayalam. They wrote it in Arabic letters, a mix called **Arabi-Malayalam**, and sang in it: see [[margamkali-and-oppana]].\n\n## Hard centuries\nThey were rich traders on the coast until the Portuguese took the sea by force: see [[portuguese-in-kerala]] and [[zamorins]]. By then many were poor tenants inland, where low castes had converted in large numbers. Anger at landlords and the British broke out again and again from 1836, and ended in the [[malabar-rebellion-1921]].\n\n## Now\n- Work in the Gulf has changed whole towns: see [[gulf-migration]] and [[malappuram]].\n- Most follow the Shafi school of law. A large minority follow reform movements.\n- All pray together, yet families still mark rank: *Thangals*, who trace themselves to the Prophet, stand highest.\n- In parts of the north some families kept descent through women: see [[marumakkathayam]].\n\nTheir biryani and breads: see [[malabar-food]]. Their party: see [[indian-union-muslim-league]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-communities",
+    "kerala-old-mosques",
+    "margamkali-and-oppana"
    ]
   },
   {
@@ -13847,6 +14493,63 @@
     "tamil-nadu-nayaks",
     "thanjavur",
     "thanjavur-painting"
+   ]
+  },
+  {
+   "id": "margamkali-and-oppana",
+   "path": "content/traditions/arts/kerala/margamkali-and-oppana.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Margamkali, oppana and Mappila songs",
+   "type": "art-form",
+   "summary": "Christian and Muslim songs and dances, both at their best at a wedding.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "music",
+    "wedding",
+    "Islam",
+    "Christianity"
+   ],
+   "related": [
+    "mappila-muslims",
+    "saint-thomas-christians"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Song and dance",
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Margam Kali",
+     "url": "https://en.wikipedia.org/wiki/Margam_Kali"
+    },
+    {
+     "title": "Wikipedia — Oppana",
+     "url": "https://en.wikipedia.org/wiki/Oppana"
+    },
+    {
+     "title": "Wikipedia — Mappila songs",
+     "url": "https://en.wikipedia.org/wiki/Mappila_songs"
+    },
+    {
+     "title": "Wikipedia — Duff Muttu",
+     "url": "https://en.wikipedia.org/wiki/Duff_Muttu"
+    }
+   ],
+   "body": "## Margamkali\nA round dance of the [[saint-thomas-christians]]. Its song tells how the apostle Thomas came and preached. The version danced today was written down in 14 parts by a **Knanaya** priest in the 1600s, and is full of Syriac words.\n\n## Oppana\nAt a Muslim wedding in Malabar the bride sits in the middle, with gold and henna. About fifteen women circle her, singing and clapping. Men have one too, for the groom.\n\n## Mappila songs\nSongs in **Arabi-Malayalam**, about faith, love, war and jokes. The oldest with a date, the *Muhyiddin Mala* of **Qadi Muhammad**, is from 1607 and praises a Sufi saint.\n\nIn **duff muttu** the dancers beat hand drums and toss them over their heads.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-arts",
+    "mappila-muslims",
+    "saint-thomas-christians"
    ]
   },
   {
@@ -13963,7 +14666,9 @@
     "kamala-das",
     "kannur",
     "kerala-history",
-    "m-t-vasudevan-nair"
+    "m-t-vasudevan-nair",
+    "mappila-muslims",
+    "nairs"
    ]
   },
   {
@@ -14015,6 +14720,7 @@
     "attukal-pongala",
     "kerala",
     "kerala-festivals",
+    "kerala-sacred-places",
     "theyyam"
    ]
   },
@@ -14233,6 +14939,57 @@
    ]
   },
   {
+   "id": "mohiniyattam",
+   "path": "content/traditions/arts/kerala/mohiniyattam.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Mohiniyattam",
+   "type": "art-form",
+   "summary": "The dance of the enchantress: once shamed, later banned, and now opened to men as well.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "dance",
+    "women",
+    "caste"
+   ],
+   "related": [
+    "bharatanatyam",
+    "kathakali",
+    "kerala-arts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Classical dance",
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mohiniyattam",
+     "url": "https://en.wikipedia.org/wiki/Mohiniyattam"
+    },
+    {
+     "title": "Wikipedia — Kerala Kalamandalam",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam"
+    },
+    {
+     "title": "Onmanorama — Kalamandalam admits boys to Mohiniyattam (March 2024)",
+     "url": "https://www.onmanorama.com/news/kerala/2024/03/27/kerala-kalamandalam-to-give-admission-to-boys-in-mohiniyattam-classes.html"
+    }
+   ],
+   "body": "**Mohini** is Vishnu as a beautiful woman. Her dance is soft and swaying, without sharp leaps. It is usually a solo.\n\nA law book of the 1500s mentions payment to a Mohiniyattam dancer. In the 1800s the composer-king **Swathi Thirunal** of [[travancore]] gave it much of its present form.\n\n## Shame and return\nUnder British rule temple dancers were attacked as immoral. Laws of the 1930s banned the dance, and protest won part of it back in 1940. [[kerala-arts|Kerala Kalamandalam]] taught it again.\n\n## Who is fit to dance?\nIn 2024 a well-known teacher mocked the looks and dark skin of a male dancer. **R.L.V. Ramakrishnan**, a Dalit artist, said that she meant him. There was wide anger. He danced on the stage of Kalamandalam, and the next day it opened the course to **boys**.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-arts"
+   ]
+  },
+  {
    "id": "molakalmuru-saree",
    "path": "content/traditions/textiles-and-clothing/karnataka/molakalmuru-saree.md",
    "theme": "traditions",
@@ -14415,6 +15172,63 @@
    ]
   },
   {
+   "id": "kerala-murals",
+   "path": "content/traditions/crafts/kerala/kerala-murals.md",
+   "theme": "traditions",
+   "folder": "crafts/kerala",
+   "title": "Mural painting of Keralam",
+   "type": "craft",
+   "summary": "Gods in red, yellow, green and black on a white wall.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "painting",
+    "temple"
+   ],
+   "related": [
+    "kathakali",
+    "kerala-architecture",
+    "mysore-painting"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Colours": "Red, yellow, green, black, white"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ettumanoor",
+     "url": "https://en.wikipedia.org/wiki/Ettumanoor"
+    },
+    {
+     "title": "Wikipedia — Kerala mural painting",
+     "url": "https://en.wikipedia.org/wiki/Kerala_mural_painting"
+    },
+    {
+     "title": "Wikipedia — Mattancherry Palace",
+     "url": "https://en.wikipedia.org/wiki/Mattancherry_Palace"
+    },
+    {
+     "title": "Wikipedia — Guruvayur Temple",
+     "url": "https://en.wikipedia.org/wiki/Guruvayur_Temple"
+    }
+   ],
+   "body": "The wall is the hard part. It is plastered in three stages, then washed 25 to 30 times with quicklime and the juice of tender coconut. That surface is the **white**.\n\nThe other four colours, red, yellow, green and black, are bound with coconut water and neem. As in [[kathakali]], a figure's colour shows its nature.\n\n## Where to see them\n- **Ettumanoor**, near [[kottayam]]: a great temple mural of Shiva.\n- **Mattancherry Palace**, [[kochi]]: the Ramayana.\n- [[vadakkunnathan-temple]], [[thrissur]]: the Mahabharata.\n- **Thirunandikkara**, now in [[tamil-nadu]]: among the oldest, in a cave.\n\nAfter the fire of 1970 [[guruvayur]] had its walls restored. The temple board also opened a school for the art.\n",
+   "linked_from": [
+    "guruvayur",
+    "kerala",
+    "kerala-architecture",
+    "kerala-crafts",
+    "vadakkunnathan-temple"
+   ]
+  },
+  {
    "id": "murugan-six-abodes",
    "path": "content/traditions/faith/tamil-nadu/murugan-six-abodes.md",
    "theme": "traditions",
@@ -14571,11 +15385,14 @@
    "body": "Ships from Egypt came on the monsoon wind for black pepper, pearls, ivory and fine stones. The Roman writer Pliny called Muziris the first emporium of India. The Tamil poems of the [[sangam-age]] praise it too.\n\nA papyrus from the 2nd century records a loan between merchants for a cargo shipped from here to Alexandria.\n\nIn **1341** a great flood of the Periyar river changed the coast, and the port was gone.\n\n## Where was it?\nSince 2007 digs at **Pattanam**, a village near Paravur, have turned up goods from the Mediterranean, West Asia and China, mostly from about 300 BCE to 500 CE. The diggers say this was Muziris. Other historians are not convinced. Only about 1% of the site has been dug.\n\n## Faiths that came by sea\n- **Christians** hold that the apostle Thomas landed here in 52 CE. The oldest firm record is a set of copper plates of **849** from Kollam, granting rights to a Syrian Christian merchant. Witnesses signed in Arabic, Persian and Hebrew letters.\n- **Jews.** About the year 1000 the king gave **Joseph Rabban**, a Jewish merchant, seventy-two privileges, among them a palanquin, an umbrella and a lamp by day.\n- **Muslims.** Tradition dates the **Cheraman mosque** at Kodungallur to 629, in the Prophet's lifetime. Some scholars put the building many centuries later.\n\nSee [[christianity-in-india]] and [[islam-in-india]].\n",
    "linked_from": [
     "chera-perumals",
+    "cochin-jews",
     "kerala",
     "kerala-history",
+    "kerala-old-mosques",
     "kochi",
     "munnar-tea",
-    "portuguese-in-kerala"
+    "portuguese-in-kerala",
+    "saint-thomas-christians"
    ]
   },
   {
@@ -14617,6 +15434,7 @@
    "linked_from": [
     "karnataka",
     "karnataka-crafts",
+    "kerala-murals",
     "raja-ravi-varma",
     "thanjavur-painting"
    ]
@@ -15019,6 +15837,110 @@
    ]
   },
   {
+   "id": "nairs",
+   "path": "content/land-and-people/communities/kerala/nairs.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Nairs",
+   "type": "community",
+   "summary": "Soldiers, landholders and clan houses that counted descent through the mother.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "caste",
+    "matriliny"
+   ],
+   "related": [
+    "marumakkathayam",
+    "nambudiris",
+    "kerala-snake-groves"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kalaripayattu",
+     "url": "https://en.wikipedia.org/wiki/Kalaripayattu"
+    },
+    {
+     "title": "Wikipedia — Nair",
+     "url": "https://en.wikipedia.org/wiki/Nair"
+    },
+    {
+     "title": "Wikipedia — Nalukettu",
+     "url": "https://en.wikipedia.org/wiki/Nalukettu"
+    }
+   ],
+   "body": "*Nair* is not one caste but a family of them. By the time Europeans came, the name was used for the fighting men of every king. They trained in [[kalaripayattu]] all their lives.\n\nWith the Nambudiri Brahmins they held most of the land. After the British took control, they turned from arms to government service.\n\n## The great house\nA clan lived together in a **tharavad**, all descended from one woman: see [[marumakkathayam]] and [[kerala-architecture]]. In the marriage tie called *sambandham* the husband visited at night and left in the morning. He had no legal duty to his children; their mother's brother did. Some were Nambudiri younger sons: see [[nambudiris]].\n\nThey ranked above many and below the Brahmins, and the rules of distance bound them both ways: see [[kerala-renaissance]].\n\n## Change\nIn 1914 **Mannathu Padmanabhan** founded the **Nair Service Society**. It opened schools and worked to end burdensome customs and the mother-line system. It remains a voice that parties listen to. The early Malayalam novel *Indulekha* came out of this time and is about the limits set on love.\n",
+   "linked_from": [
+    "kalaripayattu",
+    "kerala",
+    "kerala-architecture",
+    "kerala-communities",
+    "kerala-snake-groves",
+    "nambudiris"
+   ]
+  },
+  {
+   "id": "nambudiris",
+   "path": "content/land-and-people/communities/kerala/nambudiris.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Nambudiris",
+   "type": "community",
+   "summary": "Brahmins who kept the oldest chants and much of the land, until reform and land law ended their world.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "caste",
+    "Brahmin",
+    "Vedas"
+   ],
+   "related": [
+    "nairs",
+    "kerala-renaissance",
+    "hinduism"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Agnicayana",
+     "url": "https://en.wikipedia.org/wiki/Agnicayana"
+    },
+    {
+     "title": "Wikipedia — Nambudiri",
+     "url": "https://en.wikipedia.org/wiki/Nambudiri"
+    },
+    {
+     "title": "Wikipedia — V. T. Bhattathiripad",
+     "url": "https://en.wikipedia.org/wiki/V._T._Bhattathiripad"
+    }
+   ],
+   "body": "Kings were giving them land before the 9th century, in return for rites that made a king a king. They came to own much of Malabar, and stood above the rulers in rank.\n\nThey passed on the **Vedas** by mouth, some in versions found almost nowhere else. In 1975 scholars filmed them building a great fire altar over twelve days, one of the oldest rites known.\n\n## A hard rule\nOnly the **eldest son** could marry within the caste. This kept the land whole. Younger sons formed ties with Nair women, and the children of those ties had no claim on the father.\n\n## The break\nIn 1908 reformers founded the **Yogakshema** movement, so that every son could marry within the community. In 1929 **V.T. Bhattathiripad** staged a play about the women, *From the Kitchen to the Stage*. Later he arranged the first widow marriage. Another reformer, [[ems-namboodiripad]], became the first Chief Minister, and his government began the land reforms that ended the great estates: see [[first-communist-government]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-communities",
+    "nairs"
+   ]
+  },
+  {
    "id": "nda",
    "path": "content/polity/concepts/nda.md",
    "theme": "polity",
@@ -15203,6 +16125,62 @@
    "body": "Ancient Kalinga, whose conquest turned Emperor [[ashoka]] towards Buddhism. 1 April is celebrated as Utkala Dibasa.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "maurya-empire"
+   ]
+  },
+  {
+   "id": "kerala-old-mosques",
+   "path": "content/traditions/faith/kerala/kerala-old-mosques.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Old mosques of Keralam",
+   "type": "architecture",
+   "summary": "Mosques with tiled roofs, carved wood and no domes, built like the houses and temples around them.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "mosque",
+    "Islam",
+    "wood"
+   ],
+   "related": [
+    "islam-in-india",
+    "mappila-muslims",
+    "muziris"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Cheraman Juma Mosque",
+     "url": "https://en.wikipedia.org/wiki/Cheraman_Juma_Mosque"
+    },
+    {
+     "title": "Wikipedia — Mishkal Mosque",
+     "url": "https://en.wikipedia.org/wiki/Mishkal_Mosque"
+    },
+    {
+     "title": "Wikipedia — Thazhathangady Juma Mosque",
+     "url": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque"
+    },
+    {
+     "title": "Wikipedia — Ponnani",
+     "url": "https://en.wikipedia.org/wiki/Ponnani"
+    }
+   ],
+   "body": "Islam came here by trade, over the sea. The old mosques are built in the local way: see [[kerala-architecture]].\n\n| Mosque | Story |\n|---|---|\n| **Cheraman**, Kodungallur | By tradition founded in 629, in the Prophet's lifetime. Some scholars put the building in the 14th or 15th century. A lamp in it is said to be a thousand years old |\n| **Mishkal**, [[kozhikode]] | Burned in a Portuguese attack in 1510, and rebuilt in 1578–79. It had five storeys and now has four |\n| **Thazhathangady**, [[kottayam]] | Known for its carved wood |\n| **Ponnani** | A centre of learning once called the little Mecca of Malabar. **Zainuddin Makhdum II** wrote the history *Tuhfat al-Mujahidin* there in the 1500s |\n\n## The king who went to Mecca\nLegend says that the last [[chera-perumals|Chera king]] sailed to Arabia, met the Prophet and became a Muslim. His friends then built the mosque at Kodungallur. Historians disagree. M.G.S. Narayanan saw no reason to reject the king's conversion, since Hindu chronicles tell of it too. Others say the legend grew up much later, and that the dates do not fit.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-architecture",
+    "kerala-sacred-places",
+    "mappila-muslims"
    ]
   },
   {
@@ -15467,6 +16445,50 @@
    ]
   },
   {
+   "id": "padmanabhaswamy-temple",
+   "path": "content/traditions/faith/kerala/padmanabhaswamy-temple.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Padmanabhaswamy Temple",
+   "type": "sacred-place",
+   "summary": "Vishnu asleep on a serpent, a king who called himself his servant, and a door nobody has opened.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "temple",
+    "Vishnu",
+    "treasure"
+   ],
+   "related": [
+    "travancore",
+    "vishnu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[thiruvananthapuram]], [[kerala|Keralam]]",
+    "Tradition": "[[vishnu|Vishnu]]",
+    "Entrance tower": "Begun 1566"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Padmanabhaswamy Temple",
+     "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+    }
+   ],
+   "body": "Vishnu lies on the serpent **Ananta**, dreaming the world. Brahma sits on a lotus that grows from his navel. That is the name: *Padmanabha*, lotus-navel. The city is named for the serpent.\n\nIn 1750 **Marthanda Varma** gave his kingdom to the god and ruled as his servant. Every king of [[travancore]] after him took the title *Padmanabha Dasa*, servant of Padmanabha.\n\n## The vaults\nIn 2011 a court ordered the temple's vaults to be opened. Inside lay gold and gems given over the centuries, worth a fortune beyond easy counting. One, **Vault B**, stays shut. The royal family has said that opening it could bring ill luck.\n\n## Who runs it\nSince 2020 a committee set up by the Supreme Court has run it, with a member from the old royal family.\n\nOnly Hindus may enter, and there is a dress rule.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-sacred-places",
+    "thiruvananthapuram"
+   ]
+  },
+  {
    "id": "palakkad",
    "path": "content/economy-development/cities/kerala/palakkad.md",
    "theme": "economy-development",
@@ -15520,6 +16542,7 @@
    "body": "The Western Ghats break here for about 32 kilometres. Through the gap come the road and railway to [[coimbatore]], hot dry wind from the plains, and once the army of Mysore. **Haider Ali** built the fort in 1766: see [[tipu-sultan]].\n\nWith [[alappuzha|Kuttanad]] it is the state's rice country. **Kanjikode**, on the road east, is its second-largest factory belt. An IIT opened nearby.\n\nIn the hills to the north are [[silent-valley]] and **Attappadi**, home of Irula, Muduga and Kurumba people. Children there died in 2026, some of them poorly fed: see [[kerala-government]].\n\n[[plachimada]], which took on Coca-Cola, is in this district.\n",
    "linked_from": [
     "kerala",
+    "kerala-tribal-peoples",
     "plachimada"
    ]
   },
@@ -15685,6 +16708,54 @@
    ]
   },
   {
+   "id": "paradesi-synagogue",
+   "path": "content/traditions/faith/kerala/paradesi-synagogue.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Paradesi Synagogue",
+   "type": "sacred-place",
+   "summary": "Built in 1568, floored with Chinese tiles, and in 2026 left with one local worshipper.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "synagogue",
+    "Judaism"
+   ],
+   "related": [
+    "cochin-jews",
+    "kochi"
+   ],
+   "start": 1568,
+   "end": null,
+   "facts": {
+    "Where": "Jew Town, Mattancherry, [[kochi]]",
+    "Built": 1568,
+    "Tradition": "Judaism"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Paradesi Synagogue",
+     "url": "https://en.wikipedia.org/wiki/Paradesi_Synagogue"
+    },
+    {
+     "title": "AP via KSAT — The last Cochin Jews (August 2026)",
+     "url": "https://www.ksat.com/news/world/2026/08/07/after-centuries-in-india-the-last-cochin-jews-try-to-keep-their-history-alive/"
+    }
+   ],
+   "body": "*Paradesi* means foreign. Jews from Spain and Portugal, driven out of their homes, built it on land given by the king of Kochi. It shares a wall with the temple of his palace.\n\n## Inside\n- Hundreds of hand-painted **Chinese tiles** of the 1700s, no two alike.\n- Glass lamps from Belgium.\n- Copper plates on which an old king gave rights to the Jewish leader **Joseph Rabban**.\n- A clock tower outside, from the 1700s.\n\n## Today\nJewish prayer together needs ten men. In May 2026 a reporter watched **Keith Hallegua** walk there to pray alone. He was the last Jew living in Jew Town. Visitors still come every day to look.\n\nSee [[cochin-jews]].\n",
+   "linked_from": [
+    "cochin-jews",
+    "kerala",
+    "kerala-sacred-places",
+    "kochi"
+   ]
+  },
+  {
    "id": "parliament-of-india",
    "path": "content/polity/institutions/parliament-of-india.md",
    "theme": "polity",
@@ -15815,7 +16886,9 @@
    ],
    "body": "Kerala Varma was a prince of Kottayam in north Malabar. When Haidar Ali and then [[tipu-sultan]] took the land, other rajas fled south. He stayed and fought.\n\nThe English Company, which he had helped, then took Malabar for itself and let a relative of his collect taxes that farmers could not pay. From **1793** he stood with the farmers.\n\nHis strength was the forest of **Wayanad** and its people. **Kurichiya** archers under Thalakkal Chandu fought beside him. One of the officers sent against him was Arthur Wellesley, later the Duke of Wellington who beat Napoleon.\n\nOn **30 November 1805** he was cornered near Pulpally and died. British accounts say he was killed by their men. Folk memory says he swallowed a diamond rather than be caught.\n",
    "linked_from": [
+    "kalaripayattu",
     "kerala-freedom-struggle",
+    "kerala-tribal-peoples",
     "wayanad"
    ]
   },
@@ -16301,6 +17374,7 @@
     "k-karunakaran",
     "kannur-political-violence",
     "kerala",
+    "kerala-communities",
     "kerala-congress-parties",
     "kerala-local-government",
     "oommen-chandy",
@@ -17350,6 +18424,7 @@
     "delimitation-2026",
     "devaraj-urs",
     "dravidian-movement",
+    "ezhavas",
     "karnataka-caste-survey",
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
@@ -17569,7 +18644,8 @@
     "k-j-yesudas",
     "kerala",
     "kerala-festivals",
-    "kerala-government"
+    "kerala-government",
+    "kerala-sacred-places"
    ]
   },
   {
@@ -17623,6 +18699,65 @@
    "body": "Karnataka has been home to several faiths for very long, and many places are shared. A Jain family runs a Shiva temple. A Sufi saint's shrine draws Hindus and Muslims.\n\n| Place | Who is honoured | What stands out |\n|---|---|---|\n| [[udupi-krishna-matha|Udupi]] | Krishna | Eight monasteries take turns, two years each |\n| [[sringeri]] | Goddess Sharada | A seat of learning linked to [[adi-shankaracharya|Shankara]] |\n| [[shravanabelagola]] | Bahubali, for Jains | A 58-foot figure cut from one rock |\n| [[dharmasthala]] | Manjunatha (Shiva) | Vaishnava priests, a Jain trustee |\n| [[saundatti-yellamma|Saundatti]] | Yellamma | A huge folk pilgrimage, with a painful history |\n| Male Mahadeshwara Hills | A saint seen as Shiva | A forest shrine loved by herders and hill people |\n| [[kalaburagi]] | Khwaja Bande Nawaz | The tomb of a Chishti Sufi who came around 1400 |\n| [[bidar]] | Guru Nanak | A spring sacred to [[sikhism|Sikhs]] |\n\nThe coast also worships spirits of the land: see [[daiva-kola]].\n\n## Stone\nThree groups of temples show how building changed: [[badami-aihole-pattadakal]] (6th–8th centuries), [[hoysala-temples]] (12th–13th) and [[hampi]] (14th–16th).\n",
    "linked_from": [
     "karnataka"
+   ]
+  },
+  {
+   "id": "kerala-sacred-places",
+   "path": "content/traditions/faith/kerala/kerala-sacred-places.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Sacred places of Keralam",
+   "type": "practice",
+   "summary": "Temples with tiled roofs, an old mosque, hill churches, snake groves and a synagogue with one worshipper left.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "temples",
+    "pilgrimage"
+   ],
+   "related": [
+    "hinduism",
+    "islam-in-india",
+    "christianity-in-india",
+    "kerala-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Religion in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Religion_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Kottiyoor Temple",
+     "url": "https://en.wikipedia.org/wiki/Kottiyoor_Temple"
+    },
+    {
+     "title": "Wikipedia — Chottanikkara Temple",
+     "url": "https://en.wikipedia.org/wiki/Chottanikkara_Temple"
+    },
+    {
+     "title": "Wikipedia — Kodungallur Bhagavathy Temple",
+     "url": "https://en.wikipedia.org/wiki/Kodungallur_Bhagavathy_Temple"
+    },
+    {
+     "title": "Wikipedia — Mannarasala Temple",
+     "url": "https://en.wikipedia.org/wiki/Mannarasala_Temple"
+    }
+   ],
+   "body": "In the 2011 census 54.7% of people here were Hindu, 26.6% Muslim and 18.4% Christian. Each faith has been here for many centuries.\n\n| Place | Who is honoured | What stands out |\n|---|---|---|\n| [[sabarimala]] | Ayyappan | A forest hill and a vow of 41 days |\n| [[guruvayur]] | Krishna | Weddings at any hour the doors are open |\n| [[padmanabhaswamy-temple|Padmanabhaswamy]], the capital | Vishnu asleep on a serpent | One of its vaults has never been opened |\n| [[vadakkunnathan-temple|Vadakkunnathan]], [[thrissur]] | Shiva | A lingam lost under a hill of ghee |\n| **Chottanikkara** | The Goddess | Saraswati in the morning, Lakshmi at noon, Kali in the evening |\n| **Kodungallur** | Bhadrakali | Oracles shout bawdy songs at her: see [[kerala-goddess-festivals]] |\n| **Kottiyoor**, [[kannur]] | Shiva | One of its two shrines opens only for a festival in May and June. Nothing permanent may be built there |\n| [[kerala-snake-groves|Mannarasala]] | The serpent king | More than 100,000 stone snakes |\n| [[kerala-old-mosques|Cheraman mosque]], Kodungallur | Islam | Often called the oldest mosque in India |\n| [[kerala-christian-shrines|Malayattoor, Bharananganam, Parumala]] | St Thomas and two saints of this soil | A hill, a nun's tomb and a bishop's |\n| [[paradesi-synagogue]], [[kochi]] | Judaism | Floor of Chinese tiles |\n\n## Who may enter\nTemples were closed to low castes until the [[kerala-renaissance|struggles of the 1930s]]. Today many temples still admit only Hindus.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-snake-groves"
    ]
   },
   {
@@ -17725,6 +18860,75 @@
     "onam",
     "vallam-kali",
     "vishu"
+   ]
+  },
+  {
+   "id": "saint-thomas-christians",
+   "path": "content/land-and-people/communities/kerala/saint-thomas-christians.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Saint Thomas Christians",
+   "type": "community",
+   "summary": "Christians since long before Europe came, and split into many churches since.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Christianity",
+    "Syriac"
+   ],
+   "related": [
+    "christianity-in-india",
+    "kerala-christian-shrines",
+    "kerala-congress-parties",
+    "margamkali-and-oppana"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Central [[kerala|Keralam]]",
+    "Also called": "Syrian Christians, Nasranis"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Synod of Diamper",
+     "url": "https://en.wikipedia.org/wiki/Synod_of_Diamper"
+    },
+    {
+     "title": "Wikipedia — Saint Thomas Christians",
+     "url": "https://en.wikipedia.org/wiki/Saint_Thomas_Christians"
+    },
+    {
+     "title": "Wikipedia — Knanaya",
+     "url": "https://en.wikipedia.org/wiki/Knanaya"
+    },
+    {
+     "title": "Wikipedia — Syro-Malabar Church",
+     "url": "https://en.wikipedia.org/wiki/Syro-Malabar_Church"
+    },
+    {
+     "title": "Wikipedia — Jacobite Syrian Christian Church",
+     "url": "https://en.wikipedia.org/wiki/Jacobite_Syrian_Christian_Church"
+    },
+    {
+     "title": "The Tablet — High Court overturns seizure of churches (2026)",
+     "url": "https://www.thetablet.co.uk/?p=104587"
+    },
+    {
+     "title": "Onmanorama — Supreme Court on the six churches (January 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/01/30/orthodox-jacobite-church-transfer-supreme-court-order.html"
+    }
+   ],
+   "body": "They believe that the apostle **Thomas** landed near [[muziris|Muziris]] in the year 52 and baptised the first families. What is firmer is a copper plate of 849, in which a ruler of [[kollam]] gives rights to a Christian merchant and his church.\n\nFor centuries their bishops came from Persia and Iraq, and they prayed in **Syriac**, a form of the language of Jesus. That is why they are called Syrian. In daily life they lived much like high-caste Hindus, and kept caste too.\n\n## How one church became many\n- **1599.** The Portuguese made them follow Rome at the Synod of Diamper: see [[portuguese-in-kerala]].\n- **1653.** At Mattancherry a crowd swore an oath against Portuguese church rule: the **Coonan Cross Oath**.\n- **After that** some returned to Rome in their own rite, and others turned to the Patriarch of Antioch. In the 1800s British missionaries helped start a reform.\n\nToday the largest body is the **Syro-Malabar** Catholic Church. Beside it stand the Orthodox, Jacobite, Syro-Malankara, Mar Thoma and other churches. The **Knanaya**, who trace themselves to settlers from Persia, marry among themselves.\n\n## Two quarrels\n- **Whose church?** In 2017 the Supreme Court gave the Orthodox side control of parishes shared with the Jacobites, even where Jacobites were the majority. The handing over has been fought in court ever since. In 2026 the High Court set aside an order to seize six churches.\n- **Which way should the priest face?** Syro-Malabar Catholics around Ernakulam have resisted a uniform Mass.\n\nThey cook some of the best food in the state: see [[syrian-christian-food]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-christian-shrines",
+    "kerala-communities",
+    "margamkali-and-oppana"
    ]
   },
   {
@@ -18298,7 +19502,8 @@
     "sabarimala",
     "tamil-nadu-sacred-places",
     "thrissur-pooram",
-    "tiruvannamalai"
+    "tiruvannamalai",
+    "vadakkunnathan-temple"
    ]
   },
   {
@@ -18711,6 +19916,7 @@
    "body": "The state wanted a dam across the **Kunthi** river for electricity. It would have drowned over 8 square kilometres of untouched rain forest, home of the rare **lion-tailed macaque**.\n\nIn the 1970s scientists, school teachers and writers began to object. The **Kerala Sasthra Sahithya Parishad**, a movement to take science to the people, argued the case. The poet **Sugathakumari** led the campaign, and her *Ode to a Tree* opened its meetings. It was one of India's first great arguments over whether a forest can be worth more than power.\n\nThe project was dropped and a park made in 1980. It was formally opened in **1985**.\n\nThe question never went away. See [[kerala-floods-and-landslides]].\n",
    "linked_from": [
     "kerala-floods-and-landslides",
+    "kerala-tribal-peoples",
     "palakkad",
     "plachimada",
     "wayanad"
@@ -18948,9 +20154,57 @@
    "body": "The **chundan vallam**, or snake boat, is over 100 feet long. Its stern rises like a cobra's hood. The first are said to have been built for war between small kingdoms of the rice country.\n\nAround a hundred or more men paddle to a boat song, the *vanchippattu*, at 80 to 100 strokes a minute. Each boat belongs to a village, which picks its best oarsmen.\n\n## Two kinds\n- **Nehru Trophy**, Alappuzha. In 1952 [[jawaharlal-nehru]] was met by snake boats and climbed into the winner. A trophy was given in his name. It is now the great race of the year.\n- **Aranmula.** Not a race so much as worship. Boats escort offerings to the temple of Krishna as Parthasarathy, and the rowers get a vast [[onam-sadya|sadya]].\n",
    "linked_from": [
     "alappuzha",
+    "aranmula-mirror",
     "kerala",
     "kerala-festivals",
     "onam"
+   ]
+  },
+  {
+   "id": "kerala-snake-groves",
+   "path": "content/traditions/faith/kerala/kerala-snake-groves.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Snake shrines",
+   "type": "practice",
+   "summary": "Snakes are honoured here as guardians of the family and givers of children.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "snakes",
+    "nature",
+    "worship"
+   ],
+   "related": [
+    "kerala-sacred-places",
+    "nairs"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]",
+    "Largest": "Mannarasala, Alappuzha district"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mannarasala Temple",
+     "url": "https://en.wikipedia.org/wiki/Mannarasala_Temple"
+    },
+    {
+     "title": "Wikipedia — Nair",
+     "url": "https://en.wikipedia.org/wiki/Nair"
+    }
+   ],
+   "body": "Nair families have long worshipped the serpent as guardian of the clan. The greatest shrine belongs to a Brahmin family.\n\n## Mannarasala\nThis is the largest snake temple in the state. More than **100,000** images of snakes line its paths and stand among its trees.\n\nCouples who want a child come to pray. When the child is born they return to give thanks, often with a new stone snake.\n\nThe temple's own story is like theirs. A childless couple cared for snakes hurt in a forest fire. The serpent king was born to them as a son, and promised to stay and protect those who came.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-sacred-places",
+    "nairs"
    ]
   },
   {
@@ -19048,8 +20302,10 @@
    "body": "Born near Thiruvananthapuram to an Ezhava family of Ayurvedic physicians, he learned Sanskrit, then wandered and meditated for years.\n\n## A stone from the river\nIn **1888** at Aruvippuram he took a rock from the Neyyar river and set it up as Shiva. Only Brahmins could do such a thing. Asked by what right, he is said to have answered: this is an Ezhava Shiva.\n\nHe founded many temples, and they slowly changed. One held a slab with the words *Truth, Ethics, Compassion, Love*. Another held a mirror. Beside them he wanted schools.\n\nHis best known line: **\"One caste, one religion, one god for all human beings.\"** Shankara had taught that all is one: see [[adi-shankaracharya]] and [[vedanta]]. The Guru asked that people live as if it were true.\n\n## His reach\nThe **SNDP Yogam**, founded in 1903 with the poet [[kumaran-asan]] as secretary, carried his work into schools, shops and politics. [[mahatma-gandhi|Gandhi]] met him at Sivagiri in 1925, and saw low-caste children there recite the Upanishads.\n\nSee also [[kerala-renaissance]].\n",
    "linked_from": [
     "ayyankali",
+    "ezhavas",
     "k-j-yesudas",
     "kerala",
+    "kerala-communities",
     "kerala-renaissance",
     "kumaran-asan",
     "vaikom-satyagraha"
@@ -19592,9 +20848,11 @@
    "body": "The St Thomas Christians hold that the apostle Thomas came to this coast in 52 CE. They were here long before Europe's churches arrived: see [[christianity-in-india]].\n\n## The table\n- **Appam and stew** (*ishtu*), pale with coconut milk, for Sunday and feast mornings\n- **Beef ularthiyathu**, dry-roasted with coconut slivers and pepper\n- **Fish curry** made dark and sour with *kudampuli*, a smoked fruit\n- **Duck roast**\n- *Achappam*, a crisp flower-shaped snack, and *kuzhalappam*, a crisp tube\n\n## The fast\nFor fifty days before Easter, families that keep the old rule eat no meat, fish or egg. On the evening before Good Friday the head of the house breaks unleavened **Pesaha appam** and shares it with a sweet coconut drink. It is a last supper at home, close to the Jewish Passover.\n",
    "linked_from": [
     "kerala",
+    "kerala-christian-shrines",
     "kerala-food",
     "kottayam",
-    "portuguese-in-kerala"
+    "portuguese-in-kerala",
+    "saint-thomas-christians"
    ]
   },
   {
@@ -19891,6 +21149,7 @@
     "andal",
     "anti-hindi-agitations",
     "apj-abdul-kalam",
+    "aranmula-mirror",
     "assembly-elections-2026",
     "bharatanatyam",
     "brihadisvara-temple",
@@ -19923,6 +21182,8 @@
     "kanyakumari",
     "karthigai-deepam",
     "keeladi",
+    "kerala-architecture",
+    "kerala-murals",
     "keralam-name",
     "kilvenmani-1968",
     "m-g-ramachandran",
@@ -20555,6 +21816,57 @@
    ]
   },
   {
+   "id": "kerala-temple-drums",
+   "path": "content/traditions/arts/kerala/kerala-temple-drums.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "Temple drums of Keralam",
+   "type": "art-form",
+   "summary": "Chenda melam and panchavadyam: slow thunder that builds to a storm.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "music",
+    "drums",
+    "temple"
+   ],
+   "related": [
+    "thrissur-pooram",
+    "kerala-arts",
+    "carnatic-music"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Drum orchestra",
+    "Region": "Thrissur and Ernakulam above all"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Panchari melam",
+     "url": "https://en.wikipedia.org/wiki/Panchari_melam"
+    },
+    {
+     "title": "Wikipedia — Panchavadyam",
+     "url": "https://en.wikipedia.org/wiki/Panchavadyam"
+    },
+    {
+     "title": "Wikipedia — Chenda",
+     "url": "https://en.wikipedia.org/wiki/Chenda"
+    }
+   ],
+   "body": "**Chenda melam** is built on the *chenda*, a tall drum of jackfruit wood, struck with sticks. One face is thin and sharp, the other thick and deep. Cymbals, horns and a pipe join in.\n\nThe best-known kind, **panchari melam**, climbs in five stages. Each has a shorter round than the last: 96 beats, then 48, 24, 12 and 6. It ends in a rush.\n\n**Panchavadyam** means *five instruments*: timila, maddalam, idakka, cymbals and the horn. It leaves players much more room to invent.\n\nHear them at [[thrissur-pooram]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-arts"
+   ]
+  },
+  {
    "id": "thaipusam",
    "path": "content/traditions/festivals/tamil-nadu/thaipusam.md",
    "theme": "traditions",
@@ -20806,6 +22118,115 @@
    ]
   },
   {
+   "id": "aranmula-mirror",
+   "path": "content/traditions/crafts/kerala/aranmula-mirror.md",
+   "theme": "traditions",
+   "folder": "crafts/kerala",
+   "title": "The Aranmula mirror",
+   "type": "craft",
+   "summary": "A mirror made of metal, not glass, by a few families in one small town.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "metal",
+    "mirror",
+    "GI"
+   ],
+   "related": [
+    "kerala-crafts",
+    "vallam-kali"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Aranmula, Pathanamthitta district",
+    "Material": "Metal alloy",
+    "GI tag": 2005
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Aranmula kannadi",
+     "url": "https://en.wikipedia.org/wiki/Aranmula_kannadi"
+    }
+   ],
+   "body": "In a glass mirror the silver lies behind the glass. Touch it, and there is a gap between your finger and its image. In an **Aranmula kannadi** the front itself reflects, so the two meet.\n\nIt is a plate of cast metal, a bronze rich in tin, polished for days until it shines. Glass mirrors blur a little from their double reflection; this one does not.\n\nLegend says that a local chief brought eight families of temple craftsmen from Tirunelveli in [[tamil-nadu]], centuries ago, and that they made the first mirrors for the temple.\n\nThe same town holds the snake-boat festival of the Parthasarathy temple: see [[vallam-kali]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-crafts"
+   ]
+  },
+  {
+   "id": "kerala-arts",
+   "path": "content/traditions/arts/kerala/kerala-arts.md",
+   "theme": "traditions",
+   "folder": "arts/kerala",
+   "title": "The arts of Keralam",
+   "type": "art-form",
+   "summary": "Painted heroes, an old Sanskrit stage, temple drums, and songs of two seas.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "theatre",
+    "dance"
+   ],
+   "related": [
+    "kathakali",
+    "koodiyattam",
+    "theyyam",
+    "kerala-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Kind": "Theatre, dance, music and ritual",
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vallathol Narayana Menon",
+     "url": "https://en.wikipedia.org/wiki/Vallathol_Narayana_Menon"
+    },
+    {
+     "title": "Wikipedia — Kerala Kalamandalam",
+     "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam"
+    },
+    {
+     "title": "Wikipedia — Ottan Thullal",
+     "url": "https://en.wikipedia.org/wiki/Ottan_Thullal"
+    },
+    {
+     "title": "Wikipedia — Mudiyettu",
+     "url": "https://en.wikipedia.org/wiki/Mudiyettu"
+    },
+    {
+     "title": "Wikipedia — Padayani",
+     "url": "https://en.wikipedia.org/wiki/Padayani"
+    },
+    {
+     "title": "Wikipedia — Tholpavakoothu",
+     "url": "https://en.wikipedia.org/wiki/Tholpavakoothu"
+    }
+   ],
+   "body": "| Art | What it is |\n|---|---|\n| [[koodiyattam]] | Sanskrit plays in temple theatres; one play can take many nights |\n| [[kathakali]] | Epics told with painted faces, eyes and hands |\n| [[mohiniyattam]] | A soft, swaying solo dance |\n| **Ottanthullal** | One dancer, one story, and a good deal of mockery. **Kunchan Nambiar** made it in the 1700s and teased landlords and even kings |\n| [[theyyam]] | In the north, a person becomes a god |\n| **Mudiyettu** | Kali fights the demon Darika. On UNESCO's list since 2010 |\n| **Padayani** | Giant masks painted on areca palm bark, for the goddess |\n| **Tholpavakoothu** | Shadow puppets tell the Tamil [[kambar|Ramayana]] over 21 nights, by the light of 21 lamps |\n| [[kerala-temple-drums|Chenda melam and panchavadyam]] | The great drum orchestras |\n| [[margamkali-and-oppana]] | Christian and Muslim song and dance |\n| [[kalaripayattu]] | The fighting art behind many of the others |\n\n## Saving them\nBy the early 1900s several were close to dying. In 1930 the poet **Vallathol Narayana Menon**, who had gone deaf, opened a school, **Kerala Kalamandalam**. It gave Kathakali, Koodiyattam and Mohiniyattam a second life. It is now a university.\n\nCinema is the art most people follow: see [[malayalam-cinema]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-temple-drums",
+    "koodiyattam",
+    "mohiniyattam"
+   ]
+  },
+  {
    "id": "belagavi-border-dispute",
    "path": "content/society/karnataka/belagavi-border-dispute.md",
    "theme": "society",
@@ -20985,6 +22406,7 @@
    "body": "The first Cheras were Tamil kings with a capital at Karur, inland: see [[sangam-age]]. In the 9th century a line called the **Perumals** ruled from Kodungallur on the coast.\n\nThey lived on sea trade with West Asia, through Kollam above all, and on rice land held by **Nambudiri Brahmin** villages. The Nambudiris had great power over faith and custom. Older books speak of a \"Second Chera Empire\". Most historians now think of a smaller kingdom that shared power with Brahmins and local chiefs.\n\n## What they left\n- The **Kollam Era**, the calendar still printed on Malayalam almanacs. Its year 1 is 825 CE.\n- The beginnings of [[malayalam]].\n- A legend. The last Perumal, it says, divided his land among his chiefs, sailed to Mecca and became a Muslim. It is a legend, not a proven fact.\n\nAfter about 1124 the land broke into small kingdoms, and for six hundred years no one ruled it all.\n",
    "linked_from": [
     "kerala-history",
+    "kerala-old-mosques",
     "muziris"
    ]
   },
@@ -21042,6 +22464,66 @@
    "body": "No single group is a majority. That is why the state's politics is about coalitions: see [[karnataka-politics]].\n\n| Community | Where they are strong | Known for |\n|---|---|---|\n| [[lingayats]] | North and centre | Followers of [[basavanna]]; monasteries that run schools |\n| **Vokkaligas** | South, old Mysore | Farmers and landholders; the title *Gowda*. [[h-d-deve-gowda]] and [[d-k-shivakumar]] |\n| **Kurubas** | Across the state | Shepherds by tradition; [[kanaka-dasa]] and [[siddaramaiah]] |\n| **Dalits** (Scheduled Castes) | Everywhere | About 17% of people in the 2011 census |\n| **Scheduled Tribes** | Kalyana Karnataka and the forests | About 7%; the Nayakas are the largest. See [[karnataka-forest-peoples]] |\n| **Muslims** | Cities, the north, the coast | Several communities, among them the Beary traders of the coast |\n| **Smaller peoples** | | Kodavas ([[kodava-dress]]), Tuluvas ([[tulu]]), Konkanis ([[konkani]]), Lambanis ([[lambani-dress]]), [[siddis]] |\n\n## Why the numbers are argued over\nOnly Scheduled Castes and Tribes are counted by caste in the ordinary census. For everyone else, figures come from surveys, and large communities dispute any count that makes them look smaller. See [[karnataka-caste-survey]] and [[reservation]].\n\nA caste name tells you about history and power. It does not tell you what any one person thinks or does.\n",
    "linked_from": [
     "karnataka"
+   ]
+  },
+  {
+   "id": "kerala-communities",
+   "path": "content/land-and-people/communities/kerala/kerala-communities.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "The communities of Keralam",
+   "type": "community",
+   "summary": "Who the main communities are, where they live, and what each is known for.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "overview",
+    "caste"
+   ],
+   "related": [
+    "caste",
+    "kerala-politics",
+    "kerala-renaissance"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kerala|Keralam]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Religion in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Religion_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Ezhava",
+     "url": "https://en.wikipedia.org/wiki/Ezhava"
+    },
+    {
+     "title": "Wikipedia — Ethnic groups in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Ethnic_groups_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Tribals in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Tribals_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Latin Catholics of Malabar",
+     "url": "https://en.wikipedia.org/wiki/Latin_Catholics_of_Malabar"
+    },
+    {
+     "title": "Wikipedia — Syro-Malabar Church",
+     "url": "https://en.wikipedia.org/wiki/Syro-Malabar_Church"
+    }
+   ],
+   "body": "| Community | Known for |\n|---|---|\n| [[ezhavas]] (Thiyyas in the north) | The largest Hindu community, about 23% of people; [[narayana-guru]] |\n| [[nairs]] | Soldiers and landholders; family lines through women |\n| [[nambudiris]] | Brahmins who owned much of the land and kept the Vedas |\n| [[kerala-dalits|Pulayas and Parayas]] | Dalit communities, held as slaves for centuries; [[ayyankali]] |\n| [[mappila-muslims]] | The old Muslim community of Malabar; sea trade, song, and work in the Gulf |\n| [[saint-thomas-christians|Syrian Christians]] | Trace their faith to St Thomas; farms, schools, newspapers |\n| **Latin Catholics** | Became Catholic under Portuguese and other missionaries: see [[kerala-fishing-coast]] |\n| [[kerala-tribal-peoples|Adivasis]] | The first peoples of the hills, 1.5% of the state |\n| [[cochin-jews]] | One of India's oldest Jewish communities, now nearly gone |\n\n## How it shapes life\nFor centuries caste here was very harsh: see [[kerala-renaissance]]. Each community then built its own schools, colleges and associations. They still matter in politics: see [[kerala-politics]].\n\nIn a state survey of 1968, 13% of Brahmins owned more than five acres of land, and 0.1% of Scheduled Castes.\n\nA community's name tells you about history. It does not tell you what any one person thinks or does.\n",
+   "linked_from": [
+    "kerala"
    ]
   },
   {
@@ -21361,6 +22843,8 @@
    "body": "| When | Festival | What it is |\n|---|---|---|\n| Nov–Jan | [[sabarimala|Sabarimala season]] | Millions of men, and some women, in black go to the hill of Ayyappan |\n| Oct–May | [[theyyam]] | In the north, gods come to dance |\n| December | [[christmas-in-india|Christmas]] | Paper stars on every house |\n| Dec–Jan | Thiruvathira | Women dance in a ring round a lamp |\n| January | Arthunkal feast | St Sebastian's fortnight by the sea |\n| Feb–Mar | [[attukal-pongala]] | Millions of women cook in the streets |\n| Dec–May | [[kerala-goddess-festivals|Goddess festivals]] | Masks, swords and rude songs |\n| April | [[vishu]] | The new year begins with a beautiful sight |\n| Apr–May | [[thrissur-pooram]] | Drums, umbrellas, elephants |\n| Aug–Sep | [[onam]] | The king comes home |\n| Jul–Sep | [[vallam-kali]] | Snake boats race |\n\n**Eid** is a public holiday loved for its food: see [[malabar-food]]. At **Beemapally** in the capital, a yearly fair at a woman saint's tomb draws people of all faiths.\n\n## The elephant question\nFestival elephants in gold are a deep pride. But they are captive animals made to stand for hours among crowds, heat and noise. About 400 were left in 2025, down from over 500 in 2018. In November 2024 the Kerala High Court gave wide directions to protect them. Since 2023 some temples have used life-size **robot elephants**.\n\n- **For the machines:** no fear of a frightened animal in a crowd, and no captive elephant.\n- **Against:** several temple managers say a machine has no place in a rite.\n",
    "linked_from": [
     "kerala",
+    "kerala-arts",
+    "kerala-sacred-places",
     "sabarimala",
     "thrissur-pooram"
    ]
@@ -21438,13 +22922,20 @@
    "body": "## How it was\nIn most of India touch could \"pollute\". Here distance could. A missionary's wife wrote in 1860 that an Ezhava had to keep thirty-six steps from a Nambudiri Brahmin, and a Pulaya ninety-six. Low castes had to call out a warning as they walked. Many were slaves: in 1801 a traveller counted 41,367 in part of Malabar alone.\n\n## How it changed\n| Year | What happened |\n|---|---|\n| 1888 | [[narayana-guru]] sets up a Shiva stone himself, a thing only Brahmins did |\n| 1891 | Ten thousand people sign the **Malayali Memorial**, asking for state jobs |\n| 1893 | [[ayyankali]] drives his bullock cart down a forbidden road |\n| 1903 | The Ezhava body **SNDP Yogam** is founded |\n| 1907 | Ayyankali founds a society to win schools for the poorest; farm workers strike for it |\n| 1915 | At Perinad, Pulaya women throw off the stone beads that marked their caste |\n| 1924–25 | [[vaikom-satyagraha]], for the roads round a temple |\n| 1931–32 | K. Kelappan fasts at **Guruvayur** for the right to enter |\n| **12 November 1936** | The king of [[travancore]] opens state temples to all Hindus |\n\n## Inside every community\n- **Nairs:** Mannathu Padmanabhan founded the Nair Service Society in 1914.\n- **Nambudiris:** V.T. Bhattathiripad fought for the women shut inside Brahmin houses and arranged the first widow marriage.\n- **Muslims:** Vakkom Moulavi pressed for schooling and ran a newspaper that the state shut down in 1910.\n- **Dalit Christians:** Poykayil Yohannan, born to a family of freed slaves, left churches that kept caste and founded his own.\n\n## Is it over?\nMalayalis often call this their Renaissance. Critics point to those it left behind. Fishing families and tribal people have gained least, and in 2026 [[kerala-government|children were dying in Attappadi]].\n",
    "linked_from": [
     "ayyankali",
+    "ezhavas",
+    "guruvayur",
     "kerala",
+    "kerala-communities",
+    "kerala-dalits",
     "kerala-history",
     "kerala-model",
     "kerala-politics",
+    "kerala-sacred-places",
     "kerala-women-judges",
     "kumaran-asan",
     "marumakkathayam",
+    "nairs",
+    "nambudiris",
     "narayana-guru",
     "travancore",
     "vaikom-satyagraha"
@@ -21503,6 +22994,7 @@
     "kerala-history",
     "kerala-model",
     "kerala-politics",
+    "nambudiris",
     "punnapra-vayalar-1946"
    ]
   },
@@ -21614,6 +23106,7 @@
    "body": "Fishing villages line almost the whole coast. In the [[kerala-floods-and-landslides|flood of 2018]] they came with 669 boats to save people. They have gained less than others from the state's progress: see [[kerala-model]].\n\n## What they face\n- **The sea is taking the land.** Families have lost homes to it. At [[vizhinjam-port|Vizhinjam]] they blame the new harbour wall.\n- **A shipwreck.** On 25 May 2025 the container ship **MSC Elsa 3** sank off the coast with 643 containers. All 24 crew were saved. Oil and cargo went into the sea. The state asked for ₹9,531 crore, of which ₹526 crore was for what fishing families had lost. The High Court made the owners put up a guarantee of **₹1,227 crore**. It has since let talks on compensation go on, but any deal must come back to the court.\n- **Mining the seabed.** The Union government wants to auction sand off Kollam, one of the richest fishing grounds. In February 2025 the coast stopped work in protest. Both the Left government of the day and the Congress opposed the plan.\n",
    "linked_from": [
     "kerala",
+    "kerala-communities",
     "kollam",
     "vizhinjam-port"
    ]
@@ -21963,6 +23456,7 @@
    "body": "There were three governments to fight: the British in Malabar, and two kings who leaned on them.\n\n- **1721, Attingal.** People angry at the English Company's cheating over pepper killed about 150 of its men. It is often called the first organised rising against the English in India.\n- **1793–1805.** [[pazhassi-raja]] fights from the forests of Wayanad.\n- **1809.** **Velu Thampi**, chief minister of [[travancore]], calls the people to rise is beaten, and dies that year.\n- **1921.** [[malabar-rebellion-1921]].\n- **1930.** Volunteers, [[vaikom-muhammad-basheer]] among them, go to Malabar for the salt protest and are jailed. **K. Kelappan**, \"the Kerala Gandhi\", leads the Congress there.\n- **1938.** [[accamma-cherian]] walks at the head of 20,000 people to the king's palace.\n- **1941, Kayyur.** A policeman drowns while fleeing a peasant march. Four men are hanged for it on 29 March 1943.\n- **1946.** [[punnapra-vayalar-1946]].\n\nSee also [[mahatma-gandhi]] and [[vaikom-satyagraha]]: here the fight for freedom and the fight against caste were often one.\n",
    "linked_from": [
     "accamma-cherian",
+    "guruvayur",
     "malappuram",
     "pazhassi-raja"
    ]
@@ -22136,10 +23630,12 @@
    ],
    "body": "When oil money began to build cities in the 1970s, hundreds of thousands of Malayalis went to work in them.\n\n## In numbers (Kerala Migration Survey)\n| | 2018 | 2023 |\n|---|---|---|\n| People living abroad | 21 lakh | 22 lakh |\n| Came back | 12 lakh | 18 lakh |\n| Students abroad | 1.3 lakh | 2.5 lakh |\n| Money sent home in the year | ₹85,092 crore | ₹2.17 lakh crore |\n\n## What it did\nIt lifted whole villages out of poverty. In 2003 the money sent home was 1.74 times what the state government itself took in.\n\n## What it costs\nOn 12 June 2024 a fire in a building full of migrant workers in Kuwait killed 50 people. At least 23 were from here. The survey's author, S. Irudaya Rajan, wrote that the country looks at migrants' safety only when there is a disaster.\n\n## Now\nThe flow to the Gulf has levelled off. Without the rise in students, the number abroad would have fallen. Nine of the 14 districts had fewer people abroad than in 2018.\n",
    "linked_from": [
+    "beypore-uru",
     "kerala",
     "kerala-economy",
     "kerala-model",
-    "malappuram"
+    "malappuram",
+    "mappila-muslims"
    ]
   },
   {
@@ -22208,6 +23704,57 @@
    ]
   },
   {
+   "id": "cochin-jews",
+   "path": "content/land-and-people/communities/kerala/cochin-jews.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "The Jews of Kochi",
+   "type": "community",
+   "summary": "One of the oldest Jewish communities in India, which has almost gone.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Judaism",
+    "migration"
+   ],
+   "related": [
+    "paradesi-synagogue",
+    "kochi",
+    "muziris"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[kochi]] and nearby towns; now mostly Israel"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Cochin Jews",
+     "url": "https://en.wikipedia.org/wiki/Cochin_Jews"
+    },
+    {
+     "title": "Wikipedia — Paradesi Synagogue",
+     "url": "https://en.wikipedia.org/wiki/Paradesi_Synagogue"
+    },
+    {
+     "title": "AP via KSAT — The last Cochin Jews (August 2026)",
+     "url": "https://www.ksat.com/news/world/2026/08/07/after-centuries-in-india-the-last-cochin-jews-try-to-keep-their-history-alive/"
+    }
+   ],
+   "body": "They trace themselves to the time of King Solomon. The first firm sign is a copper plate of 849 from [[kollam]] with names signed in Hebrew. Another set gave their leader **Joseph Rabban** the rank of a prince. Their first great town was at Kodungallur: see [[muziris]].\n\n## Two communities, and a third\n- **Malabari Jews**, the older and larger group.\n- **Paradesi Jews**, who came from Spain and Portugal in the 1500s, fleeing persecution.\n- **Meshuchrarim**, descendants of enslaved people whom they had freed.\n\nThe Paradesis set themselves above the others, by colour. The freed families were not treated as equals in the [[paradesi-synagogue]]. In the early 1900s the lawyer **A.B. Salem**, called the Jewish Gandhi, boycotted it for a time in protest.\n\n## Leaving\nLife was not always easy. In 1524 a force backed by the ruler of Calicut attacked them over the pepper trade, and the Portuguese are said to have discriminated against them. The kings of Kochi gave them land. Those who remain say that they never feared hatred from their neighbours. When Israel was founded, most went there, in the **1950s**.\n\nIn 2026 reporters found one man left in Jew Town. Across the water, Elias Josephai cares for the Kadavumbagam synagogue in Ernakulam.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-communities",
+    "kochi",
+    "paradesi-synagogue"
+   ]
+  },
+  {
    "id": "kerala-congress-parties",
    "path": "content/polity/parties/kerala-congress-parties.md",
    "theme": "polity",
@@ -22255,7 +23802,8 @@
     "kerala",
     "kerala-politics",
     "kerala-rubber",
-    "kottayam"
+    "kottayam",
+    "saint-thomas-christians"
    ]
   },
   {
@@ -22318,10 +23866,12 @@
     "gouri-amma",
     "gulf-migration",
     "k-k-shailaja",
+    "kerala-dalits",
     "kerala-economy",
     "kerala-fishing-coast",
     "kerala-local-government",
     "kerala-politics",
+    "kerala-tribal-peoples",
     "kudumbashree",
     "silent-valley"
    ]
@@ -22822,6 +24372,7 @@
    ],
    "body": "For centuries these peoples lived in the same hills by exchange. Each gave what it made.\n\n- **Todas** kept sacred buffaloes. Through the 20th century they numbered only 700 to 900. Their dairies are their temples, and the dairyman is the priest. They eat no meat. Their old houses are half-barrels of cane and grass. See [[toda-embroidery]].\n- **Kotas**, in seven villages, were potters, smiths and musicians to all the others.\n- **Badagas** came from the Mysore plains and farm the slopes. Their language is close to [[kannada]].\n- **Kurumbas** lived in the forest, and the others called on them as sorcerers and guards.\n- **Irulas**, lower down, know snakes. In 2017 two Irula men, Masi Sadaiyan and Vadivel Gopal, were invited to Florida to catch giant pythons.\n\n## What changed\nThe British came in the 1820s for the cool air, and built [[ooty]]. Grassland became tea, wattle and eucalyptus. The buffalo herds shrank. Todas and scientists are now working to bring back some of the native grass and *shola* forest.\n",
    "linked_from": [
+    "kerala-tribal-peoples",
     "ooty",
     "tamil-nadu",
     "tamil-nadu-communities"
@@ -22889,6 +24440,8 @@
     "kerala-history",
     "kochi",
     "kozhikode",
+    "mappila-muslims",
+    "saint-thomas-christians",
     "zamorins"
    ]
   },
@@ -23235,6 +24788,7 @@
     "kasavu-saree",
     "kerala",
     "kerala-clothing",
+    "kerala-crafts",
     "kerala-economy",
     "kerala-floods-and-landslides"
    ]
@@ -23290,8 +24844,11 @@
    "body": "**Samoothiri**, or Zamorin, was the title of the kings of Kozhikode. They kept an open port. Ibn Battuta wrote of it in 1342. The Chinese fleet of Zheng He came, and one of its men counted twenty or thirty mosques. Cotton cloth from here gave English the word *calico*.\n\n## Mamankam\nEvery twelve years a great fair was held at Tirunavaya on the Bharathapuzha river. The Zamorin had taken the right to preside from the chief of Valluvanad. So at each fair Valluvanad sent young men to cut their way through thousands of guards and kill him. They were called **chavers**, those who go to die. Tradition says none reached him. The last fair was in 1755.\n\n## The Kunjali Marakkars\nFour Muslim admirals in turn led the Zamorin's fleet against the Portuguese, from about 1520 to 1600. They are honoured as the first to organise a naval defence of India's coast, and the Navy named INS Kunjali after them.\n\nThe end was bitter. The fourth Kunjali grew strong and defied his king. The Zamorin joined hands with the Portuguese, and in 1600 his fort was stormed and he was carried off a prisoner to Goa.\n\n## The fall\nIn **1766** Haidar Ali of Mysore took Kozhikode. The Zamorin set fire to his own palace and died in it.\n",
    "linked_from": [
     "chera-perumals",
+    "guruvayur",
+    "kathakali",
     "kerala-history",
     "kozhikode",
+    "mappila-muslims",
     "portuguese-in-kerala"
    ]
   },
@@ -23339,8 +24896,10 @@
    ],
    "body": "It is not a show. The performer fasts and prays. Before a shrine, his face is painted for hours and a great headdress is set on him. From then he *is* the god. He dances, sometimes through fire, blesses people and hears their troubles.\n\nThere are about 400 theyyams: mother goddesses, serpents, ancestors, and men and women wrongly killed.\n\n## Turned upside down\nThe performers come from communities such as the **Vannan** and **Malayan**, and Pulayar, long treated as low in caste. While the god is in them, landlords and high castes bow and ask for blessing.\n\nOne theyyam, **Pottan**, tells of a low-caste man who stood in the way of the philosopher [[adi-shankaracharya|Shankara]] on a road. Told to move aside so as not to pollute him, he asks why, and argues against caste itself.\n\n## Muthappan\nThe best loved. He is a hunter god who drinks toddy and eats fish, with dogs always near. His shrines turn no one away, whatever their caste or faith.\n\nIts close relation over the border is [[daiva-kola]].\n",
    "linked_from": [
+    "kalaripayattu",
     "kannur",
     "kerala",
+    "kerala-arts",
     "kerala-festivals",
     "kerala-goddess-festivals"
    ]
@@ -23420,7 +24979,7 @@
    "end": null,
    "facts": {
     "State": "[[kerala|Keralam]]",
-    "Known for": "Padmanabhaswamy temple, government, ISRO, Technopark"
+    "Known for": "[[padmanabhaswamy-temple|Padmanabhaswamy]] temple, government, ISRO, Technopark"
    },
    "sources": [
     {
@@ -23436,7 +24995,7 @@
      "url": "https://en.wikipedia.org/wiki/V._V._Rajesh"
     }
    ],
-   "body": "The name means the town of the holy Ananta, the serpent on whom Vishnu sleeps. That image lies in the **Padmanabhaswamy temple**. In 1750 the king of [[travancore]] gave his kingdom to the god and ruled as his servant.\n\nIn 2011 court-appointed inspectors opened vaults under the temple and found gold and jewels worth a fortune. One vault is still shut. Since 2020 a committee set up by the Supreme Court runs it, with a member from the old royal family.\n\n## What people do\nGovernment is the main trade. [[thumba|Rockets]] are designed here and [[kerala-it|software]] written. [[vizhinjam-port|The new port]] is 14 km away.\n\nIn the city limits lived 9.6 lakh people in 2011. Since December 2025 the city has had a [[bjp]] mayor, **V.V. Rajesh**, the first in the state.\n\nIn spring women fill the streets with cooking fires for [[attukal-pongala]].\n",
+   "body": "The name means the town of the holy Ananta, the serpent on whom Vishnu sleeps. That image lies in the **[[padmanabhaswamy-temple|Padmanabhaswamy temple]]**. In 1750 the king of [[travancore]] gave his kingdom to the god and ruled as his servant.\n\nIn 2011 court-appointed inspectors opened vaults under the temple and found gold and jewels worth a fortune. One vault is still shut. Since 2020 a committee set up by the Supreme Court runs it, with a member from the old royal family.\n\n## What people do\nGovernment is the main trade. [[thumba|Rockets]] are designed here and [[kerala-it|software]] written. [[vizhinjam-port|The new port]] is 14 km away.\n\nIn the city limits lived 9.6 lakh people in 2011. Since December 2025 the city has had a [[bjp]] mayor, **V.V. Rajesh**, the first in the state.\n\nIn spring women fill the streets with cooking fires for [[attukal-pongala]].\n",
    "linked_from": [
     "kerala",
     "kerala-it",
@@ -23548,9 +25107,11 @@
      "url": "https://en.wikipedia.org/wiki/Suresh_Gopi"
     }
    ],
-   "body": "The **Vadakkunnathan** temple stands on a low hill. A wide green surrounds it, and the town goes round the green. **Sakthan Thampuran**, a ruler of Cochin about 1800, laid it out so and began the [[thrissur-pooram]].\n\nIt is called the cultural capital. The state academies of literature, of music and drama, and of art are here. Kerala Kalamandalam, the school of Kathakali, is in the district.\n\nIt is also a money town. South Indian Bank, CSB Bank and Dhanlaxmi Bank have their head offices here. Kalyan Jewellers began with one shop in 1993 and had more than 500 by 2026.\n\nIn 2024 Thrissur gave the [[bjp]] its first Lok Sabha seat in the state.\n",
+   "body": "The **[[vadakkunnathan-temple|Vadakkunnathan]]** temple stands on a low hill. A wide green surrounds it, and the town goes round the green. **Sakthan Thampuran**, a ruler of Cochin about 1800, laid it out so and began the [[thrissur-pooram]].\n\nIt is called the cultural capital. The state academies of literature, of music and drama, and of art are here. Kerala Kalamandalam, the school of [[kathakali|Kathakali]], is in the district.\n\nIt is also a money town. South Indian Bank, CSB Bank and Dhanlaxmi Bank have their head offices here. Kalyan Jewellers began with one shop in 1993 and had more than 500 by 2026.\n\nIn 2024 Thrissur gave the [[bjp]] its first Lok Sabha seat in the state.\n",
    "linked_from": [
     "kerala",
+    "kerala-murals",
+    "kerala-sacred-places",
     "kerala-tourism"
    ]
   },
@@ -23603,7 +25164,9 @@
    "linked_from": [
     "kerala",
     "kerala-festivals",
-    "thrissur"
+    "kerala-temple-drums",
+    "thrissur",
+    "vadakkunnathan-temple"
    ]
   },
   {
@@ -24145,15 +25708,85 @@
     "ayyankali",
     "colachel-1741",
     "kerala",
+    "kerala-architecture",
     "kerala-freedom-struggle",
     "kerala-history",
     "kerala-renaissance",
     "kerala-women-judges",
     "kollam",
     "marumakkathayam",
+    "mohiniyattam",
+    "padmanabhaswamy-temple",
     "punnapra-vayalar-1946",
     "raja-ravi-varma",
     "thiruvananthapuram"
+   ]
+  },
+  {
+   "id": "kerala-tribal-peoples",
+   "path": "content/land-and-people/communities/kerala/kerala-tribal-peoples.md",
+   "theme": "land-and-people",
+   "folder": "communities/kerala",
+   "title": "Tribal peoples of Keralam",
+   "type": "community",
+   "summary": "The first peoples of the hills: archers, honey gatherers, farmers, and too often the poorest in a well-off state.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "Adivasi",
+    "forest",
+    "land"
+   ],
+   "related": [
+    "wayanad",
+    "palakkad",
+    "pazhassi-raja"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Wayanad, Idukki, Palakkad, Malappuram",
+    "Share of people": "1.5% (2011)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tribals in Kerala",
+     "url": "https://en.wikipedia.org/wiki/Tribals_in_Kerala"
+    },
+    {
+     "title": "Wikipedia — Paniya people",
+     "url": "https://en.wikipedia.org/wiki/Paniya_people"
+    },
+    {
+     "title": "Wikipedia — Kurichiya",
+     "url": "https://en.wikipedia.org/wiki/Kurichiya"
+    },
+    {
+     "title": "Wikipedia — Kattunayakan",
+     "url": "https://en.wikipedia.org/wiki/Kattunayakan"
+    },
+    {
+     "title": "Wikipedia — Cholanaikkan",
+     "url": "https://en.wikipedia.org/wiki/Cholanaikkan"
+    },
+    {
+     "title": "Wikipedia — Irula people",
+     "url": "https://en.wikipedia.org/wiki/Irula_people"
+    },
+    {
+     "title": "Onmanorama — Kannadippaya gets its GI tag (June 2025)",
+     "url": "https://www.onmanorama.com/news/kerala/2025/06/12/kannadippaya-gi-tag-idukki-tribal-mat.amp.html"
+    }
+   ],
+   "body": "The 2011 census counted 4.85 lakh. Nearly a third live in [[wayanad]].\n\n| People | Where | Known for |\n|---|---|---|\n| **Paniya** | Wayanad and around | The largest group. Farm labourers, once bonded; the contracts were made at a goddess's temple |\n| **Kurichiya** | Wayanad, Kannur | Archers and farmers who fought beside [[pazhassi-raja]] and rose again in 1812. They trace descent through women |\n| **Kattunayakan** | Wayanad | Gather wild honey and wax. Forest rules now push them to other work |\n| **Cholanaikkan** | The forests near [[silent-valley]] | Among the last hunter-gatherers of the region; fewer than 200 |\n| **Irula** | Attappadi, [[palakkad]] | About 24,000 in this state, many more in Tamil Nadu: see [[nilgiri-peoples]] |\n| **Adiya** | Wayanad | *Gadhika*, a dance to heal the sick |\n| **Muthuvan, Mannan, Urali** | Idukki | Weave *kannadippaya*, a reed mat with a shine like a mirror |\n\n## The unfinished part\n[[kerala-model|Keralam's good numbers]] do not reach them. Much of their land passed to others. A promise of land led to the police firing at **Muthanga** in 2003: see [[wayanad]]. Hunger and child deaths in Attappadi have come back more than once: see [[kerala-government]].\n",
+   "linked_from": [
+    "kerala",
+    "kerala-communities"
    ]
   },
   {
@@ -24647,6 +26280,52 @@
    "linked_from": []
   },
   {
+   "id": "beypore-uru",
+   "path": "content/traditions/crafts/kerala/beypore-uru.md",
+   "theme": "traditions",
+   "folder": "crafts/kerala",
+   "title": "Uru, the wooden ships of Beypore",
+   "type": "craft",
+   "summary": "Great wooden ships built near Kozhikode for the Arab trade, and lately for the Gulf again.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "ships",
+    "wood",
+    "trade"
+   ],
+   "related": [
+    "kozhikode",
+    "kerala-crafts"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Beypore, [[kozhikode]]",
+    "Material": "Teak above all"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Uru (boat)",
+     "url": "https://en.wikipedia.org/wiki/Uru_(boat)"
+    },
+    {
+     "title": "Wikipedia — Beypore",
+     "url": "https://en.wikipedia.org/wiki/Beypore"
+    }
+   ],
+   "body": "An **uru** is a large trading ship of wood, a kind of dhow. Arabs have bought them from Beypore for centuries.\n\nThe teak once came from the forests of Nilambur. Those are now protected, and much of the wood comes from Malaysia.\n\nFor decades very few were built. From 2011 the royal family of Qatar began to order them, as luxury yachts. A couple of yards still stand near the port.\n\nSee [[gulf-migration]] for the traffic the other way, and [[cochin-shipyard]] for ships of steel.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-crafts"
+   ]
+  },
+  {
    "id": "uttar-pradesh",
    "path": "content/land-and-people/states/uttar-pradesh.md",
    "theme": "land-and-people",
@@ -24925,6 +26604,52 @@
    ]
   },
   {
+   "id": "vadakkunnathan-temple",
+   "path": "content/traditions/faith/kerala/vadakkunnathan-temple.md",
+   "theme": "traditions",
+   "folder": "faith/kerala",
+   "title": "Vadakkunnathan Temple",
+   "type": "sacred-place",
+   "summary": "Shiva under a hill of ghee, at the centre of Thrissur.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "kerala"
+   ],
+   "tags": [
+    "Keralam",
+    "temple",
+    "Shiva"
+   ],
+   "related": [
+    "shiva",
+    "thrissur-pooram",
+    "kerala-murals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Where": "[[thrissur]], [[kerala|Keralam]]",
+    "Tradition": "[[shiva|Shiva]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vadakkunnathan Temple",
+     "url": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple"
+    }
+   ],
+   "body": "Ghee has been poured over this lingam every day for centuries. The stone can no longer be seen. Worshippers bow to a mound of ghee about 16 feet high, which stands for the snow of Mount Kailash. They say that it never smells and never melts.\n\nThe temple stands on a low hill of nearly nine acres in the middle of the city, with a tower on each of its four sides. Inside are wall paintings of the Mahabharata and a **koothambalam**, a wooden temple theatre for [[koodiyattam]].\n\nIt is one of the best places to see how this land builds: see [[kerala-architecture]].\n\n[[thrissur-pooram]] takes place in the ground around it.\n",
+   "linked_from": [
+    "kerala",
+    "kerala-architecture",
+    "kerala-murals",
+    "kerala-sacred-places",
+    "koodiyattam",
+    "thrissur"
+   ]
+  },
+  {
    "id": "vaikom-muhammad-basheer",
    "path": "content/people/kerala/vaikom-muhammad-basheer.md",
    "theme": "people",
@@ -25147,6 +26872,7 @@
    ],
    "body": "## Velankanni\nThe shrine of **Our Lady of Good Health** began as a small chapel, by tradition after three events: a vision seen by a shepherd boy, the healing of a disabled buttermilk seller, and Portuguese sailors saved from a storm. Mary stands here in a **saree**. Some pilgrims walk for days, and the festival opens with the hoisting of a flag, much as at a Hindu temple. Millions come, by no means all of them Christian.\n\n## Nagore\nA short way north is the 16th-century dargah of the Sufi saint **Shahul Hamid**. By tradition he cured the king of Thanjavur, who gave land in thanks; a later Hindu king, Pratap Singh, built the tallest of its five minarets. Hindus are a large part of the crowd at the fourteen-day *kanduri*, which marks the saint's death.\n\n## 26 December 2004\nThe Indian Ocean **tsunami** struck this coast while pilgrims were at Mass. The water did not enter the shrine, but it swept away hundreds of people on the beach and in the streets around it.\n\n## Why it is here\nNot all sharing is grand. A family with a sick child goes where help has been found before. See [[christianity-in-india]].\n",
    "linked_from": [
+    "kerala-christian-shrines",
     "tamil-fishing-coast",
     "tamil-nadu",
     "tamil-nadu-festivals",
@@ -25633,9 +27359,11 @@
     "bhagavad-gita",
     "chithirai-festival",
     "diwali",
+    "guruvayur",
     "hinduism",
     "holi",
     "onam",
+    "padmanabhaswamy-temple",
     "rameswaram",
     "sabarimala",
     "shiva",
@@ -25844,7 +27572,8 @@
    "body": "A plateau in the north, 700 to 2,100 metres high. People cut pictures into the rock of the **Edakkal caves** thousands of years ago. [[pazhassi-raja]] held out in its forests against the East India Company.\n\n## First peoples\nNearly one in five here is Adivasi, the highest share in the state: **Paniya**, Kurichiya, Kuruma, Adiya, Kattunayakan and others. Until 1976 landlords held the Adiya as bonded labourers. Settlers from the rest of the state came for the rich soil.\n\nIn 2001 the state promised land to landless Adivasi families. It was slow. Hundreds of families led by the Adivasi Gothra Maha Sabha and **C.K. Janu** moved into the **Muthanga** forest. On **19 February 2003** police drove them out and fired. A policeman was also killed. The state put the dead at five. Complaints to the National Human Rights Commission put it as high as 16.\n\n## People and animals\nElephants, tigers and wild boar come into farms. Across the state 344 people were killed from 2021 to 2025: 180 by snakes, 103 by elephants, 35 by boar, 4 by tigers. When an elephant killed a man in June 2026, an angry crowd gathered at the hospital and asked for night patrols.\n\nThe landslides of 2024, and the new township: see [[kerala-floods-and-landslides]] and [[kerala-government]].\n",
    "linked_from": [
     "a-k-antony",
-    "kerala"
+    "kerala",
+    "kerala-tribal-peoples"
    ]
   },
   {

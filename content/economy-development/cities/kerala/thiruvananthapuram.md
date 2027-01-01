@@ -10,14 +10,14 @@ related: [travancore, thumba, vizhinjam-port, attukal-pongala]
 states: [kerala]
 facts:
   State: [[kerala|Keralam]]
-  Known for: Padmanabhaswamy temple, government, ISRO, Technopark
+  Known for: [[padmanabhaswamy-temple|Padmanabhaswamy]] temple, government, ISRO, Technopark
 sources:
   - Wikipedia — Thiruvananthapuram — https://en.wikipedia.org/wiki/Thiruvananthapuram
   - Wikipedia — Padmanabhaswamy Temple — https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple
   - Wikipedia — V. V. Rajesh — https://en.wikipedia.org/wiki/V._V._Rajesh
 ---
 
-The name means the town of the holy Ananta, the serpent on whom Vishnu sleeps. That image lies in the **Padmanabhaswamy temple**. In 1750 the king of [[travancore]] gave his kingdom to the god and ruled as his servant.
+The name means the town of the holy Ananta, the serpent on whom Vishnu sleeps. That image lies in the **[[padmanabhaswamy-temple|Padmanabhaswamy temple]]**. In 1750 the king of [[travancore]] gave his kingdom to the god and ruled as his servant.
 
 In 2011 court-appointed inspectors opened vaults under the temple and found gold and jewels worth a fortune. One vault is still shut. Since 2020 a committee set up by the Supreme Court runs it, with a member from the old royal family.
 

@@ -65,6 +65,11 @@
 - [ ] Attukal Pongala 2026: an official count, beyond the reported four million.
 - [ ] Thrissur Pooram: findings on the April 2026 blast, and will fireworks return in 2027?
 - [ ] Theyyam, Padayani and Bharani: replace Wikipedia with books and performers' own accounts.
+- [ ] Jews of Kochi: how many live in the city now? Reports give different counts.
+- [ ] Orthodox and Jacobite churches: what came after the High Court order of 2026?
+- [ ] Crafts of Keralam: good sources on bell metal, screw pine mats and the nettur petti.
+- [ ] Dalits of Keralam: studies of who got land in the reforms, and slavery and its end.
+- [ ] Adivasis of Keralam: 2011 census numbers for each people.
 - [ ] Keralam politics: has the Supreme Court decided the Lavalin appeal, and has the CMRL–Exalogic inquiry led to charges?
 - [ ] Actress assault case: what did the High Court decide on the State's appeal?
 - [ ] Endosulfan victims and Plachimada: what was paid by 2027? Our latest reports are from 2025 or earlier.

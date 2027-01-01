@@ -42,6 +42,9 @@ On **1 November 1956** the Malayalam-speaking lands were joined: the old kingdom
 - **History:** [[kerala-history|ruler by ruler]], [[muziris]], [[portuguese-in-kerala]], [[travancore]], [[kerala-renaissance|the fight against caste]], [[malabar-rebellion-1921]], [[first-communist-government]], [[gulf-migration]]
 - **Languages:** [[malayalam]], [[kerala-languages]]
 - **People:** [[narayana-guru]], [[ayyankali]], [[madhava]], [[raja-ravi-varma]], [[kumaran-asan]], [[vaikom-muhammad-basheer]], [[kamala-das]], [[gouri-amma]], [[k-r-narayanan]], [[p-t-usha]]
+- **Sacred places:** [[kerala-sacred-places|overview]], [[sabarimala]], [[guruvayur]], [[padmanabhaswamy-temple]], [[vadakkunnathan-temple]], [[kerala-snake-groves]], [[kerala-old-mosques]], [[kerala-christian-shrines]], [[paradesi-synagogue]]
+- **Communities:** [[kerala-communities|overview]], [[nairs]], [[ezhavas]], [[nambudiris]], [[kerala-dalits]], [[kerala-tribal-peoples]], [[mappila-muslims]], [[saint-thomas-christians]], [[cochin-jews]]
+- **Arts and crafts:** [[kerala-arts|the arts]], [[kathakali]], [[koodiyattam]], [[mohiniyattam]], [[kalaripayattu]], [[kerala-temple-drums]], [[margamkali-and-oppana]], [[kerala-crafts|the crafts]], [[aranmula-mirror]], [[beypore-uru]], [[kerala-murals]], [[kerala-architecture]]
 - **Politics:** [[kerala-politics|how it works]], [[kerala-government|the government now]], [[kerala-assembly-election-2026]], [[kerala-local-government]], [[indian-union-muslim-league]], [[kerala-congress-parties]], [[cpi-m]], [[keralam-name]]
 - **Leaders:** [[v-d-satheesan]], [[pinarayi-vijayan]], [[v-s-achuthanandan]], [[oommen-chandy]], [[k-karunakaran]], [[a-k-antony]], [[c-achutha-menon]], [[k-k-shailaja]]
 - **Work and money:** [[kerala-economy|the economy]], [[kerala-rubber]], [[munnar-tea]], [[kerala-coir]], [[kollam-cashew]], [[kerala-tourism]], [[kerala-it]], [[vizhinjam-port]], [[cochin-shipyard]], [[thumba]], [[malayalam-cinema]], [[kudumbashree]], [[kerala-cooperatives]]
@@ -49,4 +52,4 @@ On **1 November 1956** the Malayalam-speaking lands were joined: the old kingdom
 - **Hard questions:** [[kannur-political-violence]], [[hema-committee]], [[kerala-fishing-coast]], [[plachimada]], [[endosulfan-kasaragod]]
 
 ## Still to write
-Sacred places beyond Sabarimala; Kathakali, Kalaripayattu and the crafts; the communities, among them the Kochi Jews and the tribal peoples of Wayanad and Attappadi.
+Bell metal, screw pine and other crafts; village and children's games; the remaining districts, among them Kasaragod, Idukki, Pathanamthitta and Ernakulam's hinterland; more writers, artists and scientists.

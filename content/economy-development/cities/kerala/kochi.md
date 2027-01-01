@@ -27,7 +27,7 @@ It is said that a great flood in **1341** choked [[muziris]] and opened a new ha
 
 ## Old Kochi
 - **Fort Kochi:** the first European fort in India, 1503: see [[portuguese-in-kerala]].
-- **Mattancherry:** the Dutch palace, spice stores and the **Paradesi Synagogue** of 1568. Most of the Jews of Kochi left for Israel in the 1950s.
+- **Mattancherry:** the Dutch palace, spice stores and the **[[paradesi-synagogue|Paradesi Synagogue]]** of 1568. Most of the [[cochin-jews|Jews of Kochi]] left for Israel in the 1950s.
 - The big cantilevered **fishing nets**, called Chinese.
 
 ## New Kochi
