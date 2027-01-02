@@ -171,3 +171,18 @@
 ## Parliament and delimitation
 - [ ] Who chairs the Delimitation Commission, and when are the draft maps due?
 - [ ] Will women's seats be ready for the 2029 Lok Sabha election?
+
+## Maharashtra: gaps found while writing
+- [ ] Final voter list, due 1 February 2027: how many names of the 2.07 crore came back?
+- [ ] Ajit Pawar's air crash: the final report.
+- [ ] Shiv Sena name and symbol: the Supreme Court's ruling.
+- [ ] Maratha quota (law of 2024): the High Court's ruling.
+- [ ] Ladki Bahin: an official figure for women removed (70, 81 or 92 lakh) and still paid.
+- [ ] Drought package of ₹57,557 crore: how much of it is new money? An earlier demand to the Assembly was for ₹15,000 crore.
+- [ ] Will the two NCPs join? Sharad Pawar's party and the INDIA bloc after the December 2026 vote.
+- [ ] Hindi from Class 1 or 5: the cabinet's decision on the Jadhav report.
+- [ ] Valsad Hapus: the registry's decision.
+- [ ] Prada and Kolhapuri makers: the second agreement, on sharing profit.
+- [ ] Nauvari and the story of Maratha women in war: a historian's view.
+- [ ] Kolhapur's red and white broths: where they come from.
+- [ ] Himroo: a fresh count of weavers.

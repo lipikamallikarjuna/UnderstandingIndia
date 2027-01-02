@@ -19,18 +19,22 @@ sources:
   - Ministry of Home Affairs — Zonal Councils (basis for the regions used here) — https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council
 ---
 
-Formed after the Samyukta Maharashtra movement; home of the Maratha state and India's largest state economy.
+India's largest state economy lies between the Arabian Sea and the middle of the country. A narrow wet coast, the **Konkan**, is cut off by hills from a broad dry plateau. The language is **Marathi**. The state was formed on **1 May 1960**, after a long campaign, when Bombay State was split into Maharashtra and [[gujarat]].
 
-## Explore this state
-Each heading below will become its own set of entries over time.
+## The past
+Here were [[satavahana-dynasty|the Satavahanas]], the [[vakatakas-and-ajanta|painters of Ajanta]], and the [[kailasa-ellora|temple cut from a hill at Ellora]]. In the 1600s [[chhatrapati-shivaji-maharaj|Shivaji]] founded the kingdom that grew into the [[maratha-empire]], and fought three [[anglo-maratha-wars|wars with the British]].
 
-- **Languages and people**
-- **Food**
-- **Festivals**
-- **Clothing, textiles and crafts**
-- **Music, dance and theatre**
-- **Faith and sacred places**
-- **History** — kingdoms, invasions, resistance, freedom fighters
-- **People** — thinkers, poets, leaders
-- **Economy and cities**
-- **Politics today**
+## Government now (as of Jan 2027)
+**Devendra Fadnavis** of the [[bjp]] has been Chief Minister since 5 December 2024, with the Shiv Sena and the NCP. See [[maharashtra-government]].
+
+## Start here
+- **Food:** [[maharashtra-food|plateau and coast]], [[vada-pav]], [[misal-pav]], [[saoji-food]], [[alphonso-mango]], [[ukadiche-modak]]
+- **Clothing:** [[maharashtra-clothing|what people wear]], [[nauvari]], [[paithani]], [[himroo]], [[kolhapuri-chappal]]
+- **Festivals:** [[maharashtra-festivals|the festival year]], [[ganeshotsav]], [[pandharpur-wari]], [[gudi-padwa]], [[dahi-handi]], [[bail-pola]], [[dhammachakra-day]]
+- **Politics:** [[maharashtra-government|the government now]], [[maharashtra-election-2024]]
+- **History:** [[bahmani-sultanate]], [[third-battle-of-panipat]], [[first-railway]], [[congress-founded]], [[quit-india]]
+- **People:** [[chhatrapati-shivaji-maharaj]], [[savitribai-phule]], [[b-r-ambedkar]]
+- **Shared with the neighbours:** [[belagavi-border-dispute]], [[gondi]], [[operation-polo|Marathwada in 1948]]
+
+## Still to write
+The rulers one by one, Marathi and the other languages, saints, poets and reformers; the parties and leaders, industries and cities; sacred places, communities, arts and crafts.

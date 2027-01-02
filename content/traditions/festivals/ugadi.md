@@ -9,7 +9,7 @@ related: [karnataka-festivals, andhra-festivals, sankranti-in-karnataka]
 states: [karnataka, andhra-pradesh, telangana]
 facts:
   When: Chaitra Shukla Pratipada — March or April
-  Where: [[karnataka]], [[andhra-pradesh]], [[telangana]] (as Gudi Padwa in [[maharashtra]])
+  Where: [[karnataka]], [[andhra-pradesh]], [[telangana]] (as [[gudi-padwa]] in [[maharashtra]])
 sources:
   - Wikipedia — Ugadi — https://en.wikipedia.org/wiki/Ugadi
 ---

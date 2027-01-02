@@ -1521,6 +1521,56 @@
    ]
   },
   {
+   "id": "alphonso-mango",
+   "path": "content/traditions/food/maharashtra/alphonso-mango.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "Alphonso mango, or hapus",
+   "type": "food",
+   "summary": "Named after a Portuguese soldier, loved on the Konkan coast, and now fought over by two states.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "mango",
+    "Konkan",
+    "GI"
+   ],
+   "related": [
+    "maharashtra-food",
+    "avakaya"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "The Konkan: Ratnagiri, Sindhudurg, Raigad, Palghar and Thane",
+    "Main ingredients": "Mango"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Alphonso mango",
+     "url": "https://en.wikipedia.org/wiki/Alphonso_mango"
+    },
+    {
+     "title": "The Wire — Gujarat’s claim to the name",
+     "url": "https://m.thewire.in/article/news/gujarats-claim-for-hapus-konkan-erupts-as-maharashtra-accuses-neighbour-of-hijacking-alphonso-legacy"
+    },
+    {
+     "title": "Insights on India — The ruling is awaited (November 2026)",
+     "url": "https://www.insightsonindia.com/2026/11/26/upsc-current-affairs-26-november-2026/"
+    }
+   ],
+   "body": "The flesh is the colour of saffron. In Marathi it is **hapus**.\n\nIt has the name of **Afonso de Albuquerque**, who ruled Portuguese India from 1509. Jesuit priests in Goa brought the art of **grafting**, by which a branch of a good tree is made to grow on the root of another. That is how this kind was made and spread.\n\nSince **2018** the name has been protected for five districts of the Konkan. About 2,200 growers are registered to sell under it.\n\n## Whose hapus?\nIn 2023 bodies in **Gujarat** applied for a tag of their own, for **Valsad Hapus**.\n- **Konkan growers** say that Valsad is welcome to a tag, but not to the word *hapus*\n- **The Gujarat side** says that Valsad and Navsari lie on the same coast, below the same hills\n\nLate in 2026 the registry was reported to have heard both and to be writing its decision.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-food"
+   ]
+  },
+  {
    "id": "amaravati-capital",
    "path": "content/polity/concepts/andhra-pradesh/amaravati-capital.md",
    "theme": "polity",
@@ -2059,6 +2109,7 @@
     "godavari-pushkaralu",
     "golconda-and-the-coast",
     "great-famine-1876",
+    "gudi-padwa",
     "gunadala",
     "guntur",
     "guntur-chilli",
@@ -2257,7 +2308,8 @@
    ],
    "body": "- **First, 1775–82.** The Company backed one claimant to the Peshwa's seat and was forced to surrender at **Wadgaon**. It ended level, with the Treaty of Salbai.\n- **Second, 1803–05.** The Maratha houses fought apart. They lost at Delhi and at **Assaye**, and gave up large lands.\n- **Third, 1817–18.** The last **Peshwa, Baji Rao II**, was beaten and sent to live on a pension at Bithur, near Kanpur.\n\nAfter this the [[east-india-company]] controlled most of India. At **Koregaon Bhima** on 1 January 1818, a small Company force with many Mahar soldiers held off the Peshwa's army. [[b-r-ambedkar]] went there in 1927, and thousands of Dalits now gather every New Year's Day.\n",
    "linked_from": [
-    "east-india-company"
+    "east-india-company",
+    "maharashtra"
    ]
   },
   {
@@ -2752,6 +2804,7 @@
     "brahmi",
     "buddhism",
     "chola-dynasty",
+    "dhammachakra-day",
     "kalinga-war",
     "keralam-name",
     "maurya-empire",
@@ -2901,6 +2954,7 @@
    ],
    "body": "*Ava* is mustard. *Kaya* is the unripe fruit. In summer, when green mangoes are plentiful, they are cut up, stone and all, and mixed with mustard powder, chilli, salt, fenugreek and sesame oil.\n\nIt began as a way to keep a short season's fruit for the whole year.\n\nEat it with hot rice and plain lentils, *mudda pappu*. Pickle comes back at the end of the meal too, with the curd.\n\n## Two words to know\n- **Uragaya** keeps for months: mango, lime, gongura.\n- **Pachadi** is fresh and soon eaten: tomato, coconut, ginger, cucumber.\n",
    "linked_from": [
+    "alphonso-mango",
     "andhra-food",
     "andhra-pradesh"
    ]
@@ -3043,12 +3097,15 @@
     "constitution-of-india",
     "dakshayani-velayudhan",
     "damodaram-sanjivayya",
+    "dhammachakra-day",
     "freedom-struggle",
     "gaddar",
     "gurram-jashuva",
     "ilaiyaraaja",
     "iyothee-thass",
     "k-r-narayanan",
+    "maharashtra",
+    "maharashtra-festivals",
     "mahatma-gandhi",
     "tamil-nadu-assembly-election-2026",
     "tvk"
@@ -3247,6 +3304,7 @@
     "alampur",
     "battle-of-talikota",
     "dakhni",
+    "maharashtra",
     "recherla-nayakas",
     "telangana-history"
    ]
@@ -3288,6 +3346,48 @@
    ],
    "body": "**Kanshi Ram** founded the BSP in **1984** to bring Dalits, backward classes and minorities (the *bahujan*, 'the majority') to power, inspired by [[b-r-ambedkar]]. **Mayawati** became India's first Dalit woman chief minister (1995) and won a full majority in 2007 with a broad caste coalition. Its vote has fallen sharply since; it won no Lok Sabha seats in 2024.\n",
    "linked_from": []
+  },
+  {
+   "id": "bail-pola",
+   "path": "content/traditions/festivals/maharashtra/bail-pola.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "Bail pola",
+   "type": "festival",
+   "summary": "One day a year the ox does no work, and is bathed, painted and led out with music.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "farming",
+    "cattle"
+   ],
+   "related": [
+    "pongal",
+    "maharashtra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "August–September, new moon of Shravan",
+    "Where": "Villages of [[maharashtra]], and Chhattisgarh",
+    "What it marks": "Thanks to the oxen"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pola",
+     "url": "https://en.wikipedia.org/wiki/Pola_(festival)"
+    }
+   ],
+   "body": "The oxen are washed and rubbed with oil. Their horns are painted. They get new ropes, bells, shawls and flowers, and walk through the village to music.\n\nAn old ox goes first, with a wooden frame on its horns. It breaks a string of mango leaves stretched between two posts, and the rest follow.\n\nVillage schools close. Next day children have their own pola, with **wooden oxen** hung with beads.\n\nIn Tamil Nadu cattle have their day in [[pongal]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-festivals"
+   ]
   },
   {
    "id": "ballari",
@@ -4650,6 +4750,7 @@
     "kanaka-dasa",
     "margazhi",
     "pallava-dynasty",
+    "pandharpur-wari",
     "purandara-dasa",
     "tamil",
     "vachana-sahitya",
@@ -4892,6 +4993,9 @@
     "kerala-local-government",
     "kerala-politics",
     "lingayats",
+    "maharashtra",
+    "maharashtra-election-2024",
+    "maharashtra-government",
     "nda",
     "nizamabad",
     "tamil-nadu-assembly-election-2026",
@@ -5472,6 +5576,7 @@
     "ashoka",
     "b-r-ambedkar",
     "caste",
+    "dhammachakra-day",
     "iyothee-thass",
     "kalinga-war",
     "kushan-empire",
@@ -6208,6 +6313,7 @@
     "b-r-ambedkar",
     "caste-conflict-tamil-nadu",
     "census-2027",
+    "dhammachakra-day",
     "honour-killings",
     "iyothee-thass",
     "kanaka-dasa",
@@ -7018,6 +7124,7 @@
    "body": "Shivaji built a kingdom in the Western Ghats from forts such as Torna, Rajgad and Raigad. He used fast, light cavalry and guerrilla warfare (*ganimi kava*), escaped from Aurangzeb's court at Agra in 1666, and built one of the first Indian navies to protect the Konkan coast. Crowned in 1674, he set up a council of ministers and promoted Marathi in administration. He is a central hero in [[maharashtra]]. See [[maratha-empire]].\n",
    "linked_from": [
     "indian-navy",
+    "maharashtra",
     "maratha-empire",
     "thanjavur-marathas"
    ]
@@ -7965,7 +8072,9 @@
     }
    ],
    "body": "**A. O. Hume**, a retired British official, helped to bring Indians of different provinces together. The first president was **W. C. Bonnerjee**; **Dadabhai Naoroji** and Pherozeshah Mehta were there.\n\nAt first it asked politely for a share in government. In 1907 it split, at Surat, between moderates and those who wanted more, faster. After 1920, under [[mahatma-gandhi]], it became a mass movement. See [[freedom-struggle]] and [[indian-national-congress]].\n",
-   "linked_from": []
+   "linked_from": [
+    "maharashtra"
+   ]
   },
   {
    "id": "constitution-of-india",
@@ -8506,6 +8615,56 @@
    "body": "Two former Portuguese territories joined into a single union territory in 2020.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "portuguese-india"
+   ]
+  },
+  {
+   "id": "dahi-handi",
+   "path": "content/traditions/festivals/maharashtra/dahi-handi.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "Dahi handi",
+   "type": "festival",
+   "summary": "Krishna stole butter from a hanging pot. Every year Mumbai builds towers of people to do the same.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Krishna",
+    "Mumbai"
+   ],
+   "related": [
+    "maharashtra-festivals",
+    "vishnu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "August–September, the day after Krishna’s birthday",
+    "Where": "Mumbai, Thane and Pune",
+    "What it marks": "The boy Krishna’s thefts of butter"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dahi Handi",
+     "url": "https://en.wikipedia.org/wiki/Dahi_Handi"
+    },
+    {
+     "title": "Free Press Journal — Mumbai, 2026",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-dahi-handi-2026-32-govindas-injured-28-discharged-1-dies-during-celebrations-mumbai-news"
+    },
+    {
+     "title": "The Tribune — Two dead and 300 hurt (2025)",
+     "url": "https://www.tribuneindia.com/news/india/teen-among-2-dead-over-300-injured-in-dahi-handi-celebrations-in-mumbai-thane"
+    }
+   ],
+   "body": "The child Krishna and his friends climbed on one another to reach the butter that neighbours had hung from the roof.\n\nSo a clay pot of yoghurt is hung high over the street. Teams called **govindas** build a tower of people, up to nine levels. The lightest, often a child, goes to the top and breaks it. They practise for weeks. Women take part too.\n\nMoney has changed it. Politicians and companies put up prizes of many lakhs, and teams go from pot to pot. There is now a league.\n\n## The price\nTowers fall. In **2025** two people died and more than 300 were hurt in Mumbai and Thane. In **2026** the city had counted 32 hurt and one dead by the afternoon.\n\nCompare [[jallikattu]], another old contest argued over for its danger.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-festivals"
    ]
   },
   {
@@ -9155,6 +9314,14 @@
    "facts": {},
    "sources": [
     {
+     "title": "Free Press Journal — Maharashtra’s drought package",
+     "url": "https://www.freepressjournal.in/mumbai/maharashtra-announces-57557-crore-drought-relief-package-69450-crore-farm-power-bill-waiver"
+    },
+    {
+     "title": "Humain One — Maharashtra voter list dates",
+     "url": "https://humainone.in/maharashtra/sir-2026-voter-list-name-missing/"
+    },
+    {
      "title": "PIB — Backgrounder: Delimitation and Women Reservation",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833"
     },
@@ -9187,7 +9354,7 @@
      "url": "https://master-cabsec.digifootprint.gov.in/cabinet-secretariat/our-division/details/list-of-council-of-ministers-with-portfolios-gjMxkTMtQWa"
     }
    ],
-   "body": "*First snapshot, 18 Dec 2026; Karnataka, Tamil Nadu and Keralam updated 31 Dec; Telangana added 1 Jan 2027. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan ([[kerala-government|Keralam]]); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n- Telangana: the final voter list of 22 Dec has 2.70 crore names, 68 lakh fewer than before the revision; the state bought the Hyderabad metro on 15 Dec. See [[telangana-government]]. 🔎\n- Keralam (the [[keralam-name|new official name]] of Kerala since August):\n  - A law letting in private and foreign universities passed on 9 Dec. 🔎\n  - A package for the tribal villages of Attappadi on 16 Dec, after children's deaths. 🔎\n  - [[sabarimala]]: record crowds, bookings stopped on 25 Dec, and the temple board's president dies on 27 Dec. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
+   "body": "*First snapshot, 18 Dec 2026; Karnataka, Tamil Nadu and Keralam updated 31 Dec; Telangana and Maharashtra added 1 Jan 2027. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan ([[kerala-government|Keralam]]); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Maharashtra: [[maharashtra-government]].\n  - Drought in 316 of 358 sub-districts; a package of ₹57,557 crore was announced at Nagpur on 15 Dec. 🔎\n  - The final voter list was put off to 1 February 2027. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n- Telangana: the final voter list of 22 Dec has 2.70 crore names, 68 lakh fewer than before the revision; the state bought the Hyderabad metro on 15 Dec. See [[telangana-government]]. 🔎\n- Keralam (the [[keralam-name|new official name]] of Kerala since August):\n  - A law letting in private and foreign universities passed on 9 Dec. 🔎\n  - A package for the tribal villages of Attappadi on 16 Dec, after children's deaths. 🔎\n  - [[sabarimala]]: record crowds, bookings stopped on 25 Dec, and the temple board's president dies on 27 Dec. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
    "linked_from": []
   },
   {
@@ -9282,6 +9449,7 @@
     "delhi",
     "first-battle-of-panipat",
     "gujarat-sultanate",
+    "himroo",
     "hindustani-music",
     "islam-in-india",
     "kakatiya-dynasty",
@@ -9360,6 +9528,7 @@
     "dmk",
     "india-bloc",
     "m-k-stalin",
+    "maharashtra-government",
     "parliament-of-india",
     "reservation",
     "tamil-nadu",
@@ -9367,6 +9536,63 @@
     "tamil-nadu-legislature",
     "tamil-nadu-politics",
     "telangana-government"
+   ]
+  },
+  {
+   "id": "dhammachakra-day",
+   "path": "content/traditions/festivals/maharashtra/dhammachakra-day.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "Dhammachakra day at Nagpur",
+   "type": "festival",
+   "summary": "In October 1956 nearly four lakh people left the faith that had called them untouchable.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Buddhism",
+    "Ambedkar",
+    "Nagpur",
+    "Dalit"
+   ],
+   "related": [
+    "b-r-ambedkar",
+    "buddhism",
+    "caste"
+   ],
+   "start": 1956,
+   "end": null,
+   "facts": {
+    "When": "Dussehra, and 14 October",
+    "Where": "Deekshabhoomi, Nagpur",
+    "What it marks": "[[b-r-ambedkar|Ambedkar]]’s turning to [[buddhism]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dhammachakra Pravartan Day",
+     "url": "https://en.wikipedia.org/wiki/Dhammachakra_Pravartan_Day"
+    },
+    {
+     "title": "Wikipedia — Deekshabhoomi",
+     "url": "https://en.wikipedia.org/wiki/Deekshabhoomi"
+    },
+    {
+     "title": "Wikipedia — Mahar",
+     "url": "https://en.wikipedia.org/wiki/Mahar"
+    },
+    {
+     "title": "UNI — The 70th year (October 2026)",
+     "url": "https://www.uniindia.com/west-india/event-nagpur-deekshabhoomi/220003"
+    }
+   ],
+   "body": "On **14 October 1956** [[b-r-ambedkar]] became a Buddhist at Nagpur. About **3.8 lakh** of his followers did so with him, and over two lakh more the next day. Most were **Mahars**, whom other Hindus had treated as untouchable. He died less than two months later.\n\nHe chose the day on which, by tradition, the emperor [[ashoka]] gave up war for the Buddha's path.\n\nThe place is now **Deekshabhoomi**, with a stupa that was opened in 2001. People come from all over India with blue flags. Some become Buddhists there themselves: over 67,000 in 2019.\n\nIn **October 2026** the day was kept for the 70th time, and lakhs came.\n\nSee [[buddhism]] and [[caste]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-festivals"
    ]
   },
   {
@@ -9506,6 +9732,7 @@
     "hassan",
     "karnataka-festivals",
     "karthigai-deepam",
+    "maharashtra-festivals",
     "sivakasi-fireworks",
     "tamil-nadu-festivals"
    ]
@@ -10104,6 +10331,8 @@
    ],
    "body": "Set up on **25 January 1950** (now National Voters' Day) under Article 324. It prepares electoral rolls, sets schedules, enforces the Model Code of Conduct, and has used electronic voting machines (EVMs) nationwide since 2004, with paper trails (VVPAT). The 2024 general election, with about 970 million registered voters, was the largest election ever held.\n\nDebates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025 (in [[telangana-government|Telangana]] it cut the list by a fifth), and the reliability of EVMs, which the Supreme Court has upheld.\n",
    "linked_from": [
+    "maharashtra-election-2024",
+    "maharashtra-government",
     "telangana-government"
    ]
   },
@@ -10531,7 +10760,9 @@
     }
    ],
    "body": "In 1853 three engines, named **Sahib, Sindh and Sultan**, pulled 400 people from Bombay to Thane.\n\nEnglish companies built the lines. They were built mainly to serve imperial trade and control: see [[british-raj]]. They ended by tying the country together.\n",
-   "linked_from": []
+   "linked_from": [
+    "maharashtra"
+   ]
   },
   {
    "id": "first-people-and-farms",
@@ -10824,6 +11055,7 @@
    ],
    "body": "## Gadwal\nThe body is **cotton**, cool to wear. The border and the end piece are **silk** with gold thread. Women here often keep one for prayers and weddings. People say a good one folds small enough for a matchbox. By custom a Gadwal cloth is offered to the god at Tirumala when his [[tirumala-brahmotsavam|great festival]] begins.\n\n## Narayanpet\nChecks and double borders in strong, contrasting colours, in silk or cotton. The town lies close to Karnataka and Maharashtra, and the saree is loved there too.\n\nLocal people say that weavers in Shivaji's army stayed behind when he camped here in the 1630s. Shivaji was born in 1630, so at the least the date is wrong.\n\nBy one newspaper's count the town once had 50,000 handlooms and now has **fewer than 200**.\n\n## Siddipet: the gollabhama\nA cotton saree with a small figure repeated in the cloth: the **gollabhama**, a milkmaid. She is woven in, not printed.\n\n## What a weaver earns\nIn 2026 a newspaper added up one Gadwal saree: about ₹3,200 for materials and ₹1,200 for up to five days of a family's work. In a city shop it sold for ₹9,500 to ₹11,000.\n",
    "linked_from": [
+    "maharashtra-clothing",
     "siddipet",
     "sircilla",
     "telangana",
@@ -10909,10 +11141,72 @@
      "url": "https://en.wikipedia.org/wiki/Ganesha"
     }
    ],
-   "body": "Ganesha is invoked first in prayers, ceremonies and even the first page of a book. His large head stands for wisdom, the big ears for listening, the broken tusk for sacrifice (tradition says he broke it to write down the Mahabharata), and the mouse for mastery over desire.\n\n**Ganesh Chaturthi** became a public, community festival in Pune in 1893, when **Bal Gangadhar Tilak** used it to bring people together across castes at a time when British rules restricted political gatherings — a clear example of tradition used for the [[freedom-struggle]].\n",
+   "body": "Ganesha is invoked first in prayers, ceremonies and even the first page of a book. His large head stands for wisdom, the big ears for listening, the broken tusk for sacrifice (tradition says he broke it to write down the Mahabharata), and the mouse for mastery over desire.\n\n**Ganesh Chaturthi** ([[ganeshotsav]]) became a public, community festival in Pune in 1893, when **Bal Gangadhar Tilak** used it to bring people together across castes at a time when British rules restricted political gatherings — a clear example of tradition used for the [[freedom-struggle]].\n",
    "linked_from": [
+    "ganeshotsav",
     "gowri-ganesha",
-    "murugan-six-abodes"
+    "murugan-six-abodes",
+    "ukadiche-modak"
+   ]
+  },
+  {
+   "id": "ganeshotsav",
+   "path": "content/traditions/festivals/maharashtra/ganeshotsav.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "Ganeshotsav",
+   "type": "festival",
+   "summary": "A family festival that was carried out into the street to unite people under British rule, and never went back in.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Ganesha",
+    "Tilak",
+    "Mumbai",
+    "Pune"
+   ],
+   "related": [
+    "ganesha",
+    "ukadiche-modak",
+    "maharashtra-festivals"
+   ],
+   "start": 1893,
+   "end": null,
+   "facts": {
+    "When": "Ten days in August–September",
+    "Where": "[[maharashtra]], above all Mumbai and Pune",
+    "What it marks": "The birth of [[ganesha]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ganesh Chaturthi",
+     "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    },
+    {
+     "title": "Wikipedia — Lalbaugcha Raja",
+     "url": "https://en.wikipedia.org/wiki/Lalbaugcha_Raja"
+    },
+    {
+     "title": "All India Radio — A state festival (July 2025)",
+     "url": "https://www.newsonair.gov.in/maharashtra-declares-sarvajanik-ganeshotsav-as-state-festival"
+    },
+    {
+     "title": "The News 21 — Rules for 2026",
+     "url": "https://thenews21.com/mumbai-ganeshotsav-2026-bmc-idol-immersion-artificial-ponds"
+    }
+   ],
+   "body": "A clay Ganesha is brought home with drums. He is a guest, fed with [[ukadiche-modak]]. At the end, which for the public images is the tenth or eleventh day, he is carried to water and let go. It is said that he goes home to his parents.\n\n## Out into the street\nFamilies had kept it for long. In **1892–93**, in **Pune**, **Bhausaheb Rangari** put up a Ganesha for everyone. **Bal Gangadhar Tilak** praised it in his newspaper and made it a movement.\n\nHis reasons are told in more than one way.\n- The British limited political meetings. A religious one could draw people of all castes together and carry speeches and songs\n- In 1893 Hindus and Muslims had fought in Bombay. Tilak felt that the government had been unfair to Hindus, and wanted them better organised. Historians point out that the processions could sharpen that divide\n\nSee [[freedom-struggle]].\n\n## The King of Lalbaug\nIn 1932 the fishers and traders of a Mumbai market lost their place, and made a vow to Ganesha. They got a new plot, and in **1934** put up the first **Lalbaugcha Raja**. People now queue for hours before him, sure that he grants wishes.\n\n## Now\nIn **July 2025** the state made it the official **State Festival**.\n\nIdols of **plaster of Paris** are blamed for fouling the water. Under orders from the High Court, in 2026 idols below six feet had to go into **artificial ponds**. Taller ones may still go to the sea. Mumbai prepared 348 places. The case is not over.\n",
+   "linked_from": [
+    "ganesha",
+    "maharashtra",
+    "maharashtra-clothing",
+    "maharashtra-festivals",
+    "ukadiche-modak"
    ]
   },
   {
@@ -11048,6 +11342,7 @@
     "andhra-pradesh-election-2024",
     "election-commission-of-india",
     "india-bloc",
+    "maharashtra-election-2024",
     "nda",
     "samajwadi-party",
     "union-government"
@@ -11316,6 +11611,7 @@
     "indravelli-1981",
     "komaram-bheem",
     "koyas",
+    "maharashtra",
     "telangana",
     "telangana-languages"
    ]
@@ -11667,6 +11963,123 @@
    ]
   },
   {
+   "id": "maharashtra-government",
+   "path": "content/polity/governments/maharashtra-government.md",
+   "theme": "polity",
+   "folder": "governments",
+   "title": "Government of Maharashtra",
+   "type": "government",
+   "summary": "Fadnavis at two years: every big vote won, a partner killed in an air crash, and a drought over nearly the whole state.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "government",
+    "politics"
+   ],
+   "related": [
+    "maharashtra-election-2024",
+    "bjp",
+    "indian-national-congress",
+    "telangana-government"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Head": "Chief Minister Devendra Fadnavis (BJP)",
+    "Since": "5 December 2024",
+    "Front": "Mahayuti: BJP, Shiv Sena and NCP"
+   },
+   "sources": [
+    {
+     "title": "The Print, PTI — Rohit Pawar’s protest (December 2026)",
+     "url": "https://theprint.in/india/ncp-sp-mla-rohit-pawar-stages-protest-on-vidhan-bhavan-steps-seeks-hike-in-drought-aid/3128645/"
+    },
+    {
+     "title": "PRS — Maharashtra Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/maharashtra-budget-analysis-2026-27"
+    },
+    {
+     "title": "Business Upturn — The year in Maharashtra (December 2026)",
+     "url": "https://businessupturn.com/nation/ajit-pawars-death-316-drought-hit-talukas-the-year-that-reshaped-maharashtra"
+    },
+    {
+     "title": "Wikipedia — Sunetra Pawar",
+     "url": "https://en.wikipedia.org/wiki/Sunetra_Pawar"
+    },
+    {
+     "title": "The Print — The new Governor (March 2026)",
+     "url": "https://theprint.in/india/jishnu-dev-varma-sworn-in-as-maharashtras-22nd-governor/2875291/"
+    },
+    {
+     "title": "Free Press Journal — The drought package (15 December 2026)",
+     "url": "https://www.freepressjournal.in/mumbai/maharashtra-announces-57557-crore-drought-relief-package-69450-crore-farm-power-bill-waiver"
+    },
+    {
+     "title": "Free Press Journal — The opposition at Nagpur (December 2026)",
+     "url": "https://www.freepressjournal.in/mumbai/maharashtra-winter-session-2026-opposition-stages-protest-in-nagpur-over-farmers-distress-demands-adequate-drought-relief"
+    },
+    {
+     "title": "Free Press Journal — The loan waiver begins (July 2026)",
+     "url": "https://www.freepressjournal.in/mumbai/new-maharashtra-state-launches-2026-ahilyadevi-holkar-farmer-loan-waiver-for-56m-families"
+    },
+    {
+     "title": "The Print, PTI — Women dropped from the scheme (July 2026)",
+     "url": "https://theprint.in/india/81-lakh-women-dropped-from-ladki-bahin-scheme-post-e-kyc-minister-oppn-claims-irregularities/2985655/"
+    },
+    {
+     "title": "Outlook — Over 92 lakh removed",
+     "url": "https://www.outlookindia.com/national/maharashtra-removes-over-92-lakh-beneficiaries-from-ladki-bahin-scheme-after-verification"
+    },
+    {
+     "title": "Humain One — Who still gets it (December 2026)",
+     "url": "https://humainone.in/maharashtra/ladki-bahin-ekyc-problems/"
+    },
+    {
+     "title": "Sabrang India — Who was left off the voter list",
+     "url": "https://sabrangindia.in/maharashtra-sir-over-2-crore-names-left-off-draft-rolls-report-finds-uneven-burden-across-regions-and-groups/"
+    },
+    {
+     "title": "Humain One — The voter list, dates",
+     "url": "https://humainone.in/maharashtra/sir-2026-voter-list-name-missing/"
+    },
+    {
+     "title": "Onmanorama — The vote in Mumbai (January 2026)",
+     "url": "https://www.onmanorama.com/news/india/2026/01/17/bmc-polls-bjp-wins-clear-majority-to-form-government.html"
+    },
+    {
+     "title": "Wikipedia — Local elections 2025–26",
+     "url": "https://en.wikipedia.org/wiki/2025–26_Maharashtra_local_elections"
+    },
+    {
+     "title": "LiveLaw — The Sena symbol in court (2026)",
+     "url": "https://www.livelaw.in/amp/top-stories/shiv-sena-row-supreme-court-questions-eci-applying-legislative-majority-test-553602"
+    },
+    {
+     "title": "Outlook — Will the two NCPs join?",
+     "url": "https://www.outlookindia.com/national/ncp-merger-buzz-the-meetings-statements-and-denials-behind-the-speculation"
+    },
+    {
+     "title": "LiveLaw — The Maratha quota heard afresh",
+     "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-maratha-reservation-matter-heard-afresh-third-new-bench-550709"
+    },
+    {
+     "title": "Deccan Chronicle — Hindi from Class 5 (2026)",
+     "url": "https://www.deccanchronicle.com/nation/maharashtra-likely-to-retain-hindi-from-class-5-1958868"
+    }
+   ],
+   "body": "*As of 2 January 2027.*\n\n## Who governs\n**Devendra Fadnavis** of the [[bjp]] is Chief Minister for the third time. His front, the **Mahayuti**, won the [[maharashtra-election-2024|election of 2024]] by a wide margin.\n\n- **Eknath Shinde**, of the Shiv Sena, was Chief Minister before him and is now Deputy\n- **Sunetra Pawar**, of the Nationalist Congress Party (NCP), is the other Deputy, and the first woman to hold the post\n- The Governor since March 2026 is **Jishnu Dev Varma**\n\nAgainst them stand the Congress, the Shiv Sena of **Uddhav Thackeray**, and the NCP of **Sharad Pawar**.\n\n## The crash at Baramati\nOn **28 January 2026** Deputy Chief Minister **Ajit Pawar** and four others died when their small plane crashed while landing at Baramati, his home ground. Three days later his widow, Sunetra, took his place in the government. She now leads the party too. The final report on the crash had not been made public by the end of the year. His party has asked for the central police to look into it.\n\n## The drought\nThe rains of 2026 were poor. Drought has been declared in **316 of 358** sub-districts. On 15 December the government announced\n- a package of **₹57,557 crore**, with crop losses, fodder, water, and ₹2,000 a month for farmers from January to May\n- the cancelling of **₹69,450 crore** of unpaid farm electricity bills\n\nThe opposition wanted ₹1 lakh for each hectare. **Rohit Pawar**, of the other NCP, sat on the steps of the Assembly all night. He said that the rules would shut most farmers out of the monthly payment. Apart from this, farm loans of up to ₹2 lakh are being cancelled for about 56 lakh families.\n\n## Money for women\n**Ladki Bahin**, \"beloved sister\", pays ₹1,500 a month to women of poorer families. It helped to win the election. Then came checks.\n- Ministers and newspapers give **70 to 92 lakh** as the number of women taken off. About **1.88 crore** are still paid\n- The budget for it was cut from ₹38,310 crore to **₹26,500 crore**\n- The promised rise to ₹2,100 has not come\n\nThe government says that it removed people who had no right to the money. The opposition asks how they were let in before a vote.\n\n## Money\n| | |\n|---|---|\n| Size of the state economy (projected, 2026-27) | ₹54.09 lakh crore |\n| Spending, without debt repayment | ₹7.69 lakh crore |\n| Fiscal deficit | 2.8% of the economy |\n| Output per person, 2024-25 | ₹3.61 lakh; India, ₹2.35 lakh |\n\n## One voter in five\nIn August 2026 the [[election-commission-of-india|Election Commission]] published a draft voter list. It left out **2.07 crore** of 9.79 crore names. Most were marked as moved or not found. In Mumbai over a third were missing. People could apply again, and the last day for some forms was 31 December. The final list is due on **1 February 2027**.\n\n## Mumbai changes hands\nOn **15 January 2026** the city voted for the first time in nine years. The BJP won 89 of 227 seats and Shinde's Sena 29. That ended about 25 years in which the Thackerays' Sena had led the richest city council in India. Uddhav had joined hands with his cousin **Raj Thackeray**, after twenty years apart. They won 65 and 6. **Ritu Tawde** of the BJP is mayor. The front also won most other cities and towns.\n\n## Still open\n- **Whose Shiv Sena?** In 2023 the Election Commission gave the name and the bow and arrow to Shinde. In 2026 the Supreme Court asked it hard questions about that. We found no ruling.\n- **Two NCPs or one?** Talk of joining again comes and goes. Both sides deny it. In December Sharad Pawar's party voted with the central government on [[delimitation-2026|new seats in Parliament]], against its own allies.\n- **Marathas.** A law of 2024 gives them 10% of jobs and college places. A third bench of the High Court began hearing the case from the start in October 2026. **Manoj Jarange** leads marches for a place among the Other Backward Classes, whose own groups object. See [[reservation]].\n- **Hindi in school.** An order of 2025 to teach it from Class 1 brought the Thackeray cousins on to one stage. It was withdrawn. Hindi is likely to go on from Class 5, as before. Compare [[anti-hindi-agitations|Tamil Nadu]].\n- **The border** with Karnataka: see [[belagavi-border-dispute]].\n",
+   "linked_from": [
+    "2026-12",
+    "maharashtra",
+    "maharashtra-election-2024"
+   ]
+  },
+  {
    "id": "tamil-nadu-government",
    "path": "content/polity/governments/tamil-nadu-government.md",
    "theme": "polity",
@@ -11866,6 +12279,7 @@
     "gig-workers-law",
     "hyderabad",
     "hyderabad-metro",
+    "maharashtra-government",
     "mallu-bhatti-vikramarka",
     "rythu-bandhu",
     "seethakka",
@@ -12059,6 +12473,50 @@
    ]
   },
   {
+   "id": "gudi-padwa",
+   "path": "content/traditions/festivals/maharashtra/gudi-padwa.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "Gudi Padwa",
+   "type": "festival",
+   "summary": "A bright cloth and an upturned pot on a pole: a flag of victory at every door.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "new year",
+    "spring"
+   ],
+   "related": [
+    "ugadi",
+    "satavahana-dynasty",
+    "maharashtra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "March–April, first day of Chaitra",
+    "Where": "[[maharashtra]], Goa and the Konkan",
+    "What it marks": "New year and spring"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gudi Padwa",
+     "url": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+    }
+   ],
+   "body": "The **gudi** is a long bamboo with a silk cloth tied at the top, a twig of **neem**, mango leaves, flowers, and over it all a pot of silver, brass or copper. It stands outside the house where all can see. *Gudi* means flag, and *padwa* is the first day of the moon.\n\nFloors have patterns of coloured powder. In the towns people walk in procession in old dress.\n\n## Why a flag?\nPeople give different answers.\n- On this day **Brahma** made the world, and time began\n- **Rama** came home and was crowned\n- King **Shalivahana** of Paithan won his war, and his people put up flags. The calendar counted from him is still in use: see [[satavahana-dynasty]]\n\nIt is also when the winter crop comes in.\n\nIn [[karnataka]], [[andhra-pradesh]] and [[telangana]] the same day is [[ugadi]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-clothing",
+    "maharashtra-festivals"
+   ]
+  },
+  {
    "id": "gujarat",
    "path": "content/land-and-people/states/gujarat.md",
    "theme": "land-and-people",
@@ -12101,6 +12559,7 @@
     "arabs-in-sindh",
     "gujarat-sultanate",
     "indus-valley-civilisation",
+    "maharashtra",
     "mahmud-of-ghazni",
     "makar-sankranti",
     "operation-flood",
@@ -13020,6 +13479,57 @@
    "linked_from": [
     "indian-national-congress",
     "sanskrit"
+   ]
+  },
+  {
+   "id": "himroo",
+   "path": "content/traditions/textiles-and-clothing/maharashtra/himroo.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/maharashtra",
+   "title": "Himroo",
+   "type": "textile-and-clothing",
+   "summary": "It means “like”. Cloth of silk and cotton, made to look like cloth of gold.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "silk",
+    "weaving",
+    "Aurangabad"
+   ],
+   "related": [
+    "nizams-of-hyderabad",
+    "paithani",
+    "maharashtra-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Aurangabad (Chhatrapati Sambhajinagar), [[maharashtra]]",
+    "Material": "Silk and cotton"
+   },
+   "sources": [
+    {
+     "title": "Sahapedia — The legacy of himroo",
+     "url": "https://www.sahapedia.org/legacy-himroo-weaving"
+    },
+    {
+     "title": "Siasat — The family keeping it alive (2026)",
+     "url": "https://www.siasat.com/himroo-a-nizami-wardrobe-favourite-and-the-family-keeping-it-alive-3520545/"
+    },
+    {
+     "title": "Wikipedia — Himroo",
+     "url": "https://en.wikipedia.org/wiki/Himroo"
+    }
+   ],
+   "body": "In the 1300s Muhammad bin Tughlaq, sultan of [[delhi-sultanate|Delhi]], moved his capital to **Daulatabad**. By tradition weavers came with him, and stayed when the court went back.\n\nThey knew how to make **kinkhab**, silk worked with gold, which only kings could buy. *Himroo*, from a Persian word for *similar*, was the same pattern in silk and cotton. Some historians think that it owes more to local weavers than to Persia.\n\nThe [[nizams-of-hyderabad]] ruled Aurangabad, and it was they who kept the looms busy with coats, caps and shawls. The last of them, [[mir-osman-ali-khan]], wore himroo himself.\n\nAbout **150 families** knew the craft in the 1940s, and about **30** soon after. Two people work at one loom. One family, the **Qureshis**, says that it is the last to do it all by hand. Others use machines that read the pattern from cards. The district has begun to teach women to weave shawls.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-clothing"
    ]
   },
   {
@@ -14361,6 +14871,7 @@
     "karnataka-clothing",
     "karnataka-silk",
     "kasuti",
+    "maharashtra-clothing",
     "saree"
    ]
   },
@@ -14731,6 +15242,8 @@
     "kerala-assembly-election-2026",
     "kerala-government",
     "kerala-politics",
+    "maharashtra-election-2024",
+    "maharashtra-government",
     "mahatma-gandhi",
     "marri-chenna-reddy",
     "p-v-narasimha-rao",
@@ -15600,6 +16113,7 @@
    "body": "A bull is let out through a narrow gate, the *vadi vasal*. One person at a time may try to hold its hump with both arms for a set distance or time. No weapon, no rope, and the bull is not killed. Often the bull wins.\n\nThe name comes from *salli* (coins) and *kattu* (a bundle): prize money was once tied to the horns. Sangam poems call it *eru thazhuvuthal*, **embracing the bull**.\n\n## The argument\n- **Those who defend it** say it honours the bull, keeps native breeds such as the Pulikulam and Kangayam alive, and belongs to village life.\n- **Those who oppose it** say the animals are frightened and hurt, and that people die. On one day in January 2025 alone, seven people were killed at events across the state.\n\n## In court and on the beach\n- **2014:** the Supreme Court bans it as cruelty.\n- **January 2017:** huge, mostly peaceful crowds, many of them students, gather at Chennai's Marina beach and across the state. For many it is about Tamil identity as much as bulls. The Assembly changes the law to allow it, with rules.\n- **May 2023:** five Supreme Court judges uphold that law, and with it Karnataka's [[kambala]]. They say the rules must be strictly enforced.\n\n## Who takes part\nThe sport is strongest among certain landholding communities. Dalit villagers near Madurai have complained of being kept out or treated unequally; organisers have denied it. The High Court has told organisers not to announce the caste of a bull's owner, and has said that the state, not private committees, runs the best-known events. That is part of the story too.\n",
    "linked_from": [
     "andhra-sankranti",
+    "dahi-handi",
     "pongal",
     "tamil-nadu",
     "tamil-nadu-festivals",
@@ -15932,6 +16446,7 @@
     "kalaburagi",
     "karnataka",
     "karnataka-food",
+    "maharashtra-food",
     "ragi-mudde",
     "vijayapura"
    ]
@@ -16642,6 +17157,7 @@
    ],
    "body": "**Ellora**, in Maharashtra, has over a hundred caves, of which 34 are open: Buddhist, Hindu and Jain, side by side, cut between about 600 and 1000.\n\nCave 16 is not a cave. It is the **Kailasa**, a temple to Shiva freed from the rock of the hillside, the largest carving of its kind from one piece of rock in the world. About 200,000 tonnes of stone are thought to have been cut away. It is credited to **Krishna I** of the [[rashtrakuta-empire]].\n",
    "linked_from": [
+    "maharashtra",
     "vakatakas-and-ajanta"
    ]
   },
@@ -17591,6 +18107,7 @@
     "andhra-handlooms",
     "kanchipuram",
     "kasavu-saree",
+    "paithani",
     "pallava-dynasty",
     "tamil-nadu",
     "tamil-nadu-clothing",
@@ -18340,6 +18857,7 @@
     "gowri-ganesha",
     "great-famine-1876",
     "greater-bengaluru-authority",
+    "gudi-padwa",
     "h-d-deve-gowda",
     "hampi",
     "hassan",
@@ -18864,6 +19382,7 @@
     "karnataka",
     "karnataka-coffee",
     "kodava-food",
+    "maharashtra-food",
     "mangalorean-food",
     "mysore-pak",
     "ragi-mudde",
@@ -20267,6 +20786,60 @@
     "kannada-cinema",
     "karnataka",
     "karnataka-economy"
+   ]
+  },
+  {
+   "id": "kolhapuri-chappal",
+   "path": "content/traditions/textiles-and-clothing/maharashtra/kolhapuri-chappal.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/maharashtra",
+   "title": "Kolhapuri chappals",
+   "type": "textile-and-clothing",
+   "summary": "Farmers’ sandals that were shown in Milan without a word of where they came from.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "leather",
+    "Kolhapur",
+    "GI"
+   ],
+   "related": [
+    "maharashtra-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kolhapur, Sangli, Satara and Solapur; and four districts of [[karnataka]]",
+    "Material": "Leather tanned with plants",
+    "GI tag": 2019
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kolhapuri chappal",
+     "url": "https://en.wikipedia.org/wiki/Kolhapuri_chappal"
+    },
+    {
+     "title": "Prada Group — The Indian collection (27 April 2026)",
+     "url": "https://www.pradagroup.com/en/news-media/news-section/26-04-27-prada-kolhapuri.html"
+    },
+    {
+     "title": "IP Press — Whose craft, whose gain? (December 2026)",
+     "url": "https://www.theippress.com/2026/12/07/whose-craft-whose-gainthe-prada-kolhapuri-collaboration/"
+    },
+    {
+     "title": "Business Standard — The agreement (December 2025)",
+     "url": "https://www.business-standard.com/industry/news/prada-lidcom-lidkar-kolhapuri-collaboration-125121100894_1.html"
+    }
+   ],
+   "body": "A flat sandal of braided leather, with a loop for the big toe. The leather is tanned with plants. Light ones for the house weigh 100 grams. A farmer's pair can weigh three kilos.\n\n**Shahu**, the ruler of Kolhapur, helped the trade, and 29 tanneries opened in his time. Most are of buffalo hide, and sewn without a nail. Makers now face short supplies of leather, laws against killing cows, rules on tanneries, and cheap copies.\n\n## Milan, June 2025\n**Prada** showed sandals very like these, and called them *leather sandals*. Makers and politicians in two states protested. Prada then said that India had been its inspiration. The High Court in Mumbai turned down a petition, because only the two state leather boards that own the name may sue.\n\nIn December 2025 Prada signed an agreement with those boards, and in **April 2026** it put on sale a small collection made in India, with a plan to train 180 makers over three years.\n\n- **Those in favour** say that the makers have been named at last\n- **Critics** say that credit is not income. An official said that the first agreement had no share of the profit, and that a second was being planned\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-clothing"
    ]
   },
   {
@@ -22539,7 +23112,8 @@
     "tamil-nadu",
     "tamil-nadu-sacred-places",
     "thiruparankundram-dispute",
-    "tiruvannamalai"
+    "tiruvannamalai",
+    "ukadiche-modak"
    ]
   },
   {
@@ -22820,26 +23394,108 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "Formed after the Samyukta Maharashtra movement; home of the Maratha state and India's largest state economy.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
+   "body": "India's largest state economy lies between the Arabian Sea and the middle of the country. A narrow wet coast, the **Konkan**, is cut off by hills from a broad dry plateau. The language is **Marathi**. The state was formed on **1 May 1960**, after a long campaign, when Bombay State was split into Maharashtra and [[gujarat]].\n\n## The past\nHere were [[satavahana-dynasty|the Satavahanas]], the [[vakatakas-and-ajanta|painters of Ajanta]], and the [[kailasa-ellora|temple cut from a hill at Ellora]]. In the 1600s [[chhatrapati-shivaji-maharaj|Shivaji]] founded the kingdom that grew into the [[maratha-empire]], and fought three [[anglo-maratha-wars|wars with the British]].\n\n## Government now (as of Jan 2027)\n**Devendra Fadnavis** of the [[bjp]] has been Chief Minister since 5 December 2024, with the Shiv Sena and the NCP. See [[maharashtra-government]].\n\n## Start here\n- **Food:** [[maharashtra-food|plateau and coast]], [[vada-pav]], [[misal-pav]], [[saoji-food]], [[alphonso-mango]], [[ukadiche-modak]]\n- **Clothing:** [[maharashtra-clothing|what people wear]], [[nauvari]], [[paithani]], [[himroo]], [[kolhapuri-chappal]]\n- **Festivals:** [[maharashtra-festivals|the festival year]], [[ganeshotsav]], [[pandharpur-wari]], [[gudi-padwa]], [[dahi-handi]], [[bail-pola]], [[dhammachakra-day]]\n- **Politics:** [[maharashtra-government|the government now]], [[maharashtra-election-2024]]\n- **History:** [[bahmani-sultanate]], [[third-battle-of-panipat]], [[first-railway]], [[congress-founded]], [[quit-india]]\n- **People:** [[chhatrapati-shivaji-maharaj]], [[savitribai-phule]], [[b-r-ambedkar]]\n- **Shared with the neighbours:** [[belagavi-border-dispute]], [[gondi]], [[operation-polo|Marathwada in 1948]]\n\n## Still to write\nThe rulers one by one, Marathi and the other languages, saints, poets and reformers; the parties and leaders, industries and cities; sacred places, communities, arts and crafts.\n",
    "linked_from": [
+    "alphonso-mango",
     "anglo-maratha-wars",
     "bahmani-sultanate",
+    "bail-pola",
     "belagavi-border-dispute",
     "chhatrapati-shivaji-maharaj",
     "congress-founded",
+    "dahi-handi",
+    "dhammachakra-day",
     "first-railway",
+    "ganeshotsav",
     "general-election-2024",
     "gondi",
     "great-famine-1876",
+    "gudi-padwa",
+    "himroo",
     "kailasa-ellora",
+    "kolhapuri-chappal",
+    "maharashtra-clothing",
+    "maharashtra-election-2024",
+    "maharashtra-festivals",
+    "maharashtra-food",
+    "maharashtra-government",
     "maratha-empire",
+    "misal-pav",
+    "nauvari",
     "operation-polo",
+    "paithani",
+    "pandharpur-wari",
     "quit-india",
     "rashtrakuta-empire",
+    "saoji-food",
     "satavahana-dynasty",
     "savitribai-phule",
     "third-battle-of-panipat",
+    "ukadiche-modak",
+    "vada-pav",
     "vakatakas-and-ajanta"
+   ]
+  },
+  {
+   "id": "maharashtra-election-2024",
+   "path": "content/polity/elections/maharashtra/maharashtra-election-2024.md",
+   "theme": "polity",
+   "folder": "elections/maharashtra",
+   "title": "Maharashtra election, 2024",
+   "type": "election",
+   "summary": "Two parties had each broken in two. In six months the voters turned right round.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "election",
+    "politics"
+   ],
+   "related": [
+    "maharashtra-government",
+    "bjp",
+    "general-election-2024"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Date": "20 November 2024; counted 23 November",
+    "Turnout": "66.05%"
+   },
+   "sources": [
+    {
+     "title": "The Week — What the payments did (November 2024)",
+     "url": "https://www.theweek.in/theweek/cover/2024/11/30/mahayuti-reaped-huge-electoral-dividends-from-its-direct-benefit-transfer-scheme-for-women.html"
+    },
+    {
+     "title": "Free Press Journal — Cash, slogans and the RSS (November 2024)",
+     "url": "https://freepressjournal.in/amp/mumbai/maharashtra-election-results-2024-bjps-historic-victory-driven-by-ladki-bahin-yojana-hindu-unity-slogans-and-rss-mobilisatio"
+    },
+    {
+     "title": "ISAS, Singapore — Brief 1186 on the result",
+     "url": "https://www.isas.nus.edu.sg/wp-content/uploads/2024/12/ISAS-Brief-1186-ISAS_v2-1.pdf"
+    },
+    {
+     "title": "PRS — Profile of the new Assembly",
+     "url": "https://prsindia.org/files/legislature/legislature_state_vital_stats_/Profile-15th_Maharashtra_Assembly.pdf"
+    },
+    {
+     "title": "Deccan Herald — Votes and seats",
+     "url": "https://www.deccanherald.com/india/maharashtra-assembly-elections-2024-bjp-records-highest-vote-share-of-2677-ncp-sp-loses-seats-but-bags-more-votes-than-ncp-3290044"
+    },
+    {
+     "title": "Wikipedia — 2024 Maharashtra election",
+     "url": "https://en.wikipedia.org/wiki/2024_Maharashtra_Legislative_Assembly_election"
+    }
+   ],
+   "body": "## How it came to this\n- **2019:** the [[bjp]] and the Shiv Sena won together, and then fell out over who should be Chief Minister. **Uddhav Thackeray** of the Sena took the post with the help of the [[indian-national-congress|Congress]] and the Nationalist Congress Party (NCP) of **Sharad Pawar**\n- **2022:** **Eknath Shinde** led 40 Sena members out, and became Chief Minister with the BJP\n- **2023:** **Ajit Pawar** led most of the NCP away from his uncle and joined them\n\nSo there were now two Senas and two NCPs, one of each on either side. In the [[general-election-2024]], in the summer, the opposition front won 31 of 48 seats.\n\n## The result\n| | Seats, of 288 | Votes |\n|---|---|---|\n| **BJP** | 132 | 26.8% |\n| **Shiv Sena** (Shinde) | 57 | 12.4% |\n| **NCP** (Ajit Pawar) | 41 | 9.0% |\n| Shiv Sena (Uddhav Balasaheb Thackeray) | 20 | 10.0% |\n| Congress | 16 | |\n| NCP (Sharad Pawar) | 10 | 11.3% |\n\nWith small allies the winning front, the **Mahayuti**, had 235. No party on the other side won enough seats to name a Leader of the Opposition.\n\n## Why?\n- **Cash for women.** Some months before the vote the government began to pay ₹1,500 a month to women, over two crore of them, and promised ₹2,100. The opposition promised ₹3,000\n- **A wide spread of castes.** In a survey after the vote, 40% of Other Backward Class voters said that they had chosen the Mahayuti, and 30% of Marathas\n- **Religion.** Sharad Pawar blamed a campaign that set Hindus against Muslims. Its supporters called it a call for Hindu unity\n- **The losers** said that the voter lists and the turnout figures were not to be trusted. In 2025 Rahul Gandhi repeated this. The [[election-commission-of-india|Election Commission]] and the winners denied it\n\n[[maharashtra-government|Devendra Fadnavis]] was sworn in on 5 December 2024.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-government"
    ]
   },
   {
@@ -22942,6 +23598,7 @@
    "linked_from": [
     "andhra-sankranti",
     "bihu",
+    "maharashtra-festivals",
     "pongal",
     "sakinalu-and-sarva-pindi",
     "sankranti-in-karnataka",
@@ -23784,7 +24441,9 @@
     "anglo-maratha-wars",
     "bijapur-sultanate",
     "chhatrapati-shivaji-maharaj",
+    "maharashtra",
     "nizams-of-hyderabad",
+    "paithani",
     "thanjavur-marathas",
     "third-battle-of-panipat"
    ]
@@ -24422,6 +25081,7 @@
     "jolada-rotti-oota",
     "karnataka-food",
     "m-s-swaminathan",
+    "maharashtra-food",
     "ragi-mudde",
     "rayalaseema-food",
     "tamil-nadu-food",
@@ -24471,11 +25131,58 @@
    "body": "He came to the throne in 1911. In 1937 *Time* magazine put him on its cover. He is said to have used a great diamond, the **Jacob**, as a paperweight.\n\n## What he built\nOsmania University, Osmania Hospital, the High Court, a state bank, an airport, and the lakes that protect Hyderabad from floods: see [[musi-flood-1908]].\n\n## What he lost\nIn 1947 he wanted an independent Hyderabad. He came to lean on the **Razakars**, and could not control them. In the villages his rule rested on landlords and unpaid labour. In September 1948 [[operation-polo|India took the state]].\n\nIndia kept him as its ceremonial head until 1956. In 1951 he gave 14,000 acres to [[bhoodan-at-pochampally|the movement to share land]].\n\n## Two memories\nSome remember a builder who gave freely. Others remember forced labour and the Razakars. Both are told in Telangana today.\n",
    "linked_from": [
     "bhoodan-at-pochampally",
+    "himroo",
     "hyderabad-palaces",
     "musi-flood-1908",
     "nizams-of-hyderabad",
     "operation-polo",
     "telangana"
+   ]
+  },
+  {
+   "id": "misal-pav",
+   "path": "content/traditions/food/maharashtra/misal-pav.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "Misal pav",
+   "type": "food",
+   "summary": "Sprouted beans under a red gravy, with something crisp on top. Every city says that its own is the real one.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "street food",
+    "Kolhapur"
+   ],
+   "related": [
+    "vada-pav",
+    "maharashtra-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Kolhapur, Pune, Nashik and elsewhere in [[maharashtra]]",
+    "Main ingredients": "Sprouted moth beans, chilli gravy, crisp noodles, bread roll"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Misal pav",
+     "url": "https://en.wikipedia.org/wiki/Misal_pav"
+    },
+    {
+     "title": "Wikipedia — Maharashtrian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Maharashtrian_cuisine"
+    }
+   ],
+   "body": "It is made in layers.\n1. **Usal**, a thick curry of sprouted **moth beans**\n2. **Kat** or **rassa**, a thin and fiery gravy, poured to taste\n3. **Farsan**, crisp fried bits of gram flour\n4. Raw onion, coriander and lemon\n\nBread rolls come with it, and often yoghurt or buttermilk to cool the mouth.\n\nIt may be breakfast, a snack or a whole meal. **Kolhapur** is known for the hottest. Pune, Nashik, Khandesh and Ahilyanagar have their own.\n\nCompare [[vada-pav]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-food",
+    "vada-pav"
    ]
   },
   {
@@ -26351,6 +27058,51 @@
    ]
   },
   {
+   "id": "nauvari",
+   "path": "content/traditions/textiles-and-clothing/maharashtra/nauvari.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/maharashtra",
+   "title": "Nauvari, the nine-yard sari",
+   "type": "textile-and-clothing",
+   "summary": "No petticoat, and both legs free. Women farmed, fished and danced in it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "sari",
+    "women"
+   ],
+   "related": [
+    "saree",
+    "maharashtra-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Material": "Cotton; silk for feasts"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kasta sari",
+     "url": "https://en.wikipedia.org/wiki/Nauvari"
+    },
+    {
+     "title": "Elle India — The nine-yard drape",
+     "url": "https://elle.in/trending/the-nine-yard-saree-maharashtras-nauvari-drape-and-its-cultural-roots-12571835"
+    }
+   ],
+   "body": "*Nauvari* means nine yards. The cloth is passed between the legs and tucked in at the back, in a fold called the **kashta**. So it works like trousers, and needs nothing under it.\n\nNearly every caste wore it, each in its way.\n- **Brahmin** women had a drape of their own\n- **Agri** women of Raigad wore it to the knee\n- **Koli** women, of the fishing people, wear it in two pieces, one round the hips and one above\n\nOlder women in villages still have it on every day. So do some of the women who carry Mumbai's lunch boxes. Dancers of **lavani** wear it on the stage.\n\nMany say that Maratha women rode to war in it. That is a popular story. We have not found a good source for it.\n\nCompare [[saree]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-clothing"
+   ]
+  },
+  {
    "id": "navaratri",
    "path": "content/traditions/festivals/navaratri.md",
    "theme": "traditions",
@@ -26788,6 +27540,7 @@
    "linked_from": [
     "cheriyal-scrolls",
     "gollas-and-kurumas",
+    "maharashtra-festivals",
     "telangana",
     "telangana-arts"
    ]
@@ -27401,6 +28154,60 @@
    "linked_from": [
     "telangana",
     "telangana-architecture"
+   ]
+  },
+  {
+   "id": "paithani",
+   "path": "content/traditions/textiles-and-clothing/maharashtra/paithani.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/maharashtra",
+   "title": "Paithani",
+   "type": "textile-and-clothing",
+   "summary": "A silk sari whose peacocks are the same on both sides, and a barcode to prove it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "silk",
+    "sari",
+    "GI",
+    "weaving"
+   ],
+   "related": [
+    "saree",
+    "satavahana-dynasty",
+    "maharashtra-clothing"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Paithan and Yeola, [[maharashtra]]",
+    "Material": "Silk and gold or silver thread",
+    "GI tag": 2010
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Paithani",
+     "url": "https://en.wikipedia.org/wiki/Paithani"
+    },
+    {
+     "title": "GK Today — The barcode rule (September 2026)",
+     "url": "https://www.gktoday.in/maharashtra-announces-barcode-rule-for-paithani-sarees/"
+    },
+    {
+     "title": "Outlook Traveller — A craft facing modern threats",
+     "url": "https://www.outlooktraveller.com/amp/story/experiences/heritage/destinations/india/paithani-saris-a-timeless-craft-facing-modern-threats"
+    }
+   ],
+   "body": "**Paithan**, on the Godavari, was the capital of the [[satavahana-dynasty]] two thousand years ago. By tradition fine cloth went from here to Greece and Rome.\n\n## How to know one\n- The ground is plain. Patterns are woven in by hand, colour by colour, as in a **tapestry**\n- The end that hangs from the shoulder is gold, with **peacocks**\n- The border has slanting squares\n- Front and back look alike\n- Many change colour as they move, since the threads that cross are of two colours\n\nOlder ones were of cotton with gold. Silk took over in the 1800s. Today the gold is mostly silver thread.\n\n## Who weaves it\nUnder the [[maratha-empire|Peshwas]] weavers were moved to **Yeola**, near Nashik, and that is where most are now made. Later the [[nizams-of-hyderabad|Nizams]] were great buyers.\n\nA study of 2021 found low pay, irregular work and dear silk. Machine-made copies are sold under the same name.\n\nIn **September 2026** the state said that real ones would have a **barcode**. It is meant to tell a buyer who wove the sari, on what loom, and with what silk.\n\nCompare [[kanchipuram-silk]].\n",
+   "linked_from": [
+    "himroo",
+    "maharashtra",
+    "maharashtra-clothing"
    ]
   },
   {
@@ -29348,6 +30155,7 @@
     "aadi-perukku",
     "andhra-sankranti",
     "attukal-pongala",
+    "bail-pola",
     "jallikattu",
     "puthandu",
     "tamil-nadu",
@@ -29912,7 +30720,9 @@
     }
    ],
    "body": "Britain had taken India into the Second World War without asking. On 8 August 1942, in Bombay, [[mahatma-gandhi]] called on the British to leave, and on Indians to **do or die**.\n\nWithin hours almost the whole Congress leadership was in jail. **Aruna Asaf Ali** raised the flag the next day. With no leaders, the movement ran on by itself: strikes, cut wires, a secret radio, and for a time parallel governments at Satara, Talcher and **Tamluk**.\n\nOver 100,000 were arrested. The British counted 1,028 killed; Congress said 4,000 to 10,000. The Muslim League, the Hindu Mahasabha and the princes stayed out.\n",
-   "linked_from": []
+   "linked_from": [
+    "maharashtra"
+   ]
   },
   {
    "id": "qutb-shahi-tombs",
@@ -30948,6 +31758,7 @@
     "karnataka-caste-survey",
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
+    "maharashtra-government",
     "rohith-vemula",
     "tamil-nadu-communities",
     "telangana-caste-survey",
@@ -32383,6 +33194,56 @@
    ]
   },
   {
+   "id": "saoji-food",
+   "path": "content/traditions/food/maharashtra/saoji-food.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "Saoji food of Nagpur",
+   "type": "food",
+   "summary": "Weavers who lost their work at the loom opened their kitchens, and set a city on fire.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Nagpur",
+    "Vidarbha",
+    "weavers"
+   ],
+   "related": [
+    "maharashtra-food",
+    "vada-pav"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Nagpur, [[maharashtra]]",
+    "Main ingredients": "Mutton or chicken, dried chilli, black pepper, poppy seed, dry coconut"
+   },
+   "sources": [
+    {
+     "title": "Free Press Journal — What is Saoji cuisine? (2026)",
+     "url": "https://www.freepressjournal.in/lifestyle/what-is-saoji-cuisine-nagpurs-fiery-culinary-legacy-returns-to-focus-after-maha-fdas-chief-tukaram-mundhe-remark"
+    },
+    {
+     "title": "Slurrp — Where Saoji comes from",
+     "url": "https://slurrp.com/article/decoding-saoji-origins-the-uniquely-spicy-local-cuisine-from-nagpur-1679627950279"
+    },
+    {
+     "title": "Culture Trip — The fiery Saoji",
+     "url": "https://theculturetrip.com/asia/india/articles/the-fiery-saoji-nagpurs-signature-non-vegetarian-cuisine"
+    }
+   ],
+   "body": "The gravy is dark and oily. There is no tomato in it and no yoghurt: the taste comes from ground spices, by one count thirty-two of them.\n\nIts cooks were **weavers**, mostly of the Halba Koshti community. They came to Nagpur from what is now Madhya Pradesh and Chhattisgarh in the **1870s**, when the **Tatas** opened the Empress Mills. In the last century handloom work dried up, and later the mills failed too. Families then began to sell what they had always cooked at home, in small plain eating-houses called *bhojanalayas*.\n\nIn 2026 the state's head of food safety said in a speech that he would fall sick if he ate it. Nagpur was not pleased.\n\nCompare the red and white broths of Kolhapur, in [[maharashtra-food]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-food"
+   ]
+  },
+  {
    "id": "sardar-vallabhbhai-patel",
    "path": "content/people/sardar-vallabhbhai-patel.md",
    "theme": "people",
@@ -32468,8 +33329,11 @@
     "kerala-clothing",
     "khada-dupatta",
     "khadi",
+    "maharashtra-clothing",
     "molakalmuru-saree",
     "mysore-silk",
+    "nauvari",
+    "paithani",
     "pochampally-ikat",
     "tamil-nadu-clothing",
     "telangana-clothing",
@@ -32597,7 +33461,8 @@
    "linked_from": [
     "bengal-renaissance",
     "caste",
-    "kandukuri-veeresalingam"
+    "kandukuri-veeresalingam",
+    "maharashtra"
    ]
   },
   {
@@ -32757,6 +33622,7 @@
     "hyderabad-awakening",
     "hyderabadi-muslims",
     "kalyana-karnataka",
+    "maharashtra",
     "mir-osman-ali-khan",
     "nizams-of-hyderabad",
     "sardar-vallabhbhai-patel",
@@ -36102,6 +36968,7 @@
     "gollas-and-kurumas",
     "gondi",
     "gonds-and-kolams",
+    "gudi-padwa",
     "gussadi",
     "hyderabad",
     "hyderabad-aerospace",
@@ -36952,6 +37819,7 @@
     "c-n-annadurai",
     "dmk",
     "dravidian-movement",
+    "maharashtra-government",
     "periyar",
     "tamil",
     "tamil-nadu",
@@ -37209,7 +38077,9 @@
     "karnataka",
     "karnataka-legislature",
     "karnataka-politics",
-    "kerala-languages"
+    "kerala-languages",
+    "maharashtra",
+    "maharashtra-government"
    ]
   },
   {
@@ -38321,6 +39191,77 @@
    ]
   },
   {
+   "id": "maharashtra-festivals",
+   "path": "content/traditions/festivals/maharashtra/maharashtra-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "The festival year in Maharashtra",
+   "type": "festival",
+   "summary": "A flag for the new year, three weeks on foot, oxen with painted horns, and ten days of Ganesha.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview",
+    "Khandoba"
+   ],
+   "related": [
+    "ganeshotsav",
+    "pandharpur-wari",
+    "maharashtra-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year",
+    "Where": "[[maharashtra]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gudi Padwa",
+     "url": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+    },
+    {
+     "title": "Wikipedia — Pola",
+     "url": "https://en.wikipedia.org/wiki/Pola_(festival)"
+    },
+    {
+     "title": "Wikipedia — Raksha Bandhan and Narali Purnima",
+     "url": "https://en.wikipedia.org/wiki/Narali_Purnima"
+    },
+    {
+     "title": "Wikipedia — Khandoba",
+     "url": "https://en.wikipedia.org/wiki/Khandoba"
+    },
+    {
+     "title": "Wikipedia — Vat Purnima",
+     "url": "https://en.wikipedia.org/wiki/Vat_Purnima"
+    },
+    {
+     "title": "Wikipedia — Battis Shirala",
+     "url": "https://en.wikipedia.org/wiki/Battis_Shirala"
+    },
+    {
+     "title": "Wikipedia — Chaitya Bhoomi",
+     "url": "https://en.wikipedia.org/wiki/Chaitya_Bhoomi"
+    }
+   ],
+   "body": "| When | Festival | What happens |\n|---|---|---|\n| January | [[makar-sankranti]] | The sun turns north |\n| March–April | [[gudi-padwa]] | New year, with a flag at the door |\n| 14 April | **Ambedkar Jayanti** | Processions for [[b-r-ambedkar]] |\n| May–June | **Vat Purnima** | Married women tie thread round a banyan tree |\n| June–July | [[pandharpur-wari]] | Three weeks' walk to Vithoba |\n| August | **Narali Purnima** | Koli fishers give coconuts to the sea |\n| August | [[bail-pola]] | Oxen have a day of rest and honour |\n| August–September | [[dahi-handi]] | Human towers after Krishna's birthday |\n| August–September | [[ganeshotsav]] | Ten days in every street |\n| October | [[dhammachakra-day]] | Buddhists gather at Nagpur |\n| October–November | [[diwali]] | |\n| 6 December | **Mahaparinirvan Din** | The day Ambedkar died. Great crowds come to **Chaitya Bhoomi**, in Mumbai, where he was cremated |\n\nMuslims, Christians, Jains and Parsis keep their own days too.\n\n## Gold in the air\nAt **Jejuri**, near Pune, worshippers of **Khandoba** throw turmeric. He is a warrior on a horse, a form of Shiva, and the family god of more homes here than any other. All castes come, and Muslims too. Telangana knows him as Mallanna: see [[oggu-katha]].\n\n## Snakes\nAt **Battis Shirala** villagers used to catch live cobras for Nag Panchami, carry them in procession and let them go. A court has now forbidden the catching, to protect the snakes.\n",
+   "linked_from": [
+    "bail-pola",
+    "dahi-handi",
+    "ganeshotsav",
+    "gudi-padwa",
+    "maharashtra",
+    "maharashtra-food",
+    "pandharpur-wari"
+   ]
+  },
+  {
    "id": "telangana-festivals",
    "path": "content/traditions/festivals/telangana/telangana-festivals.md",
    "theme": "traditions",
@@ -39035,6 +39976,78 @@
    ]
   },
   {
+   "id": "maharashtra-food",
+   "path": "content/traditions/food/maharashtra/maharashtra-food.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "The food of Maharashtra",
+   "type": "food",
+   "summary": "Millet bread and raw onion on the dry plateau, fish and coconut by the sea, and a city that eats standing up.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview",
+    "millet"
+   ],
+   "related": [
+    "vada-pav",
+    "alphonso-mango",
+    "maharashtra-festivals",
+    "karnataka-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Main ingredients": "Sorghum, pearl millet, rice, gram flour, peanuts, coconut, kokum"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Maharashtrian cuisine",
+     "url": "https://en.wikipedia.org/wiki/Maharashtrian_cuisine"
+    },
+    {
+     "title": "Wikipedia — Bhakri",
+     "url": "https://en.wikipedia.org/wiki/Bhakri"
+    },
+    {
+     "title": "Wikipedia — Malvani cuisine",
+     "url": "https://en.wikipedia.org/wiki/Malvani_cuisine"
+    },
+    {
+     "title": "Wikipedia — Solkadhi",
+     "url": "https://en.wikipedia.org/wiki/Solkadhi"
+    },
+    {
+     "title": "Wikipedia — Bombay duck",
+     "url": "https://en.wikipedia.org/wiki/Bombil"
+    },
+    {
+     "title": "Wikipedia — Puran poli",
+     "url": "https://en.wikipedia.org/wiki/Puran_poli"
+    },
+    {
+     "title": "Wikipedia — Kolhapur",
+     "url": "https://en.wikipedia.org/wiki/Kolhapur"
+    }
+   ],
+   "body": "Marathi cooks have long thought of their own food as plainer than others'. For most people meat was rare, because it cost too much.\n\n## Inland: the millet plate\nMost of the state is a dry plateau, and its old bread is **bhakri**, patted out by hand from sorghum or pearl millet: see [[millets]]. Farmers carried it to the fields. With it went\n- a raw onion and a dry chutney\n- **pithla**, a thick sauce of gram flour, or **jhunka**, the drier kind\n- **thecha**, pounded green chilli, often with peanuts\n\nWheat has been taking the place of millet. For the same meal over the border see [[jolada-rotti-oota]].\n\n## The coast: rice and fish\nIn the **Konkan** the staple is rice. The cooking of its south is called **Malvani**, after the town of Malvan, and uses coconut in every form.\n- **Solkadhi**, a pink drink of coconut milk and sour **kokum** fruit\n- **Kombdi vade**, chicken curry with puffed fried bread\n- **Bombil**, a small soft fish eaten fresh or dried. The British called it *Bombay duck*\n- And in summer, the [[alphonso-mango]]\n\n## By region\n| Place | Known for |\n|---|---|\n| Mumbai | [[vada-pav]], and pav bhaji |\n| Kolhapur | Two thin meat broths, one red and one white, and [[misal-pav|hot misal]] |\n| Nagpur | [[saoji-food]], from a community of weavers |\n| Khandesh | Black-lentil bread |\n\n## Sweet\n**Puran poli** is a flat bread filled with gram and jaggery, made for feasts. Karnataka calls it *holige* and Andhra *bobbatlu*. For Ganesha there are [[ukadiche-modak]].\n",
+   "linked_from": [
+    "alphonso-mango",
+    "maharashtra",
+    "maharashtra-festivals",
+    "misal-pav",
+    "saoji-food",
+    "ukadiche-modak",
+    "vada-pav"
+   ]
+  },
+  {
    "id": "rayalaseema-food",
    "path": "content/traditions/food/andhra-pradesh/rayalaseema-food.md",
    "theme": "traditions",
@@ -39242,6 +40255,7 @@
     "british-raj",
     "congress-founded",
     "ganesha",
+    "ganeshotsav",
     "hyderabad-awakening",
     "indian-national-army",
     "indian-national-congress",
@@ -40973,6 +41987,7 @@
     "chaush-and-siddis",
     "deccan-painting",
     "founding-of-hyderabad",
+    "himroo",
     "hyderabad",
     "hyderabad-in-1857",
     "hyderabad-palaces",
@@ -40985,6 +42000,7 @@
     "nirmal-toys",
     "operation-polo",
     "paigah-tombs",
+    "paithani",
     "secunderabad",
     "telangana",
     "telangana-architecture",
@@ -41663,9 +42679,12 @@
     "amaravati-stupa",
     "andhra-history",
     "andhra-pradesh",
+    "gudi-padwa",
     "guntur",
     "kharavela",
+    "maharashtra",
     "nagarjunakonda",
+    "paithani",
     "shunga-dynasty",
     "srisailam",
     "telangana",
@@ -42422,6 +43441,71 @@
    ]
   },
   {
+   "id": "pandharpur-wari",
+   "path": "content/traditions/festivals/maharashtra/pandharpur-wari.md",
+   "theme": "traditions",
+   "folder": "festivals/maharashtra",
+   "title": "The wari to Pandharpur",
+   "type": "festival",
+   "summary": "For seven or eight centuries people have walked three weeks to see a god who is standing, waiting for them, on a brick.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "pilgrimage",
+    "Vithoba",
+    "Varkari",
+    "saints"
+   ],
+   "related": [
+    "bhakti-movement",
+    "vishnu",
+    "maharashtra-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "June–July, ending on the eleventh day of bright Ashadha",
+    "Where": "From Alandi and Dehu, near Pune, to Pandharpur",
+    "What it marks": "Love of Vithoba"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vithoba Temple",
+     "url": "https://en.wikipedia.org/wiki/Vithoba_Temple"
+    },
+    {
+     "title": "Wikipedia — Pandharpur Wari",
+     "url": "https://en.wikipedia.org/wiki/Pandharpur_Wari"
+    },
+    {
+     "title": "Wikipedia — Vithoba",
+     "url": "https://en.wikipedia.org/wiki/Vithoba"
+    },
+    {
+     "title": "Wikipedia — Chokhamela",
+     "url": "https://en.wikipedia.org/wiki/Chokhamela"
+    },
+    {
+     "title": "Free Press Journal — The Chief Minister at Pandharpur (July 2026)",
+     "url": "https://www.freepressjournal.in/mumbai/there-is-no-other-celebration-in-the-world-like-this-cm-devendra-fadnavis-performs-ashadhi-ekadashi-mahapuja-at-pandharpur-video"
+    },
+    {
+     "title": "ANI — Crowds at the river (July 2026)",
+     "url": "https://news.webindia123.com/news/Articles/India/20260725/4478971.html"
+    }
+   ],
+   "body": "**Vithoba** is a dark young god with his hands on his hips. The story is that he came to see **Pundalik**, who was busy caring for his old parents. Pundalik threw him a brick to stand on, and asked him to wait. He is waiting still. Most count him as Krishna, a form of [[vishnu]].\n\n## The walk\nThose who walk are **Varkaris**. They wear beads of holy basil. They go in groups called **dindis**, singing the songs of the saints.\n\nTwo litters lead the rest. Each carries the sandals of a saint: **Dnyaneshwar** from **Alandi**, and **Tukaram** from **Dehu**. It takes about **21 days**. On the way the walkers stop to form a great ring, called **ringan**.\n\nTukaram's youngest son began the carrying of the sandals in **1685**. The order of the march as it is today was set in the 1820s by **Haibatravbaba**, once a courtier of the Scindias.\n\n## Open to all?\nIts saints came from many castes. **Namdev** was of the tailors. **Chokhamela**, of the 13th or 14th century, was a Mahar, and was not let into the temple. Both are remembered at its gate: Namdev under the first step, and Chokhamela in front of it. For centuries Mahars could come only as far as that. See [[bhakti-movement]].\n\n## 2026\nIt began on 7 July and ended on **25 July**. Officials expected 20 to 25 lakh people. As is the custom, the Chief Minister did the first worship before dawn, together with a pair of ordinary walkers. He said that work on a wide new approach to the temple would begin within the year.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-festivals"
+   ]
+  },
+  {
    "id": "kerala-handlooms",
    "path": "content/traditions/textiles-and-clothing/kerala/kerala-handlooms.md",
    "theme": "traditions",
@@ -42685,6 +43769,7 @@
    "body": "The [[maratha-empire]] had spread to the north-west and run into **Ahmad Shah Durrani**, the Afghan king. Two Indian rulers, of Rohilkhand and Awadh, joined him.\n\n**Sadashivrao Bhau** led the Maratha army north, with a great many pilgrims and families in its train. Cut off from supplies, he had to fight. Perhaps **60,000 to 70,000** soldiers died; counts differ, and many captives were killed the next day.\n\nThe Marathas took Delhi back ten years later. But their advance in the north had been stopped, just as the [[east-india-company]] was growing strong in Bengal.\n",
    "linked_from": [
     "first-battle-of-panipat",
+    "maharashtra",
     "nader-shah-in-delhi"
    ]
   },
@@ -44236,7 +45321,8 @@
     "karnataka-food",
     "mangalorean-food",
     "udupi",
-    "udupi-krishna-matha"
+    "udupi-krishna-matha",
+    "vada-pav"
    ]
   },
   {
@@ -44313,7 +45399,7 @@
    "end": null,
    "facts": {
     "When": "Chaitra Shukla Pratipada — March or April",
-    "Where": "[[karnataka]], [[andhra-pradesh]], [[telangana]] (as Gudi Padwa in [[maharashtra]])"
+    "Where": "[[karnataka]], [[andhra-pradesh]], [[telangana]] (as [[gudi-padwa]] in [[maharashtra]])"
    },
    "sources": [
     {
@@ -44325,11 +45411,55 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
+    "gudi-padwa",
     "karnataka-festivals",
     "puthandu",
     "sankranti-in-karnataka",
     "telangana",
     "telangana-festivals"
+   ]
+  },
+  {
+   "id": "ukadiche-modak",
+   "path": "content/traditions/food/maharashtra/ukadiche-modak.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "Ukadiche modak",
+   "type": "food",
+   "summary": "A rice dumpling pleated like a bud, and said to be what Ganesha likes best.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "sweet",
+    "Ganesha"
+   ],
+   "related": [
+    "ganesha",
+    "ganeshotsav",
+    "maharashtra-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Main ingredients": "Rice flour, coconut, jaggery"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Modak",
+     "url": "https://en.wikipedia.org/wiki/Modak"
+    }
+   ],
+   "body": "*Ukadiche* means steamed. Grated coconut is cooked with **jaggery**, folded into a thin skin of rice dough, pinched shut in pleats, and steamed. It is eaten hot, with ghee. A second kind, of wheat flour, is fried.\n\nThey are offered to [[ganesha]] at [[ganeshotsav]], and then shared out.\n\nThe sweet is very old. Books on medicine and the epics name it. Early Tamil poems tell of such dumplings being sold in the streets of [[madurai]]. A royal book of the 1100s, the *Manasollasa*, calls one kind by a name that means *hailstones*, because of how they look. Buddhists hold that the Buddha was fond of them too.\n\nIn Tamil Nadu they are called *kolukattai*.\n",
+   "linked_from": [
+    "ganeshotsav",
+    "maharashtra",
+    "maharashtra-food"
    ]
   },
   {
@@ -44797,6 +45927,58 @@
    ]
   },
   {
+   "id": "vada-pav",
+   "path": "content/traditions/food/maharashtra/vada-pav.md",
+   "theme": "traditions",
+   "folder": "food/maharashtra",
+   "title": "Vada pav",
+   "type": "food",
+   "summary": "A potato fritter in a bread roll, made for mill workers with no time and little money.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Mumbai",
+    "street food"
+   ],
+   "related": [
+    "misal-pav",
+    "maharashtra-food",
+    "udupi-cuisine"
+   ],
+   "start": 1966,
+   "end": null,
+   "facts": {
+    "Region": "Mumbai, [[maharashtra]]",
+    "Main ingredients": "Potato, gram flour, bread roll, chutney"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vada pav",
+     "url": "https://en.wikipedia.org/wiki/Vada_pav"
+    },
+    {
+     "title": "Wikipedia — Pav bhaji",
+     "url": "https://en.wikipedia.org/wiki/Pav_bhaji"
+    },
+    {
+     "title": "The Better India — The family that says it made the first",
+     "url": "https://thebetterindia.com/243528/mumbai-best-vada-pav-stall-food-origin-ashok-vaidya-maharashtra-history-san196"
+    }
+   ],
+   "body": "A ball of spiced potato is dipped in batter, fried, and put in a soft roll with chutney and a green chilli. *Pav* comes from the Portuguese word for bread.\n\n## Who made it first?\n**Ashok Vaidya** is most often named. He had a stall at **Dadar** station in **1966**. Others name **Sudhakar Mhatre**, who began at about the same time, or a family in Kalyan.\n\nCentral Mumbai was then a city of **cotton mills**. A worker could not sit down to bread and vegetables on a packed train, but could hold this in one hand. In 1971 it cost 10 or 15 paise.\n\nPolitics had a part too. **Bal Thackeray**, founder of the Shiv Sena, urged Marathi people in the 1960s to open food stalls, as South Indians had done with their [[udupi-cuisine|Udupi]] restaurants. In the 1970s and after the mills began to close. The snack stayed.\n\n## Its cousin\n**Pav bhaji**, a mash of vegetables with buttered rolls, also began as a quick lunch for mill workers.\n\nSee [[maharashtra-food]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-food",
+    "misal-pav",
+    "saoji-food"
+   ]
+  },
+  {
    "id": "vadakkunnathan-temple",
    "path": "content/traditions/faith/kerala/vadakkunnathan-temple.md",
    "theme": "traditions",
@@ -44979,7 +46161,8 @@
    "body": "The **Vakatakas** ruled the Deccan while the [[gupta-empire|Guptas]] ruled the north, and the two houses married. **Prabhavatigupta**, a Gupta princess, became a Vakataka queen.\n\nTheir monument is **Ajanta**: thirty Buddhist caves cut into a horseshoe gorge. Some go back to the 2nd century BCE. The finest belong to the reign of **Harishena**, in the later 400s. Their walls tell the Buddha's lives through faces, gestures and crowds, and are among the greatest paintings left from the ancient world.\n\nA British officer hunting a tiger came upon them in 1819, and the wider world took notice.\n",
    "linked_from": [
     "gupta-empire",
-    "kailasa-ellora"
+    "kailasa-ellora",
+    "maharashtra"
    ]
   },
   {
@@ -46000,12 +47183,14 @@
     "bhadrachalam",
     "bhagavad-gita",
     "chithirai-festival",
+    "dahi-handi",
     "diwali",
     "guruvayur",
     "hinduism",
     "holi",
     "onam",
     "padmanabhaswamy-temple",
+    "pandharpur-wari",
     "rameswaram",
     "sabarimala",
     "shiva",
@@ -46731,6 +47916,66 @@
     "kerala",
     "kerala-handlooms",
     "mundu"
+   ]
+  },
+  {
+   "id": "maharashtra-clothing",
+   "path": "content/traditions/textiles-and-clothing/maharashtra/maharashtra-clothing.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/maharashtra",
+   "title": "What people wear in Maharashtra",
+   "type": "textile-and-clothing",
+   "summary": "A sari tied like trousers, a turban tied in many ways, and sandals that went to Milan.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview",
+    "turban"
+   ],
+   "related": [
+    "saree",
+    "nauvari",
+    "paithani"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kasta sari",
+     "url": "https://en.wikipedia.org/wiki/Nauvari"
+    },
+    {
+     "title": "Wikipedia — Pheta",
+     "url": "https://en.wikipedia.org/wiki/Pheta"
+    },
+    {
+     "title": "Wikipedia — Puneri Pagadi",
+     "url": "https://en.wikipedia.org/wiki/Puneri_Pagadi"
+    },
+    {
+     "title": "Wikipedia — Paithani",
+     "url": "https://en.wikipedia.org/wiki/Paithani"
+    },
+    {
+     "title": "Wikipedia — Himroo",
+     "url": "https://en.wikipedia.org/wiki/Himroo"
+    }
+   ],
+   "body": "Most people wear what people wear across India. The old dress comes out for weddings, [[gudi-padwa]] and [[ganeshotsav]].\n\n| Wear | What it is |\n|---|---|\n| [[nauvari]] | The nine-yard sari, drawn between the legs and tucked behind |\n| [[paithani]] | The great silk sari, with peacocks in gold |\n| **Pheta** | A long cloth wound fresh round the head each time |\n| **Puneri pagadi** | A turban of Pune that is stitched in shape and worn like a hat |\n| [[himroo]] | Silk and cotton brocade of Aurangabad |\n| [[kolhapuri-chappal]] | Leather sandals, tanned with plants |\n\n## A hat with a history\nThe **Puneri pagadi** was made popular in the 1800s by the reformer **Mahadev Govind Ranade**, and worn by **Tilak**. A play of 1973, *Ghashiram Kotwal*, brought it back. Since 2009 its name has been protected.\n\nOther cloth is shared with the neighbours: see [[ilkal-saree]] and [[telangana-handlooms]].\n",
+   "linked_from": [
+    "himroo",
+    "kolhapuri-chappal",
+    "maharashtra",
+    "nauvari",
+    "paithani"
    ]
   },
   {
