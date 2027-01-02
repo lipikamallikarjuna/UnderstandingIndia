@@ -16,7 +16,7 @@ sources:
   - Wikipedia — Navaratri — https://en.wikipedia.org/wiki/Navaratri
 ---
 
-For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka.
+For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka, towers of flowers at [[bathukamma]] in Telangana.
 
 ## Golu, or kolu
 In Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.

@@ -84,6 +84,19 @@
 - [ ] Kunjali Marakkar IV: a firm source for his death at Goa.
 - [ ] Food and dress pages: need cookbooks, GI Registry entries and family accounts.
 
+## Telangana: gaps found while writing
+- [ ] January 2027: which ministers left and joined the cabinet?
+- [ ] Khairatabad by-election: date and result.
+- [ ] Hyderabad, Cyberabad and Malkajgiri: when will the three corporations be elected?
+- [ ] Voter list: how many people appealed, and how many were put back?
+- [ ] 42% for Backward Classes in local councils: has the High Court given its final ruling?
+- [ ] K. Kavitha's party: what name did the Election Commission settle on?
+- [ ] Kaleshwaram: has the central police agency opened a case or filed charges?
+- [ ] Six guarantees: an independent count, apart from the government's and its critics'.
+- [ ] Medaram: Koya accounts in their own words, and what priests thought of the new altar of 2026.
+- [ ] Biryani, haleem, Irani cafés and khada dupatta: replace Wikipedia with food and dress histories of Hyderabad.
+- [ ] Narayanpet: how many handlooms are working? The figure of under 200 is from one newspaper.
+
 ## Andhra Pradesh: gaps found while writing
 - [ ] Is the promised ₹3,000 a month for jobless young people being paid?
 - [ ] Liquor case: what has happened in court since the charge sheets of 2025?

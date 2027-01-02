@@ -17,4 +17,4 @@ sources:
 
 Set up on **25 January 1950** (now National Voters' Day) under Article 324. It prepares electoral rolls, sets schedules, enforces the Model Code of Conduct, and has used electronic voting machines (EVMs) nationwide since 2004, with paper trails (VVPAT). The 2024 general election, with about 970 million registered voters, was the largest election ever held.
 
-Debates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025, and the reliability of EVMs, which the Supreme Court has upheld.
+Debates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025 (in [[telangana-government|Telangana]] it cut the list by a fifth), and the reliability of EVMs, which the Supreme Court has upheld.

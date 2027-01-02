@@ -13,4 +13,4 @@ sources:
   - Wikipedia — Eid al-Fitr — https://en.wikipedia.org/wiki/Eid_al-Fitr
 ---
 
-After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad, Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].
+After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad (where the month also means [[hyderabadi-haleem|haleem]]), Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].

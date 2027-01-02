@@ -1323,6 +1323,7 @@
    ],
    "body": "Ambur and Vaniyambadi, on the road between Chennai and [[bengaluru]], have large Muslim communities. Their biryani is said to date from the **Nawabs of Arcot**, who once ruled the area.\n\nIt uses **seeraga samba**, a tiny grain named after cumin (*seeragam*) for its shape, in place of the long basmati of the north.\n\nDindigul, further south, is famous for another biryani.\n\n## Older than the Mughals?\nBiryani is usually linked to Persian cooking and Mughal kitchens. Some writers think that meat-and-rice dishes reached the south earlier by other routes. The question is open.\n",
    "linked_from": [
+    "hyderabadi-biryani",
     "malabar-food",
     "tamil-nadu",
     "tamil-nadu-communities",
@@ -1736,6 +1737,7 @@
     "northern-circars",
     "pancharama",
     "pawan-kalyan",
+    "peerla-panduga",
     "pingali-venkayya",
     "polavaram",
     "ponduru-khadi",
@@ -1758,6 +1760,7 @@
     "srisailam",
     "surabhi-theatre",
     "tanguturi-prakasam",
+    "telia-rumal",
     "telugu",
     "telugu-cinema",
     "telugu-desam-party",
@@ -3084,6 +3087,61 @@
    ]
   },
   {
+   "id": "bathukamma",
+   "path": "content/traditions/festivals/telangana/bathukamma.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "Bathukamma",
+   "type": "festival",
+   "summary": "Women stack wild flowers into a tower, sing round it for nine evenings, and at the end give it to the water.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "women",
+    "flowers",
+    "goddess"
+   ],
+   "related": [
+    "telangana-festivals",
+    "navaratri",
+    "bonalu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Nine days in September–October, from the new moon before [[navaratri]]",
+    "Where": "[[telangana]], and parts of [[andhra-pradesh]]",
+    "What it marks": "The goddess Gauri, flowers, and the end of the rains"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bathukamma",
+     "url": "https://en.wikipedia.org/wiki/Bathukamma"
+    },
+    {
+     "title": "Guinness World Records — Tallest Bathukamma (2025)",
+     "url": "https://www.guinnessworldrecords.com/world-records/779599-tallest-bathukamma"
+    },
+    {
+     "title": "Akashvani News — Two records (September 2025)",
+     "url": "https://www.newsonair.gov.in/telanganas-bathukamma-festival-creates-two-guinness-world-records"
+    }
+   ],
+   "body": "The rains are ending and the fields are full of wild flowers. Most festivals bring flowers to a god. Here the flowers *are* the goddess.\n\n## The tower\nMen and boys gather the flowers. Women build them up in rings on a plate, narrower and narrower, like a temple tower: **gunugu** (celosia, often dyed in bright colours), yellow senna, marigold, lotus, pumpkin flower. On top sits Gauramma, the goddess, shaped from turmeric.\n\nIn the evening the women put their towers in the middle and move around them in a ring, clapping and singing. On the last day, to the sound of drums, the flowers are given to a lake or pond.\n\n## Nine days, nine foods\nEach day has a name and a simple food. The first is **Engili Pula**; the last and greatest is **Saddula**, when every woman joins in.\n\n## What the name means\n*Bathuku* is to live, and *amma* is mother. People hear in it \"Mother, come to life\", or \"live, mother\".\n\nThere are many stories:\n- A king and queen who had lost all their children were given a daughter, Lakshmi herself, and sages blessed her to live.\n- Durga slept, worn out after killing the buffalo demon, and the women sang to wake her.\n- Chola soldiers carried off the great Shiva stone of Vemulawada, and people consoled the goddess left alone there. This last is local tradition and not proven history.\n\n## A sign of the state\nIn the campaign for Telangana the festival came to stand for a culture of its own. Today it is a state festival. In September 2025 Hyderabad built one **over 19 metres** tall, a world record.\n",
+   "linked_from": [
+    "bonalu",
+    "navaratri",
+    "telangana",
+    "telangana-clothing",
+    "telangana-festivals"
+   ]
+  },
+  {
    "id": "battle-of-buxar",
    "path": "content/history/events/battle-of-buxar.md",
    "theme": "history",
@@ -3965,6 +4023,8 @@
     "nda",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-politics",
+    "telangana-election-2023",
+    "telangana-government",
     "telugu-desam-party",
     "thiruparankundram-dispute",
     "thiruvananthapuram",
@@ -4304,6 +4364,59 @@
    ]
   },
   {
+   "id": "bonalu",
+   "path": "content/traditions/festivals/telangana/bonalu.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "Bonalu",
+   "type": "festival",
+   "summary": "A meal for the goddess, carried on the head through the streets of Hyderabad, in thanks for an epidemic that ended.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "goddess",
+    "Hyderabad",
+    "women"
+   ],
+   "related": [
+    "telangana-festivals",
+    "bathukamma",
+    "tirupati-gangamma-jatara"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The month of Ashadha (July–August)",
+    "Where": "Hyderabad, Secunderabad and across [[telangana]]",
+    "What it marks": "Thanks to Mahakali for protection from disease"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bonalu",
+     "url": "https://en.wikipedia.org/wiki/Bonalu"
+    },
+    {
+     "title": "Deccan Chronicle — Bonalu 2026",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/bonalu-2026-twin-cities-set-for-monthlong-festival-1969916"
+    },
+    {
+     "title": "Sakshi Post — The schedule for 2026",
+     "url": "https://www.sakshipost.com/news/hyderabad/bonalu-2026-hyderabad-full-schedule-and-dates-481079"
+    }
+   ],
+   "body": "*Bonam* comes from *bhojanam*, a meal. A woman cooks rice with milk and jaggery in a new pot, ties neem leaves round its neck, sets a lamp on top, and carries it on her head to the goddess.\n\n## The plague of 1813\nThe story goes that in 1813 disease was killing thousands in the twin cities. Soldiers from here were posted at Ujjain, far to the north. They prayed to Mahakali there: save our people, and we will build you a temple. It ended, and they kept their word. That is the **Ujjaini Mahakali** temple in Secunderabad.\n\n## A month across the city\nIt opens at the temple inside **Golconda** fort, moves to **Secunderabad**, and ends in the **Old City**, at Lal Darwaza, with a procession to the river. In 2026 it ran from 16 July into August, and the state gave money to 3,427 temples.\n\n## Who you will see\n- **Potharaju**, the goddess's brother: a big man, bare-chested and yellow with turmeric, with bells on his ankles and a whip. He dances in front to clear evil away.\n- **Women in trance**, dancing with neem leaves at the waist.\n- **The oracle.** On the morning after, at **Rangam**, a woman stands on a wet earthen pot. The goddess is believed to speak through her about the year to come.\n",
+   "linked_from": [
+    "bathukamma",
+    "telangana",
+    "telangana-festivals"
+   ]
+  },
+  {
    "id": "brahmi",
    "path": "content/land-and-people/scripts/brahmi.md",
    "theme": "land-and-people",
@@ -4388,6 +4501,7 @@
     "andhra-festivals",
     "andhra-pradesh",
     "annamacharya",
+    "telangana-handlooms",
     "tirumala",
     "tirupati",
     "tirupati-gangamma-jatara",
@@ -4534,7 +4648,8 @@
     "andhra-arts",
     "andhra-muslims",
     "andhra-pradesh",
-    "harikatha"
+    "harikatha",
+    "telangana"
    ]
   },
   {
@@ -5466,7 +5581,8 @@
     "andhra-hill-peoples",
     "andhra-pradesh",
     "srikalahasti",
-    "srisailam"
+    "srisailam",
+    "telangana"
    ]
   },
   {
@@ -6116,6 +6232,67 @@
     "kalamkari",
     "ponduru-khadi",
     "saree"
+   ]
+  },
+  {
+   "id": "telangana-clothing",
+   "path": "content/traditions/textiles-and-clothing/telangana/telangana-clothing.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/telangana",
+   "title": "Clothing of Telangana",
+   "type": "textile-and-clothing",
+   "summary": "Checks, milkmaids and blurred diamonds: a state of weavers, and a bride with six yards of net.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "saree"
+   ],
+   "related": [
+    "pochampally-ikat",
+    "telangana-handlooms",
+    "khada-dupatta",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Telangana Today — The hands behind the loom (August 2026)",
+     "url": "https://telanganatoday.com/rewind-the-hands-behind-the-loom-giving-telanganas-weavers-their-due"
+    },
+    {
+     "title": "IANS, in Punjab Kesari — The Chief Minister on three years (December 2026)",
+     "url": "https://english.punjabkesari.com/india/despite-odds-government-successfully-completed-three-years-telangana-cm"
+    },
+    {
+     "title": "Wikipedia — Khada dupatta",
+     "url": "https://en.wikipedia.org/wiki/Khara_dupatta"
+    },
+    {
+     "title": "Wikipedia — Bathukamma",
+     "url": "https://en.wikipedia.org/wiki/Bathukamma"
+    },
+    {
+     "title": "Wikipedia — Gadwal sari",
+     "url": "https://en.wikipedia.org/wiki/Gadwal_sari"
+    }
+   ],
+   "body": "## Cloth by town\n| Cloth | Town | Known for |\n|---|---|---|\n| [[pochampally-ikat|Pochampally]] | Near Hyderabad | Threads dyed before weaving, so that patterns have soft edges |\n| [[telia-rumal]] | Puttapaka | Yarn treated with oil; once sold to Arabia |\n| [[telangana-handlooms|Gadwal]] | Near the Krishna | Cotton body, silk border |\n| [[telangana-handlooms|Narayanpet]] | On the Karnataka border | Checks and bright borders |\n| [[telangana-handlooms|Siddipet]] | North of Hyderabad | A row of little milkmaids |\n\n## For festivals\nAt [[bathukamma]] women come out in their best sarees, and girls in the **half-saree**: long skirt, blouse and a cloth across the shoulder. The state has given out festival sarees too; the present government says that one crore women are getting its *Indiramma* sarees.\n\n## For a Hyderabad wedding\nMuslim brides of the city have a dress of their own: the [[khada-dupatta]].\n\n## The people at the loom\nThe state counts about **59,000** handloom weavers and helpers. One family told a reporter in 2026 that seven ikat sarees took them about 25 days and left them ₹10,000 to ₹12,000.\n",
+   "linked_from": [
+    "khada-dupatta",
+    "pochampally-ikat",
+    "telangana",
+    "telangana-handlooms",
+    "telia-rumal"
    ]
   },
   {
@@ -7196,7 +7373,8 @@
    "linked_from": [
     "andhra-arts",
     "andhra-dalits",
-    "andhra-pradesh"
+    "andhra-pradesh",
+    "telangana"
    ]
   },
   {
@@ -7307,7 +7485,7 @@
    "type": "month-log",
    "summary": "A law to enlarge Parliament and reserve seats for women, a short Winter Session, a still-unclear Union cabinet line-up, and the new governments formed after 2026's state elections.",
    "status": "secondary",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "region": "",
    "states": [],
    "tags": [
@@ -7348,11 +7526,15 @@
      "url": "https://newsable.asianetnews.com/india/venugopal-attacks-modi-govt-over-short-winter-session-of-parliament-articleshow-63e344o"
     },
     {
+     "title": "Telangana Today — The final voter list",
+     "url": "https://telanganatoday.com/telangana-voter-list-shrinks-by-68-07-lakh"
+    },
+    {
      "title": "Cabinet Secretariat — Council of Ministers with portfolios",
      "url": "https://master-cabsec.digifootprint.gov.in/cabinet-secretariat/our-division/details/list-of-council-of-ministers-with-portfolios-gjMxkTMtQWa"
     }
    ],
-   "body": "*First snapshot, 18 Dec 2026; Karnataka, Tamil Nadu and Keralam updated 31 Dec. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan ([[kerala-government|Keralam]]); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n- Keralam (the [[keralam-name|new official name]] of Kerala since August):\n  - A law letting in private and foreign universities passed on 9 Dec. 🔎\n  - A package for the tribal villages of Attappadi on 16 Dec, after children's deaths. 🔎\n  - [[sabarimala]]: record crowds, bookings stopped on 25 Dec, and the temple board's president dies on 27 Dec. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
+   "body": "*First snapshot, 18 Dec 2026; Karnataka, Tamil Nadu and Keralam updated 31 Dec; Telangana added 1 Jan 2027. Reliability: ✅ checked · 🔎 news report · ⚠ to verify.*\n\n## Union government\n- PM Narendra Modi, third term since June 2024 — see [[union-government]]. ✅\n- Home & Cooperation: Amit Shah; Defence: Rajnath Singh (Cabinet Secretariat list). ✅\n- Education portfolio and a possible 2026 reshuffle: reports conflict. ⚠\n\n## Parliament\n- **[[delimitation-2026|Delimitation and women's seats]].** Lok Sabha 1 Dec (363–166), Rajya Sabha 3 Dec (177–65), President's assent 12 Dec. Every state gets 50% more seats; a third are for women once boundaries are redrawn. ✅ (PIB, PRS)\n- A short **Winter Session, 21–30 December 2026**, with a Christmas break; called mainly to pass **supplementary demands for grants** (extra spending). The Congress's K.C. Venugopal said it leaves only about seven working days for debate. 🔎 Bills list: check PRS.\n\n## States\n- New chief ministers since May: Suvendu Adhikari (West Bengal), C. Joseph Vijay ([[tamil-nadu-government|Tamil Nadu]]), V.D. Satheesan ([[kerala-government|Keralam]]); Himanta Biswa Sarma (Assam) and N. Rangaswamy (Puducherry) returned. See [[assembly-elections-2026]].\n- Karnataka: [[d-k-shivakumar]] CM since June 2026 — see [[karnataka-government]].\n  - Belagavi session, 2–11 Dec: 21 of 23 Bills passed, including repeal of the 2022 conversion law, which awaits the Governor. 🔎\n  - [[belagavi-border-dispute]]: Karnataka's resolution on the Mahajan report drew a protest from Maharashtra on 15 Dec. 🔎\n  - [[karnataka-caste-survey]]: Siddaramaiah asked on 16 Dec for the report to be acted on. 🔎\n  - [[cauvery-dispute]]: on 30 Dec the Authority upheld water releases to Tamil Nadu in a drought year. 🔎\n- Tamil Nadu:\n  - [[palk-strait-fishermen]]: 59 arrested by Sri Lanka in December; the Chief Minister wrote to Delhi on 31 Dec. 🔎\n  - The [[aiadmk]] general council met on 27 Dec without attacking the DMK. 🔎\n- Telangana: the final voter list of 22 Dec has 2.70 crore names, 68 lakh fewer than before the revision; the state bought the Hyderabad metro on 15 Dec. See [[telangana-government]]. 🔎\n- Keralam (the [[keralam-name|new official name]] of Kerala since August):\n  - A law letting in private and foreign universities passed on 9 Dec. 🔎\n  - A package for the tribal villages of Attappadi on 16 Dec, after children's deaths. 🔎\n  - [[sabarimala]]: record crowds, bookings stopped on 25 Dec, and the temple board's president dies on 27 Dec. 🔎\n\n## Coming up\n- [[census-2027]]: population count with reference date 1 March 2027.\n- Assembly elections in 2027: Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur (early 2027); Gujarat and Himachal Pradesh (late 2027). ⚠ dates when announced.\n",
    "linked_from": []
   },
   {
@@ -7529,7 +7711,8 @@
     "tamil-nadu",
     "tamil-nadu-government",
     "tamil-nadu-legislature",
-    "tamil-nadu-politics"
+    "tamil-nadu-politics",
+    "telangana-government"
    ]
   },
   {
@@ -8220,11 +8403,13 @@
      "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
     }
    ],
-   "body": "After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad, Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].\n",
+   "body": "After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad (where the month also means [[hyderabadi-haleem|haleem]]), Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].\n",
    "linked_from": [
+    "hyderabadi-haleem",
     "islam-in-india",
     "karnataka-festivals",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "telangana-festivals"
    ]
   },
   {
@@ -8261,8 +8446,10 @@
      "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India"
     }
    ],
-   "body": "Set up on **25 January 1950** (now National Voters' Day) under Article 324. It prepares electoral rolls, sets schedules, enforces the Model Code of Conduct, and has used electronic voting machines (EVMs) nationwide since 2004, with paper trails (VVPAT). The 2024 general election, with about 970 million registered voters, was the largest election ever held.\n\nDebates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025, and the reliability of EVMs, which the Supreme Court has upheld.\n",
-   "linked_from": []
+   "body": "Set up on **25 January 1950** (now National Voters' Day) under Article 324. It prepares electoral rolls, sets schedules, enforces the Model Code of Conduct, and has used electronic voting machines (EVMs) nationwide since 2004, with paper trails (VVPAT). The 2024 general election, with about 970 million registered voters, was the largest election ever held.\n\nDebates continue over how commissioners are appointed (a 2023 law removed the Chief Justice from the selection panel), the Special Intensive Revision of voter rolls begun in 2025 (in [[telangana-government|Telangana]] it cut the list by a fifth), and the reliability of EVMs, which the Supreme Court has upheld.\n",
+   "linked_from": [
+    "telangana-government"
+   ]
   },
   {
    "id": "endosulfan-kasaragod",
@@ -8771,6 +8958,65 @@
    ]
   },
   {
+   "id": "telangana-handlooms",
+   "path": "content/traditions/textiles-and-clothing/telangana/telangana-handlooms.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/telangana",
+   "title": "Gadwal, Narayanpet and Siddipet sarees",
+   "type": "textile-and-clothing",
+   "summary": "Three towns, three sarees: one of cotton edged in silk, one covered in checks, one with a milkmaid.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "weaving",
+    "saree"
+   ],
+   "related": [
+    "telangana-clothing",
+    "pochampally-ikat",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[telangana]]",
+    "Material": "Cotton and silk",
+    "GI tag": "All three"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gadwal sari",
+     "url": "https://en.wikipedia.org/wiki/Gadwal_sari"
+    },
+    {
+     "title": "Wikipedia — Gollabhama sari",
+     "url": "https://en.wikipedia.org/wiki/Gollabhama_sari"
+    },
+    {
+     "title": "Telangana Today — Narayanpet saris",
+     "url": "https://telanganatoday.com/narayanpet-saris-jewel-toned-silks-with-a-bejewelled-history"
+    },
+    {
+     "title": "Telangana Today — The hands behind the loom (August 2026)",
+     "url": "https://telanganatoday.com/rewind-the-hands-behind-the-loom-giving-telanganas-weavers-their-due"
+    },
+    {
+     "title": "Handloom Export Promotion Council — GI handlooms of Telangana",
+     "url": "https://hepcindia.com/gihandloom_products/Telangana.html"
+    }
+   ],
+   "body": "## Gadwal\nThe body is **cotton**, cool to wear. The border and the end piece are **silk** with gold thread. Women here often keep one for prayers and weddings. People say a good one folds small enough for a matchbox. By custom a Gadwal cloth is offered to the god at Tirumala when his [[tirumala-brahmotsavam|great festival]] begins.\n\n## Narayanpet\nChecks and double borders in strong, contrasting colours, in silk or cotton. The town lies close to Karnataka and Maharashtra, and the saree is loved there too.\n\nLocal people say that weavers in Shivaji's army stayed behind when he camped here in the 1630s. Shivaji was born in 1630, so at the least the date is wrong.\n\nBy one newspaper's count the town once had 50,000 handlooms and now has **fewer than 200**.\n\n## Siddipet: the gollabhama\nA cotton saree with a small figure repeated in the cloth: the **gollabhama**, a milkmaid. She is woven in, not printed.\n\n## What a weaver earns\nIn 2026 a newspaper added up one Gadwal saree: about ₹3,200 for materials and ₹1,200 for up to five days of a family's work. In a city shop it sold for ₹9,500 to ₹11,000.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-clothing"
+   ]
+  },
+  {
    "id": "gandikota",
    "path": "content/traditions/architecture/andhra-pradesh/gandikota.md",
    "theme": "traditions",
@@ -8896,6 +9142,7 @@
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
+    "bonalu",
     "tirupati"
    ]
   },
@@ -9084,7 +9331,8 @@
     "andhra-pradesh",
     "gandikota",
     "kuchipudi",
-    "northern-circars"
+    "northern-circars",
+    "telangana"
    ]
   },
   {
@@ -9185,6 +9433,7 @@
     "nda",
     "pawan-kalyan",
     "polavaram",
+    "telangana-government",
     "tirupati-laddu",
     "visakhapatnam-data-centres",
     "y-s-sharmila"
@@ -9451,6 +9700,111 @@
    ]
   },
   {
+   "id": "telangana-government",
+   "path": "content/polity/governments/telangana-government.md",
+   "theme": "polity",
+   "folder": "governments",
+   "title": "Government of Telangana",
+   "type": "government",
+   "summary": "Revanth Reddy at three years: winning local votes, arguing over promises, and a voter list one-fifth shorter.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "government",
+    "politics"
+   ],
+   "related": [
+    "telangana-election-2023",
+    "indian-national-congress",
+    "andhra-pradesh-government"
+   ],
+   "start": 2023,
+   "end": null,
+   "facts": {
+    "Head": "Chief Minister A. Revanth Reddy (Congress)",
+    "Since": "7 December 2023",
+    "Front": "Congress, with the Communist Party of India"
+   },
+   "sources": [
+    {
+     "title": "Siasat — Telangana politics in 2026",
+     "url": "https://siasat.com/telangana-politics-in-2026-a-sacked-minister-a-new-party-a-lost-seat-3604739"
+    },
+    {
+     "title": "PRS — Telangana Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/telangana-budget-analysis-2026-27"
+    },
+    {
+     "title": "IANS, in Punjab Kesari — The Chief Minister on three years (December 2026)",
+     "url": "https://english.punjabkesari.com/india/despite-odds-government-successfully-completed-three-years-telangana-cm"
+    },
+    {
+     "title": "ANI, in Asianet Newsable — 1,000 days, the government's account",
+     "url": "https://newsable.asianetnews.com/india/revanth-reddy-s-1000-day-milestone-telangana-sees-economic-overhaul-articleshow-pdshr8s"
+    },
+    {
+     "title": "The South First — 1,000 days, a critic's account (September 2026)",
+     "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/"
+    },
+    {
+     "title": "Telangana Today — The final voter list (December 2026)",
+     "url": "https://telanganatoday.com/telangana-voter-list-shrinks-by-68-07-lakh"
+    },
+    {
+     "title": "The News Minute — Hyderabad loses 37% of its names",
+     "url": "https://www.thenewsminute.com/telangana/hyderabad-sees-37-names-dropped-after-sir-most-electors-removed-in-musheerabad"
+    },
+    {
+     "title": "The News Minute — The metro takeover (December 2026)",
+     "url": "https://www.thenewsminute.com/telangana/telangana-takes-over-hyderabad-metro-assumes-rs-13538-crore-project-debt"
+    },
+    {
+     "title": "Hyderabad Mail — Why the city has no election date",
+     "url": "https://hyderabadmail.com/ghmc-elections-date-delay-explained/"
+    },
+    {
+     "title": "Question of Cities — The Musi project and its critics",
+     "url": "https://questionofcities.org/musi-riverfront-project-for-real-estate-sidelines-people-and-river/"
+    },
+    {
+     "title": "Scroll — The caste survey (February 2025)",
+     "url": "https://scroll.in/latest/1078669/backward-classes-account-for-56-33-of-population-in-telangana-caste-survey"
+    },
+    {
+     "title": "The South First — The Supreme Court and the 42% quota (October 2025)",
+     "url": "https://thesouthfirst.com/telangana/bc-reservation-supreme-court-dismisses-telanganas-plea-against-hc-order/"
+    },
+    {
+     "title": "Daily Pioneer — The High Court on the Kaleshwaram report",
+     "url": "https://dailypioneer.com/news/no-action-against-kcr--others-based-on-panel-report-on-kaleshwaram-project-telangana-hc"
+    },
+    {
+     "title": "Siasat — Who may leave the cabinet (December 2026)",
+     "url": "https://www.siasat.com/three-telangana-ministers-may-be-dropped-six-new-faces-likely-3607701/"
+    },
+    {
+     "title": "Social News XYZ — Village elections (December 2025)",
+     "url": "https://www.socialnews.xyz/2025/12/18/congress-backed-candidates-win-over-53-pc-gram-panchayats-in-telangana/"
+    },
+    {
+     "title": "Wikipedia — Revanth Reddy ministry",
+     "url": "https://en.wikipedia.org/wiki/Revanth_Reddy_ministry"
+    }
+   ],
+   "body": "*As of 1 January 2027.*\n\n## Who governs\n**A. Revanth Reddy** is the second Chief Minister that Telangana has had. The [[indian-national-congress|Congress]] won the state in the [[telangana-election-2023|election of 2023]].\n\n- **Mallu Bhatti Vikramarka** is Deputy Chief Minister, and has Finance and Energy.\n- The Governor is **Shiv Pratap Shukla**.\n- A change of ministers is expected in mid-January. Newspapers say that three ministers may go and six come in.\n\nThe opposition is led by the **BRS** of K. Chandrashekar Rao (KCR), who governed from 2014. His son K.T. Rama Rao (KTR) and nephew T. Harish Rao are its other main voices. The [[bjp]] and the AIMIM, which is strong in old Hyderabad, have smaller groups.\n\n## The six guarantees\nThey were promised within 100 days. The budget for 2026-27 puts **₹50,713 crore** towards them.\n\n| Promise | The government says | A critic's count at 1,000 days |\n|---|---|---|\n| Free buses for women | Over 335 crore trips | Working |\n| Gas cylinder for ₹500 | 43 lakh families | Fewer than half of homes |\n| ₹2,500 a month for women | | Not begun |\n| ₹15,000 an acre a year for farmers | Over ₹36,000 crore paid | ₹12,000, and late for some |\n| ₹12,000 a year for farm workers | | Not begun |\n| 200 free units of power | Over 52 lakh families | Mostly working |\n| ₹5 lakh towards a house | 4.16 lakh houses approved | Bills unpaid, favours alleged |\n| Pensions raised from ₹2,016 to ₹4,000 | 2 lakh new pensions planned | No rise |\n\nApart from these, the government says it cancelled farm loans of up to ₹2 lakh for more than 25 lakh families. It blames its limits on debt left by the BRS. The BRS disputes the sum, and says that this government is borrowing heavily too.\n\n## Money\n| | |\n|---|---|\n| Size of the state economy (projected, 2026-27) | ₹19.62 lakh crore |\n| Spending, without debt repayment | ₹3.01 lakh crore |\n| Fiscal deficit | 3% of the economy |\n| Output per person, 2024-25 | ₹4.20 lakh; India, ₹2.35 lakh |\n\n## One voter in five gone\nOn 22 December 2026 the [[election-commission-of-india|Election Commission]] published a new voter list after its special revision. It fell from **3.38 crore names to 2.70 crore**. In Hyderabad district, 37% went.\n\nMost were marked as absent, moved, dead or listed twice. Citizens' groups that checked some streets said that many had been struck off wrongly. People can appeal.\n\n## Hyderabad\n- **No city council.** In February 2026 the city was split into three corporations: Greater Hyderabad, Cyberabad and Malkajgiri. None has been elected yet, and no date is set.\n- **The metro is public.** On 15 December 2026 the state bought it from the builder L&T for ₹1,461 crore, and took on about ₹13,539 crore of its debt.\n- **The Musi.** The government wants to clean and rebuild 55 km of the riverfront. An official survey listed over 10,000 homes for removal. Residents and campaigners say that it is about land, and that no full plan has been published.\n\n## Caste and counting\nIn late 2024 the state asked nearly every household its caste. **56%** of people belong to Backward Classes, Muslim groups among them. Scheduled Castes are 17% and Scheduled Tribes 10%. The government then raised the Backward Classes' share of local council seats to **42%**. The High Court put this on hold in October 2025, because all quotas together would pass half, and the Supreme Court let that stand. See [[reservation]].\n\n## Votes since\n- **Villages, December 2025:** people backed by the Congress won 53% of village headships, the BRS 28%.\n- **Towns, February 2026:** Congress 1,537 wards of 2,996, BRS 781, BJP 336, AIMIM 70.\n\n## A family and a party divided\nIn April 2026 KCR's daughter **K. Kavitha** launched her own party. Its name, Telangana Rakshana Sena, shortens to TRS, the old name of her father's. The Election Commission first allowed it, then in June asked her for other names. We found no final decision.\n\n## In the courts\n- **Kaleshwaram.** An inquiry blamed KCR for faults in this huge irrigation project. In April 2026 the High Court barred action on its findings against him, saying that the process had been unfair. The state has asked the central police to investigate separately.\n- **Phone tapping.** Police questioned KCR, KTR and Harish Rao early in 2026 over phones tapped under their government.\n- **The car race.** KTR is charged over about ₹55 crore paid for a Formula E race. He denies any wrong.\n- **Changing sides.** Ten members elected for the BRS were accused of crossing to the Congress. The Speaker cleared them all. In September the High Court removed one, **Danam Nagender**, and his seat, Khairatabad, awaits a by-election.\n\n## Watch next\nThe new cabinet, Khairatabad, a date for Hyderabad's vote, and how the [[delimitation-2026|new seats in Parliament]] are drawn. The next state election is due in 2028.\n",
+   "linked_from": [
+    "2026-12",
+    "election-commission-of-india",
+    "telangana",
+    "telangana-election-2023"
+   ]
+  },
+  {
    "id": "gowri-ganesha",
    "path": "content/traditions/festivals/karnataka/gowri-ganesha.md",
    "theme": "traditions",
@@ -9628,7 +9982,8 @@
     "m-s-swaminathan",
     "millets",
     "operation-flood",
-    "republic-of-india"
+    "republic-of-india",
+    "zaheerabad-millets"
    ]
   },
   {
@@ -10246,7 +10601,8 @@
     "andhra-crafts",
     "andhra-pradesh",
     "guntur",
-    "kalamkari"
+    "kalamkari",
+    "telia-rumal"
    ]
   },
   {
@@ -11163,6 +11519,109 @@
    ]
   },
   {
+   "id": "hyderabadi-biryani",
+   "path": "content/traditions/food/telangana/hyderabadi-biryani.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "Hyderabadi biryani",
+   "type": "food",
+   "summary": "Raw meat and half-told legends, sealed under dough and cooked in their own steam.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "rice"
+   ],
+   "related": [
+    "telangana-food",
+    "hyderabadi-haleem",
+    "ambur-biryani"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Hyderabad, [[telangana]]",
+    "Main ingredients": "Basmati rice, goat meat, curd, saffron, fried onion"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hyderabadi biryani",
+     "url": "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+    },
+    {
+     "title": "Wikipedia — Hyderabadi cuisine",
+     "url": "https://en.wikipedia.org/wiki/Hyderabadi_cuisine"
+    },
+    {
+     "title": "The News Minute — Kalyani biryani and the UNESCO application",
+     "url": "https://www.thenewsminute.com/article/how-hyderabads-unique-gourmet-culture-helped-city-get-unesco-tag-111656"
+    }
+   ],
+   "body": "## How it is made\nWhat sets the city's best-known biryani apart is that the meat goes in **raw**.\n\n1. Goat meat is left overnight in spices, then soaked in curd.\n2. It is laid at the bottom of a heavy pot, and rice is layered over it.\n3. The lid is sealed with dough, and the pot cooks slowly in its own steam. This is **dum**.\n\nThe cook cannot look inside. Too short and the meat is tough; too long and the rice is ruined. This is *kachchi* (raw) biryani. In *pakki* (cooked) biryani the meat is cooked first.\n\nIt comes with **mirchi ka salan**, a chilli gravy, and with curd.\n\n## Where it came from\nThe story told in the city is that the first Nizam's cook made it on a hunting trip, in the 1700s. But nobody knows exactly. Dishes of rice and meat had come from Iran and with Arab traders long before, and armies cooked such one-pot meals.\n\n## Not only for kings\n**Kalyani biryani**, made with beef, is the affordable kind.\n\nCompare [[ambur-biryani]] and the biryanis of [[malabar-food|Malabar]].\n",
+   "linked_from": [
+    "hyderabadi-haleem",
+    "telangana",
+    "telangana-food"
+   ]
+  },
+  {
+   "id": "hyderabadi-haleem",
+   "path": "content/traditions/food/telangana/hyderabadi-haleem.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "Hyderabadi haleem",
+   "type": "food",
+   "summary": "An Arab stew of wheat and meat that Hyderabad made its own, above all in the evenings of Ramadan.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "Ramadan"
+   ],
+   "related": [
+    "telangana-food",
+    "hyderabadi-biryani",
+    "eid-al-fitr",
+    "islam-in-india"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Hyderabad, [[telangana]]",
+    "Main ingredients": "Pounded wheat, goat meat, lentils, ghee, spices",
+    "Season or occasion": "Ramadan evenings, weddings"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hyderabadi haleem",
+     "url": "https://en.wikipedia.org/wiki/Hyderabadi_haleem"
+    },
+    {
+     "title": "The News Minute — Pista House and the GI tag",
+     "url": "https://www.thenewsminute.com/article/how-hyderabads-unique-gourmet-culture-helped-city-get-unesco-tag-111656"
+    }
+   ],
+   "body": "In Ramadan, when the day's fast ends at sunset, much of Hyderabad eats the same thing: a thick, smooth paste of wheat, lentils and meat, topped with fried onion, lime, coriander and ghee.\n\n## From Arabia\nIt began as an Arab dish. The **Chaush**, people of Arab descent who served the Nizams, brought it to Hyderabad. Under the last two Nizams it joined the city's own cooking and took on Deccan spices.\n\nIn **Barkas**, a part of the city where Arab families settled, a **sweet** haleem is still eaten for breakfast.\n\n## Why in Ramadan\nIt is filling, and it gives a lot of energy after a day without food or water. It is served at weddings too.\n\n## A protected name\nIn **2010** it became the first meat dish in India to receive a **GI tag**, which ties a name to a place.\n\nSee [[eid-al-fitr]] for the festival that ends the month.\n",
+   "linked_from": [
+    "eid-al-fitr",
+    "hyderabadi-biryani",
+    "irani-chai",
+    "telangana",
+    "telangana-festivals",
+    "telangana-food"
+   ]
+  },
+  {
    "id": "idli-dosa",
    "path": "content/traditions/food/tamil-nadu/idli-dosa.md",
    "theme": "traditions",
@@ -11678,6 +12137,9 @@
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
     "tamil-nadu-politics",
+    "telangana",
+    "telangana-election-2023",
+    "telangana-government",
     "the-emergency",
     "y-s-sharmila"
    ]
@@ -11980,6 +12442,63 @@
    ]
   },
   {
+   "id": "irani-chai",
+   "path": "content/traditions/food/telangana/irani-chai.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "Irani chai and the cafés of Hyderabad",
+   "type": "food",
+   "summary": "Tea brewed in one pot, milk boiled in another, and a table where nobody hurried you. Most of the cafés are gone.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "tea"
+   ],
+   "related": [
+    "telangana-food",
+    "hyderabadi-haleem"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Hyderabad and Secunderabad, [[telangana]]",
+    "Main ingredients": "Strong tea, boiled milk, sugar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Irani café",
+     "url": "https://en.wikipedia.org/wiki/Irani_caf%C3%A9"
+    },
+    {
+     "title": "Wikipedia — Osmania biscuit",
+     "url": "https://en.wikipedia.org/wiki/Osmania_Biscuit"
+    },
+    {
+     "title": "The News Minute — Why Hyderabad's Irani cafés are disappearing",
+     "url": "https://www.thenewsminute.com/article/ek-pauna-do-biscoot-why-hyderabads-irani-cafes-are-disappearing-115625"
+    },
+    {
+     "title": "Scroll — The last Irani chai cafés",
+     "url": "https://scroll.in/article/739529/beyond-biryani-a-taste-that-lingers-the-last-irani-chai-cafes-of-hyderabad"
+    },
+    {
+     "title": "Siasat — As Irani cafés fade (April 2026)",
+     "url": "https://www.siasat.com/as-irani-cafes-slowly-fade-hyderabad-is-becoming-a-coffee-raving-city-3444557/"
+    }
+   ],
+   "body": "In Iran people mostly drink their tea black. **Irani chai** is a Hyderabad drink. It is named after the people who sold it.\n\n## The method\nTea is brewed long and strong in one large pot. Milk is boiled down in another. Then the two are mixed. Old hands pour it into the saucer and sip from there.\n\nBeside it comes an **Osmania biscuit**, sweet and salty at once. It is said to come from the kitchen of the last Nizam, Osman Ali Khan, whose name it carries.\n\n## More than tea\nIranian settlers ran the cafés: round marble tables, wooden chairs, open from before dawn until midnight. Students split one cup between two. Workers and thinkers argued about politics for hours.\n\n## Fading\nBy one estimate the city had about **450** such cafés in the 2000s and **125** in 2024. Coffee shops and busier lives are both blamed. The Garden café in Secunderabad, seventy years old, was pulled down for the metro.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-food"
+   ]
+  },
+  {
    "id": "islam-in-india",
    "path": "content/traditions/faith/islam-in-india.md",
    "theme": "traditions",
@@ -12018,6 +12537,7 @@
     "arabs-in-sindh",
     "coastal-karnataka-tension",
     "eid-al-fitr",
+    "hyderabadi-haleem",
     "karnataka-sacred-places",
     "kerala-old-mosques",
     "kerala-sacred-places",
@@ -12026,6 +12546,7 @@
     "malabar-rebellion-1921",
     "mappila-muslims",
     "muziris",
+    "peerla-panduga",
     "rottela-panduga"
    ]
   },
@@ -15973,6 +16494,47 @@
    ]
   },
   {
+   "id": "khada-dupatta",
+   "path": "content/traditions/textiles-and-clothing/telangana/khada-dupatta.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/telangana",
+   "title": "Khada dupatta",
+   "type": "textile-and-clothing",
+   "summary": "Six yards of net, pleated and pinned, that turn a Hyderabad bride into a procession.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "wedding"
+   ],
+   "related": [
+    "telangana-clothing",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Hyderabad, [[telangana]]",
+    "Material": "Net with gold embroidery"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Khada dupatta",
+     "url": "https://en.wikipedia.org/wiki/Khara_dupatta"
+    }
+   ],
+   "body": "The wedding dress of Muslim brides in Hyderabad. *Khada* means standing.\n\n- A **kurta**, or tunic\n- A **chooridar**: trousers cut too long, so that they gather in folds at the ankle\n- A **dupatta**, a veil, of **six yards**\n\nThe middle of the long veil is tucked in at the back of the waist. Both ends are pleated and pinned at the left shoulder, and the rest falls around her. It is usually net, worked with gold thread. A second, matching veil covers the head.\n\n## Where it came from\nIt is said that women of the Nizam's family adapted a dress of the Mughal court. Later the whole city took it up.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-clothing"
+   ]
+  },
+  {
    "id": "khadi",
    "path": "content/traditions/textiles-and-clothing/khadi.md",
    "theme": "traditions",
@@ -18597,12 +19159,14 @@
      "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
     }
    ],
-   "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n",
+   "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[telangana]] | **Sankranti** — bonfires, patterns at the door, kites, and rings of rice flour: [[sakinalu-and-sarva-pindi|sakinalu]] |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n",
    "linked_from": [
     "andhra-sankranti",
     "bihu",
     "pongal",
-    "sankranti-in-karnataka"
+    "sakinalu-and-sarva-pindi",
+    "sankranti-in-karnataka",
+    "telangana-festivals"
    ]
   },
   {
@@ -19148,6 +19712,7 @@
    "body": "Arab sailors waited here for the wind to turn, and some married and stayed. The **Mappila** Muslims come from that meeting. So does the food.\n\n- **Thalassery biryani.** Made with short, scented *kaima* rice, not basmati, and layered with meat and fried onions.\n- **Pathiri.** A thin, white rice bread. The name may come from Arabic *fateer*. It is eaten when the Ramadan fast ends each evening.\n- **Arikkadukka.** Mussels stuffed with rice and coconut, steamed and fried.\n- **Unnakkaya.** Ripe plantain filled with cashews, raisins and sugar, and fried.\n- **Muttamala.** \"Egg garland\", a sweet made of eggs.\n- **Kuzhi mandi.** Rice and meat cooked in a pit, a newer arrival from Yemen by way of the Gulf.\n\nCompare [[ambur-biryani]] and [[mangalorean-food]].\n",
    "linked_from": [
     "gulf-migration",
+    "hyderabadi-biryani",
     "indian-union-muslim-league",
     "kerala",
     "kerala-festivals",
@@ -19583,6 +20148,80 @@
    ]
   },
   {
+   "id": "sammakka-saralamma-jatara",
+   "path": "content/traditions/festivals/telangana/sammakka-saralamma-jatara.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "Medaram: the festival of Sammakka and Saralamma",
+   "type": "festival",
+   "summary": "For four days in two years a forest village becomes one of the largest gatherings on earth. Its goddesses were a mother and daughter.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Koya",
+    "Adivasi",
+    "goddess",
+    "pilgrimage"
+   ],
+   "related": [
+    "telangana-festivals",
+    "kakatiya-dynasty",
+    "nagoba-jatara"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Every second year, four days around the full moon of Magha (January–February)",
+    "Where": "Medaram, Mulugu district, [[telangana]]",
+    "What it marks": "A revolt against a king"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sammakka Saralamma Jatara",
+     "url": "https://en.wikipedia.org/wiki/Sammakka_Saralamma_Jatara"
+    },
+    {
+     "title": "The Hans India — Medaram in the light of inscriptions",
+     "url": "https://thehansindia.com/posts/index/Sunday-Hans/2017-12-31/Medaram-Jatara-In-the-light-of-inscriptions/349029"
+    },
+    {
+     "title": "The Hans India — The arrival of Sammakka",
+     "url": "https://thehansindia.com/telangana/medaram-sammakka-arrives-amid-frenzied-devotion-603297"
+    },
+    {
+     "title": "Wikipedia — Medaram",
+     "url": "https://en.wikipedia.org/wiki/Medaram"
+    },
+    {
+     "title": "ETV Bharat — The 2026 festival begins",
+     "url": "https://www.etvbharat.com/en/state/medaram-maha-jathara-tribal-festival-begins-in-telangana-enn26012801989"
+    },
+    {
+     "title": "Deccan Chronicle — The 2026 festival ends",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/curtains-go-down-at-medaram-with-tribal-deities-retreating-into-forest-1934094"
+    },
+    {
+     "title": "Siasat — The 2026 festival and the new altar",
+     "url": "https://www.siasat.com/medaram-jatara-telangana-celebrates-largest-tribal-festival-with-devotion-3333510"
+    },
+    {
+     "title": "Hindusthan Samachar — Legend and customs",
+     "url": "https://english.hindusthansamachar.in//Encyc/2026/1/15/Legend-and-significance-of-Sammakka-Saralamma-at-Medaram-Maha-Jathara.php"
+    }
+   ],
+   "body": "The priests are **Koya**, people of this forest, and the rites are theirs. There are no statues. The goddesses come as a box of vermilion and as poles set up on platforms.\n\n## The story\nIt is told in several ways. **Sammakka** was found in the forest as a baby, playing among tigers, and grew up to marry a chief. After years of drought her people could not pay their tax, and the [[kakatiya-dynasty|Kakatiya]] king sent an army. Her husband, her daughter **Saralamma** and her son **Jampanna** died. Jampanna ended in the stream, and it has carried his name since. Sammakka, wounded, walked away into the thickets of a hill. Her people searched, and found a box of red powder, her bangles, and the footprints of a tigress.\n\n## What history can say\nThere was a war here in the time of the Kakatiya king Rudra, in the 1100s. Inscriptions record it. One writer who has read them found nothing in them about a tax. He thinks that the quarrel was over power, and over a marriage that was refused.\n\n## Four days\n1. **Saralamma** is brought from her village, and crosses Jampanna's stream at night.\n2. **Sammakka** comes down from the hill as a box of vermilion. The police fire into the air in salute.\n3. People offer **jaggery**, often their own weight in it. It is called *bangaram*, gold.\n4. The goddesses go back to the forest.\n\nPilgrims bathe in the stream first. Animals are sacrificed too.\n\n## From two thousand to over a crore\n| | |\n|---|---|\n| Before 1955 | About 2,000 people, most of them Koya |\n| 2026 | Over **1.6 crore** by the official count. Others said three crore |\n\nKoya people are now only about 2% of those who come. Before the 2026 festival the state rebuilt the altar for about ₹101 crore. It has asked the Union government to make this a **national festival**. The next is due in early 2028.\n",
+   "linked_from": [
+    "nagoba-jatara",
+    "telangana",
+    "telangana-festivals"
+   ]
+  },
+  {
    "id": "meenakshi-temple",
    "path": "content/traditions/faith/tamil-nadu/meenakshi-temple.md",
    "theme": "traditions",
@@ -19704,7 +20343,7 @@
      "url": "https://www.fao.org/millets-2023/en"
     }
    ],
-   "body": "Millets such as **ragi** (finger millet), **jowar** (sorghum), **bajra** (pearl millet), *navane* (foxtail), *saame* (little) and *haaraka* (kodo) were staple foods across the Deccan and dry regions for thousands of years. After the [[green-revolution]] favoured rice and wheat, their share in Indian diets fell sharply.\n\nThey need far less water than rice, tolerate heat and poor soil, and are rich in fibre and minerals. At India's proposal the United Nations declared **2023 the International Year of Millets**; Karnataka promotes them as *siridhanya*.\n",
+   "body": "Millets such as **ragi** (finger millet), **jowar** (sorghum), **bajra** (pearl millet), *navane* (foxtail), *saame* (little) and *haaraka* (kodo) were staple foods across the Deccan and dry regions for thousands of years. After the [[green-revolution]] favoured rice and wheat, their share in Indian diets fell sharply.\n\nThey need far less water than rice, tolerate heat and poor soil, and are rich in fibre and minerals. At India's proposal the United Nations declared **2023 the International Year of Millets**; Karnataka promotes them as *siridhanya*. In Telangana, [[zaheerabad-millets|a group of Dalit women]] never stopped growing them.\n",
    "linked_from": [
     "green-revolution",
     "jolada-rotti-oota",
@@ -19712,7 +20351,9 @@
     "m-s-swaminathan",
     "ragi-mudde",
     "rayalaseema-food",
-    "tamil-nadu-food"
+    "tamil-nadu-food",
+    "telangana-food",
+    "zaheerabad-millets"
    ]
   },
   {
@@ -21000,6 +21641,58 @@
    ]
   },
   {
+   "id": "nagoba-jatara",
+   "path": "content/traditions/festivals/telangana/nagoba-jatara.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "Nagoba Jatara",
+   "type": "festival",
+   "summary": "A Gond clan walks barefoot for days to bring Godavari water to its serpent god, and new brides are introduced to him.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Gond",
+    "Adivasi",
+    "serpent"
+   ],
+   "related": [
+    "telangana-festivals",
+    "sammakka-saralamma-jatara",
+    "andhra-hill-peoples"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The month of Pushya (January–February)",
+    "Where": "Keslapur, Adilabad district, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nagoba Jatara",
+     "url": "https://en.wikipedia.org/wiki/Nagoba_Jatara"
+    },
+    {
+     "title": "Telangana Today — The walk and the vessel",
+     "url": "https://telanganatoday.com/for-nagoba-jatara-the-mesram-clan-members-use-a-1400-year-old-container"
+    },
+    {
+     "title": "Telangana Today — The festival opens",
+     "url": "https://telanganatoday.com/nagoba-jatara-begins-on-a-grand-note-in-telanganas-adilabad"
+    }
+   ],
+   "body": "**Nagoba** is a serpent god. He belongs to the **Mesram** clan of the **Gonds**, a people spread across the middle of India. About two lakh people come, from four neighbouring states as well.\n\n## The walk\nFirst a bullock cart goes round with the news. Then up to 200 of the clan walk barefoot, through forest and hills, about **75 kilometres** to one spot on the Godavari. They carry the water home in a brass vessel that the clan says is 1,400 years old. They camp under banyan trees, and wash the shrine with the water.\n\n## Meeting the god\nWomen who have married into the clan since the last fair are presented to Nagoba in a rite called **bheting**. Only then may they worship there.\n\n## The court\nDuring the fair officials sit in a **Praja Darbar** and hear people's complaints.\n\n## The shrine\nIt was first an anthill. A thatched hut was put up in 1956, later a small temple, and in 2022 one of stone.\n",
+   "linked_from": [
+    "sammakka-saralamma-jatara",
+    "telangana",
+    "telangana-festivals"
+   ]
+  },
+  {
    "id": "nairs",
    "path": "content/land-and-people/communities/kerala/nairs.md",
    "theme": "land-and-people",
@@ -21353,9 +22046,10 @@
      "url": "https://en.wikipedia.org/wiki/Navaratri"
     }
    ],
-   "body": "For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka.\n\n## Golu, or kolu\nIn Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.\n\nWomen and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas or lentils), betel leaves and a small gift.\n\n## Three goddesses, three days each\nDurga for strength, Lakshmi for well-being, Saraswati for learning. On the ninth day, books, instruments and tools are placed before the goddess and **not used**. In workshops, lorries and lathes are garlanded: *Ayudha Puja*. The tenth day, *Vijayadashami*, is a good day to begin learning something.\n",
+   "body": "For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka, towers of flowers at [[bathukamma]] in Telangana.\n\n## Golu, or kolu\nIn Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.\n\nWomen and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas or lentils), betel leaves and a small gift.\n\n## Three goddesses, three days each\nDurga for strength, Lakshmi for well-being, Saraswati for learning. On the ninth day, books, instruments and tools are placed before the goddess and **not used**. In workshops, lorries and lathes are garlanded: *Ayudha Puja*. The tenth day, *Vijayadashami*, is a good day to begin learning something.\n",
    "linked_from": [
     "andhra-festivals",
+    "bathukamma",
     "durga-puja",
     "kanaka-durga-temple",
     "kondapalli-toys",
@@ -21706,6 +22400,8 @@
     "andhra-politics",
     "andhra-pradesh",
     "andhra-state-movement",
+    "telangana",
+    "telangana-festivals",
     "venkaiah-naidu"
    ]
   },
@@ -22513,6 +23209,63 @@
    ]
   },
   {
+   "id": "peerla-panduga",
+   "path": "content/traditions/festivals/telangana/peerla-panduga.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "Peerla Panduga: Muharram in the villages",
+   "type": "festival",
+   "summary": "The grief of Karbala, carried through Telugu villages by Muslims and Hindus together, sometimes with a man painted as a tiger.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana",
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Telangana",
+    "Islam",
+    "Muharram",
+    "shared"
+   ],
+   "related": [
+    "telangana-festivals",
+    "islam-in-india",
+    "rottela-panduga"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The first ten days of Muharram (moves about 11 days earlier each year)",
+    "Where": "[[telangana]], and [[andhra-regions|Rayalaseema]] in Andhra Pradesh",
+    "What it marks": "The death of Imam Husain at Karbala in 680"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Peerla Panduga",
+     "url": "https://en.wikipedia.org/wiki/Peerla_Panduga"
+    },
+    {
+     "title": "The Hans India — A village where Hindus keep Muharram (2018)",
+     "url": "https://www.thehansindia.com/posts/index/Telangana/2018-09-21/Muharram-is-hindu-festival-here/413404"
+    },
+    {
+     "title": "The Hans India — Afsar on Muharram in Telugu villages",
+     "url": "https://thehansindia.com/featured/sunday-hans/the-messengers-of-an-endless-love-561921"
+    },
+    {
+     "title": "Siasat — When men become tigers",
+     "url": "https://www.siasat.com/when-men-become-tigers-the-living-art-of-telanganas-peddapuli-3493351/"
+    }
+   ],
+   "body": "In 680, at Karbala in Iraq, **Husain**, grandson of the Prophet Muhammad, was killed with his family and companions. Muslims remember it in the month of Muharram. Shia Muslims mourn most deeply, with processions in Hyderabad.\n\nIn the villages it has a Telugu name: **Peerla Panduga**, the festival of the *pirs*, or saints.\n\n## The standards\nStandards called *alams*, or simply *peerlu*, stand for the martyrs. They are carried through the lanes, and people make vows before them. In some places a pit of fire is lit, and some walk over the embers.\n\n## Whose festival?\nIn **Ruyyadi**, in Adilabad district, there was one Muslim family among some 2,000 people when a reporter visited in 2018. That family led the rites, and everyone else kept the festival. Many children there are named **Ashanna** and **Ushanna**, after Hasan and Husain.\n\nA scholar, Afsar, once asked an old singer in Karimnagar how Karbala could matter so much here. \"Karbala is just here,\" the man told him, outside the village.\n\n## Men into tigers\nIn Jagtial, Karimnagar, Nizamabad and parts of Hyderabad, men paint themselves with yellow and black stripes and dance to drums as the **peddapuli**, the big tiger. For some it is fun. For others it is a vow.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-festivals"
+   ]
+  },
+  {
    "id": "andhra-hill-peoples",
    "path": "content/land-and-people/communities/andhra-pradesh/andhra-hill-peoples.md",
    "theme": "land-and-people",
@@ -22579,6 +23332,7 @@
     "andhra-pradesh",
     "chenchus",
     "dhimsa",
+    "nagoba-jatara",
     "reddys",
     "yerukalas"
    ]
@@ -22909,6 +23663,69 @@
     "kerala",
     "palakkad",
     "v-s-achuthanandan"
+   ]
+  },
+  {
+   "id": "pochampally-ikat",
+   "path": "content/traditions/textiles-and-clothing/telangana/pochampally-ikat.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/telangana",
+   "title": "Pochampally ikat",
+   "type": "textile-and-clothing",
+   "summary": "The pattern is dyed into the thread before there is any cloth. It comes from the village where land was first given away.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "ikat",
+    "silk",
+    "weaving"
+   ],
+   "related": [
+    "telia-rumal",
+    "telangana-clothing",
+    "saree"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Bhoodan Pochampally and nearby villages, [[telangana]]",
+    "Material": "Cotton, silk, or both",
+    "GI tag": 2005
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pochampally sari",
+     "url": "https://en.wikipedia.org/wiki/Pochampally_Saree"
+    },
+    {
+     "title": "Wikipedia — Bhoodan Pochampally",
+     "url": "https://en.wikipedia.org/wiki/Bhoodan_Pochampally"
+    },
+    {
+     "title": "Wikipedia — Chintakindi Mallesham",
+     "url": "https://en.wikipedia.org/wiki/Chintakindi_Mallesham"
+    },
+    {
+     "title": "Telangana Today — GI products of the state",
+     "url": "https://telanganatoday.com/heres-the-list-of-gi-tagged-products-from-telangana"
+    },
+    {
+     "title": "Telangana Today — The hands behind the loom (August 2026)",
+     "url": "https://telanganatoday.com/rewind-the-hands-behind-the-loom-giving-telanganas-weavers-their-due"
+    }
+   ],
+   "body": "## Dye first, weave later\nIn most patterned cloth the design is printed on, or woven with coloured thread. In **ikat** the weaver ties up the *yarn* and dyes it, again and again, so that each thread carries its own piece of the picture. Only then is it woven. The edges blur slightly, like a reflection in water.\n\nIf only the lengthwise or the crosswise threads are dyed, it is single ikat. If **both** are, and must meet exactly, it is **double ikat**. Pochampally is known for it. Their own name for it is *paagadu bandhu* or *chitki*.\n\nThe designs are mostly geometric: diamonds above all.\n\n## A machine for the worst part\nBefore dyeing, the yarn must be wound by hand in a slow and painful step called *asu*. In 1999 a young weaver, **Chintakindi Mallesham**, built a machine for it. Six hours of work became about ninety minutes.\n\n## The gift of land\nOn **18 April 1951** Vinoba Bhave, a follower of Gandhi, stopped here. Landless villagers asked him for 80 acres. He asked if anyone in the village could help. A landowner stood up and offered land of his own. From that came the **Bhoodan** (land gift) movement, and the village took the name.\n\n## Now\nIt was the first product of the state to get a GI tag. But copies made on machines sell for less, and weavers say that the cost of silk, cotton and dye keeps rising.\n",
+   "linked_from": [
+    "saree",
+    "telangana",
+    "telangana-clothing",
+    "telangana-handlooms",
+    "telia-rumal"
    ]
   },
   {
@@ -24848,7 +25665,8 @@
     "karnataka-caste-survey",
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
-    "tamil-nadu-communities"
+    "tamil-nadu-communities",
+    "telangana-government"
    ]
   },
   {
@@ -24954,7 +25772,8 @@
     "andhra-festivals",
     "andhra-muslims",
     "andhra-pradesh",
-    "nellore"
+    "nellore",
+    "peerla-panduga"
    ]
   },
   {
@@ -25516,6 +26335,63 @@
     "kerala-christian-shrines",
     "kerala-communities",
     "margamkali-and-oppana"
+   ]
+  },
+  {
+   "id": "sakinalu-and-sarva-pindi",
+   "path": "content/traditions/food/telangana/sakinalu-and-sarva-pindi.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "Sakinalu and sarva pindi",
+   "type": "food",
+   "summary": "Rice flour turned by the fingers into rings for Sankranti, and pressed into a pot for a spicy pancake.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "snacks",
+    "Sankranti"
+   ],
+   "related": [
+    "telangana-food",
+    "makar-sankranti",
+    "telangana-festivals"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Northern [[telangana]]",
+    "Main ingredients": "Rice flour, sesame, peanuts, lentils",
+    "Season or occasion": "[[makar-sankranti|Sankranti]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sakinalu",
+     "url": "https://en.wikipedia.org/wiki/Sakinalu"
+    },
+    {
+     "title": "Wikipedia — Sarva pindi",
+     "url": "https://en.wikipedia.org/wiki/Sarva_Pindi"
+    },
+    {
+     "title": "The News Minute — Six dishes of Sankranti",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/taste-sankranthi-six-dishes-made-telugu-households-140992"
+    },
+    {
+     "title": "The News Minute — A sarva pindi shop in Sircilla",
+     "url": "https://www.thenewsminute.com/telangana/sarva-pindi-delicious-pancake-shaped-snack-telangana-143248"
+    }
+   ],
+   "body": "## Sakinalu\nIn mid-January, when the new rice is in, families make these crisp rings in great heaps.\n\nThe dough is rice flour, sesame and carom seed. The cook lets it run through the fingers onto a cloth, twisting as it falls, to draw circle inside circle. Then the rings are fried. The name is thought to come from *chakram*, a wheel.\n\nThey keep for a couple of months. By custom a bride's parents send them to the groom's family, to be shared out among relatives.\n\n## Sarva pindi\nA spicy pancake of rice flour, peanuts and split gram. *Sarva* is a deep pot and *pindi* is flour. In Warangal it has another name, **ginnappa**.\n\nAt home it is pressed against the inside of the pot. At one well-loved shop in the weaving town of Sircilla it is fried, with holes poked in it so that it cooks through. In the villages people like it with palm toddy.\n",
+   "linked_from": [
+    "makar-sankranti",
+    "telangana",
+    "telangana-festivals",
+    "telangana-food"
    ]
   },
   {
@@ -26129,7 +27005,7 @@
      "url": "https://en.wikipedia.org/wiki/Sari"
     }
    ],
-   "body": "The saree is one of the oldest garments still in daily use. Being unstitched, it was traditionally seen as pure and suitable for ritual. How it is draped says where someone is from: the *nivi* drape of [[andhra-clothing|Andhra]] (now the most common), the nine-yard *nauvari* of Maharashtra, the back-pleated Kodava (Coorg) style, the Bengali drape with keys tied to the *pallu*, and the two-piece *mundum neriyathum* of Kerala.\n\n**What clothing represents.** Weaves carry regional identity (Banarasi, Kanjeevaram, [[mysore-silk]], [[ilkal-saree]], Patola, Muga). Colour often marks the occasion — red and gold for weddings in much of India, white for mourning in many communities, white and gold for Kerala festivals. In the freedom movement, handspun [[khadi]] turned clothing into politics.\n",
+   "body": "The saree is one of the oldest garments still in daily use. Being unstitched, it was traditionally seen as pure and suitable for ritual. How it is draped says where someone is from: the *nivi* drape of [[andhra-clothing|Andhra]] (now the most common), the nine-yard *nauvari* of Maharashtra, the back-pleated Kodava (Coorg) style, the Bengali drape with keys tied to the *pallu*, and the two-piece *mundum neriyathum* of Kerala.\n\n**What clothing represents.** Weaves carry regional identity (Banarasi, Kanjeevaram, [[mysore-silk]], [[ilkal-saree]], [[pochampally-ikat|Pochampally]], Patola, Muga). Colour often marks the occasion — red and gold for weddings in much of India, white for mourning in many communities, white and gold for Kerala festivals. In the freedom movement, handspun [[khadi]] turned clothing into politics.\n",
    "linked_from": [
     "andhra-clothing",
     "ilkal-saree",
@@ -26137,10 +27013,14 @@
     "karnataka-clothing",
     "kasuti",
     "kerala-clothing",
+    "khada-dupatta",
     "khadi",
     "molakalmuru-saree",
     "mysore-silk",
-    "tamil-nadu-clothing"
+    "pochampally-ikat",
+    "tamil-nadu-clothing",
+    "telangana-clothing",
+    "telangana-handlooms"
    ]
   },
   {
@@ -29176,13 +30056,19 @@
    "type": "state",
    "summary": "Capital: Hyderabad. Known for Hyderabad's IT and pharma, Charminar, Bathukamma festival, Kakatiya heritage.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "region": "South",
    "states": [],
    "tags": [
     "South"
    ],
-   "related": [],
+   "related": [
+    "telangana-government",
+    "telangana-food",
+    "telangana-festivals",
+    "telangana-clothing",
+    "andhra-telangana-division"
+   ],
    "start": 2014,
    "end": null,
    "facts": {
@@ -29205,29 +30091,148 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "India's youngest state, formed after a decades-long movement. Hyderabad was the capital of the Nizam's princely state until 1948.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
+   "body": "India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.\n\n## How the state was made\nUntil 1948 this was the heart of the **Nizam's** kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After a long campaign Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].\n\n## Government now (as of Jan 2027)\n**A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].\n\n## Start here\n- **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]\n- **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]\n- **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]\n- **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]\n- **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]\n\n## Still to write\nHistory, languages and people; politics, work and cities; sacred places, communities, arts and crafts.\n",
    "linked_from": [
     "amaravati-capital",
     "andhra-pradesh",
     "andhra-telangana-division",
     "bahmani-sultanate",
+    "bathukamma",
+    "bonalu",
     "burrakatha",
     "dappu",
     "golconda-and-the-coast",
+    "hyderabadi-biryani",
+    "hyderabadi-haleem",
     "indian-national-congress",
+    "irani-chai",
     "jana-sena-party",
     "kakatiya-dynasty",
     "kapus",
+    "khada-dupatta",
     "krishnadevaraya",
+    "makar-sankranti",
     "n-t-rama-rao",
+    "nagoba-jatara",
     "navaratri",
+    "peerla-panduga",
+    "pochampally-ikat",
+    "sakinalu-and-sarva-pindi",
+    "sammakka-saralamma-jatara",
     "satavahana-dynasty",
+    "telangana-clothing",
+    "telangana-election-2023",
+    "telangana-festivals",
+    "telangana-food",
+    "telangana-government",
+    "telangana-handlooms",
+    "telia-rumal",
     "telugu",
     "telugu-desam-party",
     "telugu-epic-poets",
     "telugu-script",
     "ugadi",
-    "y-s-sharmila"
+    "y-s-sharmila",
+    "zaheerabad-millets"
+   ]
+  },
+  {
+   "id": "telangana-election-2023",
+   "path": "content/polity/elections/telangana/telangana-election-2023.md",
+   "theme": "polity",
+   "folder": "elections/telangana",
+   "title": "Telangana Assembly election 2023",
+   "type": "election",
+   "summary": "The party that had won the state lost it, after nearly ten years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "election",
+    "Congress",
+    "BRS"
+   ],
+   "related": [
+    "telangana-government",
+    "indian-national-congress"
+   ],
+   "start": 2023,
+   "end": null,
+   "facts": {
+    "Date": "30 November 2023; counted 3 December",
+    "Turnout": "71.97%"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2023 Telangana Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Telangana_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — K. Chandrashekar Rao",
+     "url": "https://en.wikipedia.org/wiki/K._Chandrashekar_Rao"
+    },
+    {
+     "title": "The South First — The six guarantees after 1,000 days",
+     "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/"
+    }
+   ],
+   "body": "| Party | Seats | Vote |\n|---|---|---|\n| [[indian-national-congress|Congress]] | **64** | 39.40% |\n| Communist Party of India, its ally | **1** | |\n| Bharat Rashtra Samithi (BRS) | **39** | 37.35% |\n| [[bjp]] | **8** | 13.90% |\n| All India Majlis-e-Ittehadul Muslimeen (AIMIM) | **7** | |\n\nThere are 119 seats, and 60 make a majority. The Congress led by **two votes in a hundred**, and won 25 more seats than the BRS.\n\n## Two maps\nIn the countryside, north and south, the Congress swept. In and around Hyderabad it won **one** seat of 25, and the BRS took 16. The AIMIM kept its seven seats in the city.\n\n## Who lost\n**K. Chandrashekar Rao**, known as KCR, founded his party in 2001 to win a separate state. He was its first Chief Minister, from 2014. In 2023 he stood in two seats. In Kamareddy he was beaten by a BJP candidate who also beat Revanth Reddy of the Congress.\n\n## What it was about\nThe Congress promised **six guarantees** within 100 days: see [[telangana-government]]. Critics said that the old government had grown distant and would not listen.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-government"
+   ]
+  },
+  {
+   "id": "telia-rumal",
+   "path": "content/traditions/textiles-and-clothing/telangana/telia-rumal.md",
+   "theme": "traditions",
+   "folder": "textiles-and-clothing/telangana",
+   "title": "Telia rumal",
+   "type": "textile-and-clothing",
+   "summary": "A deep red square, woven from oiled yarn, that Arab men once wore on their heads.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana",
+    "andhra-pradesh"
+   ],
+   "tags": [
+    "Telangana",
+    "ikat",
+    "weaving",
+    "trade"
+   ],
+   "related": [
+    "pochampally-ikat",
+    "telangana-clothing",
+    "andhra-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Puttapaka, [[telangana]]; first made at Chirala, [[andhra-pradesh]]",
+    "Material": "Cotton, treated with oil"
+   },
+   "sources": [
+    {
+     "title": "The Hans India — Return of the telia rumal",
+     "url": "https://thehansindia.com/featured/sunday-hans/return-of-telia-rumal-the-bygone-piece-of-marvel-553769"
+    },
+    {
+     "title": "Wikipedia — Telia rumal",
+     "url": "https://en.wikipedia.org/wiki/Telia_Rumal"
+    }
+   ],
+   "body": "*Tel* is oil, and a *rumal* is a handkerchief. This one is a large square scarf.\n\n## Three weeks before the loom\nThe cotton yarn is steeped again and again in oil, sheep or goat dung, and the ash of castor pods. That alone takes 20 days or more.\n\nThen it is tied, dyed and woven as **double ikat**, like the best of [[pochampally-ikat]].\n\n## To Arabia and back\nIt began at **Chirala**, on the Andhra coast. It was made for men, and mostly for export. Arab buyers wore it as a head cloth and sometimes used it as a prayer mat. The Nizams ordered fine ones too.\n\nThen cheap machine-made copies took the market, and weavers turned to women's sarees. In Chirala the craft almost stopped. It survived in **Puttapaka**, in Telangana, where the weaver **Gajam Govardhana** brought it back to notice. It now has a GI tag. When officials looked for people who knew the whole process, they found two or three.\n",
+   "linked_from": [
+    "pochampally-ikat",
+    "telangana",
+    "telangana-clothing"
    ]
   },
   {
@@ -29296,6 +30301,7 @@
     "eastern-chalukyas",
     "gurajada-apparao",
     "sri-sri",
+    "telangana",
     "telugu-cinema",
     "telugu-epic-poets",
     "telugu-script",
@@ -29350,7 +30356,8 @@
     "andhra-arts",
     "andhra-pradesh",
     "pawan-kalyan",
-    "surabhi-theatre"
+    "surabhi-theatre",
+    "telangana"
    ]
   },
   {
@@ -30854,6 +31861,68 @@
    ]
   },
   {
+   "id": "telangana-festivals",
+   "path": "content/traditions/festivals/telangana/telangana-festivals.md",
+   "theme": "traditions",
+   "folder": "festivals/telangana",
+   "title": "The festival year in Telangana",
+   "type": "festival",
+   "summary": "Towers of flowers, pots on the head, goddesses who come out of the forest, and a Muharram that Hindu villages keep.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview"
+   ],
+   "related": [
+    "bathukamma",
+    "bonalu",
+    "sammakka-saralamma-jatara"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year",
+    "Where": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bathukamma",
+     "url": "https://en.wikipedia.org/wiki/Bathukamma"
+    },
+    {
+     "title": "Wikipedia — Khairatabad Ganesh",
+     "url": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh"
+    },
+    {
+     "title": "Wikipedia — Bhadrachalam Temple",
+     "url": "https://en.wikipedia.org/wiki/Bhadrachalam_Temple"
+    },
+    {
+     "title": "Deccan Chronicle — Rama Navami at Bhadrachalam",
+     "url": "https://deccanchronicle.com/southern-states/telangana/sri-rama-navami-celebrated-with-traditional-fervour-in-telangana-1946638"
+    },
+    {
+     "title": "Telangana Today — Sankranti",
+     "url": "https://telanganatoday.com/telangana-celebrates-sankranti-with-traditional-fervour"
+    }
+   ],
+   "body": "| When | Festival | What it is |\n|---|---|---|\n| January | [[makar-sankranti|Sankranti]] | Bonfires, patterns at the door, kites, and heaps of [[sakinalu-and-sarva-pindi|sakinalu]] |\n| January or February | [[nagoba-jatara]] | A Gond clan walks barefoot to fetch water for its serpent god |\n| Every second year, around the February full moon | [[sammakka-saralamma-jatara|Medaram]] | A mother and daughter who fought a king are brought out of the forest |\n| March or April | [[ugadi]] | Telugu new year |\n| March or April | **Rama Navami**, Bhadrachalam | The wedding of Rama and Sita, beside the Godavari. The state sends silk and pearls |\n| In Muharram | [[peerla-panduga]] | Standards of the martyrs go round the village |\n| Ramadan and Eid | [[eid-al-fitr]] | Fasting, night markets and [[hyderabadi-haleem|haleem]] |\n| July and August | [[bonalu]] | Women carry pots of cooked rice to the goddess |\n| August or September | **Ganesh**, Hyderabad | A giant figure at Khairatabad, then a procession to the lake |\n| September or October | [[bathukamma]] | Nine evenings of flowers and song, ending near Dasara |\n\n## Ganesh at Khairatabad\nIn 1954 a local man put up a figure one foot high. It grew by about a foot every year, until in 2014 it stood at **60 feet**. Worries about the road and the lake have since held it back. On the eleventh day it is taken to Hussain Sagar lake.\n\n## Festivals and the state\nBathukamma, Bonalu and Medaram became signs of a separate Telangana during the long campaign for a state. Since 2014 the government has celebrated them in a big way. See [[andhra-telangana-division]].\n",
+   "linked_from": [
+    "bathukamma",
+    "bonalu",
+    "nagoba-jatara",
+    "peerla-panduga",
+    "sakinalu-and-sarva-pindi",
+    "sammakka-saralamma-jatara",
+    "telangana"
+   ]
+  },
+  {
    "id": "kerala-renaissance",
    "path": "content/history/movements/kerala/kerala-renaissance.md",
    "theme": "history",
@@ -31440,7 +32509,8 @@
     "dokka-seethamma",
     "guntur-chilli",
     "nellore",
-    "rayalaseema-food"
+    "rayalaseema-food",
+    "telangana-food"
    ]
   },
   {
@@ -31548,6 +32618,73 @@
     "andhra-pradesh",
     "andhra-regions",
     "kadapa"
+   ]
+  },
+  {
+   "id": "telangana-food",
+   "path": "content/traditions/food/telangana/telangana-food.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "The food of Telangana",
+   "type": "food",
+   "summary": "Sorghum bread and sour soup on a dry plateau, and in its capital a royal kitchen of saffron, meat and wheat.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "millet"
+   ],
+   "related": [
+    "hyderabadi-biryani",
+    "sakinalu-and-sarva-pindi",
+    "zaheerabad-millets",
+    "andhra-food"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[telangana]]",
+    "Main ingredients": "Sorghum, pearl millet, rice, tamarind, sesame, chilli"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana cuisine",
+     "url": "https://en.wikipedia.org/wiki/Telangana_cuisine"
+    },
+    {
+     "title": "Wikipedia — Hyderabadi cuisine",
+     "url": "https://en.wikipedia.org/wiki/Hyderabadi_cuisine"
+    },
+    {
+     "title": "Wikipedia — Pachi pulusu",
+     "url": "https://en.wikipedia.org/wiki/Pachi_Pulusu"
+    },
+    {
+     "title": "Wikipedia — Double ka meetha",
+     "url": "https://en.wikipedia.org/wiki/Double_ka_meetha"
+    },
+    {
+     "title": "Wikipedia — Qubani ka meetha",
+     "url": "https://en.wikipedia.org/wiki/Qubani_ka_meetha"
+    },
+    {
+     "title": "The News Minute — How Hyderabad got a UNESCO tag for food (2019)",
+     "url": "https://www.thenewsminute.com/article/how-hyderabads-unique-gourmet-culture-helped-city-get-unesco-tag-111656"
+    }
+   ],
+   "body": "Two kitchens share this state. One belongs to the villages of a dry plateau. The other grew up around the courts of Hyderabad.\n\n## The village plate\nThe Deccan is high and short of rain, so the old grains are [[millets]].\n- **Jonna rotte**, flat bread of sorghum, and **sajja rotte**, of pearl millet\n- **Koora**, a curry, and **pulusu**, a sour stew built on tamarind\n- **Pachi pulusu**, the same idea but never heated: tamarind water, raw onion and chilli, for hot days\n- **Kodi pulusu**, chicken in that sour gravy\n- **Rice**, now a staple too\n\nFor snacks there are rings and pancakes of rice flour: see [[sakinalu-and-sarva-pindi]].\n\n## The Hyderabad table\nUnder the Qutb Shahis and then the Nizams, people came to the city from Iran, Arabia, Turkey and Africa. Their dishes met Deccan spices.\n\n| Dish | What it is |\n|---|---|\n| [[hyderabadi-biryani|Biryani]] | Rice and meat sealed in one pot |\n| [[hyderabadi-haleem|Haleem]] | Wheat, lentils and meat pounded to a paste |\n| **Mirchi ka salan** | Green chillies in gravy, served beside biryani |\n| **Double ka meetha** | Fried bread soaked in saffron syrup |\n| **Qubani ka meetha** | Stewed dried apricots with cream |\n| [[irani-chai|Irani chai]] | Strong milky tea, with a salty-sweet biscuit |\n\nIn 2019 UNESCO named Hyderabad a **Creative City of Gastronomy**. The city's own application said that its food was perfected in royal kitchens but also has \"a very strong subaltern story\". Its example was **Kalyani biryani**, made with beef, for people who could not afford the royal kind.\n\n## Compare\nAcross the border: [[andhra-food]]. The two share a language and many dishes, but they cook from different land.\n",
+   "linked_from": [
+    "hyderabadi-biryani",
+    "hyderabadi-haleem",
+    "irani-chai",
+    "sakinalu-and-sarva-pindi",
+    "telangana",
+    "zaheerabad-millets"
    ]
   },
   {
@@ -32245,7 +33382,9 @@
     "andhra-history",
     "andhra-pradesh",
     "reddy-kingdom",
-    "reddys"
+    "reddys",
+    "sammakka-saralamma-jatara",
+    "telangana"
    ]
   },
   {
@@ -32682,6 +33821,59 @@
     "tamil-nadu",
     "tamil-nadu-nayaks",
     "tamil-nadu-regions"
+   ]
+  },
+  {
+   "id": "zaheerabad-millets",
+   "path": "content/traditions/food/telangana/zaheerabad-millets.md",
+   "theme": "traditions",
+   "folder": "food/telangana",
+   "title": "The millet women of Zaheerabad",
+   "type": "practice",
+   "summary": "Dalit women on dry land kept the old seeds that everyone else was giving up.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "millet",
+    "women",
+    "Dalit",
+    "seeds"
+   ],
+   "related": [
+    "millets",
+    "telangana-food",
+    "green-revolution"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "Around Zaheerabad, Sangareddy district, [[telangana]]",
+    "Purpose": "Food, seed and a say in the village"
+   },
+   "sources": [
+    {
+     "title": "Down To Earth — The Dalit women preserving millets",
+     "url": "https://www.downtoearth.org.in/agriculture/meet-the-telangana-dalit-women-working-to-preserve-millet-biodiversity-for-30-years-89468"
+    },
+    {
+     "title": "The Hans India — The festival of old crops (2017)",
+     "url": "https://www.thehansindia.com/posts/index/Telangana/2017-01-16/Paatha-Pantala-Panduga-takes-off-with-a-bang/273819"
+    },
+    {
+     "title": "Wikipedia — Deccan Development Society",
+     "url": "https://en.wikipedia.org/wiki/Deccan_Development_Society"
+    }
+   ],
+   "body": "As farmers turned to rice and crops for cash, [[millets]] lost ground. Around Zaheerabad, where rain is scarce, a group of women went the other way.\n\n## What they did\nThey are **Dalit** women, pushed down by caste, by poverty and by being women. With an organisation called the **Deccan Development Society** they formed village groups, *sanghams*. For more than thirty years they have grown millets together with pulses and oilseeds, and **saved their own seed**.\n\n- If one crop fails, others may live.\n- They need not buy seed at the market's price.\n- There is food in the house, even if there is less cash than sugar cane would bring.\n\n## The carts\nEach January, from Sankranti, carts loaded with pots of old seeds go from village to village for about a month. It is called **Paatha Pantala Panduga**, the festival of old crops. Women pray to the grain and urge other farmers to grow it.\n\nIn 2019 the groups won the **Equator Prize** of the United Nations Development Programme.\n",
+   "linked_from": [
+    "millets",
+    "telangana",
+    "telangana-food"
    ]
   },
   {
@@ -33420,6 +34612,7 @@
     "nagarjunakonda",
     "shunga-dynasty",
     "srisailam",
+    "telangana",
     "tholu-bommalata"
    ]
   },
@@ -33650,6 +34843,7 @@
    "body": "Buddhists carried [[brahmi]] to the Krishna delta. An urn found at **Bhattiprolu**, said to hold relics of the Buddha, has a local form of it. From such forms came the old script shared by Telugu and [[kannada]].\n\nUp to about **1300** the two were one. They still look so alike that a reader of one can often make out the other.\n\nLike its cousins, it writes a consonant with an *a* built in, and hangs marks on it for the other vowels.\n",
    "linked_from": [
     "andhra-pradesh",
+    "telangana",
     "telugu"
    ]
   },
@@ -35752,7 +36946,9 @@
     "andhra-pradesh",
     "karnataka-festivals",
     "puthandu",
-    "sankranti-in-karnataka"
+    "sankranti-in-karnataka",
+    "telangana",
+    "telangana-festivals"
    ]
   },
   {

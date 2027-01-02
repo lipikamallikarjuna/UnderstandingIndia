@@ -16,4 +16,4 @@ sources:
 
 Millets such as **ragi** (finger millet), **jowar** (sorghum), **bajra** (pearl millet), *navane* (foxtail), *saame* (little) and *haaraka* (kodo) were staple foods across the Deccan and dry regions for thousands of years. After the [[green-revolution]] favoured rice and wheat, their share in Indian diets fell sharply.
 
-They need far less water than rice, tolerate heat and poor soil, and are rich in fibre and minerals. At India's proposal the United Nations declared **2023 the International Year of Millets**; Karnataka promotes them as *siridhanya*.
+They need far less water than rice, tolerate heat and poor soil, and are rich in fibre and minerals. At India's proposal the United Nations declared **2023 the International Year of Millets**; Karnataka promotes them as *siridhanya*. In Telangana, [[zaheerabad-millets|a group of Dalit women]] never stopped growing them.

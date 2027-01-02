@@ -19,6 +19,7 @@ Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun
 |---|---|
 | [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |
 | [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: "eat sesame and jaggery, speak sweetly" |
+| [[telangana]] | **Sankranti** — bonfires, patterns at the door, kites, and rings of rice flour: [[sakinalu-and-sarva-pindi|sakinalu]] |
 | [[gujarat]] | **Uttarayan** — kite flying |
 | [[punjab]] | **Lohri** (the night before) — bonfires |
 | [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |
