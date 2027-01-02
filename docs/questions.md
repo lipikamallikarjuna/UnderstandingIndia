@@ -193,4 +193,14 @@
 - [ ] Vidarbha farmer suicides: official figures by year, against the 48,000 that activists give.
 - [ ] Prati Sarkar: 150 villages or 600? A historian's count.
 - [ ] Peshwa rule and untouchability: a scholarly source for what Dalits remember.
+- [ ] Tahawwur Rana (26/11): has the Delhi court framed charges? Arguments were to go on from 24 December 2026.
+- [ ] 2006 train blasts: the Supreme Court's decision. Malegaon 2008: the High Court's decision on the families' appeal.
+- [ ] Santosh Deshmukh murder: the verdict, and who replaces Ujjwal Nikam as prosecutor.
+- [ ] Dharavi: the final list of who may stay. Recheck the rules on a state page; ours come from newspapers.
+- [ ] Farmer suicides, January to June 2026: why does Ahilyanagar come first with 495? Check the Assembly reply itself.
+- [ ] Cane cutters: the High Court order of March 2025 itself, and what the state did.
+- [ ] Gadchiroli: a good source for what Adivasis say about the Surjagarh mine.
+- [ ] Vadhavan: cost (₹76,220 crore or ₹45,000 crore), and a neutral count of the November 2026 protest.
+- [ ] Nashik: green tribunal on the Tapovan trees, 20 April 2027; Kumbh dates.
+- [ ] Mumbai trains: deaths in 2025 and 2026, and how many trains now have closing doors.
 - [ ] Pages still to write on people: Ranade, Agarkar, Irawati Karve, Durga Khote, Ramdas, P. L. Deshpande.

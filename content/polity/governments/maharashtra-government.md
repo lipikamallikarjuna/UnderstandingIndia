@@ -3,7 +3,7 @@ title: Government of Maharashtra
 type: government
 summary: Fadnavis at two years: every big vote won, a partner killed in an air crash, and a drought over nearly the whole state.
 status: secondary
-updated: 2027-01-01
+updated: 2027-01-02
 region: West
 start: 2024
 tags: [Maharashtra, government, politics]
@@ -38,16 +38,16 @@ sources:
 *As of 2 January 2027.*
 
 ## Who governs
-**Devendra Fadnavis** of the [[bjp]] is Chief Minister for the third time. His front, the **Mahayuti**, won the [[maharashtra-election-2024|election of 2024]] by a wide margin.
+[[devendra-fadnavis|Devendra Fadnavis]] of the [[bjp]] is Chief Minister for the third time. His front, the **Mahayuti**, won the [[maharashtra-election-2024|election of 2024]] by a wide margin.
 
-- **Eknath Shinde**, of the Shiv Sena, was Chief Minister before him and is now Deputy
-- **Sunetra Pawar**, of the Nationalist Congress Party (NCP), is the other Deputy, and the first woman to hold the post
+- [[eknath-shinde|Eknath Shinde]], of the [[shiv-sena]], was Chief Minister before him and is now Deputy
+- [[sunetra-pawar|Sunetra Pawar]], of the [[nationalist-congress-party|Nationalist Congress Party (NCP)]], is the other Deputy, and the first woman to hold the post
 - The Governor since March 2026 is **Jishnu Dev Varma**
 
-Against them stand the Congress, the Shiv Sena of **Uddhav Thackeray**, and the NCP of **Sharad Pawar**.
+Against them stand the Congress, the Shiv Sena of [[uddhav-thackeray|Uddhav Thackeray]], and the NCP of [[sharad-pawar|Sharad Pawar]].
 
 ## The crash at Baramati
-On **28 January 2026** Deputy Chief Minister **Ajit Pawar** and four others died when their small plane crashed while landing at Baramati, his home ground. Three days later his widow, Sunetra, took his place in the government. She now leads the party too. The final report on the crash had not been made public by the end of the year. His party has asked for the central police to look into it.
+On **28 January 2026** Deputy Chief Minister [[ajit-pawar|Ajit Pawar]] and four others died when their small plane crashed while landing at Baramati, his home ground. Three days later his widow, Sunetra, took his place in the government. She now leads the party too. The final report on the crash had not been made public by the end of the year. His party has asked for the central police to look into it.
 
 ## The drought
 The rains of 2026 were poor. Drought has been declared in **316 of 358** sub-districts. On 15 December the government announced
@@ -76,11 +76,11 @@ The government says that it removed people who had no right to the money. The op
 In August 2026 the [[election-commission-of-india|Election Commission]] published a draft voter list. It left out **2.07 crore** of 9.79 crore names. Most were marked as moved or not found. In Mumbai over a third were missing. People could apply again, and the last day for some forms was 31 December. The final list is due on **1 February 2027**.
 
 ## Mumbai changes hands
-On **15 January 2026** the city voted for the first time in nine years. The BJP won 89 of 227 seats and Shinde's Sena 29. That ended about 25 years in which the Thackerays' Sena had led the richest city council in India. Uddhav had joined hands with his cousin **Raj Thackeray**, after twenty years apart. They won 65 and 6. **Ritu Tawde** of the BJP is mayor. The front also won most other cities and towns.
+On **15 January 2026** the city voted for the first time in nine years. The BJP won 89 of 227 seats and Shinde's Sena 29. That ended about 25 years in which the Thackerays' Sena had led the richest city council in India. Uddhav had joined hands with his cousin [[raj-thackeray|Raj Thackeray]], after twenty years apart. They won 65 and 6. **Ritu Tawde** of the BJP is mayor. The front also won most other cities and towns.
 
 ## Still open
 - **Whose Shiv Sena?** In 2023 the Election Commission gave the name and the bow and arrow to Shinde. In 2026 the Supreme Court asked it hard questions about that. We found no ruling.
 - **Two NCPs or one?** Talk of joining again comes and goes. Both sides deny it. In December Sharad Pawar's party voted with the central government on [[delimitation-2026|new seats in Parliament]], against its own allies.
-- **Marathas.** A law of 2024 gives them 10% of jobs and college places. A third bench of the High Court began hearing the case from the start in October 2026. **Manoj Jarange** leads marches for a place among the Other Backward Classes, whose own groups object. See [[reservation]].
+- **Marathas.** A law of 2024 gives them 10% of jobs and college places. A third bench of the High Court began hearing the case from the start in October 2026. [[manoj-jarange|Manoj Jarange]] leads marches for a place among the Other Backward Classes, whose own groups object. See [[maratha-reservation]].
 - **Hindi in school.** An order of 2025 to teach it from Class 1 brought the Thackeray cousins on to one stage. It was withdrawn. Hindi is likely to go on from Class 5, as before. Compare [[anti-hindi-agitations|Tamil Nadu]].
 - **The border** with Karnataka: see [[belagavi-border-dispute]].
