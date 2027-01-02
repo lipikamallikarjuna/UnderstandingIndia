@@ -3,7 +3,7 @@ title: Maharashtra
 type: state
 summary: Capital: Mumbai. Known for Mumbai's finance and film, Ajanta and Ellora caves, Ganeshotsav, Chhatrapati Shivaji Maharaj.
 status: secondary
-updated: 2026-12-18
+updated: 2027-01-01
 region: West
 start: 1960
 tags: [West]
