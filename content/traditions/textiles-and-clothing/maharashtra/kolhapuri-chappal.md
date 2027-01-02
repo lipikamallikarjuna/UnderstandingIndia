@@ -21,7 +21,7 @@ sources:
 
 A flat sandal of braided leather, with a loop for the big toe. The leather is tanned with plants. Light ones for the house weigh 100 grams. A farmer's pair can weigh three kilos.
 
-**Shahu**, the ruler of Kolhapur, helped the trade, and 29 tanneries opened in his time. Most are of buffalo hide, and sewn without a nail. Makers now face short supplies of leather, laws against killing cows, rules on tanneries, and cheap copies.
+[[shahu-of-kolhapur|Shahu]], the ruler of Kolhapur, helped the trade, and 29 tanneries opened in his time. Most are of buffalo hide, and sewn without a nail. Makers now face short supplies of leather, laws against killing cows, rules on tanneries, and cheap copies.
 
 ## Milan, June 2025
 **Prada** showed sandals very like these, and called them *leather sandals*. Makers and politicians in two states protested. Prada then said that India had been its inspiration. The High Court in Mumbai turned down a petition, because only the two state leather boards that own the name may sue.

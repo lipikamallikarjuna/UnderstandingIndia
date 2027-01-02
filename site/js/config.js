@@ -48,7 +48,7 @@ window.CONFIG = {
   // The timeline chart shows these themes. State histories are hidden until asked for,
   // except these southern kingdoms, which shaped the whole country.
   TIMELINE_THEMES: ["history", "defence"],
-  TIMELINE_ALSO: ["satavahana-dynasty", "nizams-of-hyderabad", "operation-polo", "pandya-dynasty", "pallava-dynasty", "badami-chalukyas", "rashtrakuta-empire",
+  TIMELINE_ALSO: ["satavahana-dynasty", "nizams-of-hyderabad", "operation-polo", "yadavas-of-devagiri", "maratha-mughal-war", "peshwas", "rise-of-bombay", "naval-mutiny-1946", "pandya-dynasty", "pallava-dynasty", "badami-chalukyas", "rashtrakuta-empire",
     "hoysala-kingdom", "kakatiya-dynasty", "anglo-mysore-wars"],
   // The list under the chart, grouped.
   TIMELINE_GROUPS: [

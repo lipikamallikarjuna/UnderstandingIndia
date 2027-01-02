@@ -17,7 +17,7 @@ sources:
   - Wikipedia — Himroo — https://en.wikipedia.org/wiki/Himroo
 ---
 
-In the 1300s Muhammad bin Tughlaq, sultan of [[delhi-sultanate|Delhi]], moved his capital to **Daulatabad**. By tradition weavers came with him, and stayed when the court went back.
+In the 1300s Muhammad bin Tughlaq, sultan of [[delhi-sultanate|Delhi]], moved his capital to **Daulatabad**, the old [[yadavas-of-devagiri|Devagiri]]. By tradition weavers came with him, and stayed when the court went back.
 
 They knew how to make **kinkhab**, silk worked with gold, which only kings could buy. *Himroo*, from a Persian word for *similar*, was the same pattern in silk and cotton. Some historians think that it owes more to local weavers than to Persia.
 

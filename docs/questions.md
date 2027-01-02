@@ -186,3 +186,11 @@
 - [ ] Nauvari and the story of Maratha women in war: a historian's view.
 - [ ] Kolhapur's red and white broths: where they come from.
 - [ ] Himroo: a fresh count of weavers.
+- [ ] Koregaon Bhima commission: report, due after 31 March 2027; and does the Elgar Parishad trial begin?
+- [ ] Dabholkar murder: the High Court's ruling on the appeals.
+- [ ] Savarkar: the Pune case against Rahul Gandhi, now.
+- [ ] Marathi for taxi and auto drivers: how many permits were stopped after August 2026?
+- [ ] Vidarbha farmer suicides: official figures by year, against the 48,000 that activists give.
+- [ ] Prati Sarkar: 150 villages or 600? A historian's count.
+- [ ] Peshwa rule and untouchability: a scholarly source for what Dalits remember.
+- [ ] Pages still to write on people: Ranade, Agarkar, Irawati Karve, Durga Khote, Ramdas, P. L. Deshpande.

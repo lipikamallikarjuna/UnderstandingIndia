@@ -1026,6 +1026,101 @@
    ]
   },
   {
+   "id": "ahilyabai-holkar",
+   "path": "content/people/maharashtra/ahilyabai-holkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Ahilyabai Holkar",
+   "type": "person",
+   "summary": "She lost her husband, his father and her son. Then she ruled for twenty-eight years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "queen",
+    "women",
+    "temples"
+   ],
+   "related": [
+    "maratha-empire",
+    "peshwas"
+   ],
+   "start": 1725,
+   "end": 1795,
+   "facts": {
+    "Lived": "1725–1795",
+    "Field": "Ruler"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ahilyabai Holkar",
+     "url": "https://en.wikipedia.org/wiki/Ahilyabai_Holkar"
+    }
+   ],
+   "body": "She was born in a village now in Ahilyanagar district, which is named after her. A Maratha general, **Malhar Rao Holkar**, saw the child at a temple, and married her to his son.\n\nHer husband died in a siege in 1754, Malhar Rao in 1766, and her son in **1767**. She then took charge of the Holkar lands in Malwa, in today's Madhya Pradesh. She made **Maheshwar** her capital. Tukoji, a relation by adoption, led the army.\n\nShe is remembered as fair, quick to judge, and careful not to spend the people's money on her family. At Maheshwar she encouraged weavers, and **Maheshwari** saris are still made there.\n\nShe built and mended temples, wells, rest-houses and river steps all over India, far outside her own lands. Among them are the **Kashi Vishwanath** temple at Varanasi, and works at Somnath, Dwarka and Rameswaram.\n\nHer 300th birthday was marked across India in 2025.\n",
+   "linked_from": [
+    "ahmadnagar-sultanate",
+    "maharashtra",
+    "peshwas"
+   ]
+  },
+  {
+   "id": "ahmadnagar-sultanate",
+   "path": "content/history/dynasties-and-empires/maharashtra/ahmadnagar-sultanate.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/maharashtra",
+   "title": "Ahmadnagar Sultanate",
+   "type": "dynasty-or-empire",
+   "summary": "A kingdom that outlived its own fall: a queen held its walls, and a man once sold as a slave kept it alive.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "sultanate",
+    "Deccan"
+   ],
+   "related": [
+    "malik-ambar",
+    "bahmani-sultanate",
+    "maratha-empire"
+   ],
+   "start": 1490,
+   "end": 1636,
+   "facts": {
+    "Period": "1490 to 1636",
+    "Capital": "Junnar, then Ahmadnagar; later Daulatabad and others",
+    "Founder": "Ahmad Nizam Shah"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ahmadnagar Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+    },
+    {
+     "title": "Wikipedia — Chand Bibi",
+     "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+    },
+    {
+     "title": "Wikipedia — Malik Ambar",
+     "url": "https://en.wikipedia.org/wiki/Malik_Ambar"
+    }
+   ],
+   "body": "When the [[bahmani-sultanate]] broke up, **Ahmad Nizam Shah** made himself free in **1490**. His father's family had been village accountants in Marathwada before it turned to Islam. In 1494 he began the city that had his name. It is now called Ahilyanagar, after [[ahilyabai-holkar]].\n\nIn **1565** its sultan joined three others to destroy [[vijayanagara-empire|Vijayanagara]] at Talikota. The first paintings of the Deccan school were made at this court.\n\n## The queen on the wall\nIn **1595** the [[mughal-empire|Mughal]] army of Akbar came. **Chand Bibi**, who had been regent in Bijapur and was now regent here for a child, led the defence. The Mughals could not get in. In 1596 she gave up the province of Berar, and they left. They came back. In 1600 she was dead, killed by her own side, and the city fell.\n\n## Thirty-six years more\n[[malik-ambar]] set up a new sultan and fought on until 1626. Many Maratha families rose in the service of this state. One was that of **Shahaji**, who tried to save it at the end, and whose son was [[chhatrapati-shivaji-maharaj|Shivaji]].\n\nIn **1636** the Mughals and Bijapur divided the land.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-history",
+    "malik-ambar"
+   ]
+  },
+  {
    "id": "ahobilam",
    "path": "content/traditions/faith/andhra-pradesh/ahobilam.md",
    "theme": "traditions",
@@ -1748,6 +1843,46 @@
    ]
   },
   {
+   "id": "anandibai-joshi",
+   "path": "content/people/maharashtra/anandibai-joshi.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Anandibai Joshi",
+   "type": "person",
+   "summary": "Her baby died for want of a doctor. So she crossed the world to become one.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "women",
+    "medicine"
+   ],
+   "related": [
+    "pandita-ramabai",
+    "savitribai-phule"
+   ],
+   "start": 1865,
+   "end": 1887,
+   "facts": {
+    "Lived": "1865–1887",
+    "Field": "Medicine"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Anandi Gopal Joshi",
+     "url": "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi"
+    }
+   ],
+   "body": "She was born in **Kalyan** and married at nine to a postal clerk twenty years older, who wanted her to study. At fourteen she had a son. He lived ten days.\n\nIn 1883 she sailed from Calcutta to America. She wrote to the **Woman's Medical College of Pennsylvania** that the women of her country suffered because they had no one to go to.\n\nShe took her degree in **1886**. She and **Kadambini Ganguly** of Bengal, who qualified in the same year, were the first two Indian women doctors of Western medicine.\n\nShe had caught **tuberculosis**. She came home, and died in Pune in February **1887**, a month before she would have been 22. She never saw a patient of her own.\n",
+   "linked_from": [
+    "maharashtra"
+   ]
+  },
+  {
    "id": "anantapur",
    "path": "content/economy-development/cities/andhra-pradesh/anantapur.md",
    "theme": "economy-development",
@@ -2306,10 +2441,13 @@
      "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
     }
    ],
-   "body": "- **First, 1775–82.** The Company backed one claimant to the Peshwa's seat and was forced to surrender at **Wadgaon**. It ended level, with the Treaty of Salbai.\n- **Second, 1803–05.** The Maratha houses fought apart. They lost at Delhi and at **Assaye**, and gave up large lands.\n- **Third, 1817–18.** The last **Peshwa, Baji Rao II**, was beaten and sent to live on a pension at Bithur, near Kanpur.\n\nAfter this the [[east-india-company]] controlled most of India. At **Koregaon Bhima** on 1 January 1818, a small Company force with many Mahar soldiers held off the Peshwa's army. [[b-r-ambedkar]] went there in 1927, and thousands of Dalits now gather every New Year's Day.\n",
+   "body": "- **First, 1775–82.** The Company backed one claimant to the Peshwa's seat and was forced to surrender at **Wadgaon**. It ended level, with the Treaty of Salbai.\n- **Second, 1803–05.** The Maratha houses fought apart. They lost at Delhi and at **Assaye**, and gave up large lands.\n- **Third, 1817–18.** The last **Peshwa, Baji Rao II**, was beaten and sent to live on a pension at Bithur, near Kanpur.\n\nAfter this the [[east-india-company]] controlled most of India. At **Koregaon Bhima** on 1 January 1818, a small Company force with many Mahar soldiers held off the Peshwa's army. [[b-r-ambedkar]] went there in 1927, and thousands of Dalits now gather every New Year's Day: see [[bhima-koregaon-2018]].\n",
    "linked_from": [
+    "bhima-koregaon-2018",
     "east-india-company",
-    "maharashtra"
+    "maharashtra",
+    "maharashtra-history",
+    "peshwas"
    ]
   },
   {
@@ -2402,6 +2540,51 @@
    ],
    "body": "**Anna Chandy** was the first woman of her state to take a law degree, in 1926. In 1931 she stood for the [[travancore]] assembly, met a hostile press, and served from 1932 to 1934. In **1937** she became India's first woman judge, and in **1959** the first woman on any High Court. She founded and edited a magazine for women's rights.\n\n**Fathima Beevi**, from Pathanamthitta went to the top court. In **1989** she became the first woman judge of the **Supreme Court**, and the first Muslim woman in the higher courts. Later she was Governor of Tamil Nadu.\n",
    "linked_from": []
+  },
+  {
+   "id": "annabhau-sathe",
+   "path": "content/people/maharashtra/annabhau-sathe.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Annabhau Sathe",
+   "type": "person",
+   "summary": "“The earth rests not on the serpent’s head, but on the hands of Dalits and workers.”",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Dalit",
+    "writer",
+    "theatre"
+   ],
+   "related": [
+    "samyukta-maharashtra",
+    "dalit-panthers",
+    "marathi"
+   ],
+   "start": 1920,
+   "end": 1969,
+   "facts": {
+    "Lived": "1920–1969",
+    "Field": "Writing, folk theatre"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Annabhau Sathe",
+     "url": "https://en.wikipedia.org/wiki/Annabhau_Sathe"
+    }
+   ],
+   "body": "He was born in a village of Sangli district to the **Matang** caste, then treated as untouchable, whose people played music for the folk theatre called **tamasha**.\n\nIn Bombay he joined the Communists, and with two friends led the **Lal Bawta**, or *Red Flag*, troupe. They used tamasha and ballads to speak for workers, and for [[samyukta-maharashtra|a Marathi state]]. Later he drew closer to the ideas of [[b-r-ambedkar]].\n\nHe wrote **35 novels**. The best known is ***Fakira*** (1959), about a man who rises against village custom and the British to save his people from hunger, and is hanged.\n\nIn **1958** he opened the first conference of Dalit literature with the words at the top of this page, here in our own translation. In 2022 a statue of him was put up in Moscow.\n",
+   "linked_from": [
+    "maharashtra",
+    "marathi",
+    "namdeo-dhasal",
+    "samyukta-maharashtra"
+   ]
   },
   {
    "id": "annamacharya",
@@ -3089,13 +3272,16 @@
    "body": "Born into the Mahar community, which was treated as 'untouchable', Ambedkar earned doctorates from Columbia and the London School of Economics. He led the Mahad satyagraha (1927) for access to public water, wrote *Annihilation of Caste* (1936), and as chairman of the **Drafting Committee** shaped the [[constitution-of-india]], including the abolition of untouchability and safeguards for Scheduled Castes and Tribes (see [[reservation]]). As India's first Law Minister he pushed for the Hindu Code Bill on women's rights.\n\nIn 1956, shortly before his death, he converted to [[buddhism]] with hundreds of thousands of followers.\n",
    "linked_from": [
     "anglo-maratha-wars",
+    "annabhau-sathe",
     "ayyankali",
     "bahujan-samaj-party",
     "bhagya-reddy-varma",
+    "bhima-koregaon-2018",
     "buddhism",
     "caste",
     "constitution-of-india",
     "dakshayani-velayudhan",
+    "dalit-panthers",
     "damodaram-sanjivayya",
     "dhammachakra-day",
     "freedom-struggle",
@@ -3103,10 +3289,15 @@
     "gurram-jashuva",
     "ilaiyaraaja",
     "iyothee-thass",
+    "jyotirao-phule",
     "k-r-narayanan",
+    "mahad-satyagraha",
     "maharashtra",
     "maharashtra-festivals",
     "mahatma-gandhi",
+    "namdeo-dhasal",
+    "satyashodhak-samaj",
+    "shahu-of-kolhapur",
     "tamil-nadu-assembly-election-2026",
     "tvk"
    ]
@@ -3165,6 +3356,47 @@
     "karnataka-politics",
     "lingayats",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "baba-amte",
+   "path": "content/people/maharashtra/baba-amte.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Baba Amte",
+   "type": "person",
+   "summary": "Once he shook with fear at the sight of a man with leprosy. He spent the rest of his life with such people.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "service",
+    "Vidarbha",
+    "leprosy"
+   ],
+   "related": [
+    "vidarbha",
+    "mahatma-gandhi"
+   ],
+   "start": 1914,
+   "end": 2008,
+   "facts": {
+    "Lived": "1914–2008",
+    "Field": "Care of people with leprosy"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Baba Amte",
+     "url": "https://en.wikipedia.org/wiki/Baba_Amte"
+    }
+   ],
+   "body": "**Murlidhar Devidas Amte** was not a man who was easily afraid. Then he came upon **Tulshiram**, in the last stage of leprosy, and was filled with terror. He decided that he must overcome it.\n\nOn **15 August 1949** he and his wife **Sadhana** began a hospital under a tree, in Chandrapur district. They called it **Anandwan**, *forest of joy*. It now has thousands of residents, schools for the blind and the deaf, and a college, and it supports itself. His family runs it.\n\nFrom 1990 he lived for seven years by the **Narmada**, with those who protested against the great dams.\n\nHe won the **Magsaysay Award** in 1985, and the **Gandhi Peace Prize** in 1999.\n",
+   "linked_from": [
+    "maharashtra"
    ]
   },
   {
@@ -3264,6 +3496,49 @@
    ]
   },
   {
+   "id": "bahinabai-chaudhari",
+   "path": "content/people/maharashtra/bahinabai-chaudhari.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Bahinabai Chaudhari",
+   "type": "person",
+   "summary": "She made songs at her work. Her son wrote them down, and no one else knew until she was dead.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "women",
+    "poetry",
+    "Khandesh",
+    "farming"
+   ],
+   "related": [
+    "marathi",
+    "maharashtra-languages"
+   ],
+   "start": 1880,
+   "end": 1951,
+   "facts": {
+    "Lived": "1880–1951",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bahinabai Chaudhari",
+     "url": "https://en.wikipedia.org/wiki/Bahinabai_Chaudhari"
+    }
+   ],
+   "body": "She was born in a village near **Jalgaon**, in Khandesh, married at 13 and widowed at 30. She made up her songs aloud, in the **ovi** metre and in the speech of her own villages.\n\nHer son **Sopandev**, later a poet himself, once read her a story from his schoolbook. By morning she had turned it into a song. He began to keep a notebook.\n\nShe died in 1951. He showed one of the songs to the writer **P. K. Atre**, who called it pure gold. They were printed in **1952**. Now schoolchildren learn them.\n\nThey are about her father's house, the farm and its tools, the harvest and the festivals.\n\nFor the language see [[maharashtra-languages]].\n",
+   "linked_from": [
+    "maharashtra",
+    "marathi"
+   ]
+  },
+  {
    "id": "bahmani-sultanate",
    "path": "content/history/dynasties-and-empires/bahmani-sultanate.md",
    "theme": "history",
@@ -3301,10 +3576,11 @@
    ],
    "body": "In 1347 officers in the Deccan threw off Muhammad bin Tughlaq's rule. One of them became the first Bahmani sultan. The capital was later moved to **Bidar**, in today's [[karnataka]].\n\nIt fought the [[vijayanagara-empire]] for generations. Its ablest minister was **Mahmud Gawan**, whose college still stands at Bidar. He was put to death in 1481, in a feud between nobles born in the Deccan and those who had come from abroad.\n\nAfter that the kingdom split into five: Bijapur, Ahmadnagar, Berar, Bidar and Golconda, the **Deccan sultanates**.\n",
    "linked_from": [
+    "ahmadnagar-sultanate",
     "alampur",
     "battle-of-talikota",
     "dakhni",
-    "maharashtra",
+    "maharashtra-history",
     "recherla-nayakas",
     "telangana-history"
    ]
@@ -3387,6 +3663,56 @@
    "linked_from": [
     "maharashtra",
     "maharashtra-festivals"
+   ]
+  },
+  {
+   "id": "bal-gangadhar-tilak",
+   "path": "content/people/maharashtra/bal-gangadhar-tilak.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Bal Gangadhar Tilak",
+   "type": "person",
+   "summary": "“Swaraj is my birthright.” He made freedom a cause of the street, and wanted no reform of the home.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "freedom",
+    "journalist",
+    "Pune"
+   ],
+   "related": [
+    "ganeshotsav",
+    "gopal-krishna-gokhale",
+    "freedom-struggle"
+   ],
+   "start": 1856,
+   "end": 1920,
+   "facts": {
+    "Lived": "1856–1920",
+    "Field": "Politics, journalism",
+    "Known as": "Lokmanya"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bal Gangadhar Tilak",
+     "url": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak"
+    },
+    {
+     "title": "Wikipedia — Gopal Ganesh Agarkar",
+     "url": "https://en.wikipedia.org/wiki/Gopal_Ganesh_Agarkar"
+    }
+   ],
+   "body": "He taught mathematics, founded schools in Pune with friends, and ran two newspapers, ***Kesari*** in Marathi and ***The Mahratta*** in English. He turned [[ganeshotsav]] into a public festival. Followers called him **Lokmanya**, *accepted by the people*.\n\n## Three trials\n- **1897:** jailed for 18 months for what he wrote at the time of the [[bombay-plague-1896|plague]]\n- **1908:** six years in **Mandalay**, in Burma, for defending two young bomb-throwers. There he wrote a book on the [[bhagavad-gita]], about doing one's duty in the world\n- **1916:** tried again and let off. His lawyer was **Muhammad Ali Jinnah**\n\nThe Congress split at Surat in 1907, between those who would ask and those who would fight. [[gopal-krishna-gokhale]] led the first, and Tilak was among the second. In 1916 he helped to found the **Home Rule League**.\n\n## The other side\nHe stood against most social reform. He opposed the first high school for girls in Pune, marriage between castes, and the law of 1891 that raised the age of consent from ten to twelve. His friend **Gopal Ganesh Agarkar**, first editor of *Kesari*, left him over such things.\n- **Admirers** remember the man who first made self-rule a popular demand, and went to jail for it\n- **Critics** say that he would have kept women and the lower castes where they were\n",
+   "linked_from": [
+    "bombay-plague-1896",
+    "ganeshotsav",
+    "gopal-krishna-gokhale",
+    "maharashtra"
    ]
   },
   {
@@ -4658,6 +4984,8 @@
    "body": "On the eve of the Kurukshetra war, Arjuna refuses to fight his own relatives. Krishna (an avatar of [[vishnu]]) answers him with a teaching on **karma yoga** (doing one's duty without attachment to results), **jnana yoga** (knowledge) and **bhakti** (devotion).\n\nThe Gita has been read in many ways: by [[adi-shankaracharya]] as a text of knowledge; by Tilak as a call to action; by [[mahatma-gandhi]] as a guide to non-violent struggle ('my mother'). It is part of book six of the Mahabharata.\n",
    "linked_from": [
     "adi-shankaracharya",
+    "bal-gangadhar-tilak",
+    "dnyaneshwar",
     "hinduism",
     "sanskrit",
     "vedanta",
@@ -4740,19 +5068,23 @@
      "url": "https://en.wikipedia.org/wiki/Bhakti_movement"
     }
    ],
-   "body": "It began with the Tamil **Alvars** (devotees of Vishnu, among them [[andal]]) and **Nayanars** (devotees of Shiva), then spread north: [[basavanna]] and the sharanas in Karnataka; the Haridasas (Purandara Dasa, Kanaka Dasa); Jnaneshwar, Tukaram and the Varkaris in Maharashtra; Kabir, Ravidas, Mirabai, Surdas and Tulsidas in the north; Chaitanya in Bengal; Shankardev in Assam. Saints wrote in people's own languages rather than Sanskrit, which helped shape modern Indian languages. Many came from lower castes or were women.\n",
+   "body": "It began with the Tamil **Alvars** (devotees of Vishnu, among them [[andal]]) and **Nayanars** (devotees of Shiva), then spread north: [[basavanna]] and the sharanas in Karnataka; the Haridasas (Purandara Dasa, Kanaka Dasa); [[dnyaneshwar]], [[namdev]], [[tukaram]] and the Varkaris in Maharashtra; Kabir, Ravidas, Mirabai, Surdas and Tulsidas in the north; Chaitanya in Bengal; Shankardev in Assam. Saints wrote in people's own languages rather than Sanskrit, which helped shape modern Indian languages. Many came from lower castes or were women.\n",
    "linked_from": [
     "akka-mahadevi",
     "andal",
     "annamacharya",
     "basavanna",
     "caste",
+    "dnyaneshwar",
+    "gadge-maharaj",
     "kanaka-dasa",
     "margazhi",
+    "namdev",
     "pallava-dynasty",
     "pandharpur-wari",
     "purandara-dasa",
     "tamil",
+    "tukaram",
     "vachana-sahitya",
     "vishnu"
    ]
@@ -4996,6 +5328,7 @@
     "maharashtra",
     "maharashtra-election-2024",
     "maharashtra-government",
+    "narendra-dabholkar",
     "nda",
     "nizamabad",
     "tamil-nadu-assembly-election-2026",
@@ -5009,7 +5342,9 @@
     "thrissur",
     "trinamool-congress",
     "tvk",
-    "venkaiah-naidu"
+    "v-d-savarkar",
+    "venkaiah-naidu",
+    "vidarbha"
    ]
   },
   {
@@ -6311,11 +6646,14 @@
     "andhra-dalits",
     "andhra-politics",
     "b-r-ambedkar",
+    "bhima-koregaon-2018",
     "caste-conflict-tamil-nadu",
     "census-2027",
+    "dalit-panthers",
     "dhammachakra-day",
     "honour-killings",
     "iyothee-thass",
+    "jyotirao-phule",
     "kanaka-dasa",
     "karamchedu-and-tsundur",
     "karnataka-caste-survey",
@@ -6324,8 +6662,10 @@
     "kerala-dalits",
     "kerala-renaissance",
     "kilvenmani-1968",
+    "mahad-satyagraha",
     "reservation",
     "rohith-vemula",
+    "satyashodhak-samaj",
     "saundatti-yellamma",
     "savitribai-phule",
     "tamil-nadu-communities",
@@ -6555,6 +6895,7 @@
     "kalyani-chalukyas",
     "karnataka",
     "karnataka-history",
+    "maharashtra-history",
     "pallava-dynasty",
     "rashtrakuta-empire",
     "western-ganga-dynasty"
@@ -6855,6 +7196,7 @@
    "body": "The [[nizams-of-hyderabad]] trusted foreigners to guard them.\n\n**The Chaush** came in the 1800s from the **Hadhramaut**, in Yemen. They are said to have been closest to the last Nizam. Many live in **Barkas**, a quarter of the city. The city owes them several Arab dishes, *mandi* among them, and by some accounts [[hyderabadi-haleem|haleem]].\n\n**The Siddis** are of African descent. They rode as cavalry guards, and their quarter is still called **AC Guards**: *African Cavalry Guards*. See [[karnataka-forest-peoples]] for other Siddis, in the south-west.\n\n## Marfa\n**Marfa** is played fast on kettledrums, steel pots and sticks, and men dance to it with swords or canes. It is heard at weddings and on Independence Day. Players say that it no longer earns them a living.\n",
    "linked_from": [
     "hyderabadi-muslims",
+    "malik-ambar",
     "telangana",
     "telangana-arts",
     "telangana-communities"
@@ -7095,7 +7437,7 @@
    "type": "person",
    "summary": "Founder of the Maratha state, who fought the Mughals and Bijapur with guerrilla tactics, forts and a navy.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "region": "",
    "states": [
     "maharashtra"
@@ -7121,12 +7463,17 @@
      "url": "https://en.wikipedia.org/wiki/Shivaji"
     }
    ],
-   "body": "Shivaji built a kingdom in the Western Ghats from forts such as Torna, Rajgad and Raigad. He used fast, light cavalry and guerrilla warfare (*ganimi kava*), escaped from Aurangzeb's court at Agra in 1666, and built one of the first Indian navies to protect the Konkan coast. Crowned in 1674, he set up a council of ministers and promoted Marathi in administration. He is a central hero in [[maharashtra]]. See [[maratha-empire]].\n",
+   "body": "Shivaji built a kingdom in the Western Ghats from forts such as Torna, Rajgad and Raigad. He used fast, light cavalry and guerrilla warfare (*ganimi kava*), escaped from Aurangzeb's court at Agra in 1666, and built one of the first Indian navies to protect the Konkan coast. Crowned in 1674, he set up a council of ministers and promoted Marathi in administration. He is a central hero in [[maharashtra]]. See [[maratha-empire]].\n\n## The crown, 1674\nBrahmins at his court would not crown him. They held that he came from village headmen, and was not a *Kshatriya*, of the warrior rank. **Gaga Bhatt**, a scholar from Varanasi, produced a family tree that linked him to the Sisodia Rajputs. Shivaji was given the sacred thread, and then the crown.\n\nPeople of all castes and religions served him, Muslims among them. Twelve of the Maratha forts became a **World Heritage Site** in 2025: see [[maharashtra-regions]]. For what came after him see [[maratha-mughal-war]].\n",
    "linked_from": [
+    "ahmadnagar-sultanate",
     "indian-navy",
     "maharashtra",
+    "maharashtra-history",
+    "malik-ambar",
     "maratha-empire",
-    "thanjavur-marathas"
+    "maratha-mughal-war",
+    "thanjavur-marathas",
+    "tukaram"
    ]
   },
   {
@@ -8073,7 +8420,7 @@
    ],
    "body": "**A. O. Hume**, a retired British official, helped to bring Indians of different provinces together. The first president was **W. C. Bonnerjee**; **Dadabhai Naoroji** and Pherozeshah Mehta were there.\n\nAt first it asked politely for a share in government. In 1907 it split, at Surat, between moderates and those who wanted more, faster. After 1920, under [[mahatma-gandhi]], it became a mass movement. See [[freedom-struggle]] and [[indian-national-congress]].\n",
    "linked_from": [
-    "maharashtra"
+    "dadabhai-naoroji"
    ]
   },
   {
@@ -8575,6 +8922,90 @@
    ]
   },
   {
+   "id": "dadabhai-naoroji",
+   "path": "content/people/maharashtra/dadabhai-naoroji.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Dadabhai Naoroji",
+   "type": "person",
+   "summary": "He did the sums on British rule, and read them out in the British Parliament.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "freedom",
+    "Parsi",
+    "economics"
+   ],
+   "related": [
+    "congress-founded",
+    "gopal-krishna-gokhale",
+    "freedom-struggle"
+   ],
+   "start": 1825,
+   "end": 1917,
+   "facts": {
+    "Lived": "1825–1917",
+    "Field": "Politics, economics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dadabhai Naoroji",
+     "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji"
+    }
+   ],
+   "body": "He came from a **Parsi** family of Gujarat and studied at Elphinstone College in Bombay. In 1855 he became the first Indian professor there, in mathematics.\n\nHe spent much of his life in England. In **1892** he was elected to the **House of Commons** for Finsbury Central, in London.\n\n## The drain\nHe argued that each year a part of India's wealth went to Britain and never came back. It was called the **drain theory**. His book on it, *Poverty and Un-British Rule in India*, came out in **1901**. Nationalists built on it.\n\nHe helped to found the [[congress-founded|Congress]] in 1885, and was its president three times.\n",
+   "linked_from": [
+    "maharashtra"
+   ]
+  },
+  {
+   "id": "dadasaheb-phalke",
+   "path": "content/people/maharashtra/dadasaheb-phalke.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Dadasaheb Phalke",
+   "type": "person",
+   "summary": "He saw a film about Jesus one Easter, and wanted to see Krishna move. So he made India’s first feature film.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "cinema",
+    "Nashik",
+    "Mumbai"
+   ],
+   "related": [
+    "telugu-cinema",
+    "tamil-cinema"
+   ],
+   "start": 1870,
+   "end": 1944,
+   "facts": {
+    "Lived": "1870–1944",
+    "Field": "Film"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dadasaheb Phalke",
+     "url": "https://en.wikipedia.org/wiki/Dadasaheb_Phalke"
+    }
+   ],
+   "body": "He was the son of a priest and had tried many trades. He pledged his insurance policies to raise money.\n\n***Raja Harishchandra***, about a king who would not tell a lie, opened in Bombay on **3 May 1913**. No woman would act in it, so men played the women.\n\nIt was a success. He moved to **Nashik**, and made 94 long films and 27 short ones by 1937. Most were stories of the gods.\n\nThe highest award in Indian film has his name, and has been given since 1969.\n\nCompare [[telugu-cinema]] and [[tamil-cinema]].\n",
+   "linked_from": [
+    "lata-mangeshkar",
+    "maharashtra"
+   ]
+  },
+  {
    "id": "dadra-and-nagar-haveli-and-daman-and-diu",
    "path": "content/land-and-people/union-territories/dadra-and-nagar-haveli-and-daman-and-diu.md",
    "theme": "land-and-people",
@@ -8781,6 +9212,7 @@
     "hyderabad",
     "hyderabadi-muslims",
     "mah-laqa-bai",
+    "maharashtra-languages",
     "makhdoom-mohiuddin",
     "muhammad-quli-qutb-shah",
     "telangana",
@@ -8828,6 +9260,55 @@
    "linked_from": [
     "durgabai-deshmukh",
     "kerala-dalits"
+   ]
+  },
+  {
+   "id": "dalit-panthers",
+   "path": "content/history/movements/maharashtra/dalit-panthers.md",
+   "theme": "history",
+   "folder": "movements/maharashtra",
+   "title": "Dalit Panthers",
+   "type": "movement",
+   "summary": "Young poets from the slums of Bombay read about the Black Panthers, and took the name.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Dalit",
+    "poetry",
+    "Mumbai"
+   ],
+   "related": [
+    "namdeo-dhasal",
+    "b-r-ambedkar",
+    "caste"
+   ],
+   "start": 1972,
+   "end": 1988,
+   "facts": {
+    "Period": "1972 to 1988",
+    "Leaders": "J. V. Pawar, [[namdeo-dhasal]], Raja Dhale"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dalit Panthers",
+     "url": "https://en.wikipedia.org/wiki/Dalit_Panthers"
+    },
+    {
+     "title": "Wikipedia — Namdeo Dhasal",
+     "url": "https://en.wikipedia.org/wiki/Namdeo_Dhasal"
+    }
+   ],
+   "body": "By 1972 [[b-r-ambedkar|Ambedkar's]] party had split into groups, and young Dalits were losing patience. Three writers, all Mahars, founded the **Dalit Panthers**. The model was the Black Panther movement of the United States.\n\nThey called the 25th Independence Day a **Black Independence Day**.\n\nIn January 1974 a meeting of theirs in **Worli**, in Bombay, was stoned, and fighting followed. A member, **Bhagwat Jadhav**, was killed.\n\nThey quarrelled over whether to follow Ambedkar and the Buddha, or Marx as well. By **1988** it was over.\n\nTwo things lasted. The word **Dalit** came into use all over India. And a new literature of anger changed Marathi writing.\n",
+   "linked_from": [
+    "annabhau-sathe",
+    "maharashtra",
+    "maharashtra-history",
+    "namdeo-dhasal"
    ]
   },
   {
@@ -9289,6 +9770,53 @@
    ]
   },
   {
+   "id": "deccan-riots-1875",
+   "path": "content/history/events/maharashtra/deccan-riots-1875.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "Deccan riots of 1875",
+   "type": "event",
+   "summary": "The farmers did not want blood. They wanted the papers.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "farmers",
+    "debt",
+    "colonial"
+   ],
+   "related": [
+    "great-famine-1876",
+    "rise-of-bombay"
+   ],
+   "start": 1875,
+   "end": null,
+   "facts": {
+    "Date": "May and June 1875",
+    "Where": "Pune and Ahmadnagar districts"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Deccan Riots",
+     "url": "https://en.wikipedia.org/wiki/Deccan_Riots"
+    },
+    {
+     "title": "Wikipedia — Vasudev Balwant Phadke",
+     "url": "https://en.wikipedia.org/wiki/Vasudev_Balwant_Phadke"
+    }
+   ],
+   "body": "In 1861 war in America stopped its cotton. British mills turned to India, the price shot up, and lenders pressed credit on the farmers of the Deccan. When the war ended the price fell. The debt and the land tax did not.\n\nA law of 1859 said that a bond lasted only three years. Lenders got round it by making people sign a new one each time. Many signed what they could not read.\n\nIn May **1875** farmers began to go to the lenders' houses. They took the bonds and deeds and **burnt them in the open**.\n\nThe government set up a commission, which reported in 1878.\n\n## The man who tried to start a war\n**Vasudev Balwant Phadke**, moved by the distress of the villages, gathered a band and rose against the British in 1879. He died in 1883. Some call him the first of the revolutionaries.\n\nSee [[great-famine-1876]], which came the next year.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-history",
+    "rise-of-bombay"
+   ]
+  },
+  {
    "id": "2026-12",
    "path": "content/current-affairs/2026-12.md",
    "theme": "current-affairs",
@@ -9453,6 +9981,7 @@
     "hindustani-music",
     "islam-in-india",
     "kakatiya-dynasty",
+    "maharashtra-history",
     "mahmud-of-ghazni",
     "mongol-invasions",
     "pandya-dynasty",
@@ -9591,8 +10120,10 @@
    ],
    "body": "On **14 October 1956** [[b-r-ambedkar]] became a Buddhist at Nagpur. About **3.8 lakh** of his followers did so with him, and over two lakh more the next day. Most were **Mahars**, whom other Hindus had treated as untouchable. He died less than two months later.\n\nHe chose the day on which, by tradition, the emperor [[ashoka]] gave up war for the Buddha's path.\n\nThe place is now **Deekshabhoomi**, with a stupa that was opened in 2001. People come from all over India with blue flags. Some become Buddhists there themselves: over 67,000 in 2019.\n\nIn **October 2026** the day was kept for the 70th time, and lakhs came.\n\nSee [[buddhism]] and [[caste]].\n",
    "linked_from": [
+    "mahad-satyagraha",
     "maharashtra",
-    "maharashtra-festivals"
+    "maharashtra-festivals",
+    "vidarbha"
    ]
   },
   {
@@ -9694,6 +10225,49 @@
    ]
   },
   {
+   "id": "d-k-karve",
+   "path": "content/people/maharashtra/d-k-karve.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Dhondo Keshav Karve",
+   "type": "person",
+   "summary": "He married a widow, and taught others. He lived to be 104, and saw a university for women.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "women",
+    "education",
+    "Bharat Ratna"
+   ],
+   "related": [
+    "pandita-ramabai",
+    "savitribai-phule"
+   ],
+   "start": 1858,
+   "end": 1962,
+   "facts": {
+    "Lived": "1858–1962",
+    "Field": "Education of women",
+    "Known as": "Maharshi Karve"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dhondo Keshav Karve",
+     "url": "https://en.wikipedia.org/wiki/Dhondo_Keshav_Karve"
+    }
+   ],
+   "body": "When he was a widower himself he married a **widow**, which custom did not allow. He set up a society to help others to do the same.\n\nIn **1896** he opened a home for widows at **Hingne**, outside Pune. His sister-in-law **Parvatibai Athavale**, a widow of 20, was the first student.\n\nIn **1916** he founded the first **university for women** in India, now called **SNDT**.\n\nIn **1958**, the year that he was 100, he was given the **Bharat Ratna**.\n",
+   "linked_from": [
+    "maharashtra",
+    "pandita-ramabai"
+   ]
+  },
+  {
    "id": "diwali",
    "path": "content/traditions/festivals/diwali.md",
    "theme": "traditions",
@@ -9735,6 +10309,55 @@
     "maharashtra-festivals",
     "sivakasi-fireworks",
     "tamil-nadu-festivals"
+   ]
+  },
+  {
+   "id": "dnyaneshwar",
+   "path": "content/people/maharashtra/dnyaneshwar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Dnyaneshwar",
+   "type": "person",
+   "summary": "An outcast’s son who put the Gita into Marathi at fifteen, and was gone at twenty-one.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "saint",
+    "Varkari",
+    "poetry"
+   ],
+   "related": [
+    "marathi",
+    "tukaram",
+    "namdev",
+    "bhakti-movement"
+   ],
+   "start": 1275,
+   "end": 1296,
+   "facts": {
+    "Lived": "1275–1296, by tradition",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dnyaneshwar",
+     "url": "https://en.wikipedia.org/wiki/Dnyaneshwar"
+    }
+   ],
+   "body": "His father had left home to be a monk, and then came back to his wife. For this the Brahmins of Alandi threw the family out. No one would sell them food or speak to them. There were four children, **Nivruttinath**, **Dnyaneshwar**, **Sopan** and **Muktabai**, and all are honoured as saints.\n\nIn **1290** he finished the **Dnyaneshwari**. It explains the [[bhagavad-gita]] verse by verse, in [[marathi]], for people who had no Sanskrit. He used the **ovi**, a metre from the songs that women sang at home.\n\nMany wonders are told of him. He made a buffalo recite the Vedas. He humbled a proud holy man, **Changdev**, by riding to meet him on a wall.\n\nIn **1296**, at Alandi, he went down into a chamber, sat in meditation, and had it closed. Every year his sandals are carried from there: see [[pandharpur-wari]].\n",
+   "linked_from": [
+    "bhakti-movement",
+    "maharashtra",
+    "marathi",
+    "namdev",
+    "pandharpur-wari",
+    "tukaram",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -10171,8 +10794,10 @@
     "anglo-maratha-wars",
     "battle-of-buxar",
     "bengal-famine-1770",
+    "bhima-koregaon-2018",
     "permanent-settlement",
     "portuguese-india",
+    "rise-of-bombay",
     "santhal-hool",
     "sikh-empire",
     "third-battle-of-panipat"
@@ -10761,7 +11386,7 @@
    ],
    "body": "In 1853 three engines, named **Sahib, Sindh and Sultan**, pulled 400 people from Bombay to Thane.\n\nEnglish companies built the lines. They were built mainly to serve imperial trade and control: see [[british-raj]]. They ended by tying the country together.\n",
    "linked_from": [
-    "maharashtra"
+    "rise-of-bombay"
    ]
   },
   {
@@ -11001,6 +11626,48 @@
    ]
   },
   {
+   "id": "gadge-maharaj",
+   "path": "content/people/maharashtra/gadge-maharaj.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Gadge Maharaj",
+   "type": "person",
+   "summary": "A saint with a broom. He swept the village first, and preached afterwards.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "saint",
+    "cleanliness",
+    "Vidarbha"
+   ],
+   "related": [
+    "bhakti-movement",
+    "maharashtra-history"
+   ],
+   "start": 1876,
+   "end": 1956,
+   "facts": {
+    "Lived": "1876–1956",
+    "Field": "Social reform"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gadge Maharaj",
+     "url": "https://en.wikipedia.org/wiki/Gadge_Maharaj"
+    }
+   ],
+   "body": "He was born to a family of **washermen** in Amravati district. He wandered from village to village with a food pan upside down on his head, and a **broom**. On arriving he began at once to clean the lanes and drains. People could greet him when he had finished.\n\nHe preached against drink, against killing animals for the gods, and in favour of schooling for every caste. What he was given he spent on **schools, hospitals and rest-houses**.\n\nSince 2000 the state has run a prize for clean villages in his name.\n",
+   "linked_from": [
+    "maharashtra",
+    "narendra-dabholkar"
+   ]
+  },
+  {
    "id": "telangana-handlooms",
    "path": "content/traditions/textiles-and-clothing/telangana/telangana-handlooms.md",
    "theme": "traditions",
@@ -11200,8 +11867,9 @@
      "url": "https://thenews21.com/mumbai-ganeshotsav-2026-bmc-idol-immersion-artificial-ponds"
     }
    ],
-   "body": "A clay Ganesha is brought home with drums. He is a guest, fed with [[ukadiche-modak]]. At the end, which for the public images is the tenth or eleventh day, he is carried to water and let go. It is said that he goes home to his parents.\n\n## Out into the street\nFamilies had kept it for long. In **1892–93**, in **Pune**, **Bhausaheb Rangari** put up a Ganesha for everyone. **Bal Gangadhar Tilak** praised it in his newspaper and made it a movement.\n\nHis reasons are told in more than one way.\n- The British limited political meetings. A religious one could draw people of all castes together and carry speeches and songs\n- In 1893 Hindus and Muslims had fought in Bombay. Tilak felt that the government had been unfair to Hindus, and wanted them better organised. Historians point out that the processions could sharpen that divide\n\nSee [[freedom-struggle]].\n\n## The King of Lalbaug\nIn 1932 the fishers and traders of a Mumbai market lost their place, and made a vow to Ganesha. They got a new plot, and in **1934** put up the first **Lalbaugcha Raja**. People now queue for hours before him, sure that he grants wishes.\n\n## Now\nIn **July 2025** the state made it the official **State Festival**.\n\nIdols of **plaster of Paris** are blamed for fouling the water. Under orders from the High Court, in 2026 idols below six feet had to go into **artificial ponds**. Taller ones may still go to the sea. Mumbai prepared 348 places. The case is not over.\n",
+   "body": "A clay Ganesha is brought home with drums. He is a guest, fed with [[ukadiche-modak]]. At the end, which for the public images is the tenth or eleventh day, he is carried to water and let go. It is said that he goes home to his parents.\n\n## Out into the street\nFamilies had kept it for long. In **1892–93**, in **Pune**, **Bhausaheb Rangari** put up a Ganesha for everyone. [[bal-gangadhar-tilak]] praised it in his newspaper and made it a movement.\n\nHis reasons are told in more than one way.\n- The British limited political meetings. A religious one could draw people of all castes together and carry speeches and songs\n- In 1893 Hindus and Muslims had fought in Bombay. Tilak felt that the government had been unfair to Hindus, and wanted them better organised. Historians point out that the processions could sharpen that divide\n\nSee [[freedom-struggle]].\n\n## The King of Lalbaug\nIn 1932 the fishers and traders of a Mumbai market lost their place, and made a vow to Ganesha. They got a new plot, and in **1934** put up the first **Lalbaugcha Raja**. People now queue for hours before him, sure that he grants wishes.\n\n## Now\nIn **July 2025** the state made it the official **State Festival**.\n\nIdols of **plaster of Paris** are blamed for fouling the water. Under orders from the High Court, in 2026 idols below six feet had to go into **artificial ponds**. Taller ones may still go to the sea. Mumbai prepared 348 places. The case is not over.\n",
    "linked_from": [
+    "bal-gangadhar-tilak",
     "ganesha",
     "maharashtra",
     "maharashtra-clothing",
@@ -11612,6 +12280,7 @@
     "komaram-bheem",
     "koyas",
     "maharashtra",
+    "maharashtra-languages",
     "telangana",
     "telangana-languages"
    ]
@@ -11681,6 +12350,54 @@
     "podu-land",
     "telangana",
     "telangana-communities"
+   ]
+  },
+  {
+   "id": "gopal-krishna-gokhale",
+   "path": "content/people/maharashtra/gopal-krishna-gokhale.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Gopal Krishna Gokhale",
+   "type": "person",
+   "summary": "The moderate. Gandhi called him his teacher.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "freedom",
+    "moderate",
+    "Pune"
+   ],
+   "related": [
+    "mahatma-gandhi",
+    "bal-gangadhar-tilak",
+    "indian-national-congress"
+   ],
+   "start": 1866,
+   "end": 1915,
+   "facts": {
+    "Lived": "1866–1915",
+    "Field": "Politics, education"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gopal Krishna Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale"
+    },
+    {
+     "title": "Wikipedia — Mahadev Govind Ranade",
+     "url": "https://en.wikipedia.org/wiki/Mahadev_Govind_Ranade"
+    }
+   ],
+   "body": "He came from a poor Brahmin family of the Konkan, and taught at a college in Pune. His own guide was the judge **Mahadev Govind Ranade**, who worked against child marriage and for the remarriage of widows, and believed that a society must grow slowly.\n\nGokhale believed in argument, law and schooling. In the council of the Viceroy his speeches on the budget were known for their figures. He led the **moderates** of the [[indian-national-congress|Congress]], against [[bal-gangadhar-tilak]].\n\nIn 1905 he founded the **Servants of India Society**, to train people to give their lives to public work.\n\nHe worked to end the sending of bonded labour abroad. In **1912** he went to South Africa at the wish of [[mahatma-gandhi]], and guided him when he came home.\n",
+   "linked_from": [
+    "bal-gangadhar-tilak",
+    "dadabhai-naoroji",
+    "maharashtra"
    ]
   },
   {
@@ -12076,7 +12793,8 @@
    "linked_from": [
     "2026-12",
     "maharashtra",
-    "maharashtra-election-2024"
+    "maharashtra-election-2024",
+    "marathi"
    ]
   },
   {
@@ -12376,7 +13094,9 @@
    ],
    "body": "The rains failed across the south and west, then further north. Nearly 59 million people were hit.\n\nThe government of **Lord Lytton** would not interfere with trade, and a record amount of wheat was exported to England during the famine. Its officer, **Sir Richard Temple**, cut the food given to those on relief work. A doctor in Madras, W. R. Cornish, protested that it was too little to live on.\n\nEstimates of the dead run from **5.6 to 9.6 million**. Out of it came a commission, and rules for relief: the Famine Codes.\n",
    "linked_from": [
-    "bengal-famine-1943"
+    "bengal-famine-1943",
+    "deccan-riots-1875",
+    "pandita-ramabai"
    ]
   },
   {
@@ -12565,6 +13285,7 @@
     "operation-flood",
     "roman-trade",
     "salt-march",
+    "samyukta-maharashtra",
     "sardar-vallabhbhai-patel"
    ]
   },
@@ -13526,10 +14247,11 @@
      "url": "https://en.wikipedia.org/wiki/Himroo"
     }
    ],
-   "body": "In the 1300s Muhammad bin Tughlaq, sultan of [[delhi-sultanate|Delhi]], moved his capital to **Daulatabad**. By tradition weavers came with him, and stayed when the court went back.\n\nThey knew how to make **kinkhab**, silk worked with gold, which only kings could buy. *Himroo*, from a Persian word for *similar*, was the same pattern in silk and cotton. Some historians think that it owes more to local weavers than to Persia.\n\nThe [[nizams-of-hyderabad]] ruled Aurangabad, and it was they who kept the looms busy with coats, caps and shawls. The last of them, [[mir-osman-ali-khan]], wore himroo himself.\n\nAbout **150 families** knew the craft in the 1940s, and about **30** soon after. Two people work at one loom. One family, the **Qureshis**, says that it is the last to do it all by hand. Others use machines that read the pattern from cards. The district has begun to teach women to weave shawls.\n",
+   "body": "In the 1300s Muhammad bin Tughlaq, sultan of [[delhi-sultanate|Delhi]], moved his capital to **Daulatabad**, the old [[yadavas-of-devagiri|Devagiri]]. By tradition weavers came with him, and stayed when the court went back.\n\nThey knew how to make **kinkhab**, silk worked with gold, which only kings could buy. *Himroo*, from a Persian word for *similar*, was the same pattern in silk and cotton. Some historians think that it owes more to local weavers than to Persia.\n\nThe [[nizams-of-hyderabad]] ruled Aurangabad, and it was they who kept the looms busy with coats, caps and shawls. The last of them, [[mir-osman-ali-khan]], wore himroo himself.\n\nAbout **150 families** knew the craft in the 1940s, and about **30** soon after. Two people work at one loom. One family, the **Qureshis**, says that it is the last to do it all by hand. Others use machines that read the pattern from cards. The district has begun to teach women to weave shawls.\n",
    "linked_from": [
     "maharashtra",
-    "maharashtra-clothing"
+    "maharashtra-clothing",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -13577,6 +14299,7 @@
     "anti-hindi-agitations",
     "dmk",
     "eighth-schedule-languages",
+    "marathi",
     "tamil",
     "tvk"
    ]
@@ -13964,6 +14687,61 @@
    ]
   },
   {
+   "id": "rise-of-bombay",
+   "path": "content/history/events/maharashtra/rise-of-bombay.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "How seven islands became Bombay",
+   "type": "event",
+   "summary": "A wedding gift, rented out for ten pounds a year, filled in from the sea and built on cotton.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Mumbai",
+    "colonial",
+    "trade"
+   ],
+   "related": [
+    "bombay-plague-1896",
+    "bombay-textile-strike-1982",
+    "first-railway"
+   ],
+   "start": 1534,
+   "end": 1900,
+   "facts": {
+    "Date": "1534 to about 1900",
+    "Where": "Mumbai"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — History of Mumbai",
+     "url": "https://en.wikipedia.org/wiki/History_of_Mumbai"
+    },
+    {
+     "title": "Wikipedia — Seven Islands of Bombay",
+     "url": "https://en.wikipedia.org/wiki/Seven_Islands_of_Bombay"
+    },
+    {
+     "title": "Wikipedia — Great Bombay textile strike",
+     "url": "https://en.wikipedia.org/wiki/Great_Bombay_textile_strike"
+    }
+   ],
+   "body": "**Koli** fishers lived here long before any city. Buddhist monks cut caves at Kanheri.\n\n- **1534:** the sultan of Gujarat gives the islands to the **Portuguese**\n- **1661:** they are part of the dowry of **Catherine of Portugal** when she marries Charles II of England\n- **1668:** the king leases them to the [[east-india-company]] for **£10 a year**\n\nThe Company wanted traders, and promised them good terms. **Parsis**, Gujarati Hindus and Jains, Bohras, Jews and Goans came. In the first years of English rule the number of people rose from about 10,000 to 60,000.\n\n## Land out of water\nThere were seven islands, with tide and marsh between them. From 1782 the governor **William Hornby** had a great causeway built to join them. Long work to fill in the rest went on after him.\n\n## Railway and mills\nIn **1853** [[first-railway|India's first passenger train]] ran from Bombay to Thane. In **1854** a Parsi, **Cowasji Davar**, founded its first cotton mill. When war in America cut off cotton in 1861, Britain bought India's instead. The price in the villages was paid later: see [[deccan-riots-1875]].\n\nWorkers filled the mill quarter called **Girangaon**, *village of mills*. They gave the city its Marathi working class, its [[vada-pav]], and its strikes.\n\nThen came [[bombay-plague-1896|the plague]].\n",
+   "linked_from": [
+    "bombay-plague-1896",
+    "bombay-textile-strike-1982",
+    "deccan-riots-1875",
+    "maharashtra",
+    "maharashtra-history",
+    "naval-mutiny-1946"
+   ]
+  },
+  {
    "id": "telangana-statehood",
    "path": "content/history/movements/telangana/telangana-statehood.md",
    "theme": "history",
@@ -14030,7 +14808,8 @@
     "telangana-arts",
     "telangana-history",
     "telangana-regions",
-    "telangana-telugu"
+    "telangana-telugu",
+    "vidarbha"
    ]
   },
   {
@@ -14132,7 +14911,8 @@
     "karnataka",
     "karnataka-history",
     "vijayanagara-empire",
-    "western-ganga-dynasty"
+    "western-ganga-dynasty",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -15231,6 +16011,7 @@
     "dmk",
     "freedom-struggle",
     "general-election-2024",
+    "gopal-krishna-gokhale",
     "india-bloc",
     "jawaharlal-nehru",
     "k-kamaraj",
@@ -15246,11 +16027,14 @@
     "maharashtra-government",
     "mahatma-gandhi",
     "marri-chenna-reddy",
+    "naval-mutiny-1946",
     "p-v-narasimha-rao",
+    "pandita-ramabai",
     "ramagundam",
     "rohith-vemula",
     "sardar-vallabhbhai-patel",
     "sarojini-naidu",
+    "satyashodhak-samaj",
     "seethakka",
     "siddaramaiah",
     "tamil-nadu-assembly-election-2026",
@@ -16449,6 +17233,56 @@
     "maharashtra-food",
     "ragi-mudde",
     "vijayapura"
+   ]
+  },
+  {
+   "id": "jyotirao-phule",
+   "path": "content/people/maharashtra/jyotirao-phule.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Jyotirao Phule",
+   "type": "person",
+   "summary": "Insulted at a friend’s wedding, he spent his life asking who had made the rules.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "reformer",
+    "caste",
+    "education"
+   ],
+   "related": [
+    "savitribai-phule",
+    "satyashodhak-samaj",
+    "caste"
+   ],
+   "start": 1827,
+   "end": 1890,
+   "facts": {
+    "Lived": "1827–1890",
+    "Field": "Social reform, writing",
+    "Known as": "Mahatma Phule"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Jyotirao Phule",
+     "url": "https://en.wikipedia.org/wiki/Jyotirao_Phule"
+    },
+    {
+     "title": "Wikipedia — Satyashodhak Samaj",
+     "url": "https://en.wikipedia.org/wiki/Satyashodhak_Samaj"
+    }
+   ],
+   "body": "His caste, the **Malis**, grew fruit and flowers. *Phule* comes from the word for flower. His father took him out of school, and a man of the same caste, who saw how clever he was, had him sent back.\n\nIn **1848** he walked in the wedding procession of a Brahmin friend. The family scolded him: a man of his caste should know his place. That year he also read **Thomas Paine** on the rights of man, and saw a mission school for girls.\n\n## What he did\n- **1848:** opens a school for girls in Pune, with his wife [[savitribai-phule]]. When they needed shelter, **Usman Sheikh** and his sister **Fatima** took them in\n- **1863:** opens a home where widows can give birth in safety, so that the babies are not killed\n- **1873:** writes ***Gulamgiri***, *Slavery*, and dedicates it to the Americans who fought to free slaves\n- **1873:** founds the [[satyashodhak-samaj]]\n- **1888:** is given the title **Mahatma**, great soul\n\nHe thanked the British and the missionaries for telling the lower castes that they had rights.\n\n[[b-r-ambedkar]] and [[shahu-of-kolhapur]] followed where he had led.\n",
+   "linked_from": [
+    "maharashtra",
+    "narendra-dabholkar",
+    "satyashodhak-samaj",
+    "savitribai-phule"
    ]
   },
   {
@@ -20836,10 +21670,11 @@
      "url": "https://www.business-standard.com/industry/news/prada-lidcom-lidkar-kolhapuri-collaboration-125121100894_1.html"
     }
    ],
-   "body": "A flat sandal of braided leather, with a loop for the big toe. The leather is tanned with plants. Light ones for the house weigh 100 grams. A farmer's pair can weigh three kilos.\n\n**Shahu**, the ruler of Kolhapur, helped the trade, and 29 tanneries opened in his time. Most are of buffalo hide, and sewn without a nail. Makers now face short supplies of leather, laws against killing cows, rules on tanneries, and cheap copies.\n\n## Milan, June 2025\n**Prada** showed sandals very like these, and called them *leather sandals*. Makers and politicians in two states protested. Prada then said that India had been its inspiration. The High Court in Mumbai turned down a petition, because only the two state leather boards that own the name may sue.\n\nIn December 2025 Prada signed an agreement with those boards, and in **April 2026** it put on sale a small collection made in India, with a plan to train 180 makers over three years.\n\n- **Those in favour** say that the makers have been named at last\n- **Critics** say that credit is not income. An official said that the first agreement had no share of the profit, and that a second was being planned\n",
+   "body": "A flat sandal of braided leather, with a loop for the big toe. The leather is tanned with plants. Light ones for the house weigh 100 grams. A farmer's pair can weigh three kilos.\n\n[[shahu-of-kolhapur|Shahu]], the ruler of Kolhapur, helped the trade, and 29 tanneries opened in his time. Most are of buffalo hide, and sewn without a nail. Makers now face short supplies of leather, laws against killing cows, rules on tanneries, and cheap copies.\n\n## Milan, June 2025\n**Prada** showed sandals very like these, and called them *leather sandals*. Makers and politicians in two states protested. Prada then said that India had been its inspiration. The High Court in Mumbai turned down a petition, because only the two state leather boards that own the name may sue.\n\nIn December 2025 Prada signed an agreement with those boards, and in **April 2026** it put on sale a small collection made in India, with a plan to train 180 makers over three years.\n\n- **Those in favour** say that the makers have been named at last\n- **Critics** say that credit is not income. An official said that the first agreement had no share of the profit, and that a second was being planned\n",
    "linked_from": [
     "maharashtra",
-    "maharashtra-clothing"
+    "maharashtra-clothing",
+    "shahu-of-kolhapur"
    ]
   },
   {
@@ -21205,6 +22040,72 @@
     "kerala",
     "kerala-arts",
     "vadakkunnathan-temple"
+   ]
+  },
+  {
+   "id": "bhima-koregaon-2018",
+   "path": "content/history/events/maharashtra/bhima-koregaon-2018.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "Koregaon Bhima, 2018",
+   "type": "event",
+   "summary": "One battle, two memories. On its 200th anniversary they met on the road.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "caste",
+    "Dalit",
+    "Pune"
+   ],
+   "related": [
+    "anglo-maratha-wars",
+    "peshwas",
+    "caste",
+    "b-r-ambedkar"
+   ],
+   "start": 2018,
+   "end": null,
+   "facts": {
+    "Date": "1 January 2018",
+    "Where": "Koregaon Bhima, near Pune"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Battle of Koregaon",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+    },
+    {
+     "title": "Wikipedia — 2018 Bhima Koregaon violence",
+     "url": "https://en.wikipedia.org/wiki/Bhima_Koregaon_violence"
+    },
+    {
+     "title": "Urban Acres — The inquiry’s 24th extension (late 2026)",
+     "url": "https://urbanacres.in/koregaon-bhima-commission-gets-24th-extension-report-delayed-again/"
+    },
+    {
+     "title": "The Quint — Bail for Surendra Gadling (May 2026)",
+     "url": "https://www.thequint.com/news/breaking-news/bombay-high-court-bail-surendra-gadling-eight-years"
+    },
+    {
+     "title": "LiveLaw — Bail for two more (January 2026)",
+     "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-bail-ramesh-gaichor-sagar-gorkhe-elgar-parishad-bhima-koregaon-case-520465"
+    },
+    {
+     "title": "The Reader — No trial yet",
+     "url": "https://thereader.ai/news/politics/elgaar-parishad-case-nine-years-later-14-of-16-accused-out-on-bail-trial-yet-to-begin-6b36f38dc9431ca119adbba0"
+    }
+   ],
+   "body": "## The battle\nOn **1 January 1818** about 800 soldiers of the [[east-india-company]] held off a much larger army of the [[peshwas|Peshwa]] for nearly twelve hours. Many were **Mahars**. The British put up a pillar with the names of the dead: 22 Mahars, and also Marathas, Rajputs, Muslims and Jews.\n\nIn 1927 [[b-r-ambedkar]] came to the pillar. Since then Dalits have gathered there each New Year's Day.\n- **To them** it is the day when Mahars beat a rule that had crushed them\n- **Others** say that it was not a war over caste. More than half of the Company's dead were not Mahars\n\n## 2018\nFor the 200th year lakhs came. There had been a quarrel in a nearby village over who gave [[maratha-mughal-war|Sambhaji]] his last rites. A crowd threw stones. **A man of 28 was killed**, and others were hurt. Strikes followed across the state.\n\n## Two lines of inquiry\n**Who began it?** The first complaint named two Hindu leaders, Milind Ekbote and Sambhaji Bhide. Ekbote was arrested in March 2018. A state commission has been asked to find out. It has heard 58 witnesses, and late in 2026 its time was extended for the **24th time**, to 31 March 2027.\n\n**Elgar Parishad.** The police said that a meeting in Pune the day before had stirred people up, and that Maoists were behind it. Sixteen writers, lawyers and teachers were arrested. Some have asked the court to drop the charges. One, the priest **Stan Swamy**, died in custody in 2021. By May 2026 courts had given bail in this case to all the others, one of whom is still held in another case. **The trial has not begun.**\n",
+   "linked_from": [
+    "anglo-maratha-wars",
+    "maharashtra",
+    "maharashtra-history",
+    "peshwas"
    ]
   },
   {
@@ -21778,6 +22679,50 @@
    ]
   },
   {
+   "id": "kusumagraj",
+   "path": "content/people/maharashtra/kusumagraj.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Kusumagraj",
+   "type": "person",
+   "summary": "Marathi Language Day is his birthday.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "poet",
+    "theatre",
+    "Jnanpith"
+   ],
+   "related": [
+    "marathi",
+    "vijay-tendulkar"
+   ],
+   "start": 1912,
+   "end": 1999,
+   "facts": {
+    "Lived": "1912–1999",
+    "Field": "Poetry, drama"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kusumagraj",
+     "url": "https://en.wikipedia.org/wiki/Kusumagraj"
+    }
+   ],
+   "body": "His real name was **Vishnu Vaman Shirwadkar**, and he grew up in and around Nashik. His poems in ***Vishakha*** (1942) stirred young people in the freedom movement.\n\nHis play ***Natsamrat***, *King of Actors*, was first staged in 1970. It tells of an old actor who gives everything to his children and is left with nothing, as in *King Lear*.\n\nHe won the **Jnanpith Award** in 1987.\n\n**27 February**, when he was born, is kept as the day of the [[marathi]] language.\n",
+   "linked_from": [
+    "lata-mangeshkar",
+    "maharashtra",
+    "marathi",
+    "vijay-tendulkar"
+   ]
+  },
+  {
    "id": "kuvempu",
    "path": "content/people/kuvempu.md",
    "theme": "people",
@@ -22172,6 +23117,110 @@
    ]
   },
   {
+   "id": "maharashtra-languages",
+   "path": "content/land-and-people/languages/maharashtra/maharashtra-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/maharashtra",
+   "title": "Languages of Maharashtra",
+   "type": "region",
+   "summary": "Seven in ten speak Marathi. In one district it is not even the largest language.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview",
+    "languages"
+   ],
+   "related": [
+    "marathi",
+    "gondi",
+    "dakhni",
+    "maharashtra-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Official": "[[marathi]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Demographics of Maharashtra",
+     "url": "https://en.wikipedia.org/wiki/Demographics_of_Maharashtra"
+    },
+    {
+     "title": "Wikipedia — Korku language",
+     "url": "https://en.wikipedia.org/wiki/Korku_language"
+    },
+    {
+     "title": "Wikipedia — Khandeshi language",
+     "url": "https://en.wikipedia.org/wiki/Ahirani_language"
+    },
+    {
+     "title": "Wikipedia — Varhadi dialect",
+     "url": "https://en.wikipedia.org/wiki/Varhadi_dialect"
+    },
+    {
+     "title": "Wikipedia — Katkari people",
+     "url": "https://en.wikipedia.org/wiki/Katkari_people"
+    }
+   ],
+   "body": "About **69%** have [[marathi]] as their first language. Hindi and Urdu together come to nearly 20%.\n\n| Language | Where and who |\n|---|---|\n| **Marathi** | Almost everywhere |\n| **Dakhni Urdu** | Muslims of the plateau and Marathwada: see [[dakhni]] |\n| **Bhili** | The Bhils of the north-west. In **Nandurbar** 45% speak it, more than any other language |\n| **Khandeshi**, or **Ahirani** | Jalgaon, Dhule and Nandurbar. Some count it as Marathi, others as a language of its own |\n| [[gondi]] | The Gonds of the eastern forests |\n| **Korku** | The Korkus, in the hills of the north |\n\n## The odd one out\n**Korku** is not related to Marathi or to Gondi. It belongs to the **Munda** family, whose other members are far away in eastern India. About 7.3 lakh people spoke it in 2011, here and in Madhya Pradesh. UNESCO lists it as vulnerable.\n\n## Kinds of Marathi\nIn [[vidarbha]] people speak **Varhadi**. They say *male* where Pune says *mala*, \"to me\". The standard of schools and newspapers is only one kind among many.\n",
+   "linked_from": [
+    "bahinabai-chaudhari",
+    "maharashtra",
+    "maharashtra-regions",
+    "marathi"
+   ]
+  },
+  {
+   "id": "lata-mangeshkar",
+   "path": "content/people/maharashtra/lata-mangeshkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Lata Mangeshkar",
+   "type": "person",
+   "summary": "For eighty years hers was the voice behind the faces on the screen.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "music",
+    "cinema",
+    "women",
+    "Bharat Ratna"
+   ],
+   "related": [
+    "dadasaheb-phalke",
+    "kusumagraj"
+   ],
+   "start": 1929,
+   "end": 2022,
+   "facts": {
+    "Lived": "1929–2022",
+    "Field": "Singing"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Lata Mangeshkar",
+     "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar"
+    }
+   ],
+   "body": "She was born in **Indore**. Her father, **Deenanath Mangeshkar**, sang and acted in Marathi musical plays, and gave her her first lessons. His family was from Goa.\n\nShe sang for actresses in film after film, in more than **36 languages**, most of all Hindi, Bengali and Marathi. In 1974 she was the first Indian playback singer to perform at the Royal Albert Hall in London.\n\nShe always recorded **barefoot**. To her the studio was a temple. She said that she never listened to her own songs, because she would only hear the mistakes.\n\nShe was given the **Bharat Ratna** in **2001**, and died in Mumbai on 6 February 2022.\n",
+   "linked_from": [
+    "maharashtra",
+    "sachin-tendulkar"
+   ]
+  },
+  {
    "id": "tamil-nadu-leather",
    "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-leather.md",
    "theme": "economy-development",
@@ -22342,6 +23391,7 @@
     "dasarathi-krishnamacharya",
     "kaloji-narayana-rao",
     "p-v-narasimha-rao",
+    "satyashodhak-samaj",
     "suravaram-pratapa-reddy",
     "telangana",
     "telangana-armed-struggle"
@@ -23307,6 +24357,58 @@
    ]
   },
   {
+   "id": "mahad-satyagraha",
+   "path": "content/history/movements/maharashtra/mahad-satyagraha.md",
+   "theme": "history",
+   "folder": "movements/maharashtra",
+   "title": "Mahad: the right to drink water",
+   "type": "movement",
+   "summary": "The law said that they could. In March 1927 thousands walked to a tank to see whether it was true.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Dalit",
+    "water",
+    "temple entry"
+   ],
+   "related": [
+    "b-r-ambedkar",
+    "caste",
+    "dhammachakra-day"
+   ],
+   "start": 1927,
+   "end": null,
+   "facts": {
+    "Period": "20 March and December 1927",
+    "Leaders": "[[b-r-ambedkar]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mahad Satyagraha",
+     "url": "https://en.wikipedia.org/wiki/Mahad_Satyagraha"
+    },
+    {
+     "title": "Wikipedia — Kalaram Temple",
+     "url": "https://en.wikipedia.org/wiki/Kalaram_Temple"
+    },
+    {
+     "title": "Wikipedia — Sane Guruji",
+     "url": "https://en.wikipedia.org/wiki/Sane_Guruji"
+    }
+   ],
+   "body": "In 1923 the council of Bombay had decided that public wells and tanks were open to all. In 1924 the town of **Mahad** agreed. But those called untouchable were still kept from its **Chavdar tank**.\n\nOn **20 March 1927** [[b-r-ambedkar]] led a great crowd there. He drank, and thousands drank after him.\n\nUpper-caste people then poured pots of cow dung and urine into the tank, and priests said prayers, to make it \"clean\" again.\n\nIn **December** he came back. A court case now barred the tank. On the 25th a copy of the **Manusmriti**, an old law book that fixes the ranks of caste, was burnt in public.\n\nIn **1937** the High Court said that they had the right to the water.\n\n## The temple at Nashik\nOn **2 March 1930** he led a protest to enter the **Kalaram** temple. There were fights and stones. It went on until 1935, without opening the door.\n\n## The temple at Pandharpur\nIn May **1947** the teacher and writer [[sane-guruji]] fasted for eleven days, and the [[pandharpur-wari|temple of Vithoba]] let everyone in.\n\nCompare [[vaikom-satyagraha]].\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-history",
+    "sane-guruji"
+   ]
+  },
+  {
    "id": "mahamastakabhisheka",
    "path": "content/traditions/festivals/karnataka/mahamastakabhisheka.md",
    "theme": "traditions",
@@ -23394,46 +24496,95 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "India's largest state economy lies between the Arabian Sea and the middle of the country. A narrow wet coast, the **Konkan**, is cut off by hills from a broad dry plateau. The language is **Marathi**. The state was formed on **1 May 1960**, after a long campaign, when Bombay State was split into Maharashtra and [[gujarat]].\n\n## The past\nHere were [[satavahana-dynasty|the Satavahanas]], the [[vakatakas-and-ajanta|painters of Ajanta]], and the [[kailasa-ellora|temple cut from a hill at Ellora]]. In the 1600s [[chhatrapati-shivaji-maharaj|Shivaji]] founded the kingdom that grew into the [[maratha-empire]], and fought three [[anglo-maratha-wars|wars with the British]].\n\n## Government now (as of Jan 2027)\n**Devendra Fadnavis** of the [[bjp]] has been Chief Minister since 5 December 2024, with the Shiv Sena and the NCP. See [[maharashtra-government]].\n\n## Start here\n- **Food:** [[maharashtra-food|plateau and coast]], [[vada-pav]], [[misal-pav]], [[saoji-food]], [[alphonso-mango]], [[ukadiche-modak]]\n- **Clothing:** [[maharashtra-clothing|what people wear]], [[nauvari]], [[paithani]], [[himroo]], [[kolhapuri-chappal]]\n- **Festivals:** [[maharashtra-festivals|the festival year]], [[ganeshotsav]], [[pandharpur-wari]], [[gudi-padwa]], [[dahi-handi]], [[bail-pola]], [[dhammachakra-day]]\n- **Politics:** [[maharashtra-government|the government now]], [[maharashtra-election-2024]]\n- **History:** [[bahmani-sultanate]], [[third-battle-of-panipat]], [[first-railway]], [[congress-founded]], [[quit-india]]\n- **People:** [[chhatrapati-shivaji-maharaj]], [[savitribai-phule]], [[b-r-ambedkar]]\n- **Shared with the neighbours:** [[belagavi-border-dispute]], [[gondi]], [[operation-polo|Marathwada in 1948]]\n\n## Still to write\nThe rulers one by one, Marathi and the other languages, saints, poets and reformers; the parties and leaders, industries and cities; sacred places, communities, arts and crafts.\n",
+   "body": "India's largest state economy lies between the Arabian Sea and the middle of the country. A narrow wet coast, the **Konkan**, is cut off by hills from a broad dry plateau. The language is **Marathi**. The state was formed on **1 May 1960**, after [[samyukta-maharashtra|a long campaign]], when Bombay State was split into Maharashtra and [[gujarat]].\n\n## The past\nHere were [[satavahana-dynasty|the Satavahanas]], the [[vakatakas-and-ajanta|painters of Ajanta]], and the [[kailasa-ellora|temple cut from a hill at Ellora]]. In the 1600s [[chhatrapati-shivaji-maharaj|Shivaji]] founded the kingdom that grew into the [[maratha-empire]], and fought three [[anglo-maratha-wars|wars with the British]].\n\n## Government now (as of Jan 2027)\n**Devendra Fadnavis** of the [[bjp]] has been Chief Minister since 5 December 2024, with the Shiv Sena and the NCP. See [[maharashtra-government]].\n\n## Start here\n- **Food:** [[maharashtra-food|plateau and coast]], [[vada-pav]], [[misal-pav]], [[saoji-food]], [[alphonso-mango]], [[ukadiche-modak]]\n- **Clothing:** [[maharashtra-clothing|what people wear]], [[nauvari]], [[paithani]], [[himroo]], [[kolhapuri-chappal]]\n- **Festivals:** [[maharashtra-festivals|the festival year]], [[ganeshotsav]], [[pandharpur-wari]], [[gudi-padwa]], [[dahi-handi]], [[bail-pola]], [[dhammachakra-day]]\n- **Politics:** [[maharashtra-government|the government now]], [[maharashtra-election-2024]]\n- **History:** [[maharashtra-history|everything in order]], [[yadavas-of-devagiri]], [[ahmadnagar-sultanate]], [[maratha-mughal-war]], [[peshwas]], [[rise-of-bombay]], [[deccan-riots-1875]], [[bombay-plague-1896]], [[naval-mutiny-1946]], [[samyukta-maharashtra|how the state was won]]\n- **Against caste:** [[satyashodhak-samaj]], [[mahad-satyagraha]], [[dalit-panthers]], [[bhima-koregaon-2018]]\n- **Languages and regions:** [[marathi]], [[modi-script]], [[maharashtra-languages]], [[maharashtra-regions]], [[vidarbha]]\n- **Saints and poets:** [[dnyaneshwar]], [[namdev]], [[tukaram]], [[bahinabai-chaudhari]], [[annabhau-sathe]], [[kusumagraj]], [[vijay-tendulkar]], [[namdeo-dhasal]]\n- **Rulers and soldiers:** [[chhatrapati-shivaji-maharaj]], [[malik-ambar]], [[ahilyabai-holkar]], [[shahu-of-kolhapur]]\n- **Freedom:** [[dadabhai-naoroji]], [[bal-gangadhar-tilak]], [[gopal-krishna-gokhale]], [[v-d-savarkar]], [[sane-guruji]], [[prati-sarkar]], [[vinoba-bhave]]\n- **Reformers:** [[jyotirao-phule]], [[savitribai-phule]], [[tarabai-shinde]], [[pandita-ramabai]], [[d-k-karve]], [[b-r-ambedkar]], [[gadge-maharaj]], [[baba-amte]], [[narendra-dabholkar]]\n- **Firsts and stars:** [[anandibai-joshi]], [[dadasaheb-phalke]], [[lata-mangeshkar]], [[sachin-tendulkar]]\n- **Shared with the neighbours:** [[belagavi-border-dispute]], [[gondi]], [[operation-polo|Marathwada in 1948]]\n\n## Still to write\nThe parties and leaders, industries and cities; sacred places, communities, arts and crafts.\n",
    "linked_from": [
+    "ahilyabai-holkar",
+    "ahmadnagar-sultanate",
     "alphonso-mango",
+    "anandibai-joshi",
     "anglo-maratha-wars",
+    "annabhau-sathe",
+    "baba-amte",
+    "bahinabai-chaudhari",
     "bahmani-sultanate",
     "bail-pola",
+    "bal-gangadhar-tilak",
     "belagavi-border-dispute",
+    "bhima-koregaon-2018",
+    "bombay-plague-1896",
+    "bombay-textile-strike-1982",
     "chhatrapati-shivaji-maharaj",
     "congress-founded",
+    "d-k-karve",
+    "dadabhai-naoroji",
+    "dadasaheb-phalke",
     "dahi-handi",
+    "dalit-panthers",
+    "deccan-riots-1875",
     "dhammachakra-day",
+    "dnyaneshwar",
     "first-railway",
+    "gadge-maharaj",
     "ganeshotsav",
     "general-election-2024",
     "gondi",
+    "gopal-krishna-gokhale",
     "great-famine-1876",
     "gudi-padwa",
     "himroo",
+    "jyotirao-phule",
     "kailasa-ellora",
     "kolhapuri-chappal",
+    "kusumagraj",
+    "lata-mangeshkar",
+    "mahad-satyagraha",
     "maharashtra-clothing",
     "maharashtra-election-2024",
     "maharashtra-festivals",
     "maharashtra-food",
     "maharashtra-government",
+    "maharashtra-history",
+    "maharashtra-languages",
+    "maharashtra-regions",
+    "malik-ambar",
     "maratha-empire",
+    "maratha-mughal-war",
+    "marathi",
     "misal-pav",
+    "modi-script",
+    "namdeo-dhasal",
+    "namdev",
+    "narendra-dabholkar",
     "nauvari",
+    "naval-mutiny-1946",
     "operation-polo",
     "paithani",
     "pandharpur-wari",
+    "pandita-ramabai",
+    "peshwas",
+    "prati-sarkar",
     "quit-india",
     "rashtrakuta-empire",
+    "rise-of-bombay",
+    "sachin-tendulkar",
+    "samyukta-maharashtra",
+    "sane-guruji",
     "saoji-food",
     "satavahana-dynasty",
+    "satyashodhak-samaj",
     "savitribai-phule",
+    "shahu-of-kolhapur",
+    "tarabai-shinde",
     "third-battle-of-panipat",
+    "tukaram",
     "ukadiche-modak",
+    "v-d-savarkar",
     "vada-pav",
-    "vakatakas-and-ajanta"
+    "vakatakas-and-ajanta",
+    "vidarbha",
+    "vijay-tendulkar",
+    "vinoba-bhave",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -23535,12 +24686,14 @@
    "body": "Mohandas Karamchand Gandhi developed **satyagraha** (non-violent resistance) in South Africa (1893–1914). In India he led the Champaran and Kheda campaigns, the Non-Cooperation movement, the **Salt March** (1930) and **Quit India** (1942) (see [[freedom-struggle]]). He promoted [[khadi]] and village self-reliance, worked against untouchability, and for Hindu–Muslim unity. His views on caste were sharply criticised by [[b-r-ambedkar]].\n\nHe was assassinated on 30 January 1948 by Nathuram Godse. His birthday, 2 October, is the UN's International Day of Non-Violence.\n",
    "linked_from": [
     "accamma-cherian",
+    "baba-amte",
     "belagavi",
     "bhagavad-gita",
     "bhoodan-at-pochampally",
     "congress-founded",
     "dakshayani-velayudhan",
     "freedom-struggle",
+    "gopal-krishna-gokhale",
     "gujarat",
     "indian-national-congress",
     "indigo-revolt",
@@ -23558,7 +24711,9 @@
     "rampa-rebellion",
     "salt-march",
     "sarojini-naidu",
-    "vaikom-satyagraha"
+    "v-d-savarkar",
+    "vaikom-satyagraha",
+    "vinoba-bhave"
    ]
   },
   {
@@ -23947,6 +25102,49 @@
     "hema-committee",
     "kerala",
     "kerala-arts"
+   ]
+  },
+  {
+   "id": "malik-ambar",
+   "path": "content/people/maharashtra/malik-ambar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Malik Ambar",
+   "type": "person",
+   "summary": "Sold as a boy from Ethiopia, he ended as the man the Mughal emperors could not beat.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "African",
+    "Deccan",
+    "soldier"
+   ],
+   "related": [
+    "ahmadnagar-sultanate",
+    "siddis",
+    "maratha-empire"
+   ],
+   "start": 1548,
+   "end": 1626,
+   "facts": {
+    "Lived": "1548–1626",
+    "Field": "General and minister"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Malik Ambar",
+     "url": "https://en.wikipedia.org/wiki/Malik_Ambar"
+    }
+   ],
+   "body": "He was born in the south of **Ethiopia** and called **Chapu**. He was sold, and sold again, in Yemen and Baghdad, and became a Muslim with the name Ambar. In India he was bought by the chief minister of [[ahmadnagar-sultanate|Ahmadnagar]], who had once been a slave himself.\n\nHe rose as a soldier. When the Mughals took the city in **1600** he put a new sultan on the throne, and ruled for him until he died.\n\nBy 1610 he had 10,000 Africans and 40,000 men of the Deccan. Maratha chiefs fought for him, and among them was the family of [[chhatrapati-shivaji-maharaj|Shivaji]]. He struck fast and vanished, which the Marathas later did too.\n\nHe also measured the land and set its tax, in a way that later rulers built on. In 1610 he founded a city, **Khadki**, with a system of water channels that made him famous. Aurangzeb gave it his own name: **Aurangabad**.\n\nSee [[siddis]] and [[chaush-and-siddis]].\n",
+   "linked_from": [
+    "ahmadnagar-sultanate",
+    "maharashtra"
    ]
   },
   {
@@ -24414,7 +25612,7 @@
    "type": "dynasty-or-empire",
    "summary": "The Maratha state founded by Shivaji, which rose against the Mughals and became the dominant power in India in the 18th century.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "region": "",
    "states": [
     "maharashtra"
@@ -24436,14 +25634,22 @@
      "url": "https://en.wikipedia.org/wiki/Maratha_Empire"
     }
    ],
-   "body": "[[chhatrapati-shivaji-maharaj]] was crowned in 1674 at Raigad. After long wars with Aurangzeb, the Marathas expanded across India under the **Peshwas** (chief ministers) of Pune, reaching Attock (now in Pakistan) in 1758. Defeat by Ahmad Shah Abdali at the **Third Battle of Panipat** (1761) checked their advance. The Marathas then operated as a confederacy and were finally defeated by the British in 1818.\n",
+   "body": "[[chhatrapati-shivaji-maharaj]] was crowned in 1674 at Raigad. After [[maratha-mughal-war|long wars with Aurangzeb]], the Marathas expanded across India under the [[peshwas|Peshwas]] (chief ministers) of Pune, reaching Attock (now in Pakistan) in 1758. Defeat by Ahmad Shah Abdali at the **Third Battle of Panipat** (1761) checked their advance. The Marathas then operated as a confederacy and were finally defeated by the British in 1818.\n",
    "linked_from": [
+    "ahilyabai-holkar",
+    "ahmadnagar-sultanate",
     "anglo-maratha-wars",
     "bijapur-sultanate",
     "chhatrapati-shivaji-maharaj",
     "maharashtra",
+    "maharashtra-history",
+    "maharashtra-regions",
+    "malik-ambar",
+    "maratha-mughal-war",
+    "modi-script",
     "nizams-of-hyderabad",
     "paithani",
+    "peshwas",
     "thanjavur-marathas",
     "third-battle-of-panipat"
    ]
@@ -24508,6 +25714,78 @@
     "tamil-nadu-nayaks",
     "thanjavur",
     "thanjavur-painting"
+   ]
+  },
+  {
+   "id": "marathi",
+   "path": "content/land-and-people/languages/maharashtra/marathi.md",
+   "theme": "land-and-people",
+   "folder": "languages/maharashtra",
+   "title": "Marathi",
+   "type": "language",
+   "summary": "Eight crore speakers, a thousand years of inscriptions, and poets who chose it over Sanskrit on purpose.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "classical language",
+    "literature"
+   ],
+   "related": [
+    "modi-script",
+    "maharashtra-languages",
+    "hindi"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Indo-Aryan",
+    "Script(s)": "Devanagari; earlier [[modi-script|Modi]]",
+    "Spoken mainly in": "[[maharashtra]] and Goa",
+    "Classical status": "October 2024"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Marathi language",
+     "url": "https://en.wikipedia.org/wiki/Marathi_language"
+    },
+    {
+     "title": "Wikipedia — Leela Charitra",
+     "url": "https://en.wikipedia.org/wiki/Leela_Charitra"
+    },
+    {
+     "title": "Wikipedia — Mahanubhava",
+     "url": "https://en.wikipedia.org/wiki/Mahanubhava"
+    },
+    {
+     "title": "Wikipedia — V. S. Khandekar",
+     "url": "https://en.wikipedia.org/wiki/V._S._Khandekar"
+    },
+    {
+     "title": "Wikipedia — Kusumagraj",
+     "url": "https://en.wikipedia.org/wiki/Kusumagraj"
+    },
+    {
+     "title": "Social News XYZ — Drivers must know Marathi (August 2026)",
+     "url": "https://www.socialnews.xyz/2026/08/19/marathi-mandatory-for-auto-taxi-drivers-non-compliance-to-risk-badge-permit-loss-maha-minister"
+    }
+   ],
+   "body": "About **8.3 crore** people spoke it as their first language in 2011. Only [[hindi]] and Bengali have more in India.\n\nIt comes from **Maharashtri**, a Prakrit, or everyday speech, of two thousand years ago. The *Gaha Sattasai*, a book of short love poems, is in that older tongue: see [[satavahana-dynasty]].\n\n## How it grew\n| | |\n|---|---|\n| 1012 | A stone at **Akshi**, on the coast, among the oldest inscriptions |\n| Late 1200s | The *Lilacharitra*, a life of the teacher **Chakradhar**, is the first known prose |\n| 1290 | The *Dnyaneshwari* of [[dnyaneshwar]] |\n| 1600s | The songs of [[tukaram]]. Shivaji's state uses Marathi |\n| 1974 | **V. S. Khandekar**'s *Yayati* wins its first Jnanpith Award |\n\n**Chakradhar**'s followers, the **Mahanubhavas**, turned away from caste. He told them to write in Marathi only.\n\nModern writers here include [[bahinabai-chaudhari]], [[kusumagraj]], [[annabhau-sathe]], [[namdeo-dhasal]] and [[vijay-tendulkar]]. **Marathi Language Day** is 27 February, the birthday of Kusumagraj.\n\n## Language and work\nIn **August 2026** the state began to enforce a rule that drivers of taxis and auto-rickshaws must know simple Marathi. One who does not has a month to learn, and may then lose the permit. About 1.66 lakh drivers took a course.\n- **The minister** said that everyone is welcome to work here, and should respect the language\n- **Drivers' unions** had protested in April, and got a delay. In 2017 the High Court had struck down an earlier rule\n\nOn Hindi in schools see [[maharashtra-government]].\n",
+   "linked_from": [
+    "annabhau-sathe",
+    "bahinabai-chaudhari",
+    "dnyaneshwar",
+    "kusumagraj",
+    "maharashtra",
+    "maharashtra-languages",
+    "modi-script",
+    "namdeo-dhasal",
+    "vijay-tendulkar",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -25229,6 +26507,47 @@
    ]
   },
   {
+   "id": "modi-script",
+   "path": "content/land-and-people/languages/maharashtra/modi-script.md",
+   "theme": "land-and-people",
+   "folder": "languages/maharashtra",
+   "title": "Modi script",
+   "type": "script",
+   "summary": "A hand made for speed: the pen hardly leaves the paper.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "script",
+    "writing"
+   ],
+   "related": [
+    "marathi",
+    "maratha-empire"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Used for": "[[marathi]]",
+    "Derived from": "Older forms of Nagari"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Modi script",
+     "url": "https://en.wikipedia.org/wiki/Modi_script"
+    }
+   ],
+   "body": "Clerks had to write a lot, and dip the pen often. So they bent the letters of Nagari into loops that run on from one to the next. That is **Modi**.\n\nThere are two stories of its age. One puts it about 1200, and the other about 1600. It was the working hand of the [[maratha-empire]]. Holy books went on being written in Devanagari, and letters and accounts in Modi.\n\nIn **1917** the government of Bombay chose Devanagari for its offices. Older people kept Modi for private letters until the 1940s, and after 1950 it was hardly used.\n\nGreat numbers of old papers are in it, and few people can read them. Since 2014 a group in Pune has worked to bring it back.\n",
+   "linked_from": [
+    "maharashtra",
+    "marathi"
+   ]
+  },
+  {
    "id": "mohiniyattam",
    "path": "content/traditions/arts/kerala/mohiniyattam.md",
    "theme": "traditions",
@@ -25444,6 +26763,7 @@
    ],
    "body": "**Babur** won the [[first-battle-of-panipat|first battle of Panipat]] (1526). **Akbar** (1556–1605) built a centralised state, included Rajput nobles, abolished the *jizya* tax on non-Muslims and promoted dialogue between religions. **Shah Jahan** built the Taj Mahal and Red Fort. **Aurangzeb** (1658–1707) expanded the empire to its largest extent but reimposed *jizya*, destroyed temples, and faced long wars with the Marathas, Sikhs and Rajputs.\n\nAfter his death the empire broke up; the last emperor, Bahadur Shah Zafar, was exiled by the British after the [[revolt-of-1857]]. The Mughals' legacy — in architecture, Urdu, cuisine, painting and administration — is large, and how to remember them is among India's most contested questions.\n",
    "linked_from": [
+    "ahmadnagar-sultanate",
     "ahom-kingdom",
     "battle-of-haldighati",
     "battle-of-saraighat",
@@ -25456,6 +26776,7 @@
     "gujarat-sultanate",
     "hindustani-music",
     "islam-in-india",
+    "maratha-mughal-war",
     "nader-shah-in-delhi",
     "nizams-of-hyderabad",
     "sher-shah-suri"
@@ -26899,6 +28220,113 @@
    ]
   },
   {
+   "id": "namdeo-dhasal",
+   "path": "content/people/maharashtra/namdeo-dhasal.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Namdeo Dhasal",
+   "type": "person",
+   "summary": "He wrote of the streets of Bombay that other poets walked past.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Dalit",
+    "poet",
+    "Mumbai"
+   ],
+   "related": [
+    "dalit-panthers",
+    "annabhau-sathe",
+    "marathi"
+   ],
+   "start": 1949,
+   "end": 2014,
+   "facts": {
+    "Lived": "1949–2014",
+    "Field": "Poetry, politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Namdeo Dhasal",
+     "url": "https://en.wikipedia.org/wiki/Namdeo_Dhasal"
+    },
+    {
+     "title": "Wikipedia — Dalit Panthers",
+     "url": "https://en.wikipedia.org/wiki/Dalit_Panthers"
+    }
+   ],
+   "body": "He was born near Pune, in a **Mahar** family, and came to Bombay at six. He grew up in great poverty.\n\nIn **1972** he did two things. He helped to found the [[dalit-panthers]], and he published ***Golpitha***, his first book of poems. It is set among the city's brothels, opium dens and crowded tenements.\n\nHe followed Marx as well as [[b-r-ambedkar|Ambedkar]], and this helped to break up the Panthers.\n\nIn 2004 the **Sahitya Akademi**, India's academy of letters, gave him an award for his life's work.\n",
+   "linked_from": [
+    "dalit-panthers",
+    "maharashtra",
+    "marathi"
+   ]
+  },
+  {
+   "id": "namdev",
+   "path": "content/people/maharashtra/namdev.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Namdev and his circle",
+   "type": "person",
+   "summary": "A tailor, a maid, a potter, a gardener, a barber and an untouchable: they sang together to one god.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "saint",
+    "Varkari",
+    "Sikh"
+   ],
+   "related": [
+    "dnyaneshwar",
+    "tukaram",
+    "pandharpur-wari",
+    "bhakti-movement"
+   ],
+   "start": 1270,
+   "end": 1350,
+   "facts": {
+    "Lived": "About 1270–1350",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Namdev",
+     "url": "https://en.wikipedia.org/wiki/Namdev"
+    },
+    {
+     "title": "Wikipedia — Janabai",
+     "url": "https://en.wikipedia.org/wiki/Janabai"
+    },
+    {
+     "title": "Wikipedia — Chokhamela",
+     "url": "https://en.wikipedia.org/wiki/Chokhamela"
+    },
+    {
+     "title": "Wikipedia — Eknath",
+     "url": "https://en.wikipedia.org/wiki/Eknath"
+    }
+   ],
+   "body": "He came from a caste of **tailors** and printers of cloth, and loved Vithoba of Pandharpur. Little about his life is certain. The stories were written down long after.\n\n## Who sang with him\n| | |\n|---|---|\n| **Janabai** | A maid in his father's house. About 300 songs are said to be hers |\n| **Chokhamela** | A Mahar, who was kept out of the temple |\n| **Gora** | A potter |\n| **Savata** | A gardener |\n| **Sena** | A barber |\n| **Narahari** | A goldsmith |\n| **Kanhopatra** | A dancing girl |\n| [[dnyaneshwar]] | A Brahmin |\n\n## In the Sikh holy book\nThe *Guru Granth Sahib* has **61 hymns** of Namdev. Sikhs hold that he spent many years in Punjab and died at the village of **Ghuman**. Some scholars wonder whether that was another man of the same name.\n\n**Eknath** of Paithan carried the line on in the 1500s, and [[tukaram]] in the 1600s.\n",
+   "linked_from": [
+    "bhakti-movement",
+    "dnyaneshwar",
+    "maharashtra",
+    "pandharpur-wari",
+    "tukaram"
+   ]
+  },
+  {
    "id": "telugu-epic-poets",
    "path": "content/people/andhra-pradesh/telugu-epic-poets.md",
    "theme": "people",
@@ -27002,6 +28430,55 @@
     "andhra-pradesh",
     "andhra-pradesh-government",
     "n-chandrababu-naidu"
+   ]
+  },
+  {
+   "id": "narendra-dabholkar",
+   "path": "content/people/maharashtra/narendra-dabholkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Narendra Dabholkar",
+   "type": "person",
+   "summary": "A doctor who spent his life against black magic, and was shot on his morning walk.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "reason",
+    "doctor",
+    "Pune"
+   ],
+   "related": [
+    "jyotirao-phule",
+    "gadge-maharaj"
+   ],
+   "start": 1945,
+   "end": 2013,
+   "facts": {
+    "Lived": "1945–2013",
+    "Field": "Social reform"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Narendra Dabholkar",
+     "url": "https://en.wikipedia.org/wiki/Narendra_Dabholkar"
+    },
+    {
+     "title": "Scroll — Bail for one convict (April 2026)",
+     "url": "https://scroll.in/latest/1092490/narendra-dabholkar-murder-convict-granted-bail"
+    },
+    {
+     "title": "Free Press Journal — Bail for the other (August 2026)",
+     "url": "https://www.freepressjournal.in/mumbai/narendra-dabholkar-murder-case-bombay-hc-grants-bail-to-convict-sachin-andure-suspends-life-sentence-citing-weak-evidence"
+    }
+   ],
+   "body": "In **1989** he founded a committee to root out superstition, known as **MANS**. He spoke out against \"godmen\" who claim to work miracles.\n\nHe asked for a law against those who harm or cheat people in the name of magic. He said that it was not against worship, which the Constitution protects. The [[bjp]] and the Shiv Sena opposed it, and said that it would harm Hindu customs.\n\nOn **20 August 2013** two men shot him in Pune. Within four days the government brought in the law.\n\n## The case\nInvestigators said that members of a Hindu group, the **Sanatan Sanstha**, had planned it.\n\nIn May **2024** a court gave **Sachin Andure** and **Sharad Kalaskar** life in prison for the shooting. It let off three others, among them the man said to have planned it. In 2026 the High Court gave both of the convicted men **bail** while it hears their appeals, and called the evidence against Andure very weak. His family has appealed against the acquittals.\n",
+   "linked_from": [
+    "maharashtra"
    ]
   },
   {
@@ -27331,6 +28808,7 @@
    "body": "She is from **Nizamabad**. She won the world title in **2022** and again in **2023**. She also has gold from the Commonwealth Games of 2022, and bronze from the Asian Games.\n\nIn September 2024 she was made a Deputy Superintendent in the Telangana Police.\n\nSee also [[p-v-sindhu]], the badminton champion from Hyderabad.\n",
    "linked_from": [
     "p-v-sindhu",
+    "sachin-tendulkar",
     "telangana"
    ]
   },
@@ -28475,6 +29953,52 @@
    ]
   },
   {
+   "id": "pandita-ramabai",
+   "path": "content/people/maharashtra/pandita-ramabai.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Pandita Ramabai",
+   "type": "person",
+   "summary": "She knew the scriptures better than the priests did, and told them what she found there.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "women",
+    "reformer",
+    "Christian",
+    "Sanskrit"
+   ],
+   "related": [
+    "great-famine-1876",
+    "tarabai-shinde",
+    "d-k-karve"
+   ],
+   "start": 1858,
+   "end": 1922,
+   "facts": {
+    "Lived": "1858–1922",
+    "Field": "Scholar and reformer"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pandita Ramabai",
+     "url": "https://en.wikipedia.org/wiki/Pandita_Ramabai"
+    }
+   ],
+   "body": "Her father, a Brahmin scholar, taught Sanskrit to his wife and daughter when that was thought wrong. The family walked from shrine to shrine, reciting. Ramabai lost her parents in the [[great-famine-1876]], when she was 16.\n\nScholars in Calcutta examined her, and gave her the titles **Pandita** and **Sarasvati**. No woman had held them before.\n\nIn England in the 1880s she became a **Christian**. She wrote that the Hindu books agreed on one thing: that women were bad. In America she wrote ***The High-Caste Hindu Woman***, on child brides and widows, and raised money.\n\nWith it she opened the **Sharada Sadan**, a home and school for young widows. Later she founded the **Mukti Mission** at Kedgaon, near Pune, which is still there. She was one of ten women at the [[indian-national-congress|Congress]] of 1889.\n\nShe did not hide her faith. When several of her students became Christians too, the Hindu reformers of Pune stopped supporting her.\n",
+   "linked_from": [
+    "anandibai-joshi",
+    "d-k-karve",
+    "maharashtra",
+    "tarabai-shinde"
+   ]
+  },
+  {
    "id": "pandya-dynasty",
    "path": "content/history/dynasties-and-empires/tamil-nadu/pandya-dynasty.md",
    "theme": "history",
@@ -29412,7 +30936,8 @@
     "mir-osman-ali-khan",
     "nalgonda",
     "telangana",
-    "telangana-armed-struggle"
+    "telangana-armed-struggle",
+    "vinoba-bhave"
    ]
   },
   {
@@ -30250,6 +31775,61 @@
    ]
   },
   {
+   "id": "prati-sarkar",
+   "path": "content/history/movements/maharashtra/prati-sarkar.md",
+   "theme": "history",
+   "folder": "movements/maharashtra",
+   "title": "Prati Sarkar: Satara’s own government",
+   "type": "movement",
+   "summary": "For nearly three years villages in Satara ran themselves, and the British could not find the office.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "freedom",
+    "Satara",
+    "villages"
+   ],
+   "related": [
+    "quit-india",
+    "freedom-struggle",
+    "samyukta-maharashtra"
+   ],
+   "start": 1943,
+   "end": 1946,
+   "facts": {
+    "Period": "August 1943 to 1946",
+    "Leaders": "Nana Patil"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nana Patil",
+     "url": "https://en.wikipedia.org/wiki/Nana_Patil"
+    },
+    {
+     "title": "Wikipedia — Nagnath Naikwadi",
+     "url": "https://en.wikipedia.org/wiki/Nagnath_Naikwadi"
+    },
+    {
+     "title": "GK Today — Parallel governments",
+     "url": "https://www.gktoday.in/parallel-governments-during-quit-india-movement/"
+    },
+    {
+     "title": "The Wire — A forgotten hero",
+     "url": "https://m.thewire.in/article/history/forgotten-hero-indias-freedom-struggle-revisits-scene-daring-exploit"
+    }
+   ],
+   "body": "After [[quit-india]] in 1942 the leaders were in jail. In some places people set up governments of their own. That of **Satara** lasted longest. *Prati Sarkar* means parallel government.\n\n**Nana Patil** was its best-known leader. It took over the work of the state in a wide area. Sources give anything from 150 to 600 villages.\n\nIt had an armed wing, the **Toofan Sena** or *storm army*. It attacked trains and treasuries that carried the government's money, and the money was used for the movement and for the poor.\n\nWhen freedom was certain, it came to an end. Nana Patil later sat in Parliament as a Communist.\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-history"
+   ]
+  },
+  {
    "id": "pratihara-dynasty",
    "path": "content/history/dynasties-and-empires/pratihara-dynasty.md",
    "theme": "history",
@@ -30721,7 +32301,8 @@
    ],
    "body": "Britain had taken India into the Second World War without asking. On 8 August 1942, in Bombay, [[mahatma-gandhi]] called on the British to leave, and on Indians to **do or die**.\n\nWithin hours almost the whole Congress leadership was in jail. **Aruna Asaf Ali** raised the flag the next day. With no leaders, the movement ran on by itself: strikes, cut wires, a secret radio, and for a time parallel governments at Satara, Talcher and **Tamluk**.\n\nOver 100,000 were arrested. The British counted 1,028 killed; Congress said 4,000 to 10,000. The Muslim League, the Hindu Mahasabha and the princes stayed out.\n",
    "linked_from": [
-    "maharashtra"
+    "prati-sarkar",
+    "v-d-savarkar"
    ]
   },
   {
@@ -31496,6 +33077,7 @@
     "karnataka",
     "karnataka-history",
     "kulpakji",
+    "maharashtra-history",
     "pampa",
     "pratihara-dynasty",
     "vemulawada-chalukyas",
@@ -31760,6 +33342,7 @@
     "krishnaraja-wadiyar-iv",
     "maharashtra-government",
     "rohith-vemula",
+    "shahu-of-kolhapur",
     "tamil-nadu-communities",
     "telangana-caste-survey",
     "telangana-government",
@@ -32193,6 +33776,47 @@
     "kerala-festivals",
     "kerala-government",
     "kerala-sacred-places"
+   ]
+  },
+  {
+   "id": "sachin-tendulkar",
+   "path": "content/people/maharashtra/sachin-tendulkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Sachin Tendulkar",
+   "type": "person",
+   "summary": "He first played for India at sixteen. He stopped at forty, with more runs than anyone.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "sport",
+    "cricket",
+    "Mumbai"
+   ],
+   "related": [
+    "lata-mangeshkar",
+    "nikhat-zareen"
+   ],
+   "start": 1973,
+   "end": null,
+   "facts": {
+    "Lived": "Born 1973",
+    "Field": "Cricket"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sachin Tendulkar",
+     "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+    }
+   ],
+   "body": "He took up cricket in Mumbai at eleven. On **15 November 1989**, aged 16, he played his first Test match, in Karachi, against Pakistan.\n\nHe played for India for **24 years**.\n- **34,357 runs** in 664 international matches, the most by anyone\n- **100 centuries**, which no one else has made\n- **200 Test matches**. The last was in November 2013\n\nHe also sat in the upper house of Parliament, as a member named by the President.\n",
+   "linked_from": [
+    "maharashtra"
    ]
   },
   {
@@ -32874,6 +34498,50 @@
    ]
   },
   {
+   "id": "sane-guruji",
+   "path": "content/people/maharashtra/sane-guruji.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Sane Guruji",
+   "type": "person",
+   "summary": "A schoolteacher whose book about his mother is still read, and who fasted to open a temple.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "writer",
+    "teacher",
+    "freedom"
+   ],
+   "related": [
+    "pandharpur-wari",
+    "mahad-satyagraha",
+    "thirukkural"
+   ],
+   "start": 1899,
+   "end": 1950,
+   "facts": {
+    "Lived": "1899–1950",
+    "Field": "Writing, teaching, freedom"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sane Guruji",
+     "url": "https://en.wikipedia.org/wiki/Sane_Guruji"
+    }
+   ],
+   "body": "**Pandurang Sadashiv Sane** taught at a school, left it for the freedom movement, and spent more than six years in jails. In one of them, in the Tamil country, he learned Tamil, and put the [[thirukkural]] into Marathi.\n\nHis best-known book is ***Shyamchi Aai***, *Shyam's Mother*.\n\nIn May **1947** he fasted for **eleven days** at Pandharpur, until the temple of Vithoba was opened to those called untouchable: see [[mahad-satyagraha]].\n\nHe wanted Indians to learn each other's languages, and began a movement for it, **Antar Bharati**.\n\nThe murder of Gandhi broke his heart. He took his own life in 1950.\n",
+   "linked_from": [
+    "mahad-satyagraha",
+    "maharashtra",
+    "pandharpur-wari"
+   ]
+  },
+  {
    "id": "sangam-literature",
    "path": "content/philosophy/texts/tamil-nadu/sangam-literature.md",
    "theme": "philosophy",
@@ -33239,8 +34907,10 @@
    ],
    "body": "The gravy is dark and oily. There is no tomato in it and no yoghurt: the taste comes from ground spices, by one count thirty-two of them.\n\nIts cooks were **weavers**, mostly of the Halba Koshti community. They came to Nagpur from what is now Madhya Pradesh and Chhattisgarh in the **1870s**, when the **Tatas** opened the Empress Mills. In the last century handloom work dried up, and later the mills failed too. Families then began to sell what they had always cooked at home, in small plain eating-houses called *bhojanalayas*.\n\nIn 2026 the state's head of food safety said in a speech that he would fall sick if he ate it. Nagpur was not pleased.\n\nCompare the red and white broths of Kolhapur, in [[maharashtra-food]].\n",
    "linked_from": [
+    "bombay-textile-strike-1982",
     "maharashtra",
-    "maharashtra-food"
+    "maharashtra-food",
+    "vidarbha"
    ]
   },
   {
@@ -33281,6 +34951,7 @@
    "linked_from": [
     "gujarat",
     "indian-national-congress",
+    "naval-mutiny-1946",
     "operation-polo",
     "partition-of-india",
     "vidurashwatha-1938"
@@ -33423,6 +35094,61 @@
    ]
   },
   {
+   "id": "satyashodhak-samaj",
+   "path": "content/history/movements/maharashtra/satyashodhak-samaj.md",
+   "theme": "history",
+   "folder": "movements/maharashtra",
+   "title": "Satyashodhak Samaj, the Truth-Seekers",
+   "type": "movement",
+   "summary": "No priest is needed between a person and God. From that one idea they questioned everything.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "reform",
+    "caste",
+    "Pune"
+   ],
+   "related": [
+    "jyotirao-phule",
+    "savitribai-phule",
+    "caste"
+   ],
+   "start": 1873,
+   "end": 1930,
+   "facts": {
+    "Period": "1873 to the 1930s",
+    "Leaders": "[[jyotirao-phule]], [[savitribai-phule]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Satyashodhak Samaj",
+     "url": "https://en.wikipedia.org/wiki/Satyashodhak_Samaj"
+    },
+    {
+     "title": "Wikipedia — Jyotirao Phule",
+     "url": "https://en.wikipedia.org/wiki/Jyotirao_Phule"
+    },
+    {
+     "title": "Wikipedia — Tarabai Shinde",
+     "url": "https://en.wikipedia.org/wiki/Tarabai_Shinde"
+    }
+   ],
+   "body": "[[jyotirao-phule]] founded it in Pune on **24 September 1873**. [[savitribai-phule]] led the women.\n\n## What they held\n- There is one God, who made all people equal\n- Caste was made by people, to keep priests on top\n- Anyone may hold a wedding or a rite without a Brahmin\n- Weddings should be cheap. Widows may marry again. Children should not be married\n\nIt was open to all castes and religions. [[tarabai-shinde]] was a member.\n\n## Two views\n- **Its followers** see the start of the fight for equality that [[shahu-of-kolhapur]] and [[b-r-ambedkar]] carried on\n- **Its critics** said that it set people against Brahmins. In some villages around Satara and Kolhapur its later followers harassed them\n\nIn the 1930s most of its leaders joined the [[indian-national-congress|Congress]], and it broke up.\n\nCompare [[hyderabad-awakening]].\n",
+   "linked_from": [
+    "jyotirao-phule",
+    "maharashtra",
+    "maharashtra-history",
+    "savitribai-phule",
+    "shahu-of-kolhapur",
+    "tarabai-shinde"
+   ]
+  },
+  {
    "id": "savitribai-phule",
    "path": "content/people/savitribai-phule.md",
    "theme": "people",
@@ -33457,12 +35183,18 @@
      "url": "https://en.wikipedia.org/wiki/Savitribai_Phule"
     }
    ],
-   "body": "With Jyotirao Phule she opened a school for girls in Pune in 1848, faced people throwing dung and stones at her on the way, and went on to run many schools for girls and for lower-caste children. They founded a home for widows and their children and the **Satyashodhak Samaj** (1873) against caste. She was also a poet in Marathi. She died in 1897 while caring for plague patients.\n",
+   "body": "With her husband [[jyotirao-phule]] she opened a school for girls in Pune in 1848, faced people throwing dung and stones at her on the way, and went on to run many schools for girls and for lower-caste children. They founded a home for widows and their children and the [[satyashodhak-samaj|Satyashodhak Samaj]] (1873) against caste. She was also a poet in Marathi. She died in 1897 while caring for [[bombay-plague-1896|plague]] patients.\n",
    "linked_from": [
+    "anandibai-joshi",
     "bengal-renaissance",
+    "bombay-plague-1896",
     "caste",
+    "d-k-karve",
+    "jyotirao-phule",
     "kandukuri-veeresalingam",
-    "maharashtra"
+    "maharashtra",
+    "satyashodhak-samaj",
+    "tarabai-shinde"
    ]
   },
   {
@@ -33623,12 +35355,60 @@
     "hyderabadi-muslims",
     "kalyana-karnataka",
     "maharashtra",
+    "maharashtra-regions",
     "mir-osman-ali-khan",
     "nizams-of-hyderabad",
     "sardar-vallabhbhai-patel",
     "telangana",
     "telangana-armed-struggle",
     "telangana-history"
+   ]
+  },
+  {
+   "id": "shahu-of-kolhapur",
+   "path": "content/people/maharashtra/shahu-of-kolhapur.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Shahu of Kolhapur",
+   "type": "person",
+   "summary": "A priest would not say the right prayers for him. In 1902 he kept half the posts in his state for the lower castes.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "ruler",
+    "reformer",
+    "caste",
+    "Kolhapur"
+   ],
+   "related": [
+    "reservation",
+    "satyashodhak-samaj",
+    "b-r-ambedkar"
+   ],
+   "start": 1874,
+   "end": 1922,
+   "facts": {
+    "Lived": "1874–1922",
+    "Field": "Ruler, social reform",
+    "Known as": "Rajarshi Shahu"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Shahu of Kolhapur",
+     "url": "https://en.wikipedia.org/wiki/Shahu_of_Kolhapur"
+    }
+   ],
+   "body": "He ruled the small state of **Kolhapur** from 1894. A family priest refused him Vedic rites, on the ground that he was a Shudra. If a king could be told this, what of everyone else?\n\nOn **26 July 1902** he ordered that **half** of the posts that fell vacant should go to the backward classes. It is one of the first such orders in India: see [[reservation]].\n\n## And more\n- Hostels for students of many castes, and for Muslims, Jains and Christians\n- Free schooling for all, by law, in **1917**\n- Widows may marry again (1917), and so may people of different castes and religions (1919)\n- No more giving of girls to temples (1920)\n\nHe paid for the first newspaper of [[b-r-ambedkar]]. He loved wrestling, and built a great stadium for it. He also helped the makers of [[kolhapuri-chappal|Kolhapuri sandals]].\n",
+   "linked_from": [
+    "jyotirao-phule",
+    "kolhapuri-chappal",
+    "maharashtra",
+    "satyashodhak-samaj"
    ]
   },
   {
@@ -36099,6 +37879,7 @@
    "body": "- **1897:** films shown in Madras for the first time\n- **1918:** *Keechaka Vadham*, the first Tamil silent film\n- **1931:** *Kalidas*, the first Tamil talkie, months after India's first\n- **1935:** Modern Theatres opens in [[salem]]; it made more than 150 films\n- **1948:** *Chandralekha*, the first Madras film to be shown right across India\n\n## Why film became politics here\nThe [[dravidian-movement]] saw early that a film could reach people who could not read. [[c-n-annadurai]] and [[m-karunanidhi]] wrote scripts in which priests, landlords and caste were put on trial. [[m-g-ramachandran]] played the hero who set things right.\n\nThen the hero stood for election. The Chief Ministers who came from this world are Annadurai, Karunanidhi, MGR, his wife V.N. Janaki, [[jayalalithaa]] and [[joseph-vijay]]. Fan clubs did the work of party branches.\n\nIt is not automatic: other stars tried and failed. Film brings a crowd; organisation and timing turn it into votes.\n\n## Beyond politics\nThe music of [[ilaiyaraaja]] and A.R. Rahman, and directors such as Mani Ratnam, are known far outside the state. More recent films look closely at caste, from the side of those who suffer it.\n",
    "linked_from": [
     "chennai",
+    "dadasaheb-phalke",
     "joseph-vijay",
     "m-g-ramachandran",
     "m-karunanidhi",
@@ -36758,6 +38539,49 @@
     "andhra-freedom-struggle",
     "andhra-pradesh",
     "andhra-state-movement"
+   ]
+  },
+  {
+   "id": "tarabai-shinde",
+   "path": "content/people/maharashtra/tarabai-shinde.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Tarabai Shinde",
+   "type": "person",
+   "summary": "In 1882 she asked in print why only women are blamed. It was her one book.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "women",
+    "writer"
+   ],
+   "related": [
+    "satyashodhak-samaj",
+    "pandita-ramabai",
+    "savitribai-phule"
+   ],
+   "start": 1850,
+   "end": 1910,
+   "facts": {
+    "Lived": "1850–1910",
+    "Field": "Writing"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tarabai Shinde",
+     "url": "https://en.wikipedia.org/wiki/Tarabai_Shinde"
+    }
+   ],
+   "body": "She grew up in **Buldhana**, where there was no school for girls. Her father taught her Marathi, Sanskrit and English. She was an early member of the [[satyashodhak-samaj]].\n\nIn **1882** she published ***Stri Purush Tulana***, *A Comparison of Women and Men*. It sets out the faults that men find in women, and looks for them in men. It says that the holy books themselves are part of the trouble. It is often called the first modern feminist text in India.\n\nMany were angry, and it is still argued over.\n\nCompare [[pandita-ramabai]].\n",
+   "linked_from": [
+    "maharashtra",
+    "pandita-ramabai",
+    "satyashodhak-samaj"
    ]
   },
   {
@@ -37456,6 +39280,7 @@
     "andhra-arts",
     "andhra-pradesh",
     "c-narayana-reddy",
+    "dadasaheb-phalke",
     "pawan-kalyan",
     "surabhi-theatre",
     "telangana",
@@ -38079,7 +39904,8 @@
     "karnataka-politics",
     "kerala-languages",
     "maharashtra",
-    "maharashtra-government"
+    "maharashtra-government",
+    "samyukta-maharashtra"
    ]
   },
   {
@@ -39418,6 +41244,65 @@
    ]
   },
   {
+   "id": "samyukta-maharashtra",
+   "path": "content/history/movements/maharashtra/samyukta-maharashtra.md",
+   "theme": "history",
+   "folder": "movements/maharashtra",
+   "title": "The fight for a Marathi state",
+   "type": "movement",
+   "summary": "The commission offered them half a state without their city. 106 people died before they got the whole.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "statehood",
+    "Mumbai",
+    "language"
+   ],
+   "related": [
+    "maharashtra",
+    "belagavi-border-dispute",
+    "annabhau-sathe"
+   ],
+   "start": 1953,
+   "end": 1960,
+   "facts": {
+    "Period": "1953 to 1 May 1960",
+    "Leaders": "Keshavrao Jedhe, S. A. Dange, S. M. Joshi, Nana Patil"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Samyukta Maharashtra movement",
+     "url": "https://en.wikipedia.org/wiki/Samyukta_Maharashtra_movement"
+    },
+    {
+     "title": "Wikipedia — Hutatma Chowk",
+     "url": "https://en.wikipedia.org/wiki/Hutatma_Chowk"
+    },
+    {
+     "title": "Wikipedia — Bombay State",
+     "url": "https://en.wikipedia.org/wiki/Bombay_State"
+    },
+    {
+     "title": "Wikipedia — Nagpur Pact",
+     "url": "https://en.wikipedia.org/wiki/Nagpur_Pact"
+    }
+   ],
+   "body": "Speakers of Marathi were divided among Bombay State, the [[nizams-of-hyderabad|Nizam's]] old lands and the Central Provinces. Other peoples were getting states of their own.\n\n- **1953:** in the **Nagpur Pact** leaders of the three parts agree to join. Nagpur is promised a session of the Assembly every year\n- **1955:** the commission on states wants Gujaratis and Marathis to share one state, with Bombay as capital, and a separate [[vidarbha]]\n- **21 November 1955:** police fire on a crowd at **Flora Fountain** in Bombay\n- **February 1956:** parties of the left and others join in the **Samyukta Maharashtra Samiti**\n- **November 1956:** one large Bombay State is made, of both languages\n\nIt pleased few. By the end **106 people** had been shot dead. **Morarji Desai**, Chief Minister at the time of the firing, was replaced by **Yashwantrao Chavan**.\n\nOn **1 May 1960** Maharashtra and [[gujarat]] were made, and Bombay went to Maharashtra. Flora Fountain is now **Hutatma Chowk**, *Martyrs' Square*.\n\nNot all was won. [[belagavi-border-dispute|Belagavi]] stayed in Karnataka, and that is still argued. Goa voted in 1967 not to join.\n",
+   "linked_from": [
+    "annabhau-sathe",
+    "maharashtra",
+    "maharashtra-history",
+    "maharashtra-regions",
+    "prati-sarkar",
+    "vidarbha"
+   ]
+  },
+  {
    "id": "andhra-state-movement",
    "path": "content/history/movements/andhra-pradesh/andhra-state-movement.md",
    "theme": "history",
@@ -40250,10 +42135,12 @@
    "body": "**Phases**\n- **Early nationalism:** founding of the [[indian-national-congress]] (1885); moderates such as Dadabhai Naoroji ('drain of wealth'); then the swadeshi movement against the 1905 partition of Bengal, led by Lal–Bal–Pal (Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal).\n- **Gandhian mass movements:** Non-Cooperation (1920–22), the **Salt March** (1930) and Civil Disobedience, and **Quit India** (1942). See [[mahatma-gandhi]], [[khadi]].\n- **Revolutionaries:** [[bhagat-singh]] and the HSRA, the Chittagong armoury raid, and many others.\n- **Armed struggle abroad:** [[subhas-chandra-bose]]'s Indian National Army (1943–45); the 1946 Royal Indian Navy mutiny.\n- **Regional and social struggles:** tribal revolts such as [[birsa-munda]]'s Ulgulan, peasant movements, and Ambedkar's fight against caste (see [[b-r-ambedkar]]).\n\nHistorians differ on how much weight each strand deserves; most agree it was their combination, together with Britain's exhaustion after the Second World War, that ended the Raj.\n",
    "linked_from": [
     "andhra-freedom-struggle",
+    "bal-gangadhar-tilak",
     "bhagat-singh",
     "birsa-munda",
     "british-raj",
     "congress-founded",
+    "dadabhai-naoroji",
     "ganesha",
     "ganeshotsav",
     "hyderabad-awakening",
@@ -40265,8 +42152,10 @@
     "khadi",
     "kittur-chennamma",
     "mahatma-gandhi",
+    "naval-mutiny-1946",
     "partition-of-bengal-1905",
     "partition-of-india",
+    "prati-sarkar",
     "quit-india",
     "rabindranath-tagore",
     "salt-march",
@@ -40274,6 +42163,7 @@
     "sarojini-naidu",
     "subhas-chandra-bose",
     "tamil-nadu-freedom-struggle",
+    "v-d-savarkar",
     "vidurashwatha-1938"
    ]
   },
@@ -40617,6 +42507,48 @@
    ]
   },
   {
+   "id": "bombay-textile-strike-1982",
+   "path": "content/history/events/maharashtra/bombay-textile-strike-1982.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "The great textile strike",
+   "type": "event",
+   "summary": "A quarter of a million workers walked out. Most of the mills never opened again.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "labour",
+    "mills",
+    "Mumbai"
+   ],
+   "related": [
+    "rise-of-bombay",
+    "vada-pav"
+   ],
+   "start": 1982,
+   "end": null,
+   "facts": {
+    "Date": "From 18 January 1982",
+    "Where": "Mumbai"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Great Bombay textile strike",
+     "url": "https://en.wikipedia.org/wiki/Great_Bombay_textile_strike"
+    }
+   ],
+   "body": "The mills were old, and many were losing money. Workers wanted better pay and a bonus. They also wanted to be rid of the one union that the law allowed to speak for them.\n\nThey turned to **Dutta Samant**, a union leader who had won big rises elsewhere. On **18 January 1982** nearly **250,000** workers of 65 mills stopped work. It lasted more than a year.\n\nThe government of **Indira Gandhi** did not give way. No clear end was ever agreed.\n\nMost of the more than 80 mills of central Mumbai closed during the strike or after it. Over **150,000** people lost their work. Cloth-making moved to other towns.\n\nSome blame the union, for asking more than sick mills could pay. Others point to what came next: the land on which the mills stood became a gold mine for builders.\n\nCompare the weavers of Nagpur, in [[saoji-food]].\n",
+   "linked_from": [
+    "maharashtra-history",
+    "rise-of-bombay"
+   ]
+  },
+  {
    "id": "gulf-migration",
    "path": "content/history/movements/kerala/gulf-migration.md",
    "theme": "history",
@@ -40811,6 +42743,68 @@
    ]
   },
   {
+   "id": "maharashtra-history",
+   "path": "content/history/dynasties-and-empires/maharashtra/maharashtra-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/maharashtra",
+   "title": "The history of Maharashtra, in order",
+   "type": "dynasty-or-empire",
+   "summary": "Who ruled the western Deccan and when, from the Satavahanas to the state of 1960.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview"
+   ],
+   "related": [
+    "maharashtra",
+    "maratha-empire",
+    "maharashtra-regions"
+   ],
+   "start": -100,
+   "end": null,
+   "facts": {
+    "Period": "About 100 BCE to today",
+    "Region": "[[maharashtra]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Seuna (Yadava) dynasty",
+     "url": "https://en.wikipedia.org/wiki/Seuna_(Yadava)_dynasty"
+    },
+    {
+     "title": "Wikipedia — Ahmadnagar Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+    },
+    {
+     "title": "Wikipedia — Maratha Confederacy",
+     "url": "https://en.wikipedia.org/wiki/Maratha_Confederacy"
+    },
+    {
+     "title": "Wikipedia — History of Mumbai",
+     "url": "https://en.wikipedia.org/wiki/History_of_Mumbai"
+    },
+    {
+     "title": "Wikipedia — Bombay State",
+     "url": "https://en.wikipedia.org/wiki/Bombay_State"
+    },
+    {
+     "title": "Wikipedia — Shilahara dynasty",
+     "url": "https://en.wikipedia.org/wiki/Shilahara"
+    }
+   ],
+   "body": "Three lands meet here: a coast that traded with the world, a dry plateau of hill forts, and the forests and cotton fields of the east. They were seldom under one ruler.\n\n| When | What |\n|---|---|\n| From about 100 BCE | The [[satavahana-dynasty|Satavahanas]], at Paithan |\n| About 250–500 | The [[vakatakas-and-ajanta|Vakatakas]], and the painted caves of Ajanta |\n| 500s–1100s | The [[badami-chalukyas]], the [[rashtrakuta-empire|Rashtrakutas]] of Ellora, and on the coast the **Shilaharas** |\n| About 1187–1317 | The [[yadavas-of-devagiri]]. Marathi becomes a written language of power |\n| 1327–34 | Devagiri, renamed **Daulatabad**, is for a short time the capital of the [[delhi-sultanate]] |\n| 1347–1500s | The [[bahmani-sultanate]] |\n| 1490–1636 | The [[ahmadnagar-sultanate]] |\n| 1534 | The Portuguese take the islands of Bombay. They pass to the English in the 1660s: [[rise-of-bombay]] |\n| 1674 | [[chhatrapati-shivaji-maharaj|Shivaji]] is crowned at Raigad: the [[maratha-empire]] |\n| 1681–1707 | [[maratha-mughal-war|Twenty-seven years of war]] with Aurangzeb |\n| 1700s | The [[peshwas]] of Pune |\n| 1818 | The British take Pune: [[anglo-maratha-wars]] |\n| 1873 | [[satyashodhak-samaj|The Truth-Seekers]], against caste |\n| 1875 | [[deccan-riots-1875|Farmers burn their debts]] |\n| 1896–97 | [[bombay-plague-1896|Plague]] |\n| 1927 | [[mahad-satyagraha|Ambedkar drinks from the tank at Mahad]] |\n| 1943–46 | [[prati-sarkar|A government of their own]] in the villages of Satara |\n| February 1946 | [[naval-mutiny-1946|The navy rises at Bombay]] |\n| 1 May 1960 | [[samyukta-maharashtra|The state of Maharashtra]] |\n| 1972 | The [[dalit-panthers]] |\n| 1982 | [[bombay-textile-strike-1982|The mills stop]] |\n| 1 January 2018 | [[bhima-koregaon-2018|Violence at Koregaon Bhima]] |\n",
+   "linked_from": [
+    "gadge-maharaj",
+    "maharashtra",
+    "yadavas-of-devagiri"
+   ]
+  },
+  {
    "id": "telangana-history",
    "path": "content/history/dynasties-and-empires/telangana/telangana-history.md",
    "theme": "history",
@@ -40993,7 +42987,8 @@
     "telangana-water-works",
     "velamas",
     "warangal",
-    "warangal-fort"
+    "warangal-fort",
+    "yadavas-of-devagiri"
    ]
   },
   {
@@ -41652,6 +43647,62 @@
    ]
   },
   {
+   "id": "maratha-mughal-war",
+   "path": "content/history/events/maharashtra/maratha-mughal-war.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "The long war with Aurangzeb",
+   "type": "event",
+   "summary": "Aurangzeb came south to finish the Marathas. He spent his last twenty-five years there, and did not.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "war",
+    "Tarabai",
+    "Sambhaji"
+   ],
+   "related": [
+    "maratha-empire",
+    "mughal-empire",
+    "peshwas"
+   ],
+   "start": 1681,
+   "end": 1707,
+   "facts": {
+    "Date": "1681 to 1707",
+    "Where": "[[maharashtra]] and the south",
+    "Between": "Marathas and the Mughal Empire"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sambhaji",
+     "url": "https://en.wikipedia.org/wiki/Sambhaji"
+    },
+    {
+     "title": "Wikipedia — Rajaram I",
+     "url": "https://en.wikipedia.org/wiki/Rajaram_I"
+    },
+    {
+     "title": "Wikipedia — Tarabai",
+     "url": "https://en.wikipedia.org/wiki/Tarabai"
+    }
+   ],
+   "body": "[[chhatrapati-shivaji-maharaj|Shivaji]] died in 1680. His sons and a daughter-in-law had to hold what he had made.\n\n## Sambhaji, 1681–89\nShivaji's elder son won the throne from supporters of his small half-brother, and put to death those who plotted against him. He fought the Mughals, the Siddis of Janjira, the Portuguese and Mysore.\n\nIn February **1689** he was taken by surprise at **Sangameshwar**. He was tortured and killed in March. He was 31. To many he is a martyr. Historians also record the cruelty of some of his campaigns, as in Goa.\n\n## Rajaram, 1689–1700\nHis half-brother escaped to the fort of **Gingee**, in the Tamil country, and ruled from there while his generals fought on.\n\n## Tarabai, 1700–07\nRajaram died in 1700. His widow **Tarabai**, about 25, made their small son king and took charge of the war herself. While Aurangzeb took forts in the hills, her armies raided far into his lands. The historian Jadunath Sarkar judged that in these years it was she, and no minister, who guided Maharashtra.\n\n**Aurangzeb died at Ahmadnagar in 1707.** The war had cost him about a fifth of his army.\n\n## Afterwards\nThe Mughals let go Sambhaji's son **Shahu**, so that the Marathas would fight each other. They did. Shahu won and ruled at Satara, and Tarabai set up a second throne at **Kolhapur**. She lived until 1761, long enough to hear of [[third-battle-of-panipat|Panipat]].\n",
+   "linked_from": [
+    "bhima-koregaon-2018",
+    "chhatrapati-shivaji-maharaj",
+    "maharashtra",
+    "maharashtra-history",
+    "maratha-empire",
+    "peshwas"
+   ]
+  },
+  {
    "id": "telangana-maoists",
    "path": "content/society/telangana/telangana-maoists.md",
    "theme": "society",
@@ -41873,6 +43924,49 @@
    ]
   },
   {
+   "id": "naval-mutiny-1946",
+   "path": "content/history/events/maharashtra/naval-mutiny-1946.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "The naval revolt of 1946",
+   "type": "event",
+   "summary": "It began over bad food. Within days there were three parties’ flags on one mast, and the police were firing in the streets of Bombay.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "navy",
+    "freedom",
+    "Mumbai"
+   ],
+   "related": [
+    "freedom-struggle",
+    "sardar-vallabhbhai-patel",
+    "rise-of-bombay"
+   ],
+   "start": 1946,
+   "end": null,
+   "facts": {
+    "Date": "18 to 23 February 1946",
+    "Where": "Bombay, and then Karachi, Calcutta and other ports"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Royal Indian Navy mutiny",
+     "url": "https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny"
+    }
+   ],
+   "body": "On **18 February 1946** sailors at **HMIS Talwar**, a signals school in Bombay, refused food and orders. The food was bad, and an officer had called them foul names. \"Quit India\" had already been painted on the walls.\n\nIt spread to **56 ships and shore bases and over 10,000 men**. They ran up three flags together: of the [[indian-national-congress|Congress]], the Muslim League and the Communists. Workers in Bombay went on strike for them. British troops and police fired. Up to **236 people** died in the unrest, counting riots that followed it.\n\n## Called off\n[[sardar-vallabhbhai-patel]] came to Bombay and persuaded them to give in, with a promise that none would be punished. Many were jailed all the same, and **476** were dismissed. Neither India nor Pakistan ever took them back.\n\n- **Congress and League leaders** feared an army without discipline just as freedom was near\n- **The Communists** backed the sailors\n",
+   "linked_from": [
+    "maharashtra",
+    "maharashtra-history"
+   ]
+  },
+  {
    "id": "tamil-nadu-nayaks",
    "path": "content/history/dynasties-and-empires/tamil-nadu/tamil-nadu-nayaks.md",
    "theme": "history",
@@ -41994,6 +44088,7 @@
     "hyderabadi-muslims",
     "karimnagar-filigree",
     "mah-laqa-bai",
+    "maharashtra-regions",
     "makkah-masjid",
     "mir-osman-ali-khan",
     "musi-flood-1908",
@@ -42001,6 +44096,8 @@
     "operation-polo",
     "paigah-tombs",
     "paithani",
+    "peshwas",
+    "samyukta-maharashtra",
     "secunderabad",
     "telangana",
     "telangana-architecture",
@@ -42189,6 +44286,117 @@
     "ooty",
     "tamil-nadu",
     "tamil-nadu-communities"
+   ]
+  },
+  {
+   "id": "peshwas",
+   "path": "content/history/dynasties-and-empires/maharashtra/peshwas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/maharashtra",
+   "title": "The Peshwas of Pune",
+   "type": "dynasty-or-empire",
+   "summary": "Ministers who became masters. For a century the Maratha empire was run from their house in Pune.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Maratha",
+    "Pune"
+   ],
+   "related": [
+    "maratha-empire",
+    "anglo-maratha-wars",
+    "ahilyabai-holkar"
+   ],
+   "start": 1713,
+   "end": 1818,
+   "facts": {
+    "Period": "1713 to 1818",
+    "Capital": "Pune",
+    "Founder": "Balaji Vishwanath"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Peshwa",
+     "url": "https://en.wikipedia.org/wiki/Peshwa"
+    },
+    {
+     "title": "Wikipedia — Baji Rao I",
+     "url": "https://en.wikipedia.org/wiki/Bajirao_I"
+    },
+    {
+     "title": "Wikipedia — Maratha Confederacy",
+     "url": "https://en.wikipedia.org/wiki/Maratha_Confederacy"
+    },
+    {
+     "title": "Wikipedia — Tarabai",
+     "url": "https://en.wikipedia.org/wiki/Tarabai"
+    }
+   ],
+   "body": "*Peshwa* means chief minister. Shivaji had one among his council of eight. Under his grandson **Shahu** the post passed from father to son in one Brahmin family, and after Shahu died the kings at Satara had little power left.\n\n| Peshwa | |\n|---|---|\n| **Balaji Vishwanath** | Helped Shahu to win the throne from [[maratha-mughal-war|Tarabai]] |\n| **Baji Rao I** (1720–40) | Took the post at 20. Believed that the Mughal empire was ready to fall, and went north |\n| **Balaji Baji Rao** (1740–61) | The empire at its widest, and then [[third-battle-of-panipat|Panipat]] |\n| **Madhavrao I** (1761–72) | Brought its strength back |\n| **Narayanrao** (1772–73) | Murdered at 18. His uncle and aunt were blamed |\n| **Baji Rao II** (1796–1818) | The last. He died a pensioner near Kanpur |\n\n## Baji Rao\nHe moved fast and lived off the land. At **Palkhed** in 1728 he led the [[nizams-of-hyderabad|Nizam]] away from his guns and trapped him. In **1737** he appeared before Delhi.\n\nHe had a second wife, **Mastani**, daughter of a king in Bundelkhand whom he had rescued. Very little is known about her for certain. Films and novels have filled the gap.\n\n## A league of houses\nThe generals who took the land kept it: the **Scindias** at Gwalior, the **Holkars** at Indore, the **Gaekwads** at Baroda, and the **Bhonsles** at Nagpur. They owed the Peshwa loyalty, and did not always give it. That helped the British: see [[anglo-maratha-wars]].\n\n## How they are remembered\n- Many are proud of a power that ruled from Pune to beyond Delhi\n- Dalits remember the rule as harsh on them, and mark its defeat at [[bhima-koregaon-2018|Koregaon Bhima]]\n",
+   "linked_from": [
+    "ahilyabai-holkar",
+    "bhima-koregaon-2018",
+    "maharashtra",
+    "maharashtra-history",
+    "maratha-empire",
+    "maratha-mughal-war",
+    "vijay-tendulkar"
+   ]
+  },
+  {
+   "id": "bombay-plague-1896",
+   "path": "content/history/events/maharashtra/bombay-plague-1896.md",
+   "theme": "history",
+   "folder": "events/maharashtra",
+   "title": "The plague in Bombay and Pune",
+   "type": "event",
+   "summary": "Half a city ran away. In Pune the cure was hated so much that the man in charge of it was shot.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "disease",
+    "colonial",
+    "Pune",
+    "Mumbai"
+   ],
+   "related": [
+    "savitribai-phule",
+    "bal-gangadhar-tilak",
+    "rise-of-bombay"
+   ],
+   "start": 1896,
+   "end": null,
+   "facts": {
+    "Date": "From September 1896",
+    "Where": "Bombay and Pune"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bombay plague epidemic",
+     "url": "https://en.wikipedia.org/wiki/Bombay_plague_epidemic"
+    },
+    {
+     "title": "Wikipedia — Chapekar brothers",
+     "url": "https://en.wikipedia.org/wiki/Chapekar_brothers"
+    }
+   ],
+   "body": "It was part of a wave that had begun in China. In **September 1896** **Dr Acacio Viegas** found the first case, in Mandvi. By January half the people of Bombay had fled. By March 1897 about 20,000 were thought to have died.\n\n## The vaccine\n**Waldemar Haffkine**, a scientist from Russia, was asked to come. Working in the city, he made the first vaccine against plague that worked.\n\nThe sick were forced into hospitals, and people fought this. In the end the government offered the vaccine by choice instead. In 1898 it set up a trust to clear and rebuild the worst quarters.\n\n## Pune\nHere a special committee under **W. C. Rand** used more than 800 soldiers. They went into houses, and made people, women among them, undress to be examined.\n- The **government** said that it had told them to respect religious feeling\n- **Many in Pune** saw it as an outrage. [[bal-gangadhar-tilak]] attacked it in his newspaper\n\nOn **22 June 1897**, the night of Queen Victoria's jubilee, the **Chapekar brothers** shot Rand and his escort. All three were hanged. Tilak was jailed for what he had written.\n\n[[savitribai-phule]] died in the same epidemic, nursing the sick.\n",
+   "linked_from": [
+    "bal-gangadhar-tilak",
+    "maharashtra",
+    "maharashtra-history",
+    "rise-of-bombay",
+    "savitribai-phule"
    ]
   },
   {
@@ -42486,6 +44694,67 @@
    ]
   },
   {
+   "id": "maharashtra-regions",
+   "path": "content/land-and-people/regions/maharashtra/maharashtra-regions.md",
+   "theme": "land-and-people",
+   "folder": "regions/maharashtra",
+   "title": "The regions of Maharashtra",
+   "type": "region",
+   "summary": "Coast, plateau, north, old Hyderabad and the far east. They joined late, and have not forgotten it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "overview",
+    "forts"
+   ],
+   "related": [
+    "vidarbha",
+    "maharashtra",
+    "samyukta-maharashtra"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Parts": "Konkan, western Maharashtra, Khandesh, Marathwada, Vidarbha"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Konkan",
+     "url": "https://en.wikipedia.org/wiki/Konkan"
+    },
+    {
+     "title": "Wikipedia — Marathwada",
+     "url": "https://en.wikipedia.org/wiki/Marathwada"
+    },
+    {
+     "title": "Wikipedia — Vidarbha",
+     "url": "https://en.wikipedia.org/wiki/Vidarbha"
+    },
+    {
+     "title": "Wikipedia — Khandesh",
+     "url": "https://en.wikipedia.org/wiki/Khandesh"
+    },
+    {
+     "title": "Wikipedia — Maharashtra",
+     "url": "https://en.wikipedia.org/wiki/Maharashtra"
+    }
+   ],
+   "body": "| Region | The land | The past |\n|---|---|---|\n| **Konkan** | The narrow coast below the Western Ghats, with Mumbai in its north | Old ports; Portuguese, Siddi and Maratha forts |\n| **Western Maharashtra** | Pune, Satara, Sangli, Kolhapur, Solapur | The heart of the [[maratha-empire]] |\n| **Khandesh** | Jalgaon, Dhule, Nandurbar. Bananas | Its own speech: see [[maharashtra-languages]] |\n| **Marathwada** | Aurangabad, Beed, Latur, Nanded and four more districts | Under the [[nizams-of-hyderabad|Nizam]] until [[operation-polo|September 1948]] |\n| [[vidarbha]] | Nagpur, Amravati, Wardha and the forests of Gadchiroli. Cotton and oranges | Joined from the old Central Provinces |\n\n*Marathwada* means the land of Marathi speakers, that is, those who lived in the Nizam's state.\n\n## Forts\nMaharashtra has more than **390**. In **2025** eleven of them, with Gingee in Tamil Nadu, became a **World Heritage Site**. They include **Raigad**, where Shivaji was crowned, **Pratapgad** and the sea fort of **Sindhudurg**.\n\nOne that the Marathas never took was **Janjira**, an island off the Konkan. It was held by the **Siddis**, a family of African descent. Compare [[siddis]].\n",
+   "linked_from": [
+    "chhatrapati-shivaji-maharaj",
+    "maharashtra",
+    "maharashtra-history",
+    "maharashtra-languages",
+    "vidarbha"
+   ]
+  },
+  {
    "id": "republic-of-india",
    "path": "content/history/eras/republic-of-india.md",
    "theme": "history",
@@ -42561,6 +44830,7 @@
     "rani-lakshmibai",
     "santhal-hool",
     "uyyalawada-narasimha-reddy",
+    "v-d-savarkar",
     "vellore-mutiny-1806"
    ]
   },
@@ -42683,6 +44953,8 @@
     "guntur",
     "kharavela",
     "maharashtra",
+    "maharashtra-history",
+    "marathi",
     "nagarjunakonda",
     "paithani",
     "shunga-dynasty",
@@ -42731,7 +45003,9 @@
    "linked_from": [
     "karnataka",
     "karnataka-communities",
-    "karnataka-forest-peoples"
+    "karnataka-forest-peoples",
+    "maharashtra-regions",
+    "malik-ambar"
    ]
   },
   {
@@ -43499,10 +45773,15 @@
      "url": "https://news.webindia123.com/news/Articles/India/20260725/4478971.html"
     }
    ],
-   "body": "**Vithoba** is a dark young god with his hands on his hips. The story is that he came to see **Pundalik**, who was busy caring for his old parents. Pundalik threw him a brick to stand on, and asked him to wait. He is waiting still. Most count him as Krishna, a form of [[vishnu]].\n\n## The walk\nThose who walk are **Varkaris**. They wear beads of holy basil. They go in groups called **dindis**, singing the songs of the saints.\n\nTwo litters lead the rest. Each carries the sandals of a saint: **Dnyaneshwar** from **Alandi**, and **Tukaram** from **Dehu**. It takes about **21 days**. On the way the walkers stop to form a great ring, called **ringan**.\n\nTukaram's youngest son began the carrying of the sandals in **1685**. The order of the march as it is today was set in the 1820s by **Haibatravbaba**, once a courtier of the Scindias.\n\n## Open to all?\nIts saints came from many castes. **Namdev** was of the tailors. **Chokhamela**, of the 13th or 14th century, was a Mahar, and was not let into the temple. Both are remembered at its gate: Namdev under the first step, and Chokhamela in front of it. For centuries Mahars could come only as far as that. See [[bhakti-movement]].\n\n## 2026\nIt began on 7 July and ended on **25 July**. Officials expected 20 to 25 lakh people. As is the custom, the Chief Minister did the first worship before dawn, together with a pair of ordinary walkers. He said that work on a wide new approach to the temple would begin within the year.\n",
+   "body": "**Vithoba** is a dark young god with his hands on his hips. The story is that he came to see **Pundalik**, who was busy caring for his old parents. Pundalik threw him a brick to stand on, and asked him to wait. He is waiting still. Most count him as Krishna, a form of [[vishnu]].\n\n## The walk\nThose who walk are **Varkaris**. They wear beads of holy basil. They go in groups called **dindis**, singing the songs of the saints.\n\nTwo litters lead the rest. Each carries the sandals of a saint: [[dnyaneshwar]] from **Alandi**, and [[tukaram]] from **Dehu**. It takes about **21 days**. On the way the walkers stop to form a great ring, called **ringan**.\n\nTukaram's youngest son began the carrying of the sandals in **1685**. The order of the march as it is today was set in the 1820s by **Haibatravbaba**, once a courtier of the Scindias.\n\n## Open to all?\nIts saints came from many castes. [[namdev]] was of the tailors. **Chokhamela**, of the 13th or 14th century, was a Mahar, and was not let into the temple. Both are remembered at its gate: Namdev under the first step, and Chokhamela in front of it. For centuries Mahars could come only as far as that. The temple was opened to all in **1947**, after [[sane-guruji]] fasted for it. See [[bhakti-movement]].\n\n## 2026\nIt began on 7 July and ended on **25 July**. Officials expected 20 to 25 lakh people. As is the custom, the Chief Minister did the first worship before dawn, together with a pair of ordinary walkers. He said that work on a wide new approach to the temple would begin within the year.\n",
    "linked_from": [
+    "dnyaneshwar",
+    "mahad-satyagraha",
     "maharashtra",
-    "maharashtra-festivals"
+    "maharashtra-festivals",
+    "namdev",
+    "sane-guruji",
+    "tukaram"
    ]
   },
   {
@@ -43769,8 +46048,9 @@
    "body": "The [[maratha-empire]] had spread to the north-west and run into **Ahmad Shah Durrani**, the Afghan king. Two Indian rulers, of Rohilkhand and Awadh, joined him.\n\n**Sadashivrao Bhau** led the Maratha army north, with a great many pilgrims and families in its train. Cut off from supplies, he had to fight. Perhaps **60,000 to 70,000** soldiers died; counts differ, and many captives were killed the next day.\n\nThe Marathas took Delhi back ten years later. But their advance in the north had been stopped, just as the [[east-india-company]] was growing strong in Bengal.\n",
    "linked_from": [
     "first-battle-of-panipat",
-    "maharashtra",
-    "nader-shah-in-delhi"
+    "maratha-mughal-war",
+    "nader-shah-in-delhi",
+    "peshwas"
    ]
   },
   {
@@ -43813,6 +46093,7 @@
    "linked_from": [
     "kanyakumari",
     "periyar",
+    "sane-guruji",
     "sangam-literature",
     "tamil",
     "tamil-nadu",
@@ -45003,6 +47284,53 @@
    ]
   },
   {
+   "id": "tukaram",
+   "path": "content/people/maharashtra/tukaram.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Tukaram",
+   "type": "person",
+   "summary": "The best-loved poet of Maharashtra. Powerful men tried to silence him.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "saint",
+    "Varkari",
+    "poetry"
+   ],
+   "related": [
+    "dnyaneshwar",
+    "namdev",
+    "bhakti-movement"
+   ],
+   "start": 1608,
+   "end": 1650,
+   "facts": {
+    "Lived": "1598 or 1608 – 1650",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tukaram",
+     "url": "https://en.wikipedia.org/wiki/Tukaram"
+    }
+   ],
+   "body": "He was born in **Dehu**, near Pune. He sang to Vithoba in short songs called **abhangs**, which are loved all over Maharashtra. Many speak against caste, and against holy men who misbehave. He named Namdev, [[dnyaneshwar]], Kabir and Eknath as his teachers.\n\nThis made enemies. **Mambaji**, who ran a religious house in the same village, was the chief of them. Later he became a follower.\n\nHistorians put his death in 1650. Devotees hold that he was taken up to heaven in his own body, from a spot by the river at Dehu.\n\nIt is said that he met [[chhatrapati-shivaji-maharaj|Shivaji]]. How well they knew each other is a matter of legend.\n\nHis sandals are carried from Dehu each year: see [[pandharpur-wari]].\n",
+   "linked_from": [
+    "bhakti-movement",
+    "dnyaneshwar",
+    "maharashtra",
+    "marathi",
+    "namdev",
+    "pandharpur-wari"
+   ]
+  },
+  {
    "id": "tulu",
    "path": "content/land-and-people/languages/karnataka/tulu.md",
    "theme": "land-and-people",
@@ -45972,9 +48300,11 @@
    ],
    "body": "A ball of spiced potato is dipped in batter, fried, and put in a soft roll with chutney and a green chilli. *Pav* comes from the Portuguese word for bread.\n\n## Who made it first?\n**Ashok Vaidya** is most often named. He had a stall at **Dadar** station in **1966**. Others name **Sudhakar Mhatre**, who began at about the same time, or a family in Kalyan.\n\nCentral Mumbai was then a city of **cotton mills**. A worker could not sit down to bread and vegetables on a packed train, but could hold this in one hand. In 1971 it cost 10 or 15 paise.\n\nPolitics had a part too. **Bal Thackeray**, founder of the Shiv Sena, urged Marathi people in the 1960s to open food stalls, as South Indians had done with their [[udupi-cuisine|Udupi]] restaurants. In the 1970s and after the mills began to close. The snack stayed.\n\n## Its cousin\n**Pav bhaji**, a mash of vegetables with buttered rolls, also began as a quick lunch for mill workers.\n\nSee [[maharashtra-food]].\n",
    "linked_from": [
+    "bombay-textile-strike-1982",
     "maharashtra",
     "maharashtra-food",
     "misal-pav",
+    "rise-of-bombay",
     "saoji-food"
    ]
   },
@@ -46116,7 +48446,8 @@
    "linked_from": [
     "kerala-freedom-struggle",
     "kerala-renaissance",
-    "kottayam"
+    "kottayam",
+    "mahad-satyagraha"
    ]
   },
   {
@@ -46162,7 +48493,8 @@
    "linked_from": [
     "gupta-empire",
     "kailasa-ellora",
-    "maharashtra"
+    "maharashtra",
+    "maharashtra-history"
    ]
   },
   {
@@ -46612,6 +48944,65 @@
    ]
   },
   {
+   "id": "vidarbha",
+   "path": "content/land-and-people/regions/maharashtra/vidarbha.md",
+   "theme": "land-and-people",
+   "folder": "regions/maharashtra",
+   "title": "Vidarbha",
+   "type": "region",
+   "summary": "The east of the state: cotton, oranges, tigers, and an old demand to go its own way.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "statehood",
+    "Nagpur",
+    "farmers"
+   ],
+   "related": [
+    "maharashtra-regions",
+    "samyukta-maharashtra",
+    "telangana-statehood"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[maharashtra]]",
+    "Main city": "Nagpur",
+    "Population": "2.3 crore (2011)"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vidarbha",
+     "url": "https://en.wikipedia.org/wiki/Vidarbha"
+    },
+    {
+     "title": "Wikipedia — Nagpur Pact",
+     "url": "https://en.wikipedia.org/wiki/Nagpur_Pact"
+    },
+    {
+     "title": "Wikipedia — Vidarbha movement",
+     "url": "https://en.wikipedia.org/wiki/Vidarbha_movement"
+    },
+    {
+     "title": "The Live Nagpur — Activists burn the pact (28 September 2026)",
+     "url": "https://thelivenagpur.com/2026/09/28/vidarbha-activists-burn-nagpur-pact-at-variety-square-demand-separate-state/"
+    }
+   ],
+   "body": "It has eleven districts, nearly a third of the land, and about a fifth of the people. In the *Mahabharata* it is the home of **Rukmini**, whom Krishna married.\n\nThe Bhonsles, a Maratha house, ruled it from **Nagpur**. Later Nagpur was the capital of the Central Provinces, one of the largest provinces of British India.\n\n## A capital that stopped being one\n- **1953:** the **Nagpur Pact** promises fair development, and a session of the Assembly here each year, six weeks long\n- **1955:** the commission on states favours a separate Vidarbha\n- **1956:** it is put into Bombay State all the same, and in 1960 into Maharashtra\n\nThe winter session is still held at Nagpur. It is shorter than six weeks.\n\n## Should it be a state?\n- **Those who want it** say that money for canals, roads and jobs went elsewhere. On 28 September 2026 they burnt copies of the pact. They say that 48,000 farmers here have killed themselves in 21 years. That is their own count\n- **Those against**, the Shiv Sena above all, will not see Maharashtra divided\n- The [[bjp]] has supported the idea in the past. The Congress and the NCP have taken no clear side\n\n[[dhammachakra-day|Deekshabhoomi]] is here, and so is [[saoji-food]].\n",
+   "linked_from": [
+    "baba-amte",
+    "maharashtra",
+    "maharashtra-languages",
+    "maharashtra-regions",
+    "samyukta-maharashtra"
+   ]
+  },
+  {
    "id": "vidurashwatha-1938",
    "path": "content/history/events/karnataka/vidurashwatha-1938.md",
    "theme": "history",
@@ -46662,6 +49053,52 @@
    ]
   },
   {
+   "id": "vijay-tendulkar",
+   "path": "content/people/maharashtra/vijay-tendulkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Vijay Tendulkar",
+   "type": "person",
+   "summary": "He put on the stage what people would rather not see at home.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "theatre",
+    "film"
+   ],
+   "related": [
+    "marathi",
+    "kusumagraj"
+   ],
+   "start": 1928,
+   "end": 2008,
+   "facts": {
+    "Lived": "1928–2008",
+    "Field": "Drama, film"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vijay Tendulkar",
+     "url": "https://en.wikipedia.org/wiki/Vijay_Tendulkar"
+    },
+    {
+     "title": "Wikipedia — Bal Gandharva",
+     "url": "https://en.wikipedia.org/wiki/Bal_Gandharva"
+    }
+   ],
+   "body": "Marathi theatre was famous before him for its songs. Its star was **Bal Gandharva** (1888–1967), a man who played women, since women were not allowed to act.\n\nTendulkar wrote of another world, often from real events.\n- ***Shantata! Court Chalu Aahe***, *Silence! The Court Is in Session* (1967)\n- ***Sakharam Binder*** (1972)\n- ***Ghashiram Kotwal*** (1972), set in the Pune of the [[peshwas]]\n\nHe also wrote for films, and won a national award for ***Manthan***, about the milk farmers of Gujarat.\n",
+   "linked_from": [
+    "kusumagraj",
+    "maharashtra",
+    "marathi"
+   ]
+  },
+  {
    "id": "vijayanagara-empire",
    "path": "content/history/dynasties-and-empires/vijayanagara-empire.md",
    "theme": "history",
@@ -46700,6 +49137,7 @@
    ],
    "body": "Founded by the brothers **Harihara and Bukka** of the Sangama dynasty in 1336, the empire held back the Deccan sultanates and unified much of the south. Under [[krishnadevaraya]] (1509–1529), a poet-king, it reached its height; foreign visitors such as Domingo Paes described a city larger than Rome. Its rulers patronised Kannada, Telugu and Sanskrit literature and [[carnatic-music]] (Purandara Dasa).\n\nAfter defeat at the **Battle of Talikota** (1565) by an alliance of Deccan sultanates, Hampi was sacked; the dynasty continued elsewhere until about 1646. The ruins at Hampi are a UNESCO World Heritage Site. The Mysore Wodeyars and Kempegowda of [[bengaluru]] were once its feudatories. See also [[mysuru-dasara]].\n",
    "linked_from": [
+    "ahmadnagar-sultanate",
     "ahobilam",
     "anantapur",
     "andhra-history",
@@ -46943,6 +49381,93 @@
     "kerala",
     "kerala-politics",
     "kudumbashree"
+   ]
+  },
+  {
+   "id": "v-d-savarkar",
+   "path": "content/people/maharashtra/v-d-savarkar.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Vinayak Damodar Savarkar",
+   "type": "person",
+   "summary": "Revolutionary, prisoner, and the man who gave Hindutva its name. No one from Maharashtra is more argued over.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Hindutva",
+    "freedom",
+    "contested"
+   ],
+   "related": [
+    "freedom-struggle",
+    "bjp",
+    "mahatma-gandhi"
+   ],
+   "start": 1883,
+   "end": 1966,
+   "facts": {
+    "Lived": "1883–1966",
+    "Field": "Politics, writing"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vinayak Damodar Savarkar",
+     "url": "https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar"
+    },
+    {
+     "title": "The Wire — The defamation case in Pune (2025)",
+     "url": "https://m.thewire.in/article/law/savarkar-defamation-case-pune-court-says-it-cant-compel-rahul-gandhi-to-produce-book-cited-by-him"
+    }
+   ],
+   "body": "## Revolutionary\nAs a student he founded a secret society with his brother. In London he wrote a book that called [[revolt-of-1857|1857]] a war of independence. The British banned it. In 1910 he was arrested, and was given **fifty years** in the **Cellular Jail** in the Andamans.\n\n## Prisoner\nFrom 1911 he sent several **petitions** asking for release. In one he called himself a \"prodigal son\". He was let out in **1924**, kept to Ratnagiri district, and barred from politics until 1937.\n\nAt Ratnagiri he worked against untouchability. He ate with Dalits in public, and helped to open a temple to all castes.\n\n## Hindutva\nIn **1923** he published *Essentials of Hindutva*. Hindus, it says, are one nation. In 1937 he said that there were two nations in India, Hindus and Muslims. He led the **Hindu Mahasabha**. In 1942 he told Hindus to keep out of [[quit-india]] and to join the army.\n\n## The murder of Gandhi\nIn 1948 he was tried for a part in the plot to kill [[mahatma-gandhi]], and was **acquitted** for want of evidence. He died in 1966, after refusing food. After his death a commission under **Justice Kapur** held that he had been involved.\n\n## What each side says\n- **Admirers**, among them the [[bjp]] and the Shiv Sena, see a patriot who gave years of his life in the Andamans, and who worked against untouchability\n- **Critics**, among them the Congress, see a man who begged the British for mercy and then set Indians against one another\n\nRahul Gandhi faces a case in Pune for what he said about him in 2023. We found no verdict.\n",
+   "linked_from": [
+    "maharashtra"
+   ]
+  },
+  {
+   "id": "vinoba-bhave",
+   "path": "content/people/maharashtra/vinoba-bhave.md",
+   "theme": "people",
+   "folder": "maharashtra",
+   "title": "Vinoba Bhave",
+   "type": "person",
+   "summary": "He walked across India asking landowners to take him as one more son.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "Gandhian",
+    "land",
+    "Bharat Ratna"
+   ],
+   "related": [
+    "mahatma-gandhi",
+    "bhoodan-at-pochampally"
+   ],
+   "start": 1895,
+   "end": 1982,
+   "facts": {
+    "Lived": "1895–1982",
+    "Field": "Non-violence, land reform"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vinoba Bhave",
+     "url": "https://en.wikipedia.org/wiki/Vinoba_Bhave"
+    }
+   ],
+   "body": "He was born at **Gagode**, in the Konkan. In **1916** he left college and joined [[mahatma-gandhi]]. In 1940 Gandhi chose him to be the first to break the law alone, in protest against the war. He spent five years in jail.\n\nIn **1951**, at [[bhoodan-at-pochampally|Pochampally]] in Telangana, landless families asked him for help, and a landowner gave some of his fields. From that came **Bhoodan**, the *gift of land*. Vinoba walked all over India. He asked each owner to count him as a son, and give him a son's share for the poor.\n\nMany gave. The results in land that could be farmed were less than the promises: see [[bhoodan-at-pochampally]].\n\nHe was given the **Bharat Ratna** after his death, in 1983.\n",
+   "linked_from": [
+    "maharashtra"
    ]
   },
   {
@@ -48467,6 +50992,55 @@
    "linked_from": [
     "telangana",
     "telangana-sacred-places"
+   ]
+  },
+  {
+   "id": "yadavas-of-devagiri",
+   "path": "content/history/dynasties-and-empires/maharashtra/yadavas-of-devagiri.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/maharashtra",
+   "title": "Yadavas of Devagiri",
+   "type": "dynasty-or-empire",
+   "summary": "The last great Hindu kings of the Deccan plateau’s north, in whose time Marathi found its voice.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "West",
+   "states": [
+    "maharashtra"
+   ],
+   "tags": [
+    "Maharashtra",
+    "medieval",
+    "fort"
+   ],
+   "related": [
+    "hoysala-kingdom",
+    "kakatiya-dynasty",
+    "maharashtra-history",
+    "himroo"
+   ],
+   "start": 1187,
+   "end": 1317,
+   "facts": {
+    "Period": "About 1187 to 1317",
+    "Capital": "Devagiri, now Daulatabad",
+    "Founder": "Bhillama V, as an independent king"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Seuna (Yadava) dynasty",
+     "url": "https://en.wikipedia.org/wiki/Seuna_(Yadava)_dynasty"
+    },
+    {
+     "title": "Wikipedia — Daulatabad Fort",
+     "url": "https://en.wikipedia.org/wiki/Daulatabad_Fort"
+    }
+   ],
+   "body": "They are also called the **Seunas**. They served greater kings for three centuries, and broke free about **1187**. At their height, under **Simhana II**, they ruled from the Narmada to the Tungabhadra.\n\nTheir capital was **Devagiri**: a fort on a cone of rock about 200 metres high.\n\n## Which language?\nMost of their early inscriptions are in **Kannada** and Sanskrit. In the last fifty years **Marathi** took the lead. Historians think that they wished to be close to their Marathi subjects, and to look different from the [[hoysala-kingdom|Hoysalas]], who used Kannada. Scholars still argue whether the family itself first spoke Kannada or Marathi.\n\nIn their time [[dnyaneshwar]] wrote his great poem, and the [[marathi|first Marathi prose]] was set down.\n\n## The end\nIn **1296** Alauddin Khalji of Delhi raided Devagiri. Within about twenty years the kingdom was gone.\n\nIn **1327** the sultan Muhammad bin Tughlaq moved his capital here from Delhi, with many of its people, and gave it the name **Daulatabad**. He went back on it in 1334.\n",
+   "linked_from": [
+    "himroo",
+    "maharashtra",
+    "maharashtra-history"
    ]
   },
   {

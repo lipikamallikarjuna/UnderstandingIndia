@@ -17,4 +17,4 @@ sources:
   - Wikipedia — Savitribai Phule — https://en.wikipedia.org/wiki/Savitribai_Phule
 ---
 
-With Jyotirao Phule she opened a school for girls in Pune in 1848, faced people throwing dung and stones at her on the way, and went on to run many schools for girls and for lower-caste children. They founded a home for widows and their children and the **Satyashodhak Samaj** (1873) against caste. She was also a poet in Marathi. She died in 1897 while caring for plague patients.
+With her husband [[jyotirao-phule]] she opened a school for girls in Pune in 1848, faced people throwing dung and stones at her on the way, and went on to run many schools for girls and for lower-caste children. They founded a home for widows and their children and the [[satyashodhak-samaj|Satyashodhak Samaj]] (1873) against caste. She was also a poet in Marathi. She died in 1897 while caring for [[bombay-plague-1896|plague]] patients.

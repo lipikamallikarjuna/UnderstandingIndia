@@ -23,7 +23,7 @@ sources:
 A clay Ganesha is brought home with drums. He is a guest, fed with [[ukadiche-modak]]. At the end, which for the public images is the tenth or eleventh day, he is carried to water and let go. It is said that he goes home to his parents.
 
 ## Out into the street
-Families had kept it for long. In **1892–93**, in **Pune**, **Bhausaheb Rangari** put up a Ganesha for everyone. **Bal Gangadhar Tilak** praised it in his newspaper and made it a movement.
+Families had kept it for long. In **1892–93**, in **Pune**, **Bhausaheb Rangari** put up a Ganesha for everyone. [[bal-gangadhar-tilak]] praised it in his newspaper and made it a movement.
 
 His reasons are told in more than one way.
 - The British limited political meetings. A religious one could draw people of all castes together and carry speeches and songs

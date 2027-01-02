@@ -26,12 +26,12 @@ sources:
 ## The walk
 Those who walk are **Varkaris**. They wear beads of holy basil. They go in groups called **dindis**, singing the songs of the saints.
 
-Two litters lead the rest. Each carries the sandals of a saint: **Dnyaneshwar** from **Alandi**, and **Tukaram** from **Dehu**. It takes about **21 days**. On the way the walkers stop to form a great ring, called **ringan**.
+Two litters lead the rest. Each carries the sandals of a saint: [[dnyaneshwar]] from **Alandi**, and [[tukaram]] from **Dehu**. It takes about **21 days**. On the way the walkers stop to form a great ring, called **ringan**.
 
 Tukaram's youngest son began the carrying of the sandals in **1685**. The order of the march as it is today was set in the 1820s by **Haibatravbaba**, once a courtier of the Scindias.
 
 ## Open to all?
-Its saints came from many castes. **Namdev** was of the tailors. **Chokhamela**, of the 13th or 14th century, was a Mahar, and was not let into the temple. Both are remembered at its gate: Namdev under the first step, and Chokhamela in front of it. For centuries Mahars could come only as far as that. See [[bhakti-movement]].
+Its saints came from many castes. [[namdev]] was of the tailors. **Chokhamela**, of the 13th or 14th century, was a Mahar, and was not let into the temple. Both are remembered at its gate: Namdev under the first step, and Chokhamela in front of it. For centuries Mahars could come only as far as that. The temple was opened to all in **1947**, after [[sane-guruji]] fasted for it. See [[bhakti-movement]].
 
 ## 2026
 It began on 7 July and ended on **25 July**. Officials expected 20 to 25 lakh people. As is the custom, the Chief Minister did the first worship before dawn, together with a pair of ordinary walkers. He said that work on a wide new approach to the temple would begin within the year.

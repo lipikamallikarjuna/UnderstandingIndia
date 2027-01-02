@@ -23,4 +23,4 @@ sources:
 - **Second, 1803–05.** The Maratha houses fought apart. They lost at Delhi and at **Assaye**, and gave up large lands.
 - **Third, 1817–18.** The last **Peshwa, Baji Rao II**, was beaten and sent to live on a pension at Bithur, near Kanpur.
 
-After this the [[east-india-company]] controlled most of India. At **Koregaon Bhima** on 1 January 1818, a small Company force with many Mahar soldiers held off the Peshwa's army. [[b-r-ambedkar]] went there in 1927, and thousands of Dalits now gather every New Year's Day.
+After this the [[east-india-company]] controlled most of India. At **Koregaon Bhima** on 1 January 1818, a small Company force with many Mahar soldiers held off the Peshwa's army. [[b-r-ambedkar]] went there in 1927, and thousands of Dalits now gather every New Year's Day: see [[bhima-koregaon-2018]].
