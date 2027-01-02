@@ -96,6 +96,14 @@
 - [ ] Medaram: Koya accounts in their own words, and what priests thought of the new altar of 2026.
 - [ ] Biryani, haleem, Irani cafés and khada dupatta: replace Wikipedia with food and dress histories of Hyderabad.
 - [ ] Narayanpet: how many handlooms are working? The figure of under 200 is from one newspaper.
+- [ ] 1948: how many died in the Telugu districts, apart from the Marathi and Kannada ones? Read the Sunderlal report itself.
+- [ ] 1969: is there any list of names behind the figure of 369?
+- [ ] Indravelli: has the promised list of the dead been made?
+- [ ] 2009–14: a careful count of suicides in the movement.
+- [ ] Ramji Gond and Turrebaz Khan: find an archive or a historian's account.
+- [ ] Komaram Bheem: which parts of his life are in records, and which only in song?
+- [ ] Gondi, Koya and Lambadi: numbers of speakers in Telangana alone.
+- [ ] Women's university named for Chakali Ilamma: has the law been passed?
 
 ## Andhra Pradesh: gaps found while writing
 - [ ] Is the promised ₹3,000 a month for jobless young people being paid?

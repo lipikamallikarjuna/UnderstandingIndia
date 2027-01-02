@@ -22,7 +22,10 @@ sources:
 India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.
 
 ## How the state was made
-Until 1948 this was the heart of the **Nizam's** kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After a long campaign Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].
+Until 1948 this was the heart of the [[nizams-of-hyderabad|Nizam's]] kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After [[telangana-statehood|a long campaign]] Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].
+
+## The past in one page
+See [[telangana-history|the rulers, one by one]], and [[telangana-regions|the lands of the state]].
 
 ## Government now (as of Jan 2027)
 **A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].
@@ -31,8 +34,14 @@ Until 1948 this was the heart of the **Nizam's** kingdom of Hyderabad, and not B
 - **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]
 - **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]
 - **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]
+- **History:** [[vemulawada-chalukyas]], [[recherla-nayakas]], [[founding-of-hyderabad]], [[nizams-of-hyderabad]], [[hyderabad-in-1857|1857 and the Gonds]], [[musi-flood-1908]], [[hyderabad-awakening]], [[telangana-armed-struggle]], [[operation-polo|September 1948]], [[bhoodan-at-pochampally]], [[telangana-agitation-1969]], [[indravelli-1981]], [[telangana-statehood]]
+- **Languages:** [[telangana-languages|overview]], [[telangana-telugu]], [[dakhni]], [[gondi]]
+- **Kings, saints and poets of old:** [[muhammad-quli-qutb-shah]], [[mah-laqa-bai]], [[pothana]], [[bhadrachala-ramadasu]], [[mir-osman-ali-khan]]
+- **Fighters and reformers:** [[komaram-bheem]], [[chakali-ilamma]], [[mallu-swarajyam]], [[bhagya-reddy-varma]], [[sarojini-naidu]], [[konda-laxman-bapuji]], [[kothapalli-jayashankar]]
+- **Writers and singers:** [[suravaram-pratapa-reddy]], [[kaloji-narayana-rao]], [[dasarathi-krishnamacharya]], [[makhdoom-mohiuddin]], [[c-narayana-reddy]], [[gaddar]], [[ande-sri]]
+- **In public life and sport:** [[p-v-narasimha-rao]], [[nikhat-zareen]], [[p-v-sindhu]]
 - **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]
 - **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]
 
 ## Still to write
-History, languages and people; politics, work and cities; sacred places, communities, arts and crafts.
+Politics, work and cities; sacred places, communities, arts and crafts.

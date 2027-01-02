@@ -29,4 +29,4 @@ Telugu people call them the **Kavitrayam**, the trinity of poets. Between them t
 None of them merely translated. They made the story Telugu.
 
 ## Who came after
-**Pothana** put the life of Krishna into verse loved for its devotion. **Srinatha** went from court to court. Then came the age of [[krishnadevaraya]], with eight great poets around him and a poem of his own. See also [[molla]].
+**[[pothana|Pothana]]** put the life of Krishna into verse loved for its devotion. **Srinatha** went from court to court. Then came the age of [[krishnadevaraya]], with eight great poets around him and a poem of his own. See also [[molla]].

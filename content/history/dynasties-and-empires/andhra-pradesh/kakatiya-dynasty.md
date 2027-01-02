@@ -33,3 +33,5 @@ Ganapati had no son. He made his daughter **Rudrama** his partner on the throne,
 
 ## The end
 Armies of the [[delhi-sultanate]] came again and again. In **1323** Warangal fell. Her grandson **Prataparudra** was led away to Delhi and died on the road, on the bank of the Narmada. It seems likely that he took his own life.
+
+For what came next in Telangana, see [[recherla-nayakas]].

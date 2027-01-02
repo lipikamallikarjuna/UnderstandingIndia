@@ -19,7 +19,7 @@ sources:
   - Wikipedia — Machilipatnam — https://en.wikipedia.org/wiki/Machilipatnam
 ---
 
-The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became Hyderabad. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.
+The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became [[founding-of-hyderabad|Hyderabad]]. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.
 
 ## Diamonds
 Golconda held a monopoly of its diamond mines, and grew rich on it. The **Kollur** mine lay on the Krishna, in today's Andhra Pradesh. Stones were sent to Hyderabad to be cut and sold.

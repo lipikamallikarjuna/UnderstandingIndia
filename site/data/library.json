@@ -1529,6 +1529,48 @@
    "linked_from": []
   },
   {
+   "id": "ande-sri",
+   "path": "content/people/telangana/ande-sri.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Ande Sri",
+   "type": "person",
+   "summary": "An orphan shepherd who never went to school, and wrote the song of the state.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "singer",
+    "anthem"
+   ],
+   "related": [
+    "telangana-statehood",
+    "gaddar"
+   ],
+   "start": 1961,
+   "end": 2025,
+   "facts": {
+    "Lived": "18 July 1961 – 10 November 2025",
+    "Field": "Poetry and song"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ande Sri",
+     "url": "https://en.wikipedia.org/wiki/Ande_Sri"
+    }
+   ],
+   "body": "He was born **Ande Yellanna**, in the Siddipet country. He did not know who his parents were. He herded sheep, had no schooling, and made songs.\n\n**Jaya Jaya He Telangana** was sung at rallies all through the [[telangana-statehood|movement]]. When the state came, it had no official song for almost ten years. The new government adopted this one in **February 2024**.\n\nKakatiya University gave him an honorary doctorate. He died in Hyderabad in 2025.\n",
+   "linked_from": [
+    "gaddar",
+    "telangana",
+    "telangana-statehood"
+   ]
+  },
+  {
    "id": "andhra-freedom-struggle",
    "path": "content/history/movements/andhra-pradesh/andhra-freedom-struggle.md",
    "theme": "history",
@@ -1735,12 +1777,14 @@
     "neelam-sanjiva-reddy",
     "nellore",
     "northern-circars",
+    "p-v-sindhu",
     "pancharama",
     "pawan-kalyan",
     "peerla-panduga",
     "pingali-venkayya",
     "polavaram",
     "ponduru-khadi",
+    "pothana",
     "potti-sriramulu",
     "rajahmundry",
     "rampa-rebellion",
@@ -2628,12 +2672,14 @@
     "anglo-maratha-wars",
     "ayyankali",
     "bahujan-samaj-party",
+    "bhagya-reddy-varma",
     "buddhism",
     "caste",
     "constitution-of-india",
     "dakshayani-velayudhan",
     "damodaram-sanjivayya",
     "freedom-struggle",
+    "gaddar",
     "gurram-jashuva",
     "ilaiyaraaja",
     "iyothee-thass",
@@ -2788,7 +2834,10 @@
    ],
    "body": "In 1347 officers in the Deccan threw off Muhammad bin Tughlaq's rule. One of them became the first Bahmani sultan. The capital was later moved to **Bidar**, in today's [[karnataka]].\n\nIt fought the [[vijayanagara-empire]] for generations. Its ablest minister was **Mahmud Gawan**, whose college still stands at Bidar. He was put to death in 1481, in a feud between nobles born in the Deccan and those who had come from abroad.\n\nAfter that the kingdom split into five: Bijapur, Ahmadnagar, Berar, Bidar and Golconda, the **Deccan sultanates**.\n",
    "linked_from": [
-    "battle-of-talikota"
+    "battle-of-talikota",
+    "dakhni",
+    "recherla-nayakas",
+    "telangana-history"
    ]
   },
   {
@@ -2936,6 +2985,58 @@
     "ballari",
     "karnataka",
     "karnataka-economy"
+   ]
+  },
+  {
+   "id": "pothana",
+   "path": "content/people/telangana/pothana.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Bammera Pothana",
+   "type": "person",
+   "summary": "He put the life of Krishna into Telugu, and would not sell it to a king.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "Krishna",
+    "bhakti"
+   ],
+   "related": [
+    "telugu-epic-poets",
+    "recherla-nayakas",
+    "telugu"
+   ],
+   "start": 1400,
+   "end": 1475,
+   "facts": {
+    "Lived": "About 1400 – 1475 (not certain)",
+    "Field": "Telugu poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Pothana",
+     "url": "https://en.wikipedia.org/wiki/Pothana"
+    },
+    {
+     "title": "The Hans India — A natural poet",
+     "url": "https://thehansindia.com/posts/index/Hyderabad-Tab/2013-08-21/Potanamatya-a-natural-poet/69910"
+    },
+    {
+     "title": "Live History India — Pothana",
+     "url": "https://livehistoryindia.com/story/people/pothana"
+    }
+   ],
+   "body": "Pothana came from **Bammera**, a village near Warangal. His great work is the **Bhagavatam** in Telugu, the stories of Vishnu and above all of Krishna.\n\nThe king of Rachakonda, a scholar himself, wanted the book dedicated to him: see [[recherla-nayakas]]. Pothana gave it to **Rama** instead. Later tradition adds that he was a farmer who lived by his plough, and that the angry king had the book buried. None of this was written down in his own time.\n\nAnother tradition places him at **Vontimitta**, now in [[andhra-pradesh]]. Both states honour him.\n\nSee also [[telugu-epic-poets]].\n",
+   "linked_from": [
+    "recherla-nayakas",
+    "telangana",
+    "telugu-epic-poets"
    ]
   },
   {
@@ -3786,6 +3887,47 @@
    ]
   },
   {
+   "id": "bhadrachala-ramadasu",
+   "path": "content/people/telangana/bhadrachala-ramadasu.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Bhadrachala Ramadasu",
+   "type": "person",
+   "summary": "A tax officer built a temple with the king's money, and sang to Rama from prison.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Rama",
+    "bhakti",
+    "music"
+   ],
+   "related": [
+    "carnatic-music",
+    "golconda-and-the-coast"
+   ],
+   "start": 1620,
+   "end": 1688,
+   "facts": {
+    "Lived": "About 1620 – 1688",
+    "Field": "Devotional song"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bhadrachala Ramadasu",
+     "url": "https://en.wikipedia.org/wiki/Bhadrachala_Ramadasu"
+    }
+   ],
+   "body": "His name was **Kancharla Gopanna**, of Nelakondapalli near Khammam. His uncles were ministers of the last sultan of Golconda, **Tana Shah**, and he became a tax collector.\n\nHe built the temple of Rama at **Bhadrachalam**, on the Godavari, partly with gifts and partly with taxes he had gathered. He was put in prison at Golconda, and composed songs to Rama there.\n\n## How was he freed?\n- In the temple's story, Rama and Lakshmana came to the sultan themselves and paid the debt.\n- In others, the sultan tried him again and found him innocent.\n\nTradition says that he was in prison for fourteen years. That is hard to fit with the other dates, since Tana Shah came to the throne in 1672 and lost it in 1687.\n\nHis songs are still sung across the south: see [[carnatic-music]].\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
    "id": "bhagat-singh",
    "path": "content/people/bhagat-singh.md",
    "theme": "people",
@@ -3863,6 +4005,48 @@
     "sanskrit",
     "vedanta",
     "vishnu"
+   ]
+  },
+  {
+   "id": "bhagya-reddy-varma",
+   "path": "content/people/telangana/bhagya-reddy-varma.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Bhagya Reddy Varma",
+   "type": "person",
+   "summary": "Years before Ambedkar was known, he told Hyderabad that Dalits were the first people of the land.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Dalit",
+    "reform",
+    "education"
+   ],
+   "related": [
+    "b-r-ambedkar",
+    "hyderabad-awakening"
+   ],
+   "start": 1888,
+   "end": 1939,
+   "facts": {
+    "Lived": "22 May 1888 – 18 February 1939",
+    "Field": "Social reform"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bhagya Reddy Varma",
+     "url": "https://en.wikipedia.org/wiki/Bhagya_Reddy_Varma"
+    }
+   ],
+   "body": "He was born Madari Bagaiah, in the **Mala** caste. In **1906** he formed a group that used *Harikatha*, storytelling with song, to reach Dalit people. From **1910** he opened schools.\n\nHis idea was in a name: **Adi-Hindu**, \"original Hindu\". People called untouchable were not the lowest, he said. They were here first.\n\nHe fought the **jogini** and **devadasi** customs, by which girls were given to a temple and often used by powerful men.\n\nIn 1930 he called for [[b-r-ambedkar|Dr Ambedkar]] to speak for Dalits at the Round Table Conference.\n",
+   "linked_from": [
+    "hyderabad-awakening",
+    "telangana"
    ]
   },
   {
@@ -4828,6 +5012,47 @@
    ]
   },
   {
+   "id": "c-narayana-reddy",
+   "path": "content/people/telangana/c-narayana-reddy.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "C. Narayana Reddy",
+   "type": "person",
+   "summary": "He had to study in Urdu, and became one of the best-loved poets in Telugu.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "Jnanpith",
+    "cinema"
+   ],
+   "related": [
+    "telugu",
+    "telugu-cinema"
+   ],
+   "start": 1931,
+   "end": 2017,
+   "facts": {
+    "Lived": "29 July 1931 – 12 June 2017",
+    "Field": "Poetry, film songs"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — C. Narayana Reddy",
+     "url": "https://en.wikipedia.org/wiki/C._Narayana_Reddy"
+    }
+   ],
+   "body": "People know him as **CiNaRe**. He was a farmer's son from **Hanumajipet**, near Sircilla. Under the Nizam there was no schooling in Telugu, so he studied in Urdu and learned Telugu outside school.\n\nHis long poem **Viswambhara** won the **Jnanpith Award**, India's highest prize for literature, for 1988.\n\nHe also wrote over 3,000 film songs, beginning in 1962 with a film directed by [[n-t-rama-rao]]. He was a professor, a vice-chancellor and a member of the Rajya Sabha.\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
    "id": "c-v-raman",
    "path": "content/people/tamil-nadu/c-v-raman.md",
    "theme": "people",
@@ -4954,6 +5179,7 @@
    "linked_from": [
     "andhra-arts",
     "annamacharya",
+    "bhadrachala-ramadasu",
     "bharatanatyam",
     "bobbili-veena",
     "gangubai-hangal",
@@ -5310,6 +5536,56 @@
    ]
   },
   {
+   "id": "chakali-ilamma",
+   "path": "content/people/telangana/chakali-ilamma.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Chakali Ilamma",
+   "type": "person",
+   "summary": "A washerwoman rented a field, and would not give up the harvest.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "woman",
+    "peasants"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "mallu-swarajyam"
+   ],
+   "start": 1895,
+   "end": 1985,
+   "facts": {
+    "Lived": "About 1895 – 10 September 1985",
+    "Field": "Peasant struggle"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chakali Ilamma",
+     "url": "https://en.wikipedia.org/wiki/Chakali_Ilamma"
+    },
+    {
+     "title": "The News Minute — Remembering Chakali Ailamma",
+     "url": "https://www.thenewsminute.com/amp/story/telangana/remembering-chakali-ailamma-death-anniversary-key-figure-telangana-history-132773"
+    },
+    {
+     "title": "The South First — Who is Ailamma?",
+     "url": "https://thesouthfirst.com/telangana/who-is-ailamma-after-whom-a-university-in-telangana-is-being-named/"
+    }
+   ],
+   "body": "Her name was **Chityala Ilamma** (or Ailamma), of **Palakurthi**. *Chakali* is the name of her caste, the washers. Some people once felt it an insult to call her by it.\n\nWasher families had to work unpaid for the landlords. Ilamma stopped, and rented land from another owner to farm. To the lord of **Visnoor**, Ramachandra Reddy, that was defiance. In the mid-1940s he sent men to take her crop.\n\nShe belonged to the *Sangam*. Its members came, cut the harvest and carried it to her house. Her family paid for it: her husband and sons were jailed, and one son was killed.\n\nShe did not give way. Her stand came before the [[telangana-armed-struggle]] and inspired it.\n\nIn 2024 the Chief Minister announced that the state's university for women would have her name. Accounts of the details differ.\n",
+   "linked_from": [
+    "mallu-swarajyam",
+    "telangana",
+    "telangana-armed-struggle"
+   ]
+  },
+  {
    "id": "badami-chalukyas",
    "path": "content/history/dynasties-and-empires/karnataka/badami-chalukyas.md",
    "theme": "history",
@@ -5408,7 +5684,8 @@
     "hoysala-kingdom",
     "kalyana-karnataka",
     "karnataka-history",
-    "rashtrakuta-empire"
+    "rashtrakuta-empire",
+    "vemulawada-chalukyas"
    ]
   },
   {
@@ -5582,7 +5859,8 @@
     "andhra-pradesh",
     "srikalahasti",
     "srisailam",
-    "telangana"
+    "telangana",
+    "telangana-regions"
    ]
   },
   {
@@ -5791,7 +6069,9 @@
     }
    ],
    "body": "Carved out of [[madhya-pradesh]] in 2000; about a third of its people belong to Scheduled Tribes.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
-   "linked_from": []
+   "linked_from": [
+    "gondi"
+   ]
   },
   {
    "id": "chidambaram",
@@ -7129,6 +7409,66 @@
    ]
   },
   {
+   "id": "dakhni",
+   "path": "content/land-and-people/languages/telangana/dakhni.md",
+   "theme": "land-and-people",
+   "folder": "languages/telangana",
+   "title": "Dakhni, the Urdu of the Deccan",
+   "type": "language",
+   "summary": "Northern speech went south with soldiers and saints, and became a literature there first.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana",
+    "karnataka"
+   ],
+   "tags": [
+    "Telangana",
+    "Urdu",
+    "Hyderabad",
+    "Sufi"
+   ],
+   "related": [
+    "muhammad-quli-qutb-shah",
+    "mah-laqa-bai",
+    "telangana-languages"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Indo-Aryan",
+    "Spoken in": "Hyderabad and across the Deccan",
+    "Script": "Perso-Arabic"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Deccani language",
+     "url": "https://en.wikipedia.org/wiki/Deccani_language"
+    },
+    {
+     "title": "Wikipedia — Hyderabadi Urdu",
+     "url": "https://en.wikipedia.org/wiki/Hyderabadi_Urdu"
+    },
+    {
+     "title": "Wikipedia — Muhammad Quli Qutb Shah",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah"
+    },
+    {
+     "title": "Wikipedia — Mah Laqa Bai",
+     "url": "https://en.wikipedia.org/wiki/Mah_Laqa_Bai"
+    }
+   ],
+   "body": "In the 1300s the [[delhi-sultanate]] and then the [[bahmani-sultanate|Bahmanis]] ruled the Deccan. Soldiers, traders and **Sufi** teachers brought the speech of the north with them. Here it met Marathi, Telugu and Kannada, and took in words from each.\n\nKings used Persian. The Sufis preached in Dakhni, because people understood it. The courts of **Golconda** and **Bijapur** later took it up. [[muhammad-quli-qutb-shah]], who founded Hyderabad, left a thick book of poems in it. This was before Urdu had a literature in the north, and it helped to start one.\n\nLater poets turned to a more Persian style. [[mah-laqa-bai]] wrote in the years of that change.\n\n## Today\nPeople in Hyderabad still say **nakko** for \"no\" or \"don't\", where Delhi says *nahin* or *mat*. Formal writing follows standard Urdu. Dakhni lives in everyday talk.\n",
+   "linked_from": [
+    "mah-laqa-bai",
+    "makhdoom-mohiuddin",
+    "muhammad-quli-qutb-shah",
+    "telangana",
+    "telangana-languages"
+   ]
+  },
+  {
    "id": "dakshayani-velayudhan",
    "path": "content/people/kerala/dakshayani-velayudhan.md",
    "theme": "people",
@@ -7374,6 +7714,54 @@
     "andhra-arts",
     "andhra-dalits",
     "andhra-pradesh",
+    "telangana"
+   ]
+  },
+  {
+   "id": "dasarathi-krishnamacharya",
+   "path": "content/people/telangana/dasarathi-krishnamacharya.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Dasarathi Krishnamacharya",
+   "type": "person",
+   "summary": "He wrote with charcoal on a prison wall that Telangana was a lute with ten million jewels.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "prison"
+   ],
+   "related": [
+    "hyderabad-awakening",
+    "telangana-statehood"
+   ],
+   "start": 1925,
+   "end": 1987,
+   "facts": {
+    "Lived": "22 July 1925 – 5 November 1987",
+    "Field": "Poetry"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dasarathi Krishnamacharya",
+     "url": "https://en.wikipedia.org/wiki/Dasarathi_Krishnamacharya"
+    },
+    {
+     "title": "Deccan Chronicle — The Nizamabad jail",
+     "url": "https://www.deccanchronicle.com/nation/current-affairs/150723/nizamabad-jail-dasarathi-renovation.html"
+    },
+    {
+     "title": "The Hans India — Remembering a firebrand poet",
+     "url": "https://www.thehansindia.com/posts/index/News-Analysis/2016-07-22/Remembering-a-firebrand-poet/243774"
+    }
+   ],
+   "body": "As a young man he went from village to village for the **Andhra Mahasabha**. In 1947 the Nizam's government jailed him at **Nizamabad**. He had no pen or paper. He is said to have written on the wall with a bit of charcoal meant for cleaning his teeth.\n\nOne line from those days calls his Telangana a *veena* of countless jewels. The movement for the state made it a slogan.\n\nHe won the Sahitya Akademi Award in 1974, and was court poet of Andhra Pradesh. He wrote film songs as well.\n",
+   "linked_from": [
     "telangana"
    ]
   },
@@ -7625,6 +8013,7 @@
     "bahmani-sultanate",
     "battles-of-tarain",
     "bengal-sultanate",
+    "dakhni",
     "delhi",
     "first-battle-of-panipat",
     "gujarat-sultanate",
@@ -8367,9 +8756,10 @@
      "url": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"
     }
    ],
-   "body": "In 1991 India had foreign exchange for only a few weeks of imports and had to pledge gold. The government of **P.V. Narasimha Rao**, with Finance Minister **Manmohan Singh**, devalued the rupee, abolished most of the 'licence raj', lowered import tariffs and opened sectors to private and foreign investment. Growth rose in the following decades, and industries such as [[it-services]] boomed; critics point to rising inequality and the uneven spread of the gains.\n",
+   "body": "In 1991 India had foreign exchange for only a few weeks of imports and had to pledge gold. The government of **[[p-v-narasimha-rao|P.V. Narasimha Rao]]**, with Finance Minister **Manmohan Singh**, devalued the rupee, abolished most of the 'licence raj', lowered import tariffs and opened sectors to private and foreign investment. Growth rose in the following decades, and industries such as [[it-services]] boomed; critics point to rising inequality and the uneven spread of the gains.\n",
    "linked_from": [
     "it-services",
+    "p-v-narasimha-rao",
     "republic-of-india"
    ]
   },
@@ -8958,6 +9348,49 @@
    ]
   },
   {
+   "id": "gaddar",
+   "path": "content/people/telangana/gaddar.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Gaddar",
+   "type": "person",
+   "summary": "A balladeer of revolution, with a bullet in his back.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "singer",
+    "Naxalite"
+   ],
+   "related": [
+    "telangana-statehood",
+    "karamchedu-and-tsundur",
+    "ande-sri"
+   ],
+   "start": 1949,
+   "end": 2023,
+   "facts": {
+    "Lived": "31 January 1949 – 6 August 2023",
+    "Field": "Song, politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gaddar",
+     "url": "https://en.wikipedia.org/wiki/Gaddar"
+    }
+   ],
+   "body": "His name was **Gummadi Vittal Rao**, from **Toopran**. As an engineering student he was moved by the Dalit Panthers, and in the 1970s he joined the **Naxalites**, communists who fought the state with arms. He founded their singing troupe, **Jana Natya Mandali**, and lived for a time in hiding.\n\nHe sang against caste and the power of landlords, and drew huge crowds. He made the country notice the killings at Karamchedu: see [[karamchedu-and-tsundur]].\n\nIn **1997** gunmen shot him. One bullet stayed in his spine for the rest of his life.\n\nLater he sang for the [[telangana-statehood|state of Telangana]]. In 2017 he broke with the Maoists, and called himself a follower of [[b-r-ambedkar|Ambedkar]].\n\nPeople who admire his songs do not all admire the armed movement he served.\n",
+   "linked_from": [
+    "ande-sri",
+    "telangana",
+    "telangana-statehood"
+   ]
+  },
+  {
    "id": "telangana-handlooms",
    "path": "content/traditions/textiles-and-clothing/telangana/telangana-handlooms.md",
    "theme": "traditions",
@@ -9322,17 +9755,75 @@
      "url": "https://en.wikipedia.org/wiki/Machilipatnam"
     }
    ],
-   "body": "The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became Hyderabad. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.\n\n## Diamonds\nGolconda held a monopoly of its diamond mines, and grew rich on it. The **Kollur** mine lay on the Krishna, in today's Andhra Pradesh. Stones were sent to Hyderabad to be cut and sold.\n\n## Machilipatnam\nCloth and diamonds left from the port of **Machilipatnam**, also called *Bandar*, harbour. Portuguese, Dutch, English and French all had posts here. The printed cloth they came for is still made near by: see [[kalamkari]].\n\nIn **1687** the [[mughal-empire|Mughal]] emperor Aurangzeb took Golconda after a siege, and its last sultan died a prisoner. In 1864 a cyclone is said to have killed 30,000 people at Machilipatnam.\n",
+   "body": "The **Qutb Shahis** were Shia Muslims of Turkic descent. They ruled from Golconda, beside what became [[founding-of-hyderabad|Hyderabad]]. At first their court used Persian. By the 1600s **Telugu** was an official language, and by the end it was the main one. One historian says that they thought of themselves as Telugu sultans.\n\n## Diamonds\nGolconda held a monopoly of its diamond mines, and grew rich on it. The **Kollur** mine lay on the Krishna, in today's Andhra Pradesh. Stones were sent to Hyderabad to be cut and sold.\n\n## Machilipatnam\nCloth and diamonds left from the port of **Machilipatnam**, also called *Bandar*, harbour. Portuguese, Dutch, English and French all had posts here. The printed cloth they came for is still made near by: see [[kalamkari]].\n\nIn **1687** the [[mughal-empire|Mughal]] emperor Aurangzeb took Golconda after a siege, and its last sultan died a prisoner. In 1864 a cyclone is said to have killed 30,000 people at Machilipatnam.\n",
    "linked_from": [
     "ahobilam",
     "andhra-history",
     "andhra-muslims",
     "andhra-ports",
     "andhra-pradesh",
+    "bhadrachala-ramadasu",
+    "founding-of-hyderabad",
     "gandikota",
     "kuchipudi",
+    "muhammad-quli-qutb-shah",
+    "nizams-of-hyderabad",
     "northern-circars",
-    "telangana"
+    "telangana",
+    "telangana-history"
+   ]
+  },
+  {
+   "id": "gondi",
+   "path": "content/land-and-people/languages/telangana/gondi.md",
+   "theme": "land-and-people",
+   "folder": "languages/telangana",
+   "title": "Gondi",
+   "type": "language",
+   "summary": "A language of nearly thirty lakh people, mostly without schools, and with an alphabet found in a village.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana",
+    "madhya-pradesh",
+    "maharashtra",
+    "chhattisgarh"
+   ],
+   "tags": [
+    "Telangana",
+    "Gond",
+    "tribal",
+    "script"
+   ],
+   "related": [
+    "telangana-languages",
+    "nagoba-jatara",
+    "komaram-bheem"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian",
+    "Spoken in": "[[madhya-pradesh]], [[maharashtra]], [[chhattisgarh]], northern [[telangana]]",
+    "Script": "Telugu, Devanagari, Gunjala Gondi, Masaram Gondi"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gondi language",
+     "url": "https://en.wikipedia.org/wiki/Gondi_language"
+    },
+    {
+     "title": "Wikipedia — Gunjala Gondi Lipi",
+     "url": "https://en.wikipedia.org/wiki/Gunjala_Gondi_Lipi"
+    }
+   ],
+   "body": "The Gonds call themselves *Koitur*. Their language is a cousin of Telugu, though it is spoken in the middle of India, among speakers of Hindi and Marathi.\n\nIn 2011 about **29.8 lakh** people gave it as their language. That is only about one in five Gonds. UNESCO lists it as vulnerable.\n\n## The letters of Gunjala\nIn **Gunjala**, a village in Adilabad, a team from the University of Hyderabad led by **Jayadheer Tirumala Rao** recovered about a dozen handwritten books in a script of their own. They are thought to date from about 1750, and hold a calendar, grammar, numbers and history. The script was shown to the public in **2014**, and now has computer fonts.\n\nAnother script, **Masaram**, is also used for Gondi.\n\nSee [[nagoba-jatara]], the great gathering of the Gonds of this region, and [[komaram-bheem]].\n",
+   "linked_from": [
+    "indravelli-1981",
+    "komaram-bheem",
+    "telangana",
+    "telangana-languages"
    ]
   },
   {
@@ -9801,7 +10292,8 @@
     "2026-12",
     "election-commission-of-india",
     "telangana",
-    "telangana-election-2023"
+    "telangana-election-2023",
+    "telangana-statehood"
    ]
   },
   {
@@ -11272,6 +11764,73 @@
    ]
   },
   {
+   "id": "telangana-statehood",
+   "path": "content/history/movements/telangana/telangana-statehood.md",
+   "theme": "history",
+   "folder": "movements/telangana",
+   "title": "How Telangana became a state",
+   "type": "movement",
+   "summary": "A cause that seemed finished in 1971 came back, and won in 2014.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "statehood",
+    "KCR"
+   ],
+   "related": [
+    "telangana-agitation-1969",
+    "andhra-telangana-division",
+    "telangana-government"
+   ],
+   "start": 2001,
+   "end": 2014,
+   "facts": {
+    "Period": "2001 to 2014",
+    "Region": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana movement",
+     "url": "https://en.wikipedia.org/wiki/Telangana_movement"
+    },
+    {
+     "title": "Wikipedia — Kothapalli Jayashankar",
+     "url": "https://en.wikipedia.org/wiki/Kothapalli_Jayashankar"
+    },
+    {
+     "title": "Wikipedia — Bharat Rashtra Samithi",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi"
+    },
+    {
+     "title": "Wikipedia — 2004–2010 Telangana protests",
+     "url": "https://en.wikipedia.org/wiki/2004–2010_Telangana_protests"
+    },
+    {
+     "title": "The News Minute — The Telangana dialect in cinema",
+     "url": "https://www.thenewsminute.com/article/fidaa-ismart-shankar-rise-telangana-dialect-mainstream-cinema-107328"
+    }
+   ],
+   "body": "## What people asked for\nThree words summed it up: **water, funds, jobs**. People said that the rivers ran through Telangana but filled other people's canals, and that its money and government posts went to others. A fourth thing was harder to count: **respect**. Their [[telangana-telugu|way of speaking]] was a joke in films.\n\n| When | What |\n|---|---|\n| **2001** | **K. Chandrashekar Rao** (KCR) founds a party for the one cause, the Telangana Rashtra Samithi |\n| **29 November 2009** | After the Chief Minister's death in an air crash, KCR begins a fast |\n| **9 December 2009** | The Union government says that a state will be formed. Two weeks later it steps back |\n| **2011** | Strikes, resignations, and the **Million March** in Hyderabad on 10 March. Marchers break 16 statues of Andhra figures |\n| **July 2013** | The Congress, ruling in Delhi, decides in favour |\n| **18 and 20 February 2014** | The two Houses of Parliament vote yes |\n| **2 June 2014** | Telangana is born. KCR is its first Chief Minister |\n\nSome people took their own lives for the cause. No party has produced a reliable count, and police linked some of the deaths to personal troubles.\n\n## The thinker and the singers\nProfessor [[kothapalli-jayashankar]] gave the movement its facts. He died three years too soon. [[gaddar]] and [[ande-sri]] gave it songs.\n\nFor how the other side saw it, read [[andhra-telangana-division]].\n",
+   "linked_from": [
+    "ande-sri",
+    "andhra-telangana-division",
+    "dasarathi-krishnamacharya",
+    "gaddar",
+    "konda-laxman-bapuji",
+    "kothapalli-jayashankar",
+    "telangana",
+    "telangana-agitation-1969",
+    "telangana-history",
+    "telangana-regions",
+    "telangana-telugu"
+   ]
+  },
+  {
    "id": "northern-circars",
    "path": "content/history/eras/andhra-pradesh/northern-circars.md",
    "theme": "history",
@@ -11319,7 +11878,8 @@
     "andhra-history",
     "andhra-pradesh",
     "battle-of-bobbili",
-    "golconda-and-the-coast"
+    "golconda-and-the-coast",
+    "nizams-of-hyderabad"
    ]
   },
   {
@@ -11516,6 +12076,57 @@
    "body": "In about 455 the emperor **Skandagupta** beat back an attack by Hunas, one of several peoples who came through the north-west passes under that name.\n\nOthers followed. By 470 the **Alchon Huns** held Gandhara and Punjab, and then pushed deep into the plains. Their wars helped to bring down the [[gupta-empire]].\n\nTheir king **Mihirakula** is remembered in Buddhist accounts as cruel. An alliance led by **Yashodharman** of Malwa defeated him in about 528.\n",
    "linked_from": [
     "gupta-empire"
+   ]
+  },
+  {
+   "id": "hyderabad-in-1857",
+   "path": "content/history/events/telangana/hyderabad-in-1857.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "Hyderabad and the Gonds in 1857–60",
+   "type": "event",
+   "summary": "The Nizam stood by the British. Some of his people did not.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    1857,
+    "Gond"
+   ],
+   "related": [
+    "revolt-of-1857",
+    "nizams-of-hyderabad",
+    "komaram-bheem"
+   ],
+   "start": 1857,
+   "end": 1860,
+   "facts": {
+    "Date": "17 July 1857; 9 April 1860",
+    "Where": "Hyderabad and the Adilabad forests, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Turrebaz Khan",
+     "url": "https://en.wikipedia.org/wiki/Turrebaz_Khan"
+    },
+    {
+     "title": "Wikipedia — Salar Jung I",
+     "url": "https://en.wikipedia.org/wiki/Salar_Jung_I"
+    },
+    {
+     "title": "Wikipedia — Ramji Gond",
+     "url": "https://en.wikipedia.org/wiki/Ramji_Gond"
+    }
+   ],
+   "body": "## The march on the Residency\nOn **17 July 1857** about 500 people set out from the Mecca Masjid to the British Residency, led by **Maulvi Allauddin** and **Turrebaz Khan**. They attacked it, and held on for some hours under fire.\n\nThe chief minister, Salar Jung, had warned the British that it was coming. Turrebaz Khan was caught and killed. A street in Begum Bazar has his name, and he is also known as *Turram Khan*.\n\n## Ramji Gond\nIn the forests of the north, the Gond chief **Ramji Gond** fought the British. He was caught and hanged on **9 April 1860**. We have only a thin source for his story.\n\nHis name was still told eighty years later, when [[komaram-bheem]] was a boy.\n",
+   "linked_from": [
+    "nizams-of-hyderabad",
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -11844,6 +12455,7 @@
     "freedom-struggle",
     "indian-union-muslim-league",
     "kamaladevi-chattopadhyay",
+    "operation-polo",
     "partition-of-bengal-1905",
     "sardar-vallabhbhai-patel"
    ]
@@ -12132,7 +12744,9 @@
     "kerala-government",
     "kerala-politics",
     "mahatma-gandhi",
+    "p-v-narasimha-rao",
     "sardar-vallabhbhai-patel",
+    "sarojini-naidu",
     "siddaramaiah",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
@@ -12362,6 +12976,54 @@
    "body": "Pakistan's **Operation Gibraltar** sent infiltrators into Kashmir in August 1965. India responded by opening a front in Punjab towards Lahore. The tank battles of Asal Uttar and Chawinda were among the largest since the Second World War. A UN ceasefire came on 23 September; Prime Minister **Lal Bahadur Shastri**, whose slogan *Jai Jawan Jai Kisan* dates from this time, signed the Tashkent Declaration and died there the next day.\n",
    "linked_from": [
     "indian-army"
+   ]
+  },
+  {
+   "id": "indravelli-1981",
+   "path": "content/history/events/telangana/indravelli-1981.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "Indravelli, 20 April 1981",
+   "type": "event",
+   "summary": "Gonds came to ask for papers to their land. The police opened fire.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Gond",
+    "tribal",
+    "land",
+    "police"
+   ],
+   "related": [
+    "komaram-bheem",
+    "gondi",
+    "srikakulam-uprising"
+   ],
+   "start": 1981,
+   "end": null,
+   "facts": {
+    "Date": "20 April 1981",
+    "Where": "Indravelli, Adilabad, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 1981 Indravelli massacre",
+     "url": "https://en.wikipedia.org/wiki/1981_Indravelli_massacre"
+    },
+    {
+     "title": "Deccan Chronicle — First official memorial day (April 2025)",
+     "url": "https://deccanchronicle.com/southern-states/telangana/telangana-observes-44th-indravelli-martyrs-memorial-day-for-first-time-ever-1874104"
+    }
+   ],
+   "body": "The Gonds of Adilabad were losing their fields to settlers from outside. A farm workers' group close to the **Naxalites**, armed communists, called a meeting to demand land papers. It was first allowed, and then banned the evening before. Some people had come only for the weekly market.\n\nPolice fired on the crowd.\n\n**What is disputed**\n- **The official report** says that police were attacked first and one was speared to death. It counts **13** dead.\n- **Civil rights groups** say that the police were there in far greater number than was admitted. They put the dead at **60 or more**, and some at up to 250.\n\nFamilies hid their dead, for fear of arrest. In April **2025** the state held an official memorial day for the first time. A minister said that the Chief Minister had apologised, and promised a list of all who died.\n",
+   "linked_from": [
+    "komaram-bheem",
+    "telangana"
    ]
   },
   {
@@ -12824,6 +13486,7 @@
     "rashtrakuta-empire",
     "shravanabelagola",
     "silappatikaram",
+    "vemulawada-chalukyas",
     "western-ganga-dynasty"
    ]
   },
@@ -14111,6 +14774,51 @@
    ]
   },
   {
+   "id": "kaloji-narayana-rao",
+   "path": "content/people/telangana/kaloji-narayana-rao.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Kaloji Narayana Rao",
+   "type": "person",
+   "summary": "The people's poet, whose birthday is the day of Telangana's own Telugu.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "civil rights"
+   ],
+   "related": [
+    "telangana-telugu",
+    "hyderabad-awakening"
+   ],
+   "start": 1914,
+   "end": 2002,
+   "facts": {
+    "Lived": "9 September 1914 – 13 November 2002",
+    "Field": "Poetry, civil rights"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kaloji Narayana Rao",
+     "url": "https://en.wikipedia.org/wiki/Kaloji_Narayana_Rao"
+    },
+    {
+     "title": "Wikipedia — Telangana Language Day",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Language_Day"
+    }
+   ],
+   "body": "His mother was from Karnataka and his father from Maharashtra. He grew up near Warangal, and wrote in Telugu, Urdu, Hindi and Marathi. People call him simply **Kaloji**.\n\nHe was jailed under the Nizam. After freedom he went on arguing with those in power, and worked for civil rights. In 1977 he stood for election against the Chief Minister.\n\nHe received the Padma Vibhushan in 1992, and left his body to a medical college in Warangal. The state's health university has his name.\n\n**9 September** is Telangana Language Day: see [[telangana-telugu]].\n",
+   "linked_from": [
+    "telangana",
+    "telangana-telugu"
+   ]
+  },
+  {
    "id": "kalyana-karnataka",
    "path": "content/land-and-people/regions/karnataka/kalyana-karnataka.md",
    "theme": "land-and-people",
@@ -14164,7 +14872,7 @@
      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fremembering-hyderabad-karnataka-1145293.html"
     }
    ],
-   "body": "The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from \"Hyderabad-Karnataka\" in 2019, recalls that city.\n\n## A different path to freedom\nMost of the region was part of the Nizam's Hyderabad. It joined India on **17 September 1948**, thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.\n\n## Why it has special status\nIt is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:\n- a separate development board, which reports to the state Assembly each year\n- fair shares of development money\n- reserved places in education and government jobs for local people\n\n## The argument\nSupporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. In 2024–25 income per person in [[kalaburagi]] district was about ₹1.44 lakh, against ₹8.56 lakh in Bengaluru Urban. See [[karnataka-economy]]. We have not yet added figures on schooling.\n",
+   "body": "The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from \"Hyderabad-Karnataka\" in 2019, recalls that city.\n\n## A different path to freedom\nMost of the region was part of the Nizam's Hyderabad. It joined India on [[operation-polo|17 September 1948]], thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.\n\n## Why it has special status\nIt is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:\n- a separate development board, which reports to the state Assembly each year\n- fair shares of development money\n- reserved places in education and government jobs for local people\n\n## The argument\nSupporters see this as catching up after long neglect. Local critics say the money is not always used well, and that many people still leave to find work. In 2024–25 income per person in [[kalaburagi]] district was about ₹1.44 lakh, against ₹8.56 lakh in Bengaluru Urban. See [[karnataka-economy]]. We have not yet added figures on schooling.\n",
    "linked_from": [
     "ballari",
     "kalaburagi",
@@ -14172,6 +14880,7 @@
     "karnataka-ekikarana",
     "karnataka-freedom-struggle",
     "karnataka-politics",
+    "nizams-of-hyderabad",
     "raichur"
    ]
   },
@@ -15098,6 +15807,7 @@
     "andhra-dalits",
     "andhra-pradesh",
     "damodaram-sanjivayya",
+    "gaddar",
     "gurram-jashuva",
     "kammas"
    ]
@@ -15260,6 +15970,7 @@
     "d-k-shivakumar",
     "d-r-bendre",
     "daiva-kola",
+    "dakhni",
     "davanagere",
     "devaraj-urs",
     "dharmasthala",
@@ -15350,6 +16061,7 @@
     "mysuru",
     "mysuru-dasara",
     "navaratri",
+    "operation-polo",
     "pampa",
     "pavagada-solar-park",
     "purandara-dasa",
@@ -17179,6 +17891,99 @@
    ]
   },
   {
+   "id": "komaram-bheem",
+   "path": "content/people/telangana/komaram-bheem.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Komaram Bheem",
+   "type": "person",
+   "summary": "Water, forest, land: a Gond leader who died for them, and whose people now pray to him.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Gond",
+    "tribal",
+    "forest"
+   ],
+   "related": [
+    "gondi",
+    "nagoba-jatara",
+    "indravelli-1981"
+   ],
+   "start": 1901,
+   "end": 1940,
+   "facts": {
+    "Lived": "22 October 1901 – October 1940",
+    "Field": "Gond rights"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — RRR",
+     "url": "https://en.wikipedia.org/wiki/RRR"
+    },
+    {
+     "title": "Wikipedia — Komaram Bheem",
+     "url": "https://en.wikipedia.org/wiki/Komaram_Bheem"
+    }
+   ],
+   "body": "He was a **Gond**, born near Asifabad. Forest guards and landlords were taking fields that his people had always used. His father was killed by forest officials. He himself killed an officer who had come to seize the harvest, and fled. In Assam he worked on a tea plantation, and learned how workers organise.\n\nBack home he asked the Nizam for justice. No answer came. Twelve Gond districts then met in council and chose to fight.\n\nHe turned down an offer of land titles. He wanted the Gonds to govern themselves. For about ten years his men held out around **Jodeghat**, until armed police killed him there in **1940**.\n\nThe words **jal, jangal, zameen**, water, forest, land, are credited to him. Tribal movements all over India use them.\n\n## Afterwards\nThe government hired an Austrian scholar, **Christoph von Fürer-Haimendorf**, to find out why the Gonds had risen. His work led to a law for tribal areas in 1946.\n\nGonds worship Bheem as a *pen*, a divine being. A district has had his name since 2016. Much of his life is known only from what was told and sung later.\n\nThe film *RRR* (2022) borrows his name for an invented story.\n",
+   "linked_from": [
+    "gondi",
+    "hyderabad-in-1857",
+    "indravelli-1981",
+    "telangana"
+   ]
+  },
+  {
+   "id": "konda-laxman-bapuji",
+   "path": "content/people/telangana/konda-laxman-bapuji.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Konda Laxman Bapuji",
+   "type": "person",
+   "summary": "A minister who gave up his post for Telangana in 1969, and was still on hunger strike for it at the end of his life.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "weavers",
+    "statehood"
+   ],
+   "related": [
+    "telangana-agitation-1969",
+    "telangana-statehood"
+   ],
+   "start": 1915,
+   "end": 2012,
+   "facts": {
+    "Lived": "27 September 1915 – 21 September 2012",
+    "Field": "Politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Konda Laxman Bapuji",
+     "url": "https://en.wikipedia.org/wiki/Konda_Laxman_Bapuji"
+    },
+    {
+     "title": "Wikipedia — Telangana movement",
+     "url": "https://en.wikipedia.org/wiki/Telangana_movement"
+    }
+   ],
+   "body": "He was from a family of **Padmashali** weavers in the Asifabad forest country. He fought the Nizam in the 1940s.\n\nOn **29 March 1969** he became the first minister to resign for a separate Telangana: see [[telangana-agitation-1969]].\n\nMore than forty years later, in his nineties, he sat in protest in Delhi for a week to ask for the same thing. He died in 2012. The state was formed less than two years later.\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
    "id": "kondapalli-toys",
    "path": "content/traditions/crafts/andhra-pradesh/kondapalli-toys.md",
    "theme": "traditions",
@@ -18044,7 +18849,8 @@
     "karnataka",
     "karnataka-clothing",
     "karnataka-communities",
-    "karnataka-languages"
+    "karnataka-languages",
+    "telangana-languages"
    ]
   },
   {
@@ -18157,6 +18963,70 @@
    "linked_from": [
     "anantapur",
     "andhra-pradesh"
+   ]
+  },
+  {
+   "id": "hyderabad-awakening",
+   "path": "content/history/movements/telangana/hyderabad-awakening.md",
+   "theme": "history",
+   "folder": "movements/telangana",
+   "title": "Libraries, a song and a new politics",
+   "type": "movement",
+   "summary": "Under a king who allowed little politics, people began with books, language and a forbidden song.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "students",
+    "libraries"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "bhagya-reddy-varma",
+    "freedom-struggle"
+   ],
+   "start": 1906,
+   "end": 1947,
+   "facts": {
+    "Period": "1906 to 1947",
+    "Region": "Hyderabad State"
+   },
+   "sources": [
+    {
+     "title": "The South First — Who is Ailamma? (on the Andhra Mahasabha)",
+     "url": "https://thesouthfirst.com/telangana/who-is-ailamma-after-whom-a-university-in-telangana-is-being-named/"
+    },
+    {
+     "title": "Deccan Chronicle — Osmania and Vande Mataram",
+     "url": "https://deccanchronicle.com/nation/in-other-news/280623/how-osmania-universitys-action-ignited-flame-of-freedom-in-hyderabad.html"
+    },
+    {
+     "title": "The News Minute — Osmania University at 100",
+     "url": "https://www.thenewsminute.com/article/its-inception-struggle-telangana-history-osmania-university-it-turns-100-60950"
+    },
+    {
+     "title": "Wikipedia — Bhagya Reddy Varma",
+     "url": "https://en.wikipedia.org/wiki/Bhagya_Reddy_Varma"
+    },
+    {
+     "title": "Wikipedia — Razakars (Hyderabad)",
+     "url": "https://en.wikipedia.org/wiki/Razakars_(Hyderabad)"
+    }
+   ],
+   "body": "## Language first\nSchools and offices used Urdu. In **1921** educated Telugu speakers formed a society for their language and culture. It grew into the **Andhra Mahasabha**, and opened libraries in villages. By about 1940 communists were leading it. Villagers called it simply the *Sangam*, and it turned from books to land and unpaid labour.\n\n## Dalits organise\nFrom **1906** [[bhagya-reddy-varma]] organised people treated as untouchable, and from 1910 he opened schools.\n\n## A university, and a song\n**Osmania University**, ordered in 1917, taught modern subjects in Urdu and not in English: an experiment for its time.\n\nIn **1938** Hindu students sang **Vande Mataram** in their hostel prayer hall. The university called the song political and banned it. Students who would not promise to stop were put out. One account says about 350, another more than 700. **Nagpur University** took them in. One of them was [[p-v-narasimha-rao]], later Prime Minister.\n\n## The other side hardens\nThe **Majlis-e-Ittehadul Muslimeen**, founded in 1926, wanted Hyderabad to stay under Muslim rule. Its armed wing, the **Razakars**, was formed in 1938. The Hyderabad State Congress was banned. See [[operation-polo]].\n",
+   "linked_from": [
+    "bhagya-reddy-varma",
+    "dasarathi-krishnamacharya",
+    "kaloji-narayana-rao",
+    "p-v-narasimha-rao",
+    "suravaram-pratapa-reddy",
+    "telangana",
+    "telangana-armed-struggle"
    ]
   },
   {
@@ -18701,6 +19571,7 @@
     "chandelas-and-khajuraho",
     "chhattisgarh",
     "first-people-and-farms",
+    "gondi",
     "huna-invasions",
     "indo-greeks",
     "pratihara-dynasty",
@@ -18958,6 +19829,48 @@
    ]
   },
   {
+   "id": "mah-laqa-bai",
+   "path": "content/people/telangana/mah-laqa-bai.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Mah Laqa Bai Chanda",
+   "type": "person",
+   "summary": "Courtesan, poet, archer and adviser to kings.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "woman",
+    "Urdu"
+   ],
+   "related": [
+    "dakhni",
+    "nizams-of-hyderabad"
+   ],
+   "start": 1768,
+   "end": 1824,
+   "facts": {
+    "Lived": "7 April 1768 – August 1824",
+    "Field": "Urdu poetry, court life"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mah Laqa Bai",
+     "url": "https://en.wikipedia.org/wiki/Mah_Laqa_Bai"
+    }
+   ],
+   "body": "She was born Chanda Bibi, the daughter of a *tawaif*, a courtesan trained in music, poetry and manners. At 14 she could ride and shoot with a bow.\n\nThe second Nizam took her along on three campaigns, dressed as a man. He gave her land and a place among the highest nobles. She was asked for advice on matters of state, and is said to have gone visiting with 500 soldiers. She never married.\n\nHer ghazals were published as a book in 1824, the year of her death. She is often called the first woman with a full collection of Urdu poems.\n\nHer tomb in Hyderabad was restored in 2010, with money from the United States government.\n",
+   "linked_from": [
+    "dakhni",
+    "telangana"
+   ]
+  },
+  {
    "id": "mahamastakabhisheka",
    "path": "content/traditions/festivals/karnataka/mahamastakabhisheka.md",
    "theme": "traditions",
@@ -19054,9 +19967,11 @@
     "congress-founded",
     "first-railway",
     "general-election-2024",
+    "gondi",
     "great-famine-1876",
     "kailasa-ellora",
     "maratha-empire",
+    "operation-polo",
     "quit-india",
     "rashtrakuta-empire",
     "satavahana-dynasty",
@@ -19104,6 +20019,7 @@
     "accamma-cherian",
     "belagavi",
     "bhagavad-gita",
+    "bhoodan-at-pochampally",
     "congress-founded",
     "dakshayani-velayudhan",
     "freedom-struggle",
@@ -19123,6 +20039,7 @@
     "quit-india",
     "rampa-rebellion",
     "salt-march",
+    "sarojini-naidu",
     "vaikom-satyagraha"
    ]
   },
@@ -19167,6 +20084,47 @@
     "sakinalu-and-sarva-pindi",
     "sankranti-in-karnataka",
     "telangana-festivals"
+   ]
+  },
+  {
+   "id": "makhdoom-mohiuddin",
+   "path": "content/people/telangana/makhdoom-mohiuddin.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Makhdoom Mohiuddin",
+   "type": "person",
+   "summary": "Poet of revolution and of moonlight.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "Urdu",
+    "communist"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "dakhni"
+   ],
+   "start": 1908,
+   "end": 1969,
+   "facts": {
+    "Lived": "4 February 1908 – 25 August 1969",
+    "Field": "Urdu poetry, communist politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Makhdoom Mohiuddin",
+     "url": "https://en.wikipedia.org/wiki/Makhdoom_Mohiuddin"
+    }
+   ],
+   "body": "He taught Urdu at City College in Hyderabad. He helped to start the Communist Party here, and was among the leaders of the [[telangana-armed-struggle]], against the Muslim king whose subject he was.\n\nHis first book was *Surkh Savera*, 'Red Dawn' (1944). His collected poems, *Bisat-e-Raqs*, 'The Dance Floor', won the Sahitya Akademi Award in 1969.\n\nMany Indians know his words without knowing his name, from film songs such as *Phir Chhidi Raat*.\n",
+   "linked_from": [
+    "telangana"
    ]
   },
   {
@@ -19412,6 +20370,56 @@
     "hema-committee",
     "kerala",
     "kerala-arts"
+   ]
+  },
+  {
+   "id": "mallu-swarajyam",
+   "path": "content/people/telangana/mallu-swarajyam.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Mallu Swarajyam",
+   "type": "person",
+   "summary": "A landlord's daughter who took up a gun for the landless while still in her teens.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "woman",
+    "communist"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "chakali-ilamma"
+   ],
+   "start": 1931,
+   "end": 2022,
+   "facts": {
+    "Lived": "1931 – 19 March 2022",
+    "Field": "Communist politics"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mallu Swarajyam",
+     "url": "https://en.wikipedia.org/wiki/Mallu_Swarajyam"
+    },
+    {
+     "title": "The News Minute — Obituary",
+     "url": "https://www.thenewsminute.com/andhra-pradesh/veteran-communist-leader-mallu-swarajyam-passes-away-hyderabad-she-was-91-162082"
+    },
+    {
+     "title": "Countercurrents — At 16 she picked up the gun",
+     "url": "https://countercurrents.org/2022/03/mallu-swarajyam-at-11-she-saw-exploitation-at-16-picked-up-the-gun/"
+    }
+   ],
+   "body": "She was born into a landowning family in the Nalgonda country. At ten she read Maxim Gorky's novel *Mother*, and it set her course.\n\nAt about sixteen she joined an armed squad in the [[telangana-armed-struggle]], beside her brother, and became a commander. She roused villages with songs. It is told that the Nizam's government put 10,000 rupees on her head.\n\nAfter it she turned to elections, and was elected to the state assembly in 1978 and 1983 for the Communist Party of India (Marxist). Her life story, told in her own words, is called *My Word Is a Bullet*.\n",
+   "linked_from": [
+    "chakali-ilamma",
+    "telangana",
+    "telangana-armed-struggle"
    ]
   },
   {
@@ -19809,6 +20817,7 @@
     "anglo-maratha-wars",
     "bijapur-sultanate",
     "chhatrapati-shivaji-maharaj",
+    "nizams-of-hyderabad",
     "thanjavur-marathas",
     "third-battle-of-panipat"
    ]
@@ -20357,6 +21366,54 @@
    ]
   },
   {
+   "id": "mir-osman-ali-khan",
+   "path": "content/people/telangana/mir-osman-ali-khan.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Mir Osman Ali Khan, the last Nizam",
+   "type": "person",
+   "summary": "One of the richest men in the world, who built a modern city and lost a kingdom.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "king"
+   ],
+   "related": [
+    "nizams-of-hyderabad",
+    "operation-polo"
+   ],
+   "start": 1886,
+   "end": 1967,
+   "facts": {
+    "Lived": "April 1886 – 24 February 1967",
+    "Field": "Ruler of Hyderabad, 1911–48"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mir Osman Ali Khan",
+     "url": "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan"
+    },
+    {
+     "title": "Wikipedia — Annexation of Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad"
+    }
+   ],
+   "body": "He came to the throne in 1911. In 1937 *Time* magazine put him on its cover. He is said to have used a great diamond, the **Jacob**, as a paperweight.\n\n## What he built\nOsmania University, Osmania Hospital, the High Court, a state bank, an airport, and the lakes that protect Hyderabad from floods: see [[musi-flood-1908]].\n\n## What he lost\nIn 1947 he wanted an independent Hyderabad. He came to lean on the **Razakars**, and could not control them. In the villages his rule rested on landlords and unpaid labour. In September 1948 [[operation-polo|India took the state]].\n\nIndia kept him as its ceremonial head until 1956. In 1951 he gave 14,000 acres to [[bhoodan-at-pochampally|the movement to share land]].\n\n## Two memories\nSome remember a builder who gave freely. Others remember forced labour and the Razakars. Both are told in Telangana today.\n",
+   "linked_from": [
+    "bhoodan-at-pochampally",
+    "musi-flood-1908",
+    "nizams-of-hyderabad",
+    "operation-polo",
+    "telangana"
+   ]
+  },
+  {
    "id": "mizoram",
    "path": "content/land-and-people/states/mizoram.md",
    "theme": "land-and-people",
@@ -20628,7 +21685,59 @@
     "hindustani-music",
     "islam-in-india",
     "nader-shah-in-delhi",
+    "nizams-of-hyderabad",
     "sher-shah-suri"
+   ]
+  },
+  {
+   "id": "muhammad-quli-qutb-shah",
+   "path": "content/people/telangana/muhammad-quli-qutb-shah.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Muhammad Quli Qutb Shah",
+   "type": "person",
+   "summary": "King at fifteen, poet all his life, and the founder of Hyderabad.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "king",
+    "poet",
+    "Urdu"
+   ],
+   "related": [
+    "founding-of-hyderabad",
+    "dakhni"
+   ],
+   "start": 1565,
+   "end": 1612,
+   "facts": {
+    "Lived": "4 April 1565 – 11 January 1612",
+    "Field": "King of Golconda, poet"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muhammad Quli Qutb Shah",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah"
+    },
+    {
+     "title": "Wikipedia — Bhagmati",
+     "url": "https://en.wikipedia.org/wiki/Bhagmati"
+    },
+    {
+     "title": "Wikipedia — Golconda Sultanate",
+     "url": "https://en.wikipedia.org/wiki/Golconda_Sultanate"
+    }
+   ],
+   "body": "He became sultan of [[golconda-and-the-coast|Golconda]] in 1580 and ruled for 31 years. In 1591 he began a new city across the river: see [[founding-of-hyderabad]].\n\nHe wrote in Persian, in Telugu and above all in [[dakhni]], the everyday Urdu of the Deccan. His collected poems run to some 1,800 pages, on God, love and pleasure. He is counted as the first Urdu poet to leave such a full collection.\n\nA popular tale says that the city was named for a dancer whom he loved, **Bhagmati**. Writers of his own time and country do not mention her, and historians do not agree that she existed.\n",
+   "linked_from": [
+    "dakhni",
+    "founding-of-hyderabad",
+    "telangana"
    ]
   },
   {
@@ -21403,6 +22512,7 @@
     "andhra-politics",
     "andhra-pradesh",
     "anti-arrack-movement",
+    "c-narayana-reddy",
     "kammas",
     "n-chandrababu-naidu",
     "nara-lokesh",
@@ -21637,7 +22747,8 @@
     "andhra-buddhist-sites",
     "andhra-history",
     "andhra-pradesh",
-    "satavahana-dynasty"
+    "satavahana-dynasty",
+    "telangana-history"
    ]
   },
   {
@@ -21687,6 +22798,8 @@
    ],
    "body": "**Nagoba** is a serpent god. He belongs to the **Mesram** clan of the **Gonds**, a people spread across the middle of India. About two lakh people come, from four neighbouring states as well.\n\n## The walk\nFirst a bullock cart goes round with the news. Then up to 200 of the clan walk barefoot, through forest and hills, about **75 kilometres** to one spot on the Godavari. They carry the water home in a brass vessel that the clan says is 1,400 years old. They camp under banyan trees, and wash the shrine with the water.\n\n## Meeting the god\nWomen who have married into the clan since the last fair are presented to Nagoba in a rite called **bheting**. Only then may they worship there.\n\n## The court\nDuring the fair officials sit in a **Praja Darbar** and hear people's complaints.\n\n## The shrine\nIt was first an anthill. A thatched hut was put up in 1956, later a small temple, and in 2022 one of stone.\n",
    "linked_from": [
+    "gondi",
+    "komaram-bheem",
     "sammakka-saralamma-jatara",
     "telangana",
     "telangana-festivals"
@@ -21891,11 +23004,12 @@
      "url": "https://en.wikipedia.org/wiki/Telugu_literature"
     }
    ],
-   "body": "Telugu people call them the **Kavitrayam**, the trinity of poets. Between them they turned the Mahabharata into Telugu.\n\n- **Nannaya** (11th century) began it for King Rajaraja Narendra at Rajahmundry. He mixed verse with prose, and borrowed richly from Sanskrit. He is called the *first poet*. He stopped part-way through the third book.\n- **Tikkana** (1205–1288), a minister at Nellore, wrote the last fifteen books. His Telugu is plainer, closer to speech. He tried to make peace between the worshippers of Shiva and Vishnu, who were fighting.\n- **Errana** (14th century), at the [[reddy-kingdom|Reddy]] court, filled the gap in the middle.\n\nNone of them merely translated. They made the story Telugu.\n\n## Who came after\n**Pothana** put the life of Krishna into verse loved for its devotion. **Srinatha** went from court to court. Then came the age of [[krishnadevaraya]], with eight great poets around him and a poem of his own. See also [[molla]].\n",
+   "body": "Telugu people call them the **Kavitrayam**, the trinity of poets. Between them they turned the Mahabharata into Telugu.\n\n- **Nannaya** (11th century) began it for King Rajaraja Narendra at Rajahmundry. He mixed verse with prose, and borrowed richly from Sanskrit. He is called the *first poet*. He stopped part-way through the third book.\n- **Tikkana** (1205–1288), a minister at Nellore, wrote the last fifteen books. His Telugu is plainer, closer to speech. He tried to make peace between the worshippers of Shiva and Vishnu, who were fighting.\n- **Errana** (14th century), at the [[reddy-kingdom|Reddy]] court, filled the gap in the middle.\n\nNone of them merely translated. They made the story Telugu.\n\n## Who came after\n**[[pothana|Pothana]]** put the life of Krishna into verse loved for its devotion. **Srinatha** went from court to court. Then came the age of [[krishnadevaraya]], with eight great poets around him and a poem of his own. See also [[molla]].\n",
    "linked_from": [
     "andhra-pradesh",
     "eastern-chalukyas",
     "molla",
+    "pothana",
     "rajahmundry",
     "reddy-kingdom",
     "telugu"
@@ -22193,6 +23307,47 @@
    ]
   },
   {
+   "id": "nikhat-zareen",
+   "path": "content/people/telangana/nikhat-zareen.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Nikhat Zareen",
+   "type": "person",
+   "summary": "A boxer from Nizamabad, twice champion of the world.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "sport",
+    "woman",
+    "boxing"
+   ],
+   "related": [
+    "p-v-sindhu"
+   ],
+   "start": 1996,
+   "end": null,
+   "facts": {
+    "Lived": "Born 14 June 1996",
+    "Field": "Boxing"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nikhat Zareen",
+     "url": "https://en.wikipedia.org/wiki/Nikhat_Zareen"
+    }
+   ],
+   "body": "She is from **Nizamabad**. She won the world title in **2022** and again in **2023**. She also has gold from the Commonwealth Games of 2022, and bronze from the Asian Games.\n\nIn September 2024 she was made a Deputy Superintendent in the Telangana Police.\n\nSee also [[p-v-sindhu]], the badminton champion from Hyderabad.\n",
+   "linked_from": [
+    "p-v-sindhu",
+    "telangana"
+   ]
+  },
+  {
    "id": "odisha",
    "path": "content/land-and-people/states/odisha.md",
    "theme": "land-and-people",
@@ -22393,15 +23548,18 @@
      "url": "https://en.wikipedia.org/wiki/Samaikyandhra_Movement"
     }
    ],
-   "body": "In 1956 Telangana, once ruled by the Nizam, joined the former British districts. People there had had less schooling, and feared that the coast would take their jobs, water and land. They were promised safeguards.\n\n| When | What |\n|---|---|\n| **1969** | Students in Telangana say that the promises are broken. Protest, and police firing |\n| **1972** | Courts uphold the rule that keeps some Hyderabad jobs for locals. Now the *other* side rises: **Jai Andhra**, asking to leave. Police kill eight. Ministers resign, and the state comes under President's rule |\n| **1973** | Indira Gandhi's six-point formula calms both |\n| **2009–13** | The demand for Telangana returns with fasts, strikes and suicides. The coast and Rayalaseema march to stay united |\n| **February 2014** | The state assembly has said no. Parliament says yes, amid shouting. One member lets off pepper spray |\n| **2 June 2014** | Two states |\n\n## What each side says\n**Telangana:** we joined on conditions, they were not kept, and we had a right to govern ourselves.\n\n**Andhra:** we all built Hyderabad, and it went to one side. The division was forced through without our assembly's consent.\n\n## What was left undone\nHyderabad was to be shared for up to ten years. Andhra was also told that it would get **special category status**, with extra central money. It never came, and still stirs anger. And it had to find a capital: see [[amaravati-capital]].\n",
+   "body": "In 1956 Telangana, once ruled by the Nizam, joined the former British districts. People there had had less schooling, and feared that the coast would take their jobs, water and land. They were promised safeguards.\n\n| When | What |\n|---|---|\n| **1969** | Students in Telangana say that the promises are broken. Protest, and police firing: see [[telangana-agitation-1969]] |\n| **1972** | Courts uphold the rule that keeps some Hyderabad jobs for locals. Now the *other* side rises: **Jai Andhra**, asking to leave. Police kill eight. Ministers resign, and the state comes under President's rule |\n| **1973** | Indira Gandhi's six-point formula calms both |\n| **2009–13** | The demand for Telangana returns with fasts, strikes and suicides. The coast and Rayalaseema march to stay united |\n| **February 2014** | The state assembly has said no. Parliament says yes, amid shouting. One member lets off pepper spray |\n| **2 June 2014** | Two states |\n\n## What each side says\n**[[telangana-statehood|Telangana]]:** we joined on conditions, they were not kept, and we had a right to govern ourselves.\n\n**Andhra:** we all built Hyderabad, and it went to one side. The division was forced through without our assembly's consent.\n\n## What was left undone\nHyderabad was to be shared for up to ten years. Andhra was also told that it would get **special category status**, with extra central money. It never came, and still stirs anger. And it had to find a capital: see [[amaravati-capital]].\n",
    "linked_from": [
     "andhra-economy",
     "andhra-history",
     "andhra-politics",
     "andhra-pradesh",
     "andhra-state-movement",
+    "p-v-narasimha-rao",
     "telangana",
+    "telangana-agitation-1969",
     "telangana-festivals",
+    "telangana-statehood",
     "venkaiah-naidu"
    ]
   },
@@ -22578,6 +23736,94 @@
    "body": "On 22 April 2025, terrorists killed 26 people, mostly tourists, at **Pahalgam** in [[jammu-and-kashmir]]. On 7 May India struck nine sites in Pakistan and Pakistan-administered Kashmir that it said were linked to Lashkar-e-Taiba and Jaish-e-Mohammed. Pakistan responded with drones and shelling; India struck several Pakistani air bases. A ceasefire was agreed on 10 May.\n\nThe two governments' claims about damage and aircraft losses differ, and independent verification is limited — so this entry needs careful sourcing over time. ⚠\n",
    "linked_from": [
     "indian-air-force"
+   ]
+  },
+  {
+   "id": "p-v-narasimha-rao",
+   "path": "content/people/telangana/p-v-narasimha-rao.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "P. V. Narasimha Rao",
+   "type": "person",
+   "summary": "The quiet scholar who opened India's economy, and was Prime Minister when the mosque at Ayodhya fell.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Prime Minister",
+    "Congress"
+   ],
+   "related": [
+    "economic-liberalisation-1991",
+    "hyderabad-awakening",
+    "indian-national-congress"
+   ],
+   "start": 1921,
+   "end": 2004,
+   "facts": {
+    "Lived": "28 June 1921 – 23 December 2004",
+    "Field": "Prime Minister of India, 1991–96"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — P. V. Narasimha Rao",
+     "url": "https://en.wikipedia.org/wiki/P._V._Narasimha_Rao"
+    },
+    {
+     "title": "Deccan Chronicle — Osmania and Vande Mataram",
+     "url": "https://deccanchronicle.com/nation/in-other-news/280623/how-osmania-universitys-action-ignited-flame-of-freedom-in-hyderabad.html"
+    }
+   ],
+   "body": "He was born in a village near Warangal and grew up in another, **Vangara**. As a student he was among those put out of Osmania University for singing *Vande Mataram*: see [[hyderabad-awakening]]. He is said to have known 17 languages.\n\nAs Chief Minister of Andhra Pradesh from 1971 he enforced limits on how much land one person could own. He lost the post in the trouble of 1972–73: see [[andhra-telangana-division]].\n\n## Prime Minister\nIn 1991 he was about to retire. Then **Rajiv Gandhi** was murdered, and Rao was chosen to lead. He was the **first Prime Minister from the south**, and had no majority.\n\nIndia was almost out of foreign money. With **Manmohan Singh** as Finance Minister he opened the economy: see [[economic-liberalisation-1991]].\n\n## 6 December 1992\nA crowd tore down the **Babri Masjid** at Ayodhya. Riots across India followed. Many, in his own party too, blamed him for not stopping it. The **Liberhan Commission** cleared him, and said that the Union could not have stepped in on rumours alone.\n\nHe received the **Bharat Ratna** in 2024, twenty years after his death.\n",
+   "linked_from": [
+    "economic-liberalisation-1991",
+    "hyderabad-awakening",
+    "telangana"
+   ]
+  },
+  {
+   "id": "p-v-sindhu",
+   "path": "content/people/telangana/p-v-sindhu.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "P. V. Sindhu",
+   "type": "person",
+   "summary": "The first Indian to be badminton champion of the world.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "sport",
+    "woman",
+    "badminton"
+   ],
+   "related": [
+    "nikhat-zareen"
+   ],
+   "start": 1995,
+   "end": null,
+   "facts": {
+    "Lived": "Born 5 July 1995",
+    "Field": "Badminton"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — P. V. Sindhu",
+     "url": "https://en.wikipedia.org/wiki/P._V._Sindhu"
+    }
+   ],
+   "body": "**Pusarla Venkata Sindhu** was born in Hyderabad. Her parents' families are from [[andhra-pradesh]], and both states claim her.\n\n- **2016:** silver at the Rio Olympics\n- **2019:** world champion, the first and so far the only Indian\n- **2021:** bronze at the Tokyo Olympics, held a year late. She was the first Indian woman with two Olympic medals\n",
+   "linked_from": [
+    "nikhat-zareen",
+    "telangana"
    ]
   },
   {
@@ -22867,7 +24113,8 @@
    "linked_from": [
     "banu-mushtaq",
     "kannada",
-    "karnataka"
+    "karnataka",
+    "vemulawada-chalukyas"
    ]
   },
   {
@@ -23666,6 +24913,54 @@
    ]
   },
   {
+   "id": "bhoodan-at-pochampally",
+   "path": "content/history/events/telangana/bhoodan-at-pochampally.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "Pochampally and the gift of land",
+   "type": "event",
+   "summary": "A man who walked through a land of guns asked for land as a gift, and one landlord said yes.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "land",
+    "Gandhi",
+    "Dalit"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "pochampally-ikat",
+    "mahatma-gandhi"
+   ],
+   "start": 1951,
+   "end": null,
+   "facts": {
+    "Date": "18 April 1951",
+    "Where": "Pochampally, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bhoodan movement",
+     "url": "https://en.wikipedia.org/wiki/Bhoodan_movement"
+    },
+    {
+     "title": "Wikipedia — Mir Osman Ali Khan",
+     "url": "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan"
+    }
+   ],
+   "body": "In April 1951 the [[telangana-armed-struggle]] was not yet over. **Vinoba Bhave**, a follower of [[mahatma-gandhi|Gandhi]], came on foot to **Pochampally**. Two-thirds of its families had no land.\n\nForty Dalit families told him that they needed 80 acres. He asked whether the village itself could do something. **V. Ramachandra Reddy** stood up and offered 100 acres of his own. Later he gave 800 more.\n\nFrom this grew **Bhoodan**, \"gift of land\". Bhave walked across India asking for more. Even [[mir-osman-ali-khan|the last Nizam]] gave 14,000 acres.\n\nThe village is now known for its cloth too: see [[pochampally-ikat]].\n",
+   "linked_from": [
+    "mir-osman-ali-khan",
+    "telangana",
+    "telangana-armed-struggle"
+   ]
+  },
+  {
    "id": "pochampally-ikat",
    "path": "content/traditions/textiles-and-clothing/telangana/pochampally-ikat.md",
    "theme": "traditions",
@@ -23721,6 +25016,7 @@
    ],
    "body": "## Dye first, weave later\nIn most patterned cloth the design is printed on, or woven with coloured thread. In **ikat** the weaver ties up the *yarn* and dyes it, again and again, so that each thread carries its own piece of the picture. Only then is it woven. The edges blur slightly, like a reflection in water.\n\nIf only the lengthwise or the crosswise threads are dyed, it is single ikat. If **both** are, and must meet exactly, it is **double ikat**. Pochampally is known for it. Their own name for it is *paagadu bandhu* or *chitki*.\n\nThe designs are mostly geometric: diamonds above all.\n\n## A machine for the worst part\nBefore dyeing, the yarn must be wound by hand in a slow and painful step called *asu*. In 1999 a young weaver, **Chintakindi Mallesham**, built a machine for it. Six hours of work became about ninety minutes.\n\n## The gift of land\nOn **18 April 1951** Vinoba Bhave, a follower of Gandhi, stopped here. Landless villagers asked him for 80 acres. He asked if anyone in the village could help. A landowner stood up and offered land of his own. From that came the **Bhoodan** (land gift) movement, and the village took the name.\n\n## Now\nIt was the first product of the state to get a GI tag. But copies made on machines sell for less, and weavers say that the cost of silk, cotton and dye keeps rising.\n",
    "linked_from": [
+    "bhoodan-at-pochampally",
     "saree",
     "telangana",
     "telangana-clothing",
@@ -24413,6 +25709,48 @@
     "arabs-in-sindh",
     "chandelas-and-khajuraho",
     "pala-empire"
+   ]
+  },
+  {
+   "id": "kothapalli-jayashankar",
+   "path": "content/people/telangana/kothapalli-jayashankar.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Professor Jayashankar",
+   "type": "person",
+   "summary": "He spent sixty years proving the case for Telangana, and died three years before it came.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economist",
+    "statehood"
+   ],
+   "related": [
+    "telangana-statehood",
+    "telangana-agitation-1969"
+   ],
+   "start": 1934,
+   "end": 2011,
+   "facts": {
+    "Lived": "6 August 1934 – 21 June 2011",
+    "Field": "Economics, statehood"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kothapalli Jayashankar",
+     "url": "https://en.wikipedia.org/wiki/Kothapalli_Jayashankar"
+    }
+   ],
+   "body": "As a schoolboy he was told to sing in praise of the Nizam. He sang *Vande Mataram*.\n\nIn 1952, still a student, he joined the protests against outsiders taking local jobs. He was in every later round, in 1969 and after 2001. He was an economist, and his tools were figures: who got the river water, the money and the jobs. Unequal sharing of **river water**, he said, was the root of it all.\n\nHe was vice-chancellor of Kakatiya University. People call him the movement's teacher. The state's farm university and a district have his name.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-agitation-1969",
+    "telangana-statehood"
    ]
   },
   {
@@ -25414,6 +26752,7 @@
     "karnataka-history",
     "pampa",
     "pratihara-dynasty",
+    "vemulawada-chalukyas",
     "western-ganga-dynasty"
    ]
   },
@@ -26964,10 +28303,11 @@
      "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
     }
    ],
-   "body": "Patel organised the Bardoli farmers' satyagraha (1928), which earned him the title *Sardar*. After independence he and his secretary **V.P. Menon** persuaded — and in Hyderabad's case forced (Operation Polo, 1948) — the princely states to join India. He also built the modern all-India civil services. The **Statue of Unity** in [[gujarat]] (182 m, 2018) is the world's tallest statue. His birthday, 31 October, is National Unity Day.\n",
+   "body": "Patel organised the Bardoli farmers' satyagraha (1928), which earned him the title *Sardar*. After independence he and his secretary **V.P. Menon** persuaded — and in Hyderabad's case forced ([[operation-polo|Operation Polo]], 1948) — the princely states to join India. He also built the modern all-India civil services. The **Statue of Unity** in [[gujarat]] (182 m, 2018) is the world's tallest statue. His birthday, 31 October, is National Unity Day.\n",
    "linked_from": [
     "gujarat",
     "indian-national-congress",
+    "operation-polo",
     "partition-of-india",
     "vidurashwatha-1938"
    ]
@@ -27021,6 +28361,47 @@
     "tamil-nadu-clothing",
     "telangana-clothing",
     "telangana-handlooms"
+   ]
+  },
+  {
+   "id": "sarojini-naidu",
+   "path": "content/people/telangana/sarojini-naidu.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Sarojini Naidu",
+   "type": "person",
+   "summary": "A Hyderabad girl who became a poet in English, a leader of the Congress, and free India's first woman governor.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "poet",
+    "woman",
+    "Congress"
+   ],
+   "related": [
+    "freedom-struggle",
+    "mahatma-gandhi"
+   ],
+   "start": 1879,
+   "end": 1949,
+   "facts": {
+    "Lived": "13 February 1879 – 2 March 1949",
+    "Field": "Poetry, freedom struggle"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sarojini Naidu",
+     "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu"
+    }
+   ],
+   "body": "She was born in Hyderabad to a **Bengali** family. Her father was principal of Nizam College. She studied in Madras, London and Cambridge.\n\nHer poem *In the Bazaars of Hyderabad* (1912) is among her best known. Gandhi called her the **Nightingale of India**.\n\nIn 1925 she became the first Indian woman to be president of the [[indian-national-congress|Congress]]. She helped to found the All India Women's Conference in 1927, and spoke for the [[freedom-struggle]] in Africa and America.\n\nIn 1947 she became Governor of the United Provinces, now [[uttar-pradesh]]: the first woman to govern an Indian state. She died in office.\n",
+   "linked_from": [
+    "telangana"
    ]
   },
   {
@@ -27104,6 +28485,79 @@
     "bengal-renaissance",
     "caste",
     "kandukuri-veeresalingam"
+   ]
+  },
+  {
+   "id": "operation-polo",
+   "path": "content/history/events/telangana/operation-polo.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "September 1948: India takes Hyderabad",
+   "type": "event",
+   "summary": "Five days of war, and then killings that India did not speak about for decades.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana",
+    "karnataka",
+    "maharashtra"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    1948,
+    "army"
+   ],
+   "related": [
+    "nizams-of-hyderabad",
+    "mir-osman-ali-khan",
+    "telangana-armed-struggle",
+    "partition-of-india"
+   ],
+   "start": 1948,
+   "end": null,
+   "facts": {
+    "Date": "13 to 17 September 1948",
+    "Where": "Hyderabad State",
+    "Result": "Hyderabad joined India"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Annexation of Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad"
+    },
+    {
+     "title": "Wikipedia — Razakars (Hyderabad)",
+     "url": "https://en.wikipedia.org/wiki/Razakars_(Hyderabad)"
+    },
+    {
+     "title": "Wikipedia — Hyderabad massacres",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_massacres"
+    },
+    {
+     "title": "Scroll — The long silence over 1948",
+     "url": "https://scroll.in/article/1056479/why-india-must-undo-its-long-silence-over-the-massacre-of-muslims-after-hyderabad-integration-in-48"
+    },
+    {
+     "title": "Siasat — Rival events on 17 September 2026",
+     "url": "https://www.siasat.com/sept-17-sees-separate-telangana-bjp-events-over-competing-narratives-3543614/"
+    },
+    {
+     "title": "Telangana Today — One day, several names",
+     "url": "https://telanganatoday.com/september-17-day-with-multiple-names-from-integration-day-to-liberation-day-to-praja-palana-dinostavam"
+    }
+   ],
+   "body": "When the British left, each prince was asked to choose. The Nizam wanted Hyderabad to be **independent**. It lay in the middle of India, and about 85% of its people were Hindu. In November 1947 both sides agreed to leave things as they were for a year. Each then accused the other of breaking the agreement. India blocked supplies; Hyderabad built up forces.\n\n## The Razakars\nThis armed volunteer force, led by **Qasim Razvi**, wanted Muslim rule to go on. It killed, raped and looted, mostly in Hindu villages and against the peasant rebels. It also murdered a Muslim editor, **Shoebullah Khan**, who had written in favour of joining India.\n\n## Five days\nIndia called it a \"police action\". It was an army operation, named **Polo**, pressed for by [[sardar-vallabhbhai-patel|Sardar Patel]]. It began on **13 September 1948**. On the **17th** Hyderabad surrendered.\n\n## The killings afterwards\nThen Muslims were killed in large numbers, mostly in the Marathi and Kannada districts, by local people and at times with soldiers taking part. Women were raped and abducted. Nehru sent a team under **Pandit Sunderlal**. It put the dead at **27,000 to 40,000**. Some others have said 200,000. The report was kept from the public for decades, and was opened to readers in 2013.\n\n## What to call the day\n| Name for 17 September | Who uses it |\n|---|---|\n| **Liberation Day** | The BJP and the Union government: freedom from the Nizam and the Razakars |\n| **National Integration Day** | The BRS when it ruled; also the Communist Party of India |\n| **People's Governance Day** (*Praja Palana*) | The Congress government since 2024: from a king to democracy |\n\nIn September 2026 the state and the BJP again held separate events.\n",
+   "linked_from": [
+    "hyderabad-awakening",
+    "kalyana-karnataka",
+    "mir-osman-ali-khan",
+    "nizams-of-hyderabad",
+    "sardar-vallabhbhai-patel",
+    "telangana",
+    "telangana-armed-struggle",
+    "telangana-history"
    ]
   },
   {
@@ -28894,6 +30348,54 @@
    ]
   },
   {
+   "id": "suravaram-pratapa-reddy",
+   "path": "content/people/telangana/suravaram-pratapa-reddy.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Suravaram Pratapa Reddy",
+   "type": "person",
+   "summary": "Told that Telangana had no poets, he went and found 354.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "writer",
+    "history"
+   ],
+   "related": [
+    "telangana-telugu",
+    "hyderabad-awakening"
+   ],
+   "start": 1896,
+   "end": 1953,
+   "facts": {
+    "Lived": "28 May 1896 – 1953 (sources differ on the birth year)",
+    "Field": "Journalism, social history"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Suravaram Pratapareddy",
+     "url": "https://en.wikipedia.org/wiki/Suravaram_Pratapareddy"
+    },
+    {
+     "title": "The Hans India — A pioneer of cultural renaissance",
+     "url": "https://www.thehansindia.com/posts/index/Opinion/2013-07-26/A-pioneer-of-cultural-renaissance/46740"
+    },
+    {
+     "title": "The Hans India — Torchbearers of Telugu literature",
+     "url": "https://thehansindia.com/posts/index/Sunday-Hans/2017-12-17/Torchbearers-of-Telugu-literature/346032"
+    }
+   ],
+   "body": "He came from the Gadwal country, and wrote at a time when Urdu was the language of government and Telugu had little room.\n\nSomeone claimed that Telangana had no poets. His answer was a collection, **Golconda Kavula Sanchika**, with about **350** of them (one source counts 354).\n\nHis other great book is a **social history of the Telugu people**, first published in 1949. It is about what people ate, wore, played and believed, and not about kings. It won the first Sahitya Akademi award given to a Telugu book.\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
    "id": "swami-vivekananda",
    "path": "content/people/swami-vivekananda.md",
    "theme": "people",
@@ -30091,47 +31593,88 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.\n\n## How the state was made\nUntil 1948 this was the heart of the **Nizam's** kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After a long campaign Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].\n\n## Government now (as of Jan 2027)\n**A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].\n\n## Start here\n- **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]\n- **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]\n- **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]\n- **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]\n- **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]\n\n## Still to write\nHistory, languages and people; politics, work and cities; sacred places, communities, arts and crafts.\n",
+   "body": "India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.\n\n## How the state was made\nUntil 1948 this was the heart of the [[nizams-of-hyderabad|Nizam's]] kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After [[telangana-statehood|a long campaign]] Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].\n\n## The past in one page\nSee [[telangana-history|the rulers, one by one]], and [[telangana-regions|the lands of the state]].\n\n## Government now (as of Jan 2027)\n**A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].\n\n## Start here\n- **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]\n- **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]\n- **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]\n- **History:** [[vemulawada-chalukyas]], [[recherla-nayakas]], [[founding-of-hyderabad]], [[nizams-of-hyderabad]], [[hyderabad-in-1857|1857 and the Gonds]], [[musi-flood-1908]], [[hyderabad-awakening]], [[telangana-armed-struggle]], [[operation-polo|September 1948]], [[bhoodan-at-pochampally]], [[telangana-agitation-1969]], [[indravelli-1981]], [[telangana-statehood]]\n- **Languages:** [[telangana-languages|overview]], [[telangana-telugu]], [[dakhni]], [[gondi]]\n- **Kings, saints and poets of old:** [[muhammad-quli-qutb-shah]], [[mah-laqa-bai]], [[pothana]], [[bhadrachala-ramadasu]], [[mir-osman-ali-khan]]\n- **Fighters and reformers:** [[komaram-bheem]], [[chakali-ilamma]], [[mallu-swarajyam]], [[bhagya-reddy-varma]], [[sarojini-naidu]], [[konda-laxman-bapuji]], [[kothapalli-jayashankar]]\n- **Writers and singers:** [[suravaram-pratapa-reddy]], [[kaloji-narayana-rao]], [[dasarathi-krishnamacharya]], [[makhdoom-mohiuddin]], [[c-narayana-reddy]], [[gaddar]], [[ande-sri]]\n- **In public life and sport:** [[p-v-narasimha-rao]], [[nikhat-zareen]], [[p-v-sindhu]]\n- **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]\n- **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]\n\n## Still to write\nPolitics, work and cities; sacred places, communities, arts and crafts.\n",
    "linked_from": [
     "amaravati-capital",
+    "ande-sri",
     "andhra-pradesh",
     "andhra-telangana-division",
     "bahmani-sultanate",
     "bathukamma",
+    "bhadrachala-ramadasu",
+    "bhagya-reddy-varma",
+    "bhoodan-at-pochampally",
     "bonalu",
     "burrakatha",
+    "c-narayana-reddy",
+    "chakali-ilamma",
+    "dakhni",
     "dappu",
+    "dasarathi-krishnamacharya",
+    "founding-of-hyderabad",
+    "gaddar",
     "golconda-and-the-coast",
+    "gondi",
+    "hyderabad-awakening",
+    "hyderabad-in-1857",
     "hyderabadi-biryani",
     "hyderabadi-haleem",
     "indian-national-congress",
+    "indravelli-1981",
     "irani-chai",
     "jana-sena-party",
     "kakatiya-dynasty",
+    "kaloji-narayana-rao",
     "kapus",
     "khada-dupatta",
+    "komaram-bheem",
+    "konda-laxman-bapuji",
+    "kothapalli-jayashankar",
     "krishnadevaraya",
+    "mah-laqa-bai",
     "makar-sankranti",
+    "makhdoom-mohiuddin",
+    "mallu-swarajyam",
+    "mir-osman-ali-khan",
+    "muhammad-quli-qutb-shah",
+    "musi-flood-1908",
     "n-t-rama-rao",
     "nagoba-jatara",
     "navaratri",
+    "nikhat-zareen",
+    "nizams-of-hyderabad",
+    "operation-polo",
+    "p-v-narasimha-rao",
+    "p-v-sindhu",
     "peerla-panduga",
     "pochampally-ikat",
+    "pothana",
+    "recherla-nayakas",
     "sakinalu-and-sarva-pindi",
     "sammakka-saralamma-jatara",
+    "sarojini-naidu",
     "satavahana-dynasty",
+    "suravaram-pratapa-reddy",
+    "telangana-agitation-1969",
+    "telangana-armed-struggle",
     "telangana-clothing",
     "telangana-election-2023",
     "telangana-festivals",
     "telangana-food",
     "telangana-government",
     "telangana-handlooms",
+    "telangana-history",
+    "telangana-languages",
+    "telangana-regions",
+    "telangana-statehood",
+    "telangana-telugu",
     "telia-rumal",
     "telugu",
     "telugu-desam-party",
     "telugu-epic-poets",
     "telugu-script",
     "ugadi",
+    "vemulawada-chalukyas",
     "y-s-sharmila",
     "zaheerabad-millets"
    ]
@@ -30184,6 +31727,64 @@
    "linked_from": [
     "telangana",
     "telangana-government"
+   ]
+  },
+  {
+   "id": "telangana-telugu",
+   "path": "content/land-and-people/languages/telangana/telangana-telugu.md",
+   "theme": "land-and-people",
+   "folder": "languages/telangana",
+   "title": "Telangana Telugu",
+   "type": "language",
+   "summary": "The same language with another history in it, once laughed at and now the voice of heroes.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "dialect",
+    "cinema"
+   ],
+   "related": [
+    "telugu",
+    "kaloji-narayana-rao",
+    "telugu-cinema"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Family": "Dravidian",
+    "Spoken in": "[[telangana]]",
+    "Script": "[[telugu-script|Telugu]]"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — The rise of the dialect in cinema",
+     "url": "https://www.thenewsminute.com/article/fidaa-ismart-shankar-rise-telangana-dialect-mainstream-cinema-107328"
+    },
+    {
+     "title": "The News Minute — The Idupu Kayitham debate (2026)",
+     "url": "https://www.thenewsminute.com/flix/explained-why-idupu-kayitham-triggered-a-telangana-andhra-language-debate"
+    },
+    {
+     "title": "Wikipedia — Telangana Language Day",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Language_Day"
+    },
+    {
+     "title": "Wikipedia — Kaloji Narayana Rao",
+     "url": "https://en.wikipedia.org/wiki/Kaloji_Narayana_Rao"
+    }
+   ],
+   "body": "Telangana spent two centuries under the Nizams, beside Urdu, Marathi and Kannada. Its Telugu is not that of the coast. For a long time Telugu films used a neutral speech, or that of Vijayawada and Guntur.\n\n## The joke that was not funny\nIn the 1990s the film industry finished its move from Madras to Hyderabad. A film scholar, Sathya Prakash, has shown how its films then gave this speech to **villains and comic characters**. Many families gave up their own way of talking and copied their Andhra neighbours.\n\nIn the [[telangana-statehood|statehood movement]] people sang and shouted in it with pride. Since then films such as *Fidaa* and *Pelli Choopulu* have let heroines and heroes speak it. See [[telugu-cinema]].\n\n## Not quite over\nIn 2026 a film was announced as **Idupu Kayitham**, the local term for divorce papers. Online jokes asked if it would need subtitles in Andhra. Politicians joined in, and the old hurt was back.\n\n**9 September**, the birthday of the poet [[kaloji-narayana-rao]], is Telangana Language Day.\n",
+   "linked_from": [
+    "kaloji-narayana-rao",
+    "suravaram-pratapa-reddy",
+    "telangana",
+    "telangana-languages",
+    "telangana-statehood"
    ]
   },
   {
@@ -30298,10 +31899,14 @@
    "linked_from": [
     "andhra-languages",
     "andhra-pradesh",
+    "c-narayana-reddy",
     "eastern-chalukyas",
     "gurajada-apparao",
+    "pothana",
     "sri-sri",
     "telangana",
+    "telangana-languages",
+    "telangana-telugu",
     "telugu-cinema",
     "telugu-epic-poets",
     "telugu-script",
@@ -30355,9 +31960,11 @@
    "linked_from": [
     "andhra-arts",
     "andhra-pradesh",
+    "c-narayana-reddy",
     "pawan-kalyan",
     "surabhi-theatre",
-    "telangana"
+    "telangana",
+    "telangana-telugu"
    ]
   },
   {
@@ -31086,6 +32693,49 @@
     "tamil-nadu-politics",
     "tamil-nadu-regions",
     "thanjavur"
+   ]
+  },
+  {
+   "id": "vemulawada-chalukyas",
+   "path": "content/history/dynasties-and-empires/telangana/vemulawada-chalukyas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/telangana",
+   "title": "The Chalukyas of Vemulawada",
+   "type": "dynasty-or-empire",
+   "summary": "A small court in Telugu country where a Jain poet wrote one of the first great books in Kannada.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Kannada",
+    "Jain"
+   ],
+   "related": [
+    "pampa",
+    "rashtrakuta-empire",
+    "telangana-history"
+   ],
+   "start": 650,
+   "end": 968,
+   "facts": {
+    "Period": "600s to 900s",
+    "Region": "Northern [[telangana]]",
+    "Capital": "Bodhan, later Vemulawada"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chalukyas of Vemulavada",
+     "url": "https://en.wikipedia.org/wiki/Chalukyas_of_Vemulavada"
+    }
+   ],
+   "body": "They ruled for about three centuries, but never as the top power. They were vassals of the [[rashtrakuta-empire|Rashtrakutas]], and fought that empire's wars.\n\nTheir court is remembered for its writers. King **Arikesari II** was the patron of [[pampa]], whose *Vikramarjuna Vijaya* tells the Mahabharata in Kannada and is also a main source for the dynasty's own history. In 959 another Jain, **Somadeva Suri**, finished a famous Sanskrit work here.\n\nPampa's brother built a Jain shrine on the hill of **Bommalagutta**, near Karimnagar.\n\nThey gave to both Shiva temples and [[jainism|Jain]] shrines. One of their temples, at Vemulawada, is thought to be the Bheemesvara temple of today. By the early 970s they were gone, probably swept away by the [[kalyani-chalukyas]].\n",
+   "linked_from": [
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -32688,6 +34338,54 @@
    ]
   },
   {
+   "id": "founding-of-hyderabad",
+   "path": "content/history/events/telangana/founding-of-hyderabad.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "The founding of Hyderabad",
+   "type": "event",
+   "summary": "Golconda was crowded and unhealthy. In 1591 a young poet-king laid out a new city across the river.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "city"
+   ],
+   "related": [
+    "muhammad-quli-qutb-shah",
+    "golconda-and-the-coast",
+    "nizams-of-hyderabad"
+   ],
+   "start": 1591,
+   "end": null,
+   "facts": {
+    "Date": 1591,
+    "Where": "South bank of the Musi, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Muhammad Quli Qutb Shah",
+     "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah"
+    },
+    {
+     "title": "Wikipedia — Charminar",
+     "url": "https://en.wikipedia.org/wiki/Charminar"
+    }
+   ],
+   "body": "By the late 1500s the fort city of Golconda was overcrowded and unhealthy. Sultan [[muhammad-quli-qutb-shah]] built a new city on the other bank of the Musi, on a grid of straight streets.\n\nAt the centre stood the **Charminar**, \"four minarets\", with a mosque on its top floor. It stayed the tallest building in Hyderabad until 1987.\n\n## Why was it built?\nThere is no single answer.\n- Most people say that it gives thanks for the end of a **plague**.\n- A French traveller of the 1600s, using Persian texts, says that it marked the start of the **second thousand years of Islam**, the year 1000 of the Muslim calendar.\n\nIt is said that the king prayed for his city to be as full of people as a river is of fish.\n",
+   "linked_from": [
+    "golconda-and-the-coast",
+    "muhammad-quli-qutb-shah",
+    "telangana",
+    "telangana-history"
+   ]
+  },
+  {
    "id": "freedom-struggle",
    "path": "content/history/movements/freedom-struggle.md",
    "theme": "history",
@@ -32728,6 +34426,7 @@
     "british-raj",
     "congress-founded",
     "ganesha",
+    "hyderabad-awakening",
     "indian-national-army",
     "indian-national-congress",
     "jallianwala-bagh",
@@ -32742,6 +34441,7 @@
     "rabindranath-tagore",
     "salt-march",
     "sangolli-rayanna",
+    "sarojini-naidu",
     "subhas-chandra-bose",
     "tamil-nadu-freedom-struggle",
     "vidurashwatha-1938"
@@ -33281,6 +34981,70 @@
    ]
   },
   {
+   "id": "telangana-history",
+   "path": "content/history/dynasties-and-empires/telangana/telangana-history.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/telangana",
+   "title": "The history of Telangana, ruler by ruler",
+   "type": "dynasty-or-empire",
+   "summary": "Tank builders, Telugu sultans, the richest prince in India, a peasant war, and a long argument about who should rule.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview"
+   ],
+   "related": [
+    "kakatiya-dynasty",
+    "nizams-of-hyderabad",
+    "telangana-statehood",
+    "telangana-regions"
+   ],
+   "start": -700,
+   "end": null,
+   "facts": {
+    "Period": "About 700 BCE to today",
+    "Region": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — History of Telangana",
+     "url": "https://en.wikipedia.org/wiki/History_of_Telangana"
+    },
+    {
+     "title": "Wikipedia — Chalukyas of Vemulavada",
+     "url": "https://en.wikipedia.org/wiki/Chalukyas_of_Vemulavada"
+    },
+    {
+     "title": "Wikipedia — Recherla Nayakas",
+     "url": "https://en.wikipedia.org/wiki/Recherla_Nayakas"
+    },
+    {
+     "title": "Wikipedia — Phanigiri",
+     "url": "https://en.wikipedia.org/wiki/Phanigiri"
+    },
+    {
+     "title": "Wikipedia — Hyderabad State",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
+    },
+    {
+     "title": "Wikipedia — Telangana movement",
+     "url": "https://en.wikipedia.org/wiki/Telangana_movement"
+    }
+   ],
+   "body": "This is upland, far from the sea and short of rain. Whoever ruled it had to store water. Most of its rulers also governed people who spoke several languages.\n\n| When | What |\n|---|---|\n| About 700–400 BCE | **Assaka**, one of the sixteen early states of the [[mahajanapadas]], on the Godavari. Many scholars place its capital at **Bodhan** |\n| From about 100 BCE | The [[satavahana-dynasty|Satavahanas]]. Coins of their first kings were found at **Kotilingala** on the Godavari |\n| 1st century BCE–4th century CE | Monks live on the hill of **Phanigiri**, a Buddhist centre linked with Amaravati and [[nagarjunakonda]] |\n| 600s–900s | The [[vemulawada-chalukyas]], who kept a great Kannada poet |\n| 1163–1323 | The [[kakatiya-dynasty|Kakatiyas]] of Warangal |\n| 1368–1435 | The [[recherla-nayakas]], from their hill forts |\n| 1400s | The [[bahmani-sultanate]] takes Warangal |\n| 1518–1687 | [[golconda-and-the-coast|Golconda]]. In 1591 its sultan [[founding-of-hyderabad|founds Hyderabad]] |\n| 1724–1948 | The [[nizams-of-hyderabad]] |\n| 1857–60 | [[hyderabad-in-1857|Two risings against the British]] |\n| 1908 | The [[musi-flood-1908]] |\n| 1946–51 | The [[telangana-armed-struggle]] |\n| September 1948 | [[operation-polo|India takes Hyderabad]] |\n| 1 November 1956 | Joined with Andhra |\n| 1969 | [[telangana-agitation-1969|The first great movement for a separate state]] |\n| 2 June 2014 | [[telangana-statehood|The state of Telangana]] |\n",
+   "linked_from": [
+    "recherla-nayakas",
+    "telangana",
+    "telangana-regions",
+    "vemulawada-chalukyas"
+   ]
+  },
+  {
    "id": "cochin-jews",
    "path": "content/land-and-people/communities/kerala/cochin-jews.md",
    "theme": "land-and-people",
@@ -33377,14 +35141,16 @@
      "url": "https://en.wikipedia.org/wiki/Prataparudra"
     }
    ],
-   "body": "Their capital was at **Warangal**, now in [[telangana]]. In the 1200s King **Ganapati** won the deltas as well, and for the first time most Telugu speakers had one ruler.\n\nThe uplands are dry. The Kakatiyas and their chiefs dammed streams to make **tanks**, and many still water fields today. Compare [[keres-tank-cascades]].\n\nA man of any birth could rise to be a *nayaka*, a military chief. Judging by inscriptions, caste counted for little.\n\n## Rudrama Devi\nGanapati had no son. He made his daughter **Rudrama** his partner on the throne, and she ruled alone from about **1263**, under a king's name, Rudra-deva. She beat back the Yadavas and the Gajapatis, but lost much of the south to a rebel chief. She died in **1289**, perhaps at about eighty, probably while out with her army against him.\n\n**Marco Polo**, who came soon after, praised her rule.\n\n## The end\nArmies of the [[delhi-sultanate]] came again and again. In **1323** Warangal fell. Her grandson **Prataparudra** was led away to Delhi and died on the road, on the bank of the Narmada. It seems likely that he took his own life.\n",
+   "body": "Their capital was at **Warangal**, now in [[telangana]]. In the 1200s King **Ganapati** won the deltas as well, and for the first time most Telugu speakers had one ruler.\n\nThe uplands are dry. The Kakatiyas and their chiefs dammed streams to make **tanks**, and many still water fields today. Compare [[keres-tank-cascades]].\n\nA man of any birth could rise to be a *nayaka*, a military chief. Judging by inscriptions, caste counted for little.\n\n## Rudrama Devi\nGanapati had no son. He made his daughter **Rudrama** his partner on the throne, and she ruled alone from about **1263**, under a king's name, Rudra-deva. She beat back the Yadavas and the Gajapatis, but lost much of the south to a rebel chief. She died in **1289**, perhaps at about eighty, probably while out with her army against him.\n\n**Marco Polo**, who came soon after, praised her rule.\n\n## The end\nArmies of the [[delhi-sultanate]] came again and again. In **1323** Warangal fell. Her grandson **Prataparudra** was led away to Delhi and died on the road, on the bank of the Narmada. It seems likely that he took his own life.\n\nFor what came next in Telangana, see [[recherla-nayakas]].\n",
    "linked_from": [
     "andhra-history",
     "andhra-pradesh",
+    "recherla-nayakas",
     "reddy-kingdom",
     "reddys",
     "sammakka-saralamma-jatara",
-    "telangana"
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -33561,6 +35327,56 @@
    "linked_from": [
     "murugan-six-abodes",
     "tamil-nadu"
+   ]
+  },
+  {
+   "id": "telangana-regions",
+   "path": "content/land-and-people/regions/telangana/telangana-regions.md",
+   "theme": "land-and-people",
+   "folder": "regions/telangana",
+   "title": "The lands of Telangana",
+   "type": "region",
+   "summary": "Forest in the north and east, dry upland in the south, and one enormous city.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "water",
+    "districts"
+   ],
+   "related": [
+    "telangana-history",
+    "telangana-languages",
+    "andhra-regions"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana",
+     "url": "https://en.wikipedia.org/wiki/Telangana"
+    },
+    {
+     "title": "Wikipedia — List of districts of Telangana",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Telangana"
+    },
+    {
+     "title": "Wikipedia — Demographics of Telangana",
+     "url": "https://en.wikipedia.org/wiki/Demographics_of_Telangana"
+    }
+   ],
+   "body": "| Land | Where | What to know |\n|---|---|---|\n| **The north** | Adilabad, Nirmal, Asifabad | Hills and forest along the Godavari. Home of the Gonds and Kolams |\n| **The Godavari belt** | Karimnagar, Warangal, Khammam | Old Kakatiya country with its tanks; forest and Koya villages to the east |\n| **The south** | Mahabubnagar, Nalgonda | Dry land above the Krishna. The [[chenchus]] live in the Nallamala forest |\n| **Hyderabad** | The centre | The capital, where the wealth is |\n\nAbout 79% of the Godavari's catchment and 69% of the Krishna's are said to lie in the region, yet most of the land is dry. Who gets that water was one of the causes of the [[telangana-statehood|movement for a state]].\n\nThe state began in 2014 with **10 districts**. Since 2016 they have been cut into smaller ones, and there are now **33**.\n\nAt the count of 2011 about **3.5 crore** people lived here.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -33824,6 +35640,64 @@
    ]
   },
   {
+   "id": "telangana-languages",
+   "path": "content/land-and-people/languages/telangana/telangana-languages.md",
+   "theme": "land-and-people",
+   "folder": "languages/telangana",
+   "title": "The languages of Telangana",
+   "type": "region",
+   "summary": "Three in four speak Telugu, one in eight Urdu, and the forests have tongues of their own.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "Urdu",
+    "tribal"
+   ],
+   "related": [
+    "telugu",
+    "telangana-telugu",
+    "dakhni",
+    "gondi"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "[[telangana]]",
+    "Official": "[[telugu]]; Urdu is the second official language"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Demographics of Telangana",
+     "url": "https://en.wikipedia.org/wiki/Demographics_of_Telangana"
+    },
+    {
+     "title": "Wikipedia — Telangana",
+     "url": "https://en.wikipedia.org/wiki/Telangana"
+    },
+    {
+     "title": "Wikipedia — Kolami language",
+     "url": "https://en.wikipedia.org/wiki/Kolami_language"
+    },
+    {
+     "title": "Wikipedia — Koya language",
+     "url": "https://en.wikipedia.org/wiki/Koya_language"
+    }
+   ],
+   "body": "| First language, 2011 | Share |\n|---|---|\n| [[telugu]] | 75.5% |\n| Urdu | 12.2% |\n| Lambadi | 5.6% |\n| Marathi | 1.8% |\n| Hindi | 1.5% |\n\n- **[[telangana-telugu|Telangana Telugu]]** has its own words and music.\n- **[[dakhni|Dakhni]]** is the Urdu of the Deccan, and older as a written language than the Urdu of Delhi.\n- **Lambadi** is the speech of the Lambadas or Banjaras: see [[lambani-dress]].\n\n## In the forests\n- **[[gondi]]**, in the north\n- **Koya**, in the east, is close to Gondi, but speakers of one do not understand the other\n- **Kolami**, in Adilabad and over the border in Maharashtra, had about 1.3 lakh speakers in all in 2011. Only about half of the Kolams speak it\n",
+   "linked_from": [
+    "dakhni",
+    "gondi",
+    "telangana",
+    "telangana-regions"
+   ]
+  },
+  {
    "id": "zaheerabad-millets",
    "path": "content/traditions/food/telangana/zaheerabad-millets.md",
    "theme": "traditions",
@@ -33934,6 +35808,53 @@
    ]
   },
   {
+   "id": "musi-flood-1908",
+   "path": "content/history/events/telangana/musi-flood-1908.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "The Musi flood of 1908",
+   "type": "event",
+   "summary": "In a day and a half the river left a fourth of the city without a home.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "flood",
+    "water"
+   ],
+   "related": [
+    "nizams-of-hyderabad",
+    "mir-osman-ali-khan"
+   ],
+   "start": 1908,
+   "end": null,
+   "facts": {
+    "Date": "28 September 1908",
+    "Where": "Hyderabad, [[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Great Musi Flood of 1908",
+     "url": "https://en.wikipedia.org/wiki/Great_Musi_Flood_of_1908"
+    },
+    {
+     "title": "Wikipedia — Mir Osman Ali Khan",
+     "url": "https://en.wikipedia.org/wiki/Mir_Osman_Ali_Khan"
+    }
+   ],
+   "body": "About 17 inches of rain fell in 36 hours. The Musi rose far over its banks, carried off three bridges, and destroyed a hospital with its patients inside. Over 80,000 houses fell.\n\n**How many died is not known.** Estimates run from 15,000 to 50,000.\n\nA tamarind tree saved more than 150 people who climbed it. The poet **Amjad Hyderabadi** was 22. He lost his mother, wife and daughter, and his verse is full of it.\n\nThe Nizam, **Mahbub Ali Khan**, opened his palaces to people who had lost their homes. It is told that he, a Muslim king, also offered flowers, silk and coconuts to the river in the Hindu way.\n\n## What came after\nTwo reservoirs were built to hold back the next flood: **Osman Sagar** and **Himayat Sagar**.\n",
+   "linked_from": [
+    "mir-osman-ali-khan",
+    "telangana",
+    "telangana-history"
+   ]
+  },
+  {
    "id": "tamil-nadu-nayaks",
    "path": "content/history/dynasties-and-empires/tamil-nadu/tamil-nadu-nayaks.md",
    "theme": "history",
@@ -33988,6 +35909,71 @@
     "thanjavur",
     "thanjavur-marathas",
     "thanjavur-painting"
+   ]
+  },
+  {
+   "id": "nizams-of-hyderabad",
+   "path": "content/history/eras/telangana/nizams-of-hyderabad.md",
+   "theme": "history",
+   "folder": "eras/telangana",
+   "title": "The Nizams and their Hyderabad",
+   "type": "era",
+   "summary": "For 224 years one family ruled a large part of the Deccan. It glittered at the top and was harsh at the bottom.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Hyderabad",
+    "princely state"
+   ],
+   "related": [
+    "mir-osman-ali-khan",
+    "operation-polo",
+    "golconda-and-the-coast",
+    "kalyana-karnataka"
+   ],
+   "start": 1724,
+   "end": 1948,
+   "facts": {
+    "Period": "1724 to 1948",
+    "Region": "[[telangana]], with parts of [[karnataka]] and [[maharashtra]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hyderabad State",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
+    },
+    {
+     "title": "Wikipedia — Nizam of Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+    },
+    {
+     "title": "Wikipedia — Salar Jung I",
+     "url": "https://en.wikipedia.org/wiki/Salar_Jung_I"
+    },
+    {
+     "title": "Wikipedia — Annexation of Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad"
+    },
+    {
+     "title": "Wikipedia — Telangana Rebellion",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Rebellion"
+    }
+   ],
+   "body": "**Nizam-ul-Mulk** means \"one who orders the realm\". It was the title of a [[mughal-empire|Mughal]] governor of the Deccan. In **1724** he beat a rival sent against him and ruled for himself, though he never formally broke with Delhi.\n\n## Between stronger powers\nThe Nizams lost again and again to the [[maratha-empire|Marathas]], and paid them tax. In **1798** the second Nizam became the first Indian prince to accept British protection. He gave up the coast: see [[northern-circars]]. The family sided with the British in [[hyderabad-in-1857|1857]].\n\n## A modern state from above\n**Salar Jung I** became chief minister in 1853, in his early twenties. Before him there was hardly any regular government. He set up courts, police, districts, schools and a post, and one coin for the whole state. Railways followed.\n\nIn the 1880s the language of government changed from Persian to **Urdu**. Most people spoke something else.\n\n| Language, before 1948 | Share |\n|---|---|\n| Telugu | 48% |\n| Marathi | 26% |\n| Kannada | 12% |\n| Urdu | 10% |\n\n## The bottom\nAbout 85% of the people were Hindu, but the army and the high offices were mostly Muslim. The Nizam and his nobles owned about 40% of the land.\n\nIn the Telangana villages the landlords were mostly **Hindu**, of the Reddy, Velama and Brahmin castes. People called them **doras**, lords. Families owed them unpaid labour, called **vetti**. Out of this came the [[telangana-armed-struggle]].\n\nThe last Nizam was [[mir-osman-ali-khan]].\n",
+   "linked_from": [
+    "founding-of-hyderabad",
+    "hyderabad-in-1857",
+    "mah-laqa-bai",
+    "mir-osman-ali-khan",
+    "musi-flood-1908",
+    "operation-polo",
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -34361,6 +36347,58 @@
    ]
   },
   {
+   "id": "recherla-nayakas",
+   "path": "content/history/dynasties-and-empires/telangana/recherla-nayakas.md",
+   "theme": "history",
+   "folder": "dynasties-and-empires/telangana",
+   "title": "The Recherla Nayakas of Rachakonda",
+   "type": "dynasty-or-empire",
+   "summary": "After Warangal fell, a family of chiefs held Telangana from two forts in the hills.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "forts"
+   ],
+   "related": [
+    "kakatiya-dynasty",
+    "pothana",
+    "telangana-history"
+   ],
+   "start": 1368,
+   "end": 1435,
+   "facts": {
+    "Period": "1368 to 1435",
+    "Region": "[[telangana]]",
+    "Capital": "Rachakonda; second fort at Devarakonda"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Recherla Nayakas",
+     "url": "https://en.wikipedia.org/wiki/Recherla_Nayakas"
+    },
+    {
+     "title": "Wikipedia — Rachakonda Fort",
+     "url": "https://en.wikipedia.org/wiki/Rachakonda_Fort"
+    },
+    {
+     "title": "Wikipedia — Pothana",
+     "url": "https://en.wikipedia.org/wiki/Pothana"
+    }
+   ],
+   "body": "The family said that a forefather had served the last [[kakatiya-dynasty|Kakatiya]] king. In **1368** they killed **Kapaya Nayaka**, who had won Warangal back from Delhi, and became the chief power in Telangana.\n\nThey lived by changing sides. First they stood with the [[bahmani-sultanate|Bahmanis]] against the [[reddy-kingdom|Reddis]] of the coast. Later they joined the [[vijayanagara-empire]], and shared its victory at **Pangal** in 1419. The Bahmanis struck back, and by **1435** had taken both Warangal and Rachakonda.\n\nOne of their kings wanted the poet [[pothana]] to dedicate his great book to him.\n\nTheir descendants are often said to be the Velamas, still a powerful community. The historian Cynthia Talbot says that the Velama community took shape only later, from the mid-1500s.\n",
+   "linked_from": [
+    "kakatiya-dynasty",
+    "pothana",
+    "telangana",
+    "telangana-history"
+   ]
+  },
+  {
    "id": "reddy-kingdom",
    "path": "content/history/dynasties-and-empires/andhra-pradesh/reddy-kingdom.md",
    "theme": "history",
@@ -34409,6 +36447,7 @@
     "ahobilam",
     "andhra-history",
     "guntur",
+    "recherla-nayakas",
     "reddys",
     "srisailam",
     "telugu-epic-poets"
@@ -34485,6 +36524,7 @@
    "linked_from": [
     "british-raj",
     "east-india-company",
+    "hyderabad-in-1857",
     "mughal-empire",
     "rani-lakshmibai",
     "santhal-hool",
@@ -34613,6 +36653,7 @@
     "shunga-dynasty",
     "srisailam",
     "telangana",
+    "telangana-history",
     "tholu-bommalata"
    ]
   },
@@ -34703,7 +36744,8 @@
    ],
    "body": "Old Buddhist texts name sixteen large states, the **Mahajanapadas**, from Gandhara in the north-west to Anga in the east and Asmaka in the south. Most had kings. A few, such as the **Vajji** league around Vaishali, were run by assemblies of leading families.\n\nThese were India's first large cities since the [[indus-valley-civilisation|Indus]] age. In them wandering teachers questioned the rituals of the [[vedic-period]]. Two of them changed the world: **Mahavira**, the great teacher of [[jainism]], and **Gautama Buddha**, whose teaching became [[buddhism]].\n\nTheir dates are uncertain. Tradition puts Mahavira's birth in 599 BCE; scholars now tend to place both men later than older books do, with the Buddha in the 5th century BCE.\n\nOne state, [[magadha-and-the-nandas|Magadha]], swallowed the rest.\n",
    "linked_from": [
-    "magadha-and-the-nandas"
+    "magadha-and-the-nandas",
+    "telangana-history"
    ]
   },
   {
@@ -34746,6 +36788,7 @@
    "linked_from": [
     "andhra-hill-peoples",
     "andhra-pradesh",
+    "indravelli-1981",
     "polavaram"
    ]
   },
@@ -34798,6 +36841,69 @@
     "andhra-pradesh",
     "kurnool",
     "sirimanotsavam"
+   ]
+  },
+  {
+   "id": "telangana-armed-struggle",
+   "path": "content/history/movements/telangana/telangana-armed-struggle.md",
+   "theme": "history",
+   "folder": "movements/telangana",
+   "title": "The Telangana armed struggle",
+   "type": "movement",
+   "summary": "Peasants rose against their landlords, then fought the Nizam, and then the army of free India.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "peasants",
+    "communist",
+    "land"
+   ],
+   "related": [
+    "chakali-ilamma",
+    "operation-polo",
+    "bhoodan-at-pochampally",
+    "hyderabad-awakening"
+   ],
+   "start": 1946,
+   "end": 1951,
+   "facts": {
+    "Period": "1946 to 1951",
+    "Region": "[[telangana]], above all Nalgonda and Warangal"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana Rebellion",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Rebellion"
+    },
+    {
+     "title": "The South First — Who is Ailamma?",
+     "url": "https://thesouthfirst.com/telangana/who-is-ailamma-after-whom-a-university-in-telangana-is-being-named/"
+    },
+    {
+     "title": "Wikipedia — Bhoodan movement",
+     "url": "https://en.wikipedia.org/wiki/Bhoodan_movement"
+    },
+    {
+     "title": "Wikipedia — Ravi Narayana Reddy",
+     "url": "https://en.wikipedia.org/wiki/Ravi_Narayana_Reddy"
+    }
+   ],
+   "body": "## Why\nLandlords called *doras* held whole groups of villages. Families owed them unpaid work, and could be thrown off the land. In the 1940s the *Sangam*, led by communists, told people to refuse.\n\n[[chakali-ilamma]], a washerwoman, kept her harvest from one of the most feared of them. On **4 July 1946** the same lord's men fired on a march at **Kadavendi** and killed **Doddi Komarayya**. That is usually taken as the start.\n\n## Village rule\nPeasants drove out landlords and took land. At the height, in 1948, about **4,000 villages** ran themselves. Land was shared out, and unpaid labour ended. Women fought too: see [[mallu-swarajyam]]. The Nizam's police and the Razakars could not put it down.\n\n## After September 1948\n[[operation-polo|The Indian army]] ended the Nizam's rule, and then turned on the communists. The party called off the struggle in **October 1951**.\n\nIn the first general election its leader **Ravi Narayana Reddy** won more votes than Nehru.\n\n## How it is judged\n- **For the left,** it broke feudal power and gave land to the poor.\n- **For the new government in Delhi,** a communist state inside Hyderabad was a danger to the country.\n\nIt also led to [[bhoodan-at-pochampally|Bhoodan]], the attempt to win land by asking for it.\n",
+   "linked_from": [
+    "bhoodan-at-pochampally",
+    "chakali-ilamma",
+    "hyderabad-awakening",
+    "makhdoom-mohiuddin",
+    "mallu-swarajyam",
+    "nizams-of-hyderabad",
+    "operation-polo",
+    "telangana",
+    "telangana-history"
    ]
   },
   {
@@ -34972,6 +37078,7 @@
     "kurnool",
     "red-sanders",
     "sathya-sai-baba",
+    "telangana-regions",
     "uddanam-kidney-disease"
    ]
   },
@@ -35035,6 +37142,64 @@
     "tirumala",
     "tirumala-brahmotsavam",
     "tirupati"
+   ]
+  },
+  {
+   "id": "telangana-agitation-1969",
+   "path": "content/history/events/telangana/telangana-agitation-1969.md",
+   "theme": "history",
+   "folder": "events/telangana",
+   "title": "The uprising of 1969",
+   "type": "event",
+   "summary": "Students asked for promises to be kept, and then for a state of their own.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "students",
+    "statehood"
+   ],
+   "related": [
+    "telangana-statehood",
+    "andhra-telangana-division",
+    "kothapalli-jayashankar"
+   ],
+   "start": 1969,
+   "end": null,
+   "facts": {
+    "Date": "January to November 1969",
+    "Where": "[[telangana]]"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana movement",
+     "url": "https://en.wikipedia.org/wiki/Telangana_movement"
+    },
+    {
+     "title": "Wikipedia — 1969 Telangana Agitation",
+     "url": "https://en.wikipedia.org/wiki/1969_Telangana_Agitation"
+    },
+    {
+     "title": "Wikipedia — Gentlemen's agreement of 1956",
+     "url": "https://en.wikipedia.org/wiki/Gentlemen's_agreement_of_Andhra_Pradesh_(1956)"
+    },
+    {
+     "title": "Telangana Today — A gigantic movement",
+     "url": "https://telanganatoday.com/telanganas-gigantic-movement"
+    }
+   ],
+   "body": "## The promise\nWhen Telangana joined Andhra in 1956, leaders of both sides signed a **Gentlemen's Agreement** to protect its jobs, schools and money. There were also older **Mulki** rules: government posts were for people who had lived here for at least twelve years.\n\n## The break\nIn January 1969 a student in **Khammam** began a hunger strike, because the promises were not being kept. Some students wanted only the safeguards. Others wanted a separate state, and they became the louder voice. Schools and colleges closed. Police fired on crowds, and the army was called in.\n\n**The dead:** the number always given is **369**, mostly students. Telangana Today, which repeats it, also says that no names or details were ever published. **Gun Park** in Hyderabad is their memorial.\n\n## The party that won and dissolved\n**M. Chenna Reddy** led the new **Telangana Praja Samithi**. In 1971 it won **10 of 14** Lok Sabha seats here. In September that year its leaders went back to the Congress, and the state stayed whole.\n\nFor many people that was a betrayal. The demand came back: see [[telangana-statehood]].\n",
+   "linked_from": [
+    "andhra-telangana-division",
+    "konda-laxman-bapuji",
+    "kothapalli-jayashankar",
+    "telangana",
+    "telangana-history",
+    "telangana-statehood"
    ]
   },
   {
@@ -37135,7 +39300,8 @@
     "mahajanapadas",
     "mughal-empire",
     "pratihara-dynasty",
-    "samajwadi-party"
+    "samajwadi-party",
+    "sarojini-naidu"
    ]
   },
   {
@@ -38047,6 +40213,7 @@
     "mysuru-dasara",
     "pandya-dynasty",
     "purandara-dasa",
+    "recherla-nayakas",
     "reddy-kingdom",
     "sringeri",
     "srisailam",

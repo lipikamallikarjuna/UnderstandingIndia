@@ -21,7 +21,7 @@ sources:
 The capitals of the [[rashtrakuta-empire|Rashtrakutas]] and the [[kalyani-chalukyas|later Chalukyas]] were here, and so was [[basavanna]]'s Kalyana. The region's name, changed from "Hyderabad-Karnataka" in 2019, recalls that city.
 
 ## A different path to freedom
-Most of the region was part of the Nizam's Hyderabad. It joined India on **17 September 1948**, thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.
+Most of the region was part of the Nizam's Hyderabad. It joined India on [[operation-polo|17 September 1948]], thirteen months after Independence, when Indian forces ended the Nizam's rule. It became part of the Kannada state in 1956. Ballari and Vijayanagara districts came from the Madras Presidency instead.
 
 ## Why it has special status
 It is dry, and it was poorer than the south when the state was formed. **Article 371J**, added to the Constitution by the 98th Amendment (2012), allows:

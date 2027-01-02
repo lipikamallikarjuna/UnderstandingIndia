@@ -24,7 +24,7 @@ In 1956 Telangana, once ruled by the Nizam, joined the former British districts.
 
 | When | What |
 |---|---|
-| **1969** | Students in Telangana say that the promises are broken. Protest, and police firing |
+| **1969** | Students in Telangana say that the promises are broken. Protest, and police firing: see [[telangana-agitation-1969]] |
 | **1972** | Courts uphold the rule that keeps some Hyderabad jobs for locals. Now the *other* side rises: **Jai Andhra**, asking to leave. Police kill eight. Ministers resign, and the state comes under President's rule |
 | **1973** | Indira Gandhi's six-point formula calms both |
 | **2009–13** | The demand for Telangana returns with fasts, strikes and suicides. The coast and Rayalaseema march to stay united |
@@ -32,7 +32,7 @@ In 1956 Telangana, once ruled by the Nizam, joined the former British districts.
 | **2 June 2014** | Two states |
 
 ## What each side says
-**Telangana:** we joined on conditions, they were not kept, and we had a right to govern ourselves.
+**[[telangana-statehood|Telangana]]:** we joined on conditions, they were not kept, and we had a right to govern ourselves.
 
 **Andhra:** we all built Hyderabad, and it went to one side. The division was forced through without our assembly's consent.
 
