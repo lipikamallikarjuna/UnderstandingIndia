@@ -50,6 +50,10 @@ window.CONFIG = {
   TIMELINE_THEMES: ["history", "defence"],
   TIMELINE_ALSO: ["satavahana-dynasty", "nizams-of-hyderabad", "operation-polo", "yadavas-of-devagiri", "maratha-mughal-war", "peshwas", "rise-of-bombay", "naval-mutiny-1946", "mumbai-attacks-2008", "pandya-dynasty", "pallava-dynasty", "badami-chalukyas", "rashtrakuta-empire",
     "hoysala-kingdom", "kakatiya-dynasty", "anglo-mysore-wars"],
+  // Shortcuts on the opening page.
+  BEGIN_WITH: [["why-we-celebrate", "Why we celebrate"], ["kumbh-mela", "Kumbh Mela"], ["hindu-calendar", "The calendar"],
+    ["nakshatras-and-stars", "The stars"], ["puja", "What rituals mean"], ["samskaras", "Rites of a life"], ["yoga", "Yoga"], ["meditation", "Meditation"],
+    ["proverbs-and-sayings", "Proverbs"], ["panchatantra", "Animal stories"], ["thinkers-and-poets", "Thinkers and poets"], ["nalanda", "Nalanda"]],
   // The list under the chart, grouped.
   TIMELINE_GROUPS: [
     { title: "History", themes: ["history", "defence"], states: false, open: true },

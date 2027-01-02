@@ -72,10 +72,9 @@
     document.getElementById("mapMode").addEventListener("change", function (ev) { state.mapMode = ev.target.value; home(selected); });
   }
   function welcome() {
-    var ka = byId.karnataka;
     return '<div class="card"><span class="kind" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2)">Start here</span>' +
       "<h2>Pick a state on the map</h2><p class=muted>Click a state to see it at a glance; open it for everything written about it so far. The smallest ones have a circle to click.</p>" +
-      (ka ? '<p>Most developed so far: <a href="#/map/karnataka">Karnataka</a>.</p>' : "") +
+      "<h3>Or begin with what India lives by</h3><div class=chiplist>" + C.BEGIN_WITH.filter(function (b) { return byId[b[0]]; }).map(function (b) { return '<a class="chip" href="#/e/' + b[0] + '">' + esc(b[1]) + "</a>"; }).join("") + "</div>" +
       "<h3>Or go by theme</h3><div class=chiplist>" + L.themes.map(function (t) { return '<a class="chip" href="#/t/' + t.id + '"' + tstyle(t.id) + ">" + esc(t.title) + "</a>"; }).join("") + "</div>" +
       '<h3>Or by time</h3><p class=small><a href="#/timeline">The timeline</a> runs from the Indus cities to today, era by era.</p></div>';
   }

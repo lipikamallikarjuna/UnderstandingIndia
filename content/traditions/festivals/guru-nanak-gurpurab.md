@@ -3,9 +3,9 @@ title: Guru Nanak Gurpurab
 type: festival
 summary: The birth anniversary of Guru Nanak, founder of Sikhism — the most important Sikh celebration.
 status: secondary
-updated: 2026-12-18
-tags: [festival]
-related: [sikhism]
+updated: 2027-01-02
+tags: [festival, equality, langar]
+related: [sikhism, guru-nanak, why-we-celebrate]
 facts:
   When: Kartik Purnima — October or November
   Where: [[punjab]] and Sikhs everywhere
@@ -13,4 +13,15 @@ sources:
   - Wikipedia — Guru Nanak Gurpurab — https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab
 ---
 
-Celebrations begin with a 48-hour unbroken reading of the Guru Granth Sahib (*Akhand Path*), a procession (*Nagar Kirtan*), and the community kitchen (**langar**), where everyone eats together seated on the floor regardless of caste or status — a direct expression of Guru Nanak's teaching of equality. See [[sikhism]].
+It is the birthday of [[guru-nanak]], who founded [[sikhism]]. It is kept less by remembering him than by **doing what he taught**.
+
+## What the acts mean
+| Act | What it stands for |
+|---|---|
+| **Prabhat pheri** | Groups walk the streets before dawn, singing hymns. The day starts with God |
+| **Akhand Path** | The Guru Granth Sahib is read from beginning to end without a break, for 48 hours. The book itself is the living Guru |
+| **Nagar Kirtan** | A procession led by the *Panj Pyare*, the Five Beloved Ones, carrying the book and the flag, with singers and displays of *gatka*, the Sikh martial art |
+| **Langar** | A free meal for anyone at all. All sit on the floor in one line, because all are equal |
+| **Seva** | Cooking, serving and washing up are done by volunteers. Service is prayer |
+
+Lamps are lit in gurdwaras in the evening.

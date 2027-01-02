@@ -918,10 +918,13 @@
    "linked_from": [
     "bhagavad-gita",
     "karnataka-sacred-places",
+    "kumbh-mela",
     "narayana-guru",
     "sringeri",
     "theyyam",
+    "thinkers-and-poets",
     "udupi-krishna-matha",
+    "upanishads",
     "vedanta"
    ]
   },
@@ -1467,7 +1470,8 @@
     "kalyani-chalukyas",
     "kannada",
     "karnataka",
-    "molla"
+    "molla",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -2190,6 +2194,7 @@
     "bhakti-movement",
     "srirangam",
     "tamil-nadu",
+    "thinkers-and-poets",
     "tiruchirappalli"
    ]
   },
@@ -3143,9 +3148,12 @@
    "body": "Aryabhata wrote the *Aryabhatiya* at age 23. It gives pi as 3.1416, a table of sines, methods for solving equations, and the view that the Earth rotates daily and that eclipses are caused by shadows, not by demons. India's first satellite (1975) was named after him. See [[indian-mathematics]].\n",
    "linked_from": [
     "gupta-empire",
+    "hindu-calendar",
     "indian-mathematics",
     "isro",
-    "madhava"
+    "madhava",
+    "nakshatras-and-stars",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -3237,6 +3245,7 @@
     "buddhism",
     "chola-dynasty",
     "dhammachakra-day",
+    "gautama-buddha",
     "kalinga-war",
     "keralam-name",
     "maurya-empire",
@@ -3428,7 +3437,8 @@
    "body": "Ayurveda ('knowledge of life') sees health as a balance of three **doshas** — *vata*, *pitta* and *kapha* — and stresses diet, daily routine, herbs and prevention. The *Charaka Samhita* focuses on internal medicine; the *Sushruta Samhita* describes surgery, including early techniques of nose reconstruction.\n\nToday it is regulated by the **Ministry of AYUSH** (set up in 2014). Its scientific evidence base is uneven: some herbs and practices have been studied, many have not, and there have been safety concerns about heavy metals in some preparations.\n",
    "linked_from": [
     "ezhavas",
-    "sanskrit"
+    "sanskrit",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -3533,6 +3543,7 @@
     "dalit-panthers",
     "damodaram-sanjivayya",
     "dhammachakra-day",
+    "dussehra",
     "freedom-struggle",
     "gaddar",
     "gurram-jashuva",
@@ -3553,6 +3564,7 @@
     "satyashodhak-samaj",
     "shahu-of-kolhapur",
     "tamil-nadu-assembly-election-2026",
+    "thinkers-and-poets",
     "tvk"
    ]
   },
@@ -4423,6 +4435,8 @@
     "karnataka-communities",
     "karnataka-legislature",
     "lingayats",
+    "puja",
+    "thinkers-and-poets",
     "vachana-sahitya",
     "vemana"
    ]
@@ -5221,6 +5235,7 @@
    "linked_from": [
     "bhadrachala-ramadasu",
     "koyas",
+    "rama-navami",
     "telangana",
     "telangana-sacred-places"
    ]
@@ -5260,7 +5275,8 @@
    ],
    "body": "A member of the Hindustan Socialist Republican Association, Bhagat Singh with Rajguru and Sukhdev shot British police officer J.P. Saunders in 1928, avenging the death of Lala Lajpat Rai. In 1929 he and Batukeshwar Dutt threw non-lethal bombs in the Assembly and courted arrest, shouting 'Inquilab Zindabad'. His prison writings, including *Why I Am an Atheist*, show a widely read thinker. He was hanged in Lahore on 23 March 1931.\n",
    "linked_from": [
-    "freedom-struggle"
+    "freedom-struggle",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -5302,9 +5318,14 @@
     "bal-gangadhar-tilak",
     "dnyaneshwar",
     "hinduism",
+    "mahabharata",
+    "meditation",
+    "proverbs-and-sayings",
     "sanskrit",
+    "upanishads",
     "vedanta",
-    "vishnu"
+    "vishnu",
+    "yoga"
    ]
   },
   {
@@ -5392,13 +5413,16 @@
     "caste",
     "dnyaneshwar",
     "gadge-maharaj",
+    "kabir",
     "kanaka-dasa",
     "margazhi",
+    "mirabai",
     "namdev",
     "pallava-dynasty",
     "pandharpur-wari",
     "purandara-dasa",
     "tamil",
+    "thinkers-and-poets",
     "tukaram",
     "vachana-sahitya",
     "vishnu"
@@ -5825,10 +5849,13 @@
    "linked_from": [
     "battle-of-buxar",
     "bengal-famine-1770",
+    "chhath",
+    "gautama-buddha",
     "indenture",
     "indigo-revolt",
     "magadha-and-the-nandas",
     "mahajanapadas",
+    "mahavira",
     "maurya-empire",
     "nalanda",
     "pala-empire",
@@ -5844,9 +5871,9 @@
    "folder": "festivals",
    "title": "Bihu",
    "type": "festival",
-   "summary": "Assam's three seasonal festivals, the biggest being Rongali Bihu, the Assamese New Year in April.",
+   "summary": "Assam's three seasonal festivals, which follow the rice from sowing to lean days to harvest.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
@@ -5854,7 +5881,10 @@
     "Assam",
     "harvest"
    ],
-   "related": [],
+   "related": [
+    "hindu-calendar",
+    "why-we-celebrate"
+   ],
    "start": null,
    "end": null,
    "facts": {
@@ -5867,9 +5897,11 @@
      "url": "https://en.wikipedia.org/wiki/Bihu"
     }
    ],
-   "body": "Each Bihu follows the farming year: **Rongali** (spring, sowing and New Year — songs, Bihu dance, the *gamosa* towel given as a sign of respect), **Kongali** ('without plenty' — lamps lit in the fields when granaries are empty) and **Bhogali** (harvest feasting, see [[makar-sankranti]]).\n",
+   "body": "Assam's year turns on three Bihus, one for each stage of the rice.\n\n| Bihu | When | What it stands for |\n|---|---|---|\n| **Rongali** or Bohag | April | Spring, sowing, love, New Year. The great one |\n| **Kongali** or Kati | October | The lean time. Barns are empty, so lamps are lit at the tulsi plant, the barn and the fields as a prayer for the crop. They also drew insects away from the rice |\n| **Bhogali** or Magh | January | The harvest is in. Feasting and bonfires: see [[makar-sankranti]] |\n\n## Rongali, step by step\n- **Goru Bihu**, the day of cattle. They are washed and honoured first, because farming rests on them.\n- **Husori.** Bands of singers go from house to house with drums. They sing and leave a blessing.\n- **The gamosa**, a woven white and red cloth, is given as a sign of love and respect.\n\n## Whose festival?\nEveryone's. It grew from the customs of many peoples, hill and plain, until nobody can pull the strands apart. The cattle rites, for one, are shared with the Boros. It is not tied to one religion.\n",
    "linked_from": [
-    "makar-sankranti"
+    "hindu-calendar",
+    "makar-sankranti",
+    "why-we-celebrate"
    ]
   },
   {
@@ -5911,7 +5943,8 @@
    "linked_from": [
     "freedom-struggle",
     "rampa-rebellion",
-    "santhal-hool"
+    "santhal-hool",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -6201,6 +6234,51 @@
    ]
   },
   {
+   "id": "buddha-purnima",
+   "path": "content/traditions/festivals/buddha-purnima.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Buddha Purnima",
+   "type": "festival",
+   "summary": "The full moon that marks the Buddha's birth, awakening and passing.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Buddhism",
+    "full moon"
+   ],
+   "related": [
+    "gautama-buddha",
+    "buddhism",
+    "meditation",
+    "dhammachakra-day"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Full moon of Vaishakha, usually April or May",
+    "Where": "Bodh Gaya, Sarnath, the Himalaya and Buddhist homes everywhere",
+    "What it marks": "Three events in one life"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vesak",
+     "url": "https://en.wikipedia.org/wiki/Vesak"
+    },
+    {
+     "title": "Wikipedia — Gautama Buddha",
+     "url": "https://en.wikipedia.org/wiki/Gautama_Buddha"
+    }
+   ],
+   "body": "One full moon stands for three days in the life of [[gautama-buddha]]: he was **born**, he **awoke**, and he **died**.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Meditation** | Doing what the Buddha did |\n| **Keeping the precepts** | Living with care, for the day at least |\n| **Vegetarian food** | Harm to none |\n| **Giving** | Generosity, a quality the [[jataka-tales]] praise |\n| **Pouring water over an image of the baby Buddha** | Honouring the birth |\n\nBeyond India it is known as **Vesak**, and it is one of the great days of Asia. Countries reckon the moon a little differently, so the date may not be the same everywhere.\n",
+   "linked_from": [
+    "gautama-buddha",
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "buddhism",
    "path": "content/traditions/faith/buddhism.md",
    "theme": "traditions",
@@ -6240,12 +6318,16 @@
     "andhra-sacred-places",
     "ashoka",
     "b-r-ambedkar",
+    "buddha-purnima",
     "caste",
     "dhammachakra-day",
+    "gautama-buddha",
     "iyothee-thass",
+    "jataka-tales",
     "kalinga-war",
     "kushan-empire",
     "mahajanapadas",
+    "meditation",
     "nagarjunakonda",
     "nalanda",
     "pala-empire",
@@ -7806,6 +7888,50 @@
    ]
   },
   {
+   "id": "chhath",
+   "path": "content/traditions/festivals/chhath.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Chhath Puja",
+   "type": "festival",
+   "summary": "Four days of hard fasting to thank the sun, as it sets and as it rises.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "bihar",
+    "jharkhand",
+    "uttar-pradesh"
+   ],
+   "tags": [
+    "Sun",
+    "Bihar",
+    "fasting"
+   ],
+   "related": [
+    "diwali",
+    "hindu-calendar",
+    "bihar"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The sixth day after Diwali, in Kartika, October or November",
+    "Where": "Bihar, Jharkhand, eastern Uttar Pradesh and the plains of Nepal",
+    "What it marks": "Thanks to the Sun and to Chhathi Maiya"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Chhath",
+     "url": "https://en.wikipedia.org/wiki/Chhath"
+    }
+   ],
+   "body": "People usually greet the rising sun. Chhath honours the **setting sun first**. It thanks the sun because it is the one god everyone can see, and the source of life on earth. With him is worshipped **Chhathi Maiya**, the mother who guards children.\n\n## Day by day\n| Day | What happens | Why |\n|---|---|---|\n| **1. Nahay khay** | A holy bath. The house is cleaned. One simple meal | To make body and mind clean |\n| **2. Kharna** | No water all day. At evening, jaggery *kheer* and roti | The long fast begins |\n| **3. Evening offering** | The whole family goes to the water with baskets of *thekua*, sugarcane and fruit | Thanks to the setting sun |\n| **4. Morning offering** | Before dawn they stand there again | Thanks to the rising sun. Then the fast is broken |\n\nThe one who fasts is called the *parvaitin*. She is most often a woman, but men fast too. The prayer is for the whole family, above all for the children.\n\nFood is cooked without onion or garlic. The baskets are of **bamboo**. Songs of Chhath are sung through the night.\n\n## The stories\n- **Draupadi** is said to have kept Chhath so that the Pandavas might win back what they had lost.\n- **Karna**, the son of the Sun in the [[mahabharata]], is also tied to it.\n\nPeople from Bihar have carried it with them, so Chhath is now kept wherever they live and there is water to stand in.\n",
+   "linked_from": [
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "chhatrapati-sambhajinagar",
    "path": "content/economy-development/cities/maharashtra/chhatrapati-sambhajinagar.md",
    "theme": "economy-development",
@@ -8437,7 +8563,8 @@
     "christianity-in-india",
     "karnataka-festivals",
     "kerala-festivals",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -9524,6 +9651,7 @@
    ],
    "body": "The child Krishna and his friends climbed on one another to reach the butter that neighbours had hung from the roof.\n\nSo a clay pot of yoghurt is hung high over the street. Teams called **govindas** build a tower of people, up to nine levels. The lightest, often a child, goes to the top and breaks it. They practise for weeks. Women take part too.\n\nMoney has changed it. Politicians and companies put up prizes of many lakhs, and teams go from pot to pot. There is now a league.\n\n## The price\nTowers fall. In **2025** two people died and more than 300 were hurt in Mumbai and Thane. In **2026** the city had counted 32 hurt and one dead by the afternoon.\n\nCompare [[jallikattu]], another old contest argued over for its danger.\n",
    "linked_from": [
+    "janmashtami",
     "maharashtra",
     "maharashtra-festivals",
     "mumbai"
@@ -10363,9 +10491,11 @@
     "anglo-maratha-wars",
     "delhi-sultanate",
     "indian-national-army",
+    "lohri",
     "mongol-invasions",
     "mughal-empire",
     "nader-shah-in-delhi",
+    "rahim",
     "razia-sultan",
     "sher-shah-suri",
     "timurs-sack-of-delhi"
@@ -10612,6 +10742,8 @@
    ],
    "body": "On **14 October 1956** [[b-r-ambedkar]] became a Buddhist at Nagpur. About **3.8 lakh** of his followers did so with him, and over two lakh more the next day. Most were **Mahars**, whom other Hindus had treated as untouchable. He died less than two months later.\n\nHe chose the day on which, by tradition, the emperor [[ashoka]] gave up war for the Buddha's path.\n\nThe place is now **Deekshabhoomi**, with a stupa that was opened in 2001. People come from all over India with blue flags. Some become Buddhists there themselves: over 67,000 in 2019.\n\nIn **October 2026** the day was kept for the 70th time, and lakhs came.\n\nSee [[buddhism]] and [[caste]].\n",
    "linked_from": [
+    "buddha-purnima",
+    "dussehra",
     "mahad-satyagraha",
     "maharashtra",
     "maharashtra-festivals",
@@ -10823,18 +10955,23 @@
    "folder": "festivals",
    "title": "Diwali (Deepavali)",
    "type": "festival",
-   "summary": "The festival of lights, celebrating the victory of light over darkness.",
+   "summary": "The festival of lights on the darkest night of the month: its stories, its five days and what each one means.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
-    "festival"
+    "festival",
+    "light",
+    "Lakshmi"
    ],
    "related": [
     "hinduism",
     "jainism",
-    "sikhism"
+    "sikhism",
+    "why-we-celebrate",
+    "ramayana",
+    "mahavira"
    ],
    "start": null,
    "end": null,
@@ -10847,17 +10984,27 @@
     {
      "title": "Wikipedia — Diwali",
      "url": "https://en.wikipedia.org/wiki/Diwali"
+    },
+    {
+     "title": "PIB — Deepavali inscribed by UNESCO",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2201320"
     }
    ],
-   "body": "Homes are lit with lamps (*diyas*), people wear new clothes, share sweets and, in many places, worship Lakshmi, goddess of prosperity.\n\n**What it means, region by region**\n- In much of the north: Rama's return to Ayodhya after defeating Ravana (see [[vishnu]]).\n- In the south: Krishna's (or Satyabhama's) victory over the demon Narakasura — *Naraka Chaturdashi*.\n- In Bengal and Odisha: worship of Kali.\n- For [[jainism]]: the nirvana of Mahavira.\n- For [[sikhism]]: *Bandi Chhor Divas*, the release of Guru Hargobind from prison.\n- For many merchants: the start of the new financial year (new account books).\n",
+   "body": "*Deepavali* means **a row of lamps**. It falls on the **darkest night** of the month, the new moon. That is the point of it: when the sky gives no light, people make their own.\n\n## Many stories, one meaning\n| Where or who | The story |\n|---|---|\n| Much of the north | **Rama comes home** to Ayodhya after fourteen years, and the people light his way: see [[ramayana]] |\n| The south | **Krishna** and Satyabhama defeat the demon **Narakasura** and free his prisoners |\n| Everywhere | **Lakshmi**, goddess of fortune, is welcomed. She rose from the churning of the ocean: see [[kumbh-mela]] |\n| Bengal and Odisha | The goddess **Kali** is worshipped |\n| Jains | **[[mahavira]]** reached final freedom. Lamps stand for the light that had gone |\n| Sikhs | **Guru Hargobind** was released from a Mughal prison: *Bandi Chhor Divas* |\n\n## The five days\n| Day | What people do | What it stands for |\n|---|---|---|\n| **1. Dhanteras** | Clean the house; buy metal, often a pot or gold; honour Dhanvantari, god of healing. A lamp is set facing south for Yama, god of death | Renewal and health, and keeping early death away |\n| **2. Naraka Chaturdashi** | An oil bath before dawn | The end of Narakasura |\n| **3. Lakshmi Puja** | Lamps, prayer, sweets, fireworks | Light over darkness, and a welcome to good fortune |\n| **4. Govardhan, Padwa** | A hill of food is offered to Krishna. In Gujarat it is New Year | Thanks for food |\n| **5. Bhai Dooj** | Sisters feed their brothers and mark their foreheads | Yama, it is said, visited his sister Yamuna on this day |\n\n**The lamp** is described in an old text as a part of the sun. **Rangoli** at the door welcomes Lakshmi. **Sweets** are made to be given away.\n\n## How it has changed\n- It is named in Sanskrit texts from between the 7th and 10th centuries. The traveller **Al-Biruni** described it in the 11th. In the 1400s an Italian, **Niccolò de' Conti**, saw temples with countless oil lamps burning day and night, and families singing in new clothes.\n- These early accounts speak of lamps. Fireworks, electric lights and big shopping are now part of it too.\n- Many traders still begin new account books.\n- It is now a public holiday in about a dozen countries. **UNESCO** added it to its heritage list on **10 December 2025**.\n",
    "linked_from": [
+    "chhath",
+    "dussehra",
     "gussadi",
     "hassan",
+    "hindu-calendar",
     "karnataka-festivals",
     "karthigai-deepam",
     "maharashtra-festivals",
+    "mahavira",
+    "ramayana",
     "sivakasi-fireworks",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -10905,6 +11052,7 @@
     "marathi",
     "namdev",
     "pandharpur-wari",
+    "thinkers-and-poets",
     "tukaram",
     "yadavas-of-devagiri"
    ]
@@ -11165,6 +11313,7 @@
    "body": "In the *Devi Mahatmya* (about the 5th–6th century CE), the gods cannot defeat Mahishasura, so their combined energies take form as Durga, who slays him after a nine-day battle — the origin of **Navaratri**. She represents *shakti*, the active power behind the universe.\n\nThe goddess is worshipped in many local forms: Chamundeshwari of Mysuru, Kamakhya in Assam, Vaishno Devi in Jammu, and countless village goddesses (*grama devate*). The 51 *Shakti Peethas* are major pilgrimage sites.\n",
    "linked_from": [
     "durga-puja",
+    "dussehra",
     "hinduism",
     "kanaka-durga-temple",
     "kerala-goddess-festivals",
@@ -11179,17 +11328,22 @@
    "folder": "festivals",
    "title": "Durga Puja",
    "type": "festival",
-   "summary": "Bengal's great autumn festival of the goddess Durga, inscribed by UNESCO as intangible heritage in 2021.",
+   "summary": "Bengal's autumn festival, when the goddess comes home as a daughter: what happens each day and what it means.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
     "festival",
-    "shakti"
+    "shakti",
+    "goddess",
+    "Bengal"
    ],
    "related": [
-    "navaratri"
+    "navaratri",
+    "durga",
+    "why-we-celebrate",
+    "dussehra"
    ],
    "start": null,
    "end": null,
@@ -11208,9 +11362,11 @@
      "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-01703"
     }
    ],
-   "body": "Durga, riding a lion, is shown slaying Mahishasura — the victory of divine power (*shakti*) over destructive force (see [[durga]]). She is also welcomed as a daughter returning to her parents' home with her children (Lakshmi, Saraswati, Ganesha, Kartikeya).\n\nIn Kolkata the festival is a city-wide art festival: neighbourhood committees build themed *pandals* and idols made by artisans of Kumartuli. The idols are immersed in the river on **Vijaya Dashami**. UNESCO inscribed *Durga Puja in Kolkata* on its list of Intangible Cultural Heritage in December 2021.\n",
+   "body": "For a few autumn days in Bengal a goddess comes **home**. [[durga]] is the warrior who kills the buffalo demon **Mahishasura**. She is also somebody's daughter, back at her parents' house with her four children: Lakshmi, Saraswati, Ganesha and Kartikeya. Married women visit their own parents then, as she does.\n\n## Why in autumn?\nIt is called *akal bodhan*, **the untimely awakening**. The gods are asleep at this season. But Rama needed her help against Ravana, so he woke her. He had 108 lotuses to offer and found one missing. He was about to give his own **eye** in its place when she stopped him. She had hidden the flower to test him.\n\nThis comes from the Bengali Ramayana of **Krittibas**, 15th century. It is not in the Sanskrit one.\n\n## Day by day\n| Day | What happens | What it stands for |\n|---|---|---|\n| **Mahalaya** | The season opens | She sets out from Kailash |\n| **Sixth** | She is unveiled and woken | A welcome |\n| **Seventh** | Nine plants, the *nabapatrika*, are bathed and dressed like a bride | The goddess in growing things |\n| **Eighth** | Flowers are offered; young girls are worshipped | The goddess in every girl |\n| **The join of eighth and ninth**, *Sandhi Puja* | 108 lamps and 108 lotuses | The moment of the fiercest battle |\n| **Tenth** | Married women put red *sindoor* on her and on each other. Then the image goes into the river | Farewell. She returns to Shiva |\n\nThe image is made of **clay**, and goes back to the water.\n\n## How it has changed\n- Handbooks for the worship survive from the 1300s. Kings and rich families paid for it from at least the 1500s.\n- Later it moved from great houses to the street, paid for by whole neighbourhoods.\n- Now the **pandals**, the temporary halls, are works of art with new themes each year. The images come from artisans such as those of Kumartuli.\n- UNESCO listed *Durga Puja in Kolkata* in December 2021.\n",
    "linked_from": [
-    "navaratri"
+    "dussehra",
+    "navaratri",
+    "why-we-celebrate"
    ]
   },
   {
@@ -11253,6 +11409,56 @@
    "linked_from": [
     "andhra-freedom-struggle",
     "andhra-pradesh"
+   ]
+  },
+  {
+   "id": "dussehra",
+   "path": "content/traditions/festivals/dussehra.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Dussehra (Vijayadashami)",
+   "type": "festival",
+   "summary": "The tenth day, when good wins: Rama over Ravana, and Durga over the buffalo demon.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Rama",
+    "Durga",
+    "victory"
+   ],
+   "related": [
+    "navaratri",
+    "ramayana",
+    "durga-puja",
+    "mysuru-dasara"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Tenth day of the bright half of Ashvin, September or October",
+    "Where": "All of India, in different forms",
+    "What it marks": "The victory of good over evil"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Vijayadashami",
+     "url": "https://en.wikipedia.org/wiki/Vijayadashami"
+    },
+    {
+     "title": "Wikipedia — Tulsidas",
+     "url": "https://en.wikipedia.org/wiki/Tulsidas"
+    }
+   ],
+   "body": "*Vijaya* is victory, *dashami* is the tenth day. It comes straight after the nine nights of [[navaratri]], and twenty days before [[diwali]].\n\n## Two stories, one meaning\n- In the **north, centre and west**, Rama defeats **Ravana**, who had carried off Sita. It is the end of the *Ramlila*, the play of Rama's life.\n- In the **east and south**, the goddess [[durga]] defeats **Mahishasura**, the buffalo demon.\n\nEither way, a power that looked unbeatable falls, because it had turned against *dharma*.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Burning giant figures of Ravana** | The end of evil, seen by all |\n| **Immersing the goddess**, in Bengal | Farewell: she goes home |\n| **Cleaning and honouring tools, books and instruments**, in the south | Respect for the things one lives by |\n| **First letters for children**, in Kerala | *Vidyarambham*, the beginning of learning |\n| **Giving leaves of the apta tree**, in Maharashtra | The leaves stand for gold |\n\nThe Ramlila as it is played today is traced to the poet [[tulsidas]].\n\nIn Karnataka the day is a royal procession: see [[mysuru-dasara]]. In 1956 [[b-r-ambedkar|Ambedkar]] chose this day to become a Buddhist: see [[dhammachakra-day]].\n",
+   "linked_from": [
+    "durga-puja",
+    "navaratri",
+    "rama-navami",
+    "ramayana",
+    "tulsidas",
+    "why-we-celebrate"
    ]
   },
   {
@@ -11439,14 +11645,18 @@
    "type": "festival",
    "summary": "The festival that ends Ramadan, the month of fasting — a day of prayer, charity and feasting.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
-    "festival"
+    "festival",
+    "charity",
+    "fasting"
    ],
    "related": [
-    "islam-in-india"
+    "islam-in-india",
+    "why-we-celebrate",
+    "hindu-calendar"
    ],
    "start": null,
    "end": null,
@@ -11460,13 +11670,14 @@
      "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
     }
    ],
-   "body": "After a month of daytime fasting, Muslims gather for special prayers, give *zakat al-fitr* (charity so that everyone can celebrate), and visit family. In India it is known for **sheer khurma** (vermicelli cooked in milk), and the night markets before Eid in cities such as Hyderabad (where the month also means [[hyderabadi-haleem|haleem]]), Lucknow, Delhi and Bengaluru's Frazer Town. See [[islam-in-india]].\n",
+   "body": "For a month, through **Ramadan**, Muslims neither eat nor drink from dawn to sunset. Eid begins when the **new moon** is seen. It is the feast of breaking the fast.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Looking for the moon**, *Chand Raat* | Everyone waits together. Markets stay open late |\n| **Zakat al-Fitr** | A gift to the poor, so that no one is left out of the feast |\n| **Prayer together** | Rich and poor stand in the same rows |\n| **Eidi** | Small gifts from elders to children |\n| **Sheer khurma, sevaiyan** | Sweet vermicelli with milk and dates, shared with neighbours of every faith |\n\nBy tradition the Prophet Muhammad began it at **Medina**.\n\n## In India\nIt is a public holiday. Because the Islamic year is purely lunar, Eid comes about 11 days earlier each year and passes through every season. That is the difference from the [[hindu-calendar]], which adds a month to stay in step with the sun.\n\nThe night markets of Hyderabad, where the month also means [[hyderabadi-haleem|haleem]], and of Lucknow, Delhi and Bengaluru's Frazer Town are famous. See [[islam-in-india]].\n",
    "linked_from": [
     "hyderabadi-haleem",
     "islam-in-india",
     "karnataka-festivals",
     "tamil-nadu-festivals",
-    "telangana-festivals"
+    "telangana-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -12670,7 +12881,8 @@
     "maharashtra-clothing",
     "maharashtra-festivals",
     "mumbai",
-    "ukadiche-modak"
+    "ukadiche-modak",
+    "why-we-celebrate"
    ]
   },
   {
@@ -12762,6 +12974,53 @@
    "linked_from": [
     "hubballi-dharwad",
     "karnataka"
+   ]
+  },
+  {
+   "id": "gautama-buddha",
+   "path": "content/people/gautama-buddha.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Gautama Buddha",
+   "type": "person",
+   "summary": "The prince who left home to understand suffering, and taught a way out of it.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "bihar",
+    "uttar-pradesh"
+   ],
+   "tags": [
+    "Buddhism",
+    "philosopher"
+   ],
+   "related": [
+    "buddhism",
+    "meditation",
+    "nalanda",
+    "buddha-purnima"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Lived": "Dates debated: about the 5th century BCE; he lived to 80",
+    "Field": "Teacher"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gautama Buddha",
+     "url": "https://en.wikipedia.org/wiki/Gautama_Buddha"
+    }
+   ],
+   "body": "Siddhartha Gautama was born, by tradition, at **Lumbini**, among the Shakya people. His father kept the sight of pain away from him.\n\n## The story\nOne day he went out and saw what had been hidden: old age, sickness and death. He could not forget it. He left his home and his future to find an answer.\n\nHe tried fasting until he was skin and bone. It did not work. So he took the **Middle Way**, between comfort and self-torture. Under a tree at **Bodh Gaya** he understood, and from then on was called the *Buddha*, the one who woke up.\n\nHe gave his first talk at **Sarnath**, then walked and taught across the Ganga plain. He died at **Kushinagar**.\n\n## What he taught\n**The Four Noble Truths**\n1. Life has suffering in it.\n2. It comes from craving.\n3. It can end.\n4. There is a path.\n\n**The Eightfold Path** covers how one sees, speaks, acts, earns a living and trains the mind. Kindness to others is part of the training, and so is [[meditation]].\n\nEverything, he said, comes to be because of other things, and passes away.\n\n## What remains\nHis teaching crossed Asia, much of it through [[nalanda]]. His earlier lives are told in the [[jataka-tales]]. His day is [[buddha-purnima]]. See [[buddhism]] and [[ashoka]].\n",
+   "linked_from": [
+    "buddha-purnima",
+    "jataka-tales",
+    "mahavira",
+    "meditation",
+    "nalanda",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -13857,7 +14116,8 @@
    "body": "Much of India celebrates Ganesha Chaturthi. In Karnataka it begins a day earlier, with his mother.\n\n## Day one: Gowri\nGowri (Parvati) is welcomed as any married daughter coming home would be. Women worship her image, made of clay or turmeric, under a canopy of banana stems and mango leaves. This is the **Swarna Gowri vrata**. A thread with sixteen knots is tied on the right wrist.\n\n**Baagina.** Women exchange winnowing trays filled with turmeric, kumkum, bangles, a comb, a small mirror, a blouse piece, coconut, grains and jaggery. One goes to the goddess first, and the rest to married women.\n\n**The parents' home.** A married woman's parents and brothers send her gifts or money for the worship. The word for that home, *tavaru mane*, carries much feeling in Kannada.\n\n## Day two: Ganesha\nClay images of [[ganesha]] are brought home, worshipped with sweets such as *kadubu*, and later immersed in water. Neighbourhoods also set up large public images.\n\n## What it represents\nThe goddess is treated as a daughter of the house. The festival honours a married woman's lasting tie to the family she was born in.\n",
    "linked_from": [
     "karnataka",
-    "karnataka-festivals"
+    "karnataka-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -14037,9 +14297,12 @@
    ],
    "body": "The **gudi** is a long bamboo with a silk cloth tied at the top, a twig of **neem**, mango leaves, flowers, and over it all a pot of silver, brass or copper. It stands outside the house where all can see. *Gudi* means flag, and *padwa* is the first day of the moon.\n\nFloors have patterns of coloured powder. In the towns people walk in procession in old dress.\n\n## Why a flag?\nPeople give different answers.\n- On this day **Brahma** made the world, and time began\n- **Rama** came home and was crowned\n- King **Shalivahana** of Paithan won his war, and his people put up flags. The calendar counted from him is still in use: see [[satavahana-dynasty]]\n\nIt is also when the winter crop comes in.\n\nIn [[karnataka]], [[andhra-pradesh]] and [[telangana]] the same day is [[ugadi]].\n",
    "linked_from": [
+    "hindu-calendar",
     "maharashtra",
     "maharashtra-clothing",
-    "maharashtra-festivals"
+    "maharashtra-festivals",
+    "ugadi",
+    "why-we-celebrate"
    ]
   },
   {
@@ -14088,6 +14351,8 @@
     "maharashtra",
     "mahmud-of-ghazni",
     "makar-sankranti",
+    "mirabai",
+    "navaratri",
     "operation-flood",
     "roman-trade",
     "salt-march",
@@ -14362,6 +14627,7 @@
     "aryabhata",
     "harsha",
     "huna-invasions",
+    "kalidasa",
     "nalanda",
     "vakatakas-and-ajanta"
    ]
@@ -14460,6 +14726,97 @@
    ]
   },
   {
+   "id": "guru-shishya",
+   "path": "content/traditions/practices/guru-shishya.md",
+   "theme": "traditions",
+   "folder": "practices",
+   "title": "Guru and shishya: the teacher and the pupil",
+   "type": "practice",
+   "summary": "How knowledge was handed down in India: one person to another, by heart.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "teaching",
+    "learning"
+   ],
+   "related": [
+    "guru-purnima",
+    "nalanda",
+    "upanishads"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of India",
+    "Purpose": "To pass on knowledge and character together"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Guru–shishya tradition",
+     "url": "https://en.wikipedia.org/wiki/Guru%E2%80%93shishya_tradition"
+    },
+    {
+     "title": "Wikipedia — Guru Purnima",
+     "url": "https://en.wikipedia.org/wiki/Guru_Purnima"
+    },
+    {
+     "title": "UNESCO — Kumbh Mela (Intangible Cultural Heritage)",
+     "url": "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+    }
+   ],
+   "body": "For centuries the holiest texts were not read. They were **heard and remembered**. So everything rested on the bond between the one who knew and the one who wished to know.\n\nThe pupil lived with the teacher, in a **gurukula**, 'the teacher's family', or in a monastery. He learned by watching as much as by hearing. The line of teachers behind them is a **parampara**.\n\n## What it covered\nNot only scripture. Music, dance, building, medicine, wrestling and the arts of war were all passed on this way.\n\n## Guru dakshina\nAt the end the pupil gave a gift of thanks. It might be a piece of fruit.\n\nThe [[mahabharata]] holds a hard story about this. **Ekalavya**, a forest boy, was refused by the teacher Drona. He taught himself archery before a clay image of him, and became better than any prince. Drona asked for his **thumb** as the gift, and he gave it. People still argue over this tale: it is about devotion, and it is also about who was allowed to learn.\n\n## Today\nClassical musicians and dancers still name their guru before they name themselves. Among the sadhus of the [[kumbh-mela]] it remains the main way knowledge is kept. Its day of thanks is [[guru-purnima]].\n\n[[nalanda]] shows the same idea grown large.\n",
+   "linked_from": [
+    "guru-purnima",
+    "kumbh-mela",
+    "nalanda",
+    "samskaras"
+   ]
+  },
+  {
+   "id": "guru-nanak",
+   "path": "content/people/guru-nanak.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Guru Nanak",
+   "type": "person",
+   "summary": "The founder of Sikhism, who taught one God, honest work and a shared meal.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "punjab"
+   ],
+   "tags": [
+    "Sikhism",
+    "poet"
+   ],
+   "related": [
+    "sikhism",
+    "guru-nanak-gurpurab",
+    "kabir"
+   ],
+   "start": 1469,
+   "end": 1539,
+   "facts": {
+    "Lived": "15 April 1469 – 22 September 1539",
+    "Field": "Teacher and poet"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Guru Nanak",
+     "url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+    }
+   ],
+   "body": "He was born at **Talwandi**, now Nankana Sahib in Pakistan. His first followers were both Hindu and Muslim.\n\n## Three things to do\n| Teaching | Meaning |\n|---|---|\n| **Naam japo** | Remember God |\n| **Kirat karo** | Earn by honest work |\n| **Vand chhako** | Share what you have |\n\nHe did not ask people to leave the world. He asked them to live well in it, as householders. He spoke against caste, and chose to stay in the home of **Bhai Lalo**, a working man of low caste.\n\n## The journeys\nTradition tells of long journeys across India and beyond, called *udasis*. How far he went is debated.\n\nAt about 55 he settled at **Kartarpur** by the Ravi. People prayed, sang, worked the fields and ate together there. The shared kitchen, the **langar**, is still at the heart of every gurdwara.\n\nHis day is [[guru-nanak-gurpurab]]. See [[sikhism]].\n",
+   "linked_from": [
+    "guru-nanak-gurpurab",
+    "kabir",
+    "thinkers-and-poets"
+   ]
+  },
+  {
    "id": "guru-nanak-gurpurab",
    "path": "content/traditions/festivals/guru-nanak-gurpurab.md",
    "theme": "traditions",
@@ -14468,14 +14825,18 @@
    "type": "festival",
    "summary": "The birth anniversary of Guru Nanak, founder of Sikhism — the most important Sikh celebration.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
-    "festival"
+    "festival",
+    "equality",
+    "langar"
    ],
    "related": [
-    "sikhism"
+    "sikhism",
+    "guru-nanak",
+    "why-we-celebrate"
    ],
    "start": null,
    "end": null,
@@ -14489,9 +14850,55 @@
      "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
     }
    ],
-   "body": "Celebrations begin with a 48-hour unbroken reading of the Guru Granth Sahib (*Akhand Path*), a procession (*Nagar Kirtan*), and the community kitchen (**langar**), where everyone eats together seated on the floor regardless of caste or status — a direct expression of Guru Nanak's teaching of equality. See [[sikhism]].\n",
+   "body": "It is the birthday of [[guru-nanak]], who founded [[sikhism]]. It is kept less by remembering him than by **doing what he taught**.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Prabhat pheri** | Groups walk the streets before dawn, singing hymns. The day starts with God |\n| **Akhand Path** | The Guru Granth Sahib is read from beginning to end without a break, for 48 hours. The book itself is the living Guru |\n| **Nagar Kirtan** | A procession led by the *Panj Pyare*, the Five Beloved Ones, carrying the book and the flag, with singers and displays of *gatka*, the Sikh martial art |\n| **Langar** | A free meal for anyone at all. All sit on the floor in one line, because all are equal |\n| **Seva** | Cooking, serving and washing up are done by volunteers. Service is prayer |\n\nLamps are lit in gurdwaras in the evening.\n",
    "linked_from": [
-    "sikhism"
+    "guru-nanak",
+    "sikhism",
+    "why-we-celebrate"
+   ]
+  },
+  {
+   "id": "guru-purnima",
+   "path": "content/traditions/festivals/guru-purnima.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Guru Purnima",
+   "type": "festival",
+   "summary": "The full moon on which people thank their teachers.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "teacher",
+    "full moon"
+   ],
+   "related": [
+    "guru-shishya",
+    "mahabharata",
+    "why-we-celebrate"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Full moon of Ashadha, June or July",
+    "Where": "All of India and Nepal; Hindus, Buddhists and Jains",
+    "What it marks": "The teacher"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Guru Purnima",
+     "url": "https://en.wikipedia.org/wiki/Guru_Purnima"
+    },
+    {
+     "title": "Wikipedia — Guru–shishya tradition",
+     "url": "https://en.wikipedia.org/wiki/Guru%E2%80%93shishya_tradition"
+    }
+   ],
+   "body": "A full moon is set aside to **thank the one who taught you**.\n\nIt is also called **Vyasa Purnima**. Vyasa is held to have arranged the Vedas and composed the [[mahabharata]], so he is honoured as the teacher of teachers.\n\n## What people do\nPupils visit their teacher, or remember one who has died. They offer flowers, a small gift and their respect. In temples, flowers are offered to Vyasa.\n\nWhat binds teacher and pupil is set out in [[guru-shishya]].\n",
+   "linked_from": [
+    "guru-shishya",
+    "why-we-celebrate"
    ]
   },
   {
@@ -14909,6 +15316,7 @@
     "green-revolution",
     "harsha",
     "indus-valley-civilisation",
+    "lohri",
     "nader-shah-in-delhi",
     "third-battle-of-panipat"
    ]
@@ -15005,6 +15413,7 @@
    "body": "A Himalayan state of valleys and passes; Shimla was the British summer capital.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "indian-national-congress",
+    "lohri",
     "sanskrit"
    ]
   },
@@ -15210,6 +15619,8 @@
     "karnataka-sacred-places",
     "kerala-sacred-places",
     "nambudiris",
+    "puja",
+    "samskaras",
     "shiva",
     "tamil-nadu-sacred-places",
     "telangana-sacred-places",
@@ -15323,17 +15734,21 @@
    "folder": "festivals",
    "title": "Holi",
    "type": "festival",
-   "summary": "The spring festival of colours, marking the end of winter and the triumph of devotion over arrogance.",
+   "summary": "The spring festival of colours: the stories behind the fire and the play, and what it asks people to let go of.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
-    "festival"
+    "festival",
+    "spring",
+    "colour"
    ],
    "related": [
     "hinduism",
-    "vishnu"
+    "vishnu",
+    "why-we-celebrate",
+    "janmashtami"
    ],
    "start": null,
    "end": null,
@@ -15347,8 +15762,11 @@
      "url": "https://en.wikipedia.org/wiki/Holi"
     }
    ],
-   "body": "On the first night, bonfires (**Holika Dahan**) recall the story of Prahlada, a devotee of Vishnu, who survived when his aunt Holika tried to burn him. The next day people throw coloured powder and water — a custom linked with the play of Krishna and Radha in Braj (Mathura–Vrindavan), where the festival lasts for days.\n\nSocially, Holi is known for briefly suspending hierarchies of caste, age and status.\n",
-   "linked_from": []
+   "body": "Holi comes at the full moon as winter ends. It is about **letting go**: of the cold, of old quarrels and, for a day, of being careful.\n\n## The stories\n- **Prahlada and Holika.** A king wanted to be worshipped as God. His own son, Prahlada, would pray only to Vishnu. The king's sister **Holika** sat in a fire with the boy, wearing a cloak that fire could not burn. The cloak flew to Prahlada. She burned, and he lived. The bonfire is that fire.\n- **Krishna and Radha.** Young Krishna fretted that his skin was dark and Radha's was fair. His mother told him to colour her face any way he liked. So the play began.\n- **Kama and Shiva.** In parts of the south the story is of **Kama**, god of love. Shiva burned him to ash for breaking his meditation, and later gave him back. There the bonfire is for him.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **The bonfire**, *Holika Dahan* | The end of evil, and of winter |\n| **Colour on every face** | For a day, everyone looks the same |\n| **Visiting, and sweets** | Ending quarrels. Debts are paid or forgiven |\n\nIt was also a prayer for a good spring harvest.\n\n## Around the country\nAt **Barsana**, near Mathura, women chase the men with sticks, and the men shield themselves: *Lathmar Holi*. In **Braj** it goes on for days. At **Sirsi** in Karnataka there are masked night dances, in alternate years.\n\n## How it has changed\n- Holi is mentioned in very old Sanskrit works, with fuller accounts in the Puranas.\n- Some Mughal emperors played it with their people; at other times it was held down. In 1837 the British commander-in-chief joined Ranjit Singh's Holi at Lahore.\n- Colours once came from **plants and spices**, such as turmeric, leaves and flowers. Most powders are now factory-made. Doctors have linked some to sore eyes and skin, and plant colours are coming back.\n- It is now played in many countries.\n",
+   "linked_from": [
+    "janmashtami",
+    "why-we-celebrate"
+   ]
   },
   {
    "id": "homi-bhabha",
@@ -16895,8 +17313,10 @@
    "linked_from": [
     "aryabhata",
     "gupta-empire",
+    "hindu-calendar",
     "madhava",
-    "srinivasa-ramanujan"
+    "srinivasa-ramanujan",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -17757,6 +18177,8 @@
     "kulpakji",
     "mahajanapadas",
     "mahamastakabhisheka",
+    "mahavira",
+    "meditation",
     "pampa",
     "rashtrakuta-empire",
     "shravanabelagola",
@@ -18006,6 +18428,7 @@
    "linked_from": [
     "kushan-empire",
     "lalitaditya",
+    "lohri",
     "operation-sindoor",
     "partition-of-india",
     "sikh-empire"
@@ -18160,6 +18583,52 @@
    ]
   },
   {
+   "id": "jataka-tales",
+   "path": "content/philosophy/texts/jataka-tales.md",
+   "theme": "philosophy",
+   "folder": "texts",
+   "title": "Jataka tales",
+   "type": "text",
+   "summary": "Stories of the Buddha's earlier lives, as a king, a deer or a monkey, each showing one good quality.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Buddhism",
+    "stories",
+    "life lessons"
+   ],
+   "related": [
+    "gautama-buddha",
+    "buddhism",
+    "panchatantra"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Language": "Pali and [[sanskrit]]",
+    "Period": "Some carved in stone by about the 2nd century BCE",
+    "Author or tradition": "Buddhist"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Jataka tales",
+     "url": "https://en.wikipedia.org/wiki/Jataka_tales"
+    },
+    {
+     "title": "Wikipedia — Gautama Buddha",
+     "url": "https://en.wikipedia.org/wiki/Gautama_Buddha"
+    }
+   ],
+   "body": "Before he was [[gautama-buddha|the Buddha]], tradition says, he lived hundreds of lives. In each he grew a little in goodness. The Pali collection has **547** of these stories.\n\n## How a Jataka works\n1. Something happens among the monks.\n2. The Buddha says, *this has happened before*, and tells an old story.\n3. At the end he says who was who: *the king of that time is now this man, and the other was I.*\n\nSo the listener is led to see that what we do today makes the person we become.\n\nEach shows one of the great qualities, such as **giving**. Some show the future Buddha making mistakes, and paying for them.\n\n## Seen, acted and heard\nThey are carved at Sanchi and Bharhut, and painted in the caves of Ajanta. In the 600s the Chinese pilgrim Yijing wrote that plays of them were acted all over India. They are still told and acted across Buddhist Asia.\n",
+   "linked_from": [
+    "buddha-purnima",
+    "gautama-buddha",
+    "panchatantra"
+   ]
+  },
+  {
    "id": "jawaharlal-nehru",
    "path": "content/people/jawaharlal-nehru.md",
    "theme": "people",
@@ -18245,6 +18714,7 @@
    "body": "Born out of a long Adivasi movement for a separate state; its name means 'land of forests'.\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
     "birsa-munda",
+    "chhath",
     "santhal-hool"
    ]
   },
@@ -18912,6 +19382,54 @@
    ]
   },
   {
+   "id": "kabir",
+   "path": "content/people/kabir.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Kabir",
+   "type": "person",
+   "summary": "The weaver of Varanasi who told Hindus and Muslims alike to look within.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "uttar-pradesh"
+   ],
+   "tags": [
+    "poet",
+    "bhakti"
+   ],
+   "related": [
+    "bhakti-movement",
+    "guru-nanak",
+    "tulsidas"
+   ],
+   "start": 1400,
+   "end": 1500,
+   "facts": {
+    "Lived": "15th century",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kabir",
+     "url": "https://en.wikipedia.org/wiki/Kabir"
+    },
+    {
+     "title": "Wikipedia — Doha",
+     "url": "https://en.wikipedia.org/wiki/Doha_(Indian_literature)"
+    }
+   ],
+   "body": "Tradition says a Muslim weaver, **Niru**, and his wife **Nima** found him as a baby by a lake in Varanasi and brought him up. He is held to have been a pupil of **Ramananda**.\n\nHe earned his bread at the loom and sang short, plain, sharp verses. He mixed the dialects of the north so that anyone could follow.\n\n## What he taught\n- God is not shut up in a temple or a mosque. He is within.\n- Empty ritual is empty, whoever performs it.\n- **Drop the 'I'.** Then you see.\n\nHe was threatened by Hindus and by Muslims. When he died, both claimed him.\n\n## How the words came down\nHe called his verses *bani*, utterances. The couplets are **dohas** or **sakhis**, which means 'witness'. Many are in the Sikh holy book, the Guru Granth Sahib. Others were added in his name by those who loved him, and scholars cannot always tell which are his. [[rabindranath-tagore|Tagore]] helped bring him to the world in English.\n\nSee [[proverbs-and-sayings]] and [[bhakti-movement]].\n",
+   "linked_from": [
+    "guru-nanak",
+    "mirabai",
+    "proverbs-and-sayings",
+    "puja",
+    "thinkers-and-poets"
+   ]
+  },
+  {
    "id": "kadalekai-parishe",
    "path": "content/traditions/festivals/karnataka/kadalekai-parishe.md",
    "theme": "traditions",
@@ -19446,6 +19964,45 @@
     "telangana-government",
     "telangana-politics",
     "telangana-water-works"
+   ]
+  },
+  {
+   "id": "kalidasa",
+   "path": "content/people/kalidasa.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Kalidasa",
+   "type": "person",
+   "summary": "Often called the greatest poet of Sanskrit, who sent a cloud as a messenger.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "madhya-pradesh"
+   ],
+   "tags": [
+    "poet",
+    "Sanskrit"
+   ],
+   "related": [
+    "gupta-empire",
+    "sanskrit"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Lived": "About the 4th or 5th century CE",
+    "Field": "Poet and playwright"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kalidasa",
+     "url": "https://en.wikipedia.org/wiki/Kalidasa"
+    }
+   ],
+   "body": "Almost nothing is known about him for certain. He most likely wrote in the age of the [[gupta-empire]], and he loved the city of **Ujjain**.\n\n## The legend\nHe was a fool, tricked into marrying a clever princess. She laughed at him. He went to the temple of **Kali** and was given the gift of words. It is why he is called *Kalidasa*, 'servant of Kali'.\n\nPeople tell it to say that nobody is too slow to learn.\n\n## His works\n| Work | What it is |\n|---|---|\n| **Abhijnanashakuntalam** | A play. A king forgets the girl he married in the forest |\n| **Meghaduta** | *The Cloud Messenger*. A lonely husband asks a rain cloud to carry word to his wife. He tells it not to miss Ujjain on the way |\n| **Raghuvamsha** | The line of kings from which Rama came |\n| **Kumarasambhava** | The love of Shiva and Parvati |\n",
+   "linked_from": [
+    "thinkers-and-poets"
    ]
   },
   {
@@ -22470,6 +23027,7 @@
     "keladi-nayakas",
     "rani-abbakka",
     "sangolli-rayanna",
+    "thinkers-and-poets",
     "velu-nachiyar"
    ]
   },
@@ -23513,6 +24071,48 @@
    ]
   },
   {
+   "id": "janmashtami",
+   "path": "content/traditions/festivals/janmashtami.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Krishna Janmashtami",
+   "type": "festival",
+   "summary": "The birth of Krishna at midnight, kept with a fast, a cradle and the breaking of a butter pot.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Krishna",
+    "birth"
+   ],
+   "related": [
+    "vishnu",
+    "dahi-handi",
+    "holi",
+    "mirabai"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The eighth day of the waning moon in Shravana or Bhadrapada, August or September",
+    "Where": "All of India, above all Mathura and Vrindavan",
+    "What it marks": "The birth of Krishna"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Krishna Janmashtami",
+     "url": "https://en.wikipedia.org/wiki/Krishna_Janmashtami"
+    }
+   ],
+   "body": "## The story\nKing **Kamsa** of Mathura was warned by a voice from the sky: his sister Devaki's eighth son would be his death. He locked up Devaki and her husband Vasudeva, and killed their children as they were born.\n\nThe eighth, Krishna, was born **in prison, at midnight**. His father carried him across the Yamuna to safety, to foster parents, Yashoda and Nanda. He grew up among cowherds.\n\nOne way to read it: **hope is born in the darkest hour**, in the last place a tyrant would look.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Fasting until midnight** | Waiting with Krishna's parents for the birth |\n| **Bathing and rocking the baby image** | God is cared for as a child of the house |\n| **Tiny footprints drawn from the door** | Krishna walking into the home |\n| **Sweets after midnight** | The birth is shared |\n\n## Two ways of play\n- **[[dahi-handi]]**: a pot of curd or buttermilk is hung high, and young people climb on each other to break it. It recalls the boy who stole butter.\n- **Raslila**: the life of Krishna in dance and drama, strong around Mathura, in Manipur and in Assam.\n\nThe idea behind both is called *lila*: that love and play are ways God shows himself.\n",
+   "linked_from": [
+    "holi",
+    "mirabai",
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "krishnadevaraya",
    "path": "content/people/karnataka/krishnadevaraya.md",
    "theme": "people",
@@ -23828,6 +24428,76 @@
    ]
   },
   {
+   "id": "kumbh-mela",
+   "path": "content/traditions/festivals/kumbh-mela.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Kumbh Mela",
+   "type": "festival",
+   "summary": "The great river pilgrimage held at four places, where people bathe to begin again.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "pilgrimage",
+    "river",
+    "meaning"
+   ],
+   "related": [
+    "hindu-calendar",
+    "nakshatras-and-stars",
+    "guru-shishya",
+    "makar-sankranti"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "About every twelve years at each place, by the position of Jupiter, the Sun and the Moon",
+    "Where": "Prayagraj, Haridwar, Ujjain, and Nashik with Trimbakeshwar",
+    "What it marks": "The drops of nectar that fell to earth",
+    "Next great baths": "2 August, 31 August and 11–12 September 2027, at Nashik and Trimbakeshwar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kumbh Mela",
+     "url": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+    },
+    {
+     "title": "Wikipedia — Prayag Kumbh Mela",
+     "url": "https://en.wikipedia.org/wiki/Prayag_Kumbh_Mela"
+    },
+    {
+     "title": "Wikipedia — Nashik-Trimbakeshwar Simhastha",
+     "url": "https://en.wikipedia.org/wiki/Nashik-Trimbakeshwar_Simhastha"
+    },
+    {
+     "title": "Wikipedia — Samudra Manthana",
+     "url": "https://en.wikipedia.org/wiki/Samudra_Manthana"
+    },
+    {
+     "title": "UNESCO — Kumbh Mela (Intangible Cultural Heritage)",
+     "url": "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+    },
+    {
+     "title": "Lokmat Times — Schedule for the 2027 Nashik Kumbh",
+     "url": "https://www.lokmattimes.com/national/maha-govt-releases-schedule-for-2027-nashik-kumbh-mela-preparations-begin/amp"
+    },
+    {
+     "title": "Deccan Chronicle — President hoists the flag at Nashik",
+     "url": "https://www.deccanchronicle.com/amp/nation/in-other-news/president-murmu-hoists-flag-to-mark-start-of-nashik-trimbakeshwar-simhastha-kumbh-mela-2000597"
+    }
+   ],
+   "body": "*Kumbh* means a pot. *Mela* means a gathering. So the name is the **gathering of the pot**: the pot that held *amrita*, the nectar of immortality.\n\n## The story\nGods and demons churned the ocean of milk together to bring up the nectar. A mountain was their churning rod, and the serpent Vasuki was the rope. First came a deadly poison. Then came treasures, among them the goddess Lakshmi. Last came the pot of nectar.\n\nThey fought over it. As it was carried away, drops fell at four places on earth. Those are the four places of the Kumbh.\n\nOne way to read it: what is precious comes up only after long churning, and the poison comes up first.\n\nScholars add that the oldest tellings of the churning do not mention the drops. That part came later.\n\n## The four places\n| Place | Water |\n|---|---|\n| **Prayagraj** | Where the Ganga meets the Yamuna and, in belief, the unseen Sarasvati |\n| **Haridwar** | The Ganga |\n| **Ujjain** | The Shipra |\n| **Nashik and Trimbakeshwar** | The Godavari |\n\nThe time is read from the sky. Jupiter takes about twelve years to go round the zodiac, so the fair returns to each place in about twelve years. At Trimbak it comes when Jupiter enters Leo, *Simha*, and so it is called the **Simhastha**. See [[nakshatras-and-stars]].\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **The dip** | *Prayashchitta*: making good for past mistakes, and starting clean |\n| **Living by the river for a month** | The *kalpavasis* live simply, pray, and often eat one meal a day |\n| **Free meals** | *Anna dana*, the gift of food. People sit in rows and eat together |\n| **Listening to teachers** | The fair is also a great open school of religious talk |\n| **The procession of the sadhus** | The orders of monks, the *akharas*, go to the water in state |\n\nThe [[mahabharata]] says that bathing at a holy place is not enough by itself. It must go with the **pilgrimage of the heart**: truth, charity, self-control and patience.\n\nUNESCO put the Kumbh on its heritage list in 2017. It notes that the knowledge passes mainly from teacher to pupil, among the sadhus: see [[guru-shishya]].\n\n## How it has changed\n- A yearly winter bathing fair at Prayag, the **Magh Mela**, is very old. The name *Kumbh Mela* was long used for Haridwar. It was applied to Prayag only in the 1800s, and the first fair organised there under that name was in **1870**.\n- Devotees often credit [[adi-shankaracharya]] with starting it, to bring holy men together. Historians have not found early proof of this.\n- At Nashik the two great groups of monks bathe apart, the Shaivas at Trimbak and the Vaishnavas in Nashik city. This dates from a quarrel in 1789.\n- It has grown beyond all measure. Official counts for Prayagraj were 120 million visits in 2013, 240 million in 2019 and about **660 million in 2025**. Such numbers are estimates.\n\n## The one going on now\nThe flag for the Nashik and Trimbakeshwar Simhastha was raised on **31 October 2026**. The great bathing days are in August and September 2027. The flag is due to come down in July 2028. Dates can be revised, so check before travelling. See [[nashik]].\n",
+   "linked_from": [
+    "diwali",
+    "guru-shishya",
+    "makar-sankranti",
+    "nakshatras-and-stars",
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "kurnool",
    "path": "content/economy-development/cities/andhra-pradesh/kurnool.md",
    "theme": "economy-development",
@@ -24009,7 +24679,8 @@
     "karnataka-ekikarana",
     "mysuru",
     "shivamogga",
-    "shivaram-karanth"
+    "shivaram-karanth",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -24739,6 +25410,52 @@
    ]
   },
   {
+   "id": "lohri",
+   "path": "content/traditions/festivals/lohri.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Lohri",
+   "type": "festival",
+   "summary": "Punjab's bonfire night in the cold of January, for the harvest and the return of longer days.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "punjab",
+    "haryana",
+    "himachal-pradesh",
+    "delhi",
+    "jammu-and-kashmir"
+   ],
+   "tags": [
+    "harvest",
+    "fire",
+    "Punjab"
+   ],
+   "related": [
+    "makar-sankranti",
+    "why-we-celebrate"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The night before Makar Sankranti, about 13 January",
+    "Where": "Punjab, Jammu, Haryana, Himachal Pradesh and Delhi",
+    "What it marks": "The end of deep winter"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Lohri",
+     "url": "https://en.wikipedia.org/wiki/Lohri"
+    }
+   ],
+   "body": "Around one big fire, people sing, dance *bhangra* and *giddha*, and share sesame, jaggery and puffed rice. It gives thanks that the worst of the cold is over and the sun is coming back.\n\n## The song and the hero\nMany Lohri songs name **Dulla Bhatti**, a Punjab hero of Akbar's time. He saved girls who were being taken away to be sold. Two of them, **Sundri and Mundri**, live on in the song children sing from door to door.\n\nSo a harvest song is also a song about someone who stood up for the helpless.\n\n## Who it is for\nThe first Lohri after a birth is special. A writer in 1907 noted that the family would give coins and cowries to the poor.\n\nThe court of the Sikh kings at Lahore kept it in the 1830s and 1840s. Nobody knows how old the custom is.\n\nThe next day is [[makar-sankranti]].\n",
+   "linked_from": [
+    "makar-sankranti",
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "m-balamuralikrishna",
    "path": "content/people/andhra-pradesh/m-balamuralikrishna.md",
    "theme": "people",
@@ -25238,6 +25955,7 @@
     "gondi",
     "huna-invasions",
     "indo-greeks",
+    "kalidasa",
     "pratihara-dynasty",
     "raja-bhoja",
     "shunga-dynasty"
@@ -25592,6 +26310,98 @@
     "dakhni",
     "telangana",
     "telangana-arts"
+   ]
+  },
+  {
+   "id": "maha-shivaratri",
+   "path": "content/traditions/festivals/maha-shivaratri.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Maha Shivaratri",
+   "type": "festival",
+   "summary": "The great night of Shiva, kept awake in fasting, song and stillness.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Shiva",
+    "night",
+    "fasting"
+   ],
+   "related": [
+    "shiva",
+    "meditation",
+    "why-we-celebrate"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "The 14th night of the waning moon in Magha or Phalguna, February or March",
+    "Where": "All of India and Nepal",
+    "What it marks": "The marriage of Shiva and Parvati, and the dance of Shiva"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Maha Shivaratri",
+     "url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"
+    }
+   ],
+   "body": "Most Hindu festivals are bright and loud and held by day. This one is held **at night, and inwardly**. It is a remembrance of overcoming darkness and ignorance, in the world and in oneself.\n\n## The stories\n- It is the night [[shiva]] **married** Parvati.\n- It is the night he dances the **tandava**, his cosmic dance.\n- It is the night he appeared as the **lingam**.\n- The Shiva Purana tells of a **hunter** and this night. The tale travelled as far as Java, where a poem about it was written in the 1400s.\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **Staying awake** | Keeping watch over oneself. This is called *jagarana* |\n| **Fasting** | One does not eat until Shiva has been worshipped |\n| **Bilva leaves, milk, fruit** | Simple things. The bilva leaf is sacred to Shiva |\n| **Thinking on virtues** | Honesty, doing no harm, giving, and forgiving |\n\n## Around the country\n- In **Kashmir** it is *Herath*, the great festival of the Pandits. It runs for about three weeks. Walnuts are soaked in water and shared as a blessing.\n- At **Chidambaram** dancers offer their art to Shiva in the *Natyanjali*, 'worship through dance'. Konark and Khajuraho also have had dance festivals.\n- Many go on pilgrimage to the *jyotirlingas*, the great shrines of Shiva.\n",
+   "linked_from": [
+    "why-we-celebrate"
+   ]
+  },
+  {
+   "id": "mahabharata",
+   "path": "content/philosophy/texts/mahabharata.md",
+   "theme": "philosophy",
+   "folder": "texts",
+   "title": "Mahabharata",
+   "type": "text",
+   "summary": "The great war between cousins, and a long, searching argument about what is right.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "epic",
+    "dharma"
+   ],
+   "related": [
+    "ramayana",
+    "bhagavad-gita",
+    "proverbs-and-sayings"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Language": "[[sanskrit]]",
+    "Period": "Gathered mostly between the 3rd century BCE and the 3rd century CE",
+    "Author or tradition": "Vyasa"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mahabharata",
+     "url": "https://en.wikipedia.org/wiki/Mahabharata"
+    },
+    {
+     "title": "Wikipedia — Purushartha",
+     "url": "https://en.wikipedia.org/wiki/Purushartha"
+    },
+    {
+     "title": "Wikipedia — Ahimsa",
+     "url": "https://en.wikipedia.org/wiki/Ahimsa"
+    }
+   ],
+   "body": "More than **100,000 verses**: about ten times the *Iliad* and *Odyssey* put together. Tradition names **Vyasa** as the author. He is also a character in it.\n\n## The story\nTwo sets of cousins, the five **Pandavas** and the hundred **Kauravas**, claim one throne at Hastinapura. The Pandavas lose everything in a crooked game of dice. Their wife **Draupadi** is shamed before the court, and the elders keep silent. After thirteen years of exile they ask for their share and are refused. Eighteen days of war follow at **Kurukshetra**. The Pandavas win, and there is almost nobody left to enjoy it with.\n\n## What people take from it\nNobody in it is wholly good or wholly bad. It asks over and over what **dharma**, the right thing, is when every choice hurts.\n\n- **The Gita.** Before the battle Arjuna puts down his bow. Krishna's answer is the [[bhagavad-gita]].\n- **Bhishma's last lessons.** The old general, dying on a bed of arrows, teaches the new king how to rule.\n- **Do no harm.** A book about war says again and again that *ahimsa* is the highest duty.\n\n## The four aims of life\nThe epic weighs four things a person lives for:\n\n| Aim | Meaning |\n|---|---|\n| **Dharma** | Doing right |\n| **Artha** | Making a living |\n| **Kama** | Love and pleasure |\n| **Moksha** | Freedom |\n\nAll four matter. When they clash, dharma comes before wealth and pleasure.\n\n## Many tellings\nOther stories sit inside it, among them Shakuntala, Savitri, and Nala and Damayanti. **Pampa** retold it in Kannada in the 900s, and it reached Java in the same century. Later stories say Ganesha wrote it down as Vyasa spoke; that is not in the oldest copies.\n",
+   "linked_from": [
+    "chhath",
+    "guru-purnima",
+    "guru-shishya",
+    "kumbh-mela",
+    "proverbs-and-sayings",
+    "ramayana"
    ]
   },
   {
@@ -26135,9 +26945,51 @@
     "rampa-rebellion",
     "salt-march",
     "sarojini-naidu",
+    "thinkers-and-poets",
     "v-d-savarkar",
     "vaikom-satyagraha",
     "vinoba-bhave"
+   ]
+  },
+  {
+   "id": "mahavira",
+   "path": "content/people/mahavira.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Mahavira",
+   "type": "person",
+   "summary": "The great teacher of the Jains, who made harmlessness the centre of life.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "bihar"
+   ],
+   "tags": [
+    "Jainism",
+    "philosopher"
+   ],
+   "related": [
+    "jainism",
+    "gautama-buddha",
+    "diwali"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Lived": "Traditionally from about 599 BCE; historians say 6th or 5th century BCE",
+    "Field": "Teacher"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mahavira",
+     "url": "https://en.wikipedia.org/wiki/Mahavira"
+    }
+   ],
+   "body": "Born **Vardhamana**, near Vaishali in today's Bihar, he gave up his wealth and left home at about thirty. For **twelve and a half years** he lived in silence and hardship. Then, Jains hold, he came to know all things. He taught for thirty years more.\n\nJains count him as the **24th** and last of the great teachers of this age, the *tirthankaras*, 'makers of the ford'.\n\n## His five vows\n| Vow | Meaning |\n|---|---|\n| **Ahimsa** | Harm no living thing |\n| **Satya** | Speak the truth |\n| **Asteya** | Do not take what is not given |\n| **Brahmacharya** | Chastity |\n| **Aparigraha** | Do not cling to things |\n\n## Many-sidedness\nTruth has many sides, and no one sees them all. This is **anekantavada**. It asks us to listen before we judge.\n\nHe died at **Pawapuri** in Bihar. Jains light lamps in his memory at [[diwali]]. See [[jainism]].\n",
+   "linked_from": [
+    "diwali",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -26149,7 +27001,7 @@
    "type": "festival",
    "summary": "The mid-January harvest festival when the sun enters Capricorn, celebrated under many names.",
    "status": "secondary",
-   "updated": "2026-12-30",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
@@ -26159,7 +27011,12 @@
    ],
    "related": [
     "sankranti-in-karnataka",
-    "karnataka-festivals"
+    "karnataka-festivals",
+    "lohri",
+    "pongal",
+    "hindu-calendar",
+    "why-we-celebrate",
+    "kumbh-mela"
    ],
    "start": null,
    "end": null,
@@ -26173,15 +27030,19 @@
      "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
     }
    ],
-   "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[telangana]] | **Sankranti** — bonfires, patterns at the door, kites, and rings of rice flour: [[sakinalu-and-sarva-pindi|sakinalu]] |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n",
+   "body": "Unlike most Indian festivals, which follow the moon, Sankranti follows the **sun**: it marks the sun's move into Makara (Capricorn) and the start of its northward journey (*Uttarayana*). It is a harvest thanksgiving.\n\n| Region | Name and custom |\n|---|---|\n| [[tamil-nadu]] | **Pongal** — four days; rice boiled with milk and jaggery until it 'overflows'; cattle honoured on Mattu Pongal |\n| [[karnataka]] | **Sankranti** — *ellu-bella* (sesame, jaggery, coconut) exchanged: \"eat sesame and jaggery, speak sweetly\" |\n| [[telangana]] | **Sankranti** — bonfires, patterns at the door, kites, and rings of rice flour: [[sakinalu-and-sarva-pindi|sakinalu]] |\n| [[gujarat]] | **Uttarayan** — kite flying |\n| [[punjab]] | **Lohri** (the night before) — bonfires |\n| [[assam]] | **Magh (Bhogali) Bihu** — feasts and community fires; see [[bihu]] |\n\n## What it stands for\nThe days begin to lengthen, and the harvest is in. So it is a day to **thank the sun**, and to start again.\n\n| Act | What it stands for |\n|---|---|\n| **Sesame and jaggery** | Warm food for the cold, and a wish for kind words: *tilgul ghya, god god bola*, 'take this and speak sweetly' |\n| **A bath in the river** | Thanks to the Sun. Great fairs are held at Prayag and at Gangasagar |\n| **Kites** | The sky in a season of sun and wind |\n| **Wearing black**, in Maharashtra | It holds warmth. On other festival days black is avoided |\n\n**The story.** The Sun and his son **Shani** (Saturn) did not get on. On this day the Sun went to his son's house, and Shani welcomed him with black sesame seeds. So it is a day for making up, above all between parent and child.\n\n## A puzzle in the sky\nThe sun really turns north on **21 December**. Sankranti comes three weeks later. Long ago the two fell together, last in about **291 CE**. The earth's axis wobbles very slowly, and the calendar follows the stars, so they have drifted apart. See [[hindu-calendar]].\n",
    "linked_from": [
     "andhra-sankranti",
     "bihu",
+    "kumbh-mela",
+    "lohri",
     "maharashtra-festivals",
     "pongal",
+    "proverbs-and-sayings",
     "sakinalu-and-sarva-pindi",
     "sankranti-in-karnataka",
-    "telangana-festivals"
+    "telangana-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -27806,6 +28667,75 @@
    ]
   },
   {
+   "id": "meditation",
+   "path": "content/traditions/practices/meditation.md",
+   "theme": "traditions",
+   "folder": "practices",
+   "title": "Meditation: dhyana and its paths",
+   "type": "practice",
+   "summary": "India's oldest inward practice, in its Hindu, Buddhist and Jain forms, and how it went round the world.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "meditation",
+    "mind",
+    "dhyana"
+   ],
+   "related": [
+    "yoga",
+    "upanishads",
+    "gautama-buddha",
+    "buddhism",
+    "jainism"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of India",
+    "Purpose": "To still the mind and see clearly"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Dhyana in Hinduism",
+     "url": "https://en.wikipedia.org/wiki/Dhyana_in_Hinduism"
+    },
+    {
+     "title": "Wikipedia — Vipassana",
+     "url": "https://en.wikipedia.org/wiki/Vipassan%C4%81"
+    },
+    {
+     "title": "Wikipedia — Jain meditation",
+     "url": "https://en.wikipedia.org/wiki/Jain_meditation"
+    },
+    {
+     "title": "Wikipedia — Pranayama",
+     "url": "https://en.wikipedia.org/wiki/Pranayama"
+    },
+    {
+     "title": "Wikipedia — Om",
+     "url": "https://en.wikipedia.org/wiki/Om"
+    },
+    {
+     "title": "Wikipedia — Transcendental Meditation",
+     "url": "https://en.wikipedia.org/wiki/Transcendental_Meditation"
+    },
+    {
+     "title": "Wikipedia — Meditation",
+     "url": "https://en.wikipedia.org/wiki/Meditation"
+    }
+   ],
+   "body": "The Sanskrit word is **dhyana**, from a root meaning to contemplate. In the [[upanishads]] the reason is given plainly: what we look for outside already lives in the heart, so turn and look there.\n\n## First gather, then rest\nPatanjali, in the [[yoga|Yoga Sutras]], sets out three steps that run into each other:\n\n| Step | What happens |\n|---|---|\n| **Dharana** | The mind is held on one thing |\n| **Dhyana** | It stays there and flows without a break |\n| **Samadhi** | Only the thing remains. The sense of 'I am doing this' is gone |\n\n## Three families\n| Tradition | The practice | The aim |\n|---|---|---|\n| **Hindu** | On the breath, a sacred sound such as *Om*, a form of God, or the Self | To know the Self |\n| **Buddhist** | *Samatha*, calming the mind; *vipassana*, seeing clearly, often by watching the breath | To see that all things change, and so be free |\n| **Jain** | *Samayika*, a set time of stillness and evenness of mind. Monks and nuns keep it three times a day | To be calm towards everything |\n\nThe [[bhagavad-gita]] gives a whole chapter to meditation, its sixth.\n\n## The breath\n*Prana* means breath, and also life. **Pranayama** is the practice of guiding it. Later teachers added many methods, such as breathing through one nostril at a time, and holding the breath.\n\n## How it has changed\n- For most of its history this was mainly for monks and those who had left the world.\n- **Vipassana** was revived in Burma from the 1700s on, and was taught to ordinary people in the 1900s. **S.N. Goenka**, who learned it there, became one of its best-known teachers.\n- **Maharishi Mahesh Yogi** began teaching his mantra method in India in 1955. In the 1960s the Beatles learned it, and the world took notice.\n- Hospitals and schools now use forms with no religion in them. Researchers study its effects with growing care; early studies were often weak.\n",
+   "linked_from": [
+    "buddha-purnima",
+    "gautama-buddha",
+    "maha-shivaratri",
+    "upanishads",
+    "yoga"
+   ]
+  },
+  {
    "id": "meenakshi-temple",
    "path": "content/traditions/faith/tamil-nadu/meenakshi-temple.md",
    "theme": "traditions",
@@ -27989,6 +28919,50 @@
     "nizams-of-hyderabad",
     "operation-polo",
     "telangana"
+   ]
+  },
+  {
+   "id": "mirabai",
+   "path": "content/people/mirabai.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Mirabai",
+   "type": "person",
+   "summary": "The Rajput princess who gave up a palace to sing to Krishna.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "rajasthan",
+    "gujarat"
+   ],
+   "tags": [
+    "poet",
+    "bhakti",
+    "women"
+   ],
+   "related": [
+    "bhakti-movement",
+    "janmashtami",
+    "kabir"
+   ],
+   "start": 1498,
+   "end": 1546,
+   "facts": {
+    "Lived": "About 1498 to 1546",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mirabai",
+     "url": "https://en.wikipedia.org/wiki/Mirabai"
+    }
+   ],
+   "body": "She was born to a Rathore royal family in Rajasthan and grew up at Merta. In 1516 she was married to **Bhoj Raj**, heir of Mewar. He died in 1521.\n\nShe had long felt herself to be Krishna's. She sang and danced in temples among common people, which a princess did not do.\n\n## The legend\nHer in-laws tried to kill her with **poison**, it is said. She tied a sacred thread on her image of Krishna, put her trust in him, and was saved. She left on pilgrimage, and spent her last years at Vrindavan or **Dwarka**. There, the legend ends, she merged into the image of Krishna.\n\n## Why she is loved\nFor her courage as much as for her songs. She put love above rank, family and fear.\n\nCountless songs carry her name. Scholars accept only a few hundred, and nearly all were written down long after her time. They are still sung everywhere.\n",
+   "linked_from": [
+    "janmashtami",
+    "raksha-bandhan",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -28353,6 +29327,7 @@
     "maratha-mughal-war",
     "nader-shah-in-delhi",
     "nizams-of-hyderabad",
+    "rahim",
     "sher-shah-suri"
    ]
   },
@@ -29153,6 +30128,7 @@
    "body": "Karnataka calls it *Nadahabba*, the festival of the land.\n\n## The story\nThe goddess Chamundeshwari, a form of [[durga]], fought the buffalo demon Mahishasura and killed him on the tenth day. Mysuru is said to take its name from him, and her temple stands on Chamundi Hill above the city.\n\n## From Vijayanagara to Mysuru\n- **15th century:** the [[vijayanagara-empire]] held Mahanavami at Hampi with parades, wrestling, music and fireworks. The Italian traveller Niccolò de' Conti described it, and it is carved on the Hazara Rama temple.\n- **1610:** Raja Wodeyar I continued it at Srirangapatna.\n- **1805:** Krishnaraja Wodeyar III began a special durbar in the palace.\n- **Now:** the state government runs the public festival, while the royal family keeps its private rites.\n\n## The days\n- The palace is lit each evening with nearly 100,000 bulbs, with music and dance in front of it.\n- On the ninth day the royal sword and other weapons are worshipped.\n- On the tenth, **Jamboo Savari**: a decorated elephant carries the goddess in a golden *howdah* of about 750 kg from the palace to Bannimantap.\n- There the *banni* (shami) tree is honoured. In the Mahabharata, the Pandavas hid their weapons in one. The day ends with a torchlight parade.\n\n*Jamboo Savari* is often heard as \"jumbo\", for the elephants. One explanation is that it comes from *Jambi Savari*, 'going to the banni tree'.\n\n## What it represents\nGood defeating evil, a ruler's power coming from the goddess, and, since the kings, the pride of a whole state. In 2026 the government announced it for 11 to 21 October.\n",
    "linked_from": [
     "channapatna-toys",
+    "dussehra",
     "karnataka",
     "karnataka-festivals",
     "karnataka-history",
@@ -29722,22 +30698,27 @@
    "folder": "eras",
    "title": "Nalanda",
    "type": "era",
-   "summary": "A Buddhist monastery in Bihar that drew scholars from across Asia for centuries.",
+   "summary": "A Buddhist monastery in Bihar that became a meeting place of minds from all over Asia for some eight hundred years.",
    "status": "secondary",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "region": "",
    "states": [
     "bihar"
    ],
    "tags": [
     "learning",
-    "Buddhism"
+    "Buddhism",
+    "university",
+    "monastery"
    ],
    "related": [
     "buddhism",
     "gupta-empire",
     "pala-empire",
-    "harsha"
+    "harsha",
+    "gautama-buddha",
+    "guru-shishya",
+    "thinkers-and-poets"
    ],
    "start": 427,
    "end": 1400,
@@ -29755,11 +30736,14 @@
      "url": "https://en.wikipedia.org/wiki/Xuanzang"
     }
    ],
-   "body": "**Kumaragupta I** of the [[gupta-empire]] founded it in about 427. [[harsha|Harsha's]] family and the [[pala-empire|Palas]] kept it going.\n\nStudents came from China, Korea and Tibet to read philosophy, logic, grammar, medicine and the stars. The Chinese monk **Xuanzang** studied here in the 600s. He is the source for ten thousand student monks; another pilgrim, Yijing, gives a little over three thousand. It is often called the world's first residential university. Some scholars feel that *monastery* is the fairer word.\n\nIt was badly damaged more than once. The blow remembered most came about 1200, in the raids of **Bakhtiyar Khalji**. The chronicle usually quoted for this in fact describes the monastery at Odantapuri nearby, but a Tibetan visitor in the 1230s found Nalanda damaged, with a few monks still teaching. It faded over the next two centuries.\n",
+   "body": "Nalanda was a **monastery that became a world of learning**. For some eight hundred years, people crossed mountains and deserts to study there.\n\n## What it stood for\n- **Learning without borders.** Students came from China, Korea and Tibet. The king of **Sumatra** gave villages for its upkeep.\n- **Argument as a way to truth.** Different schools of [[buddhism]] lived side by side and debated. Its great names, such as **Dharmakirti**, were masters of logic.\n- **More than one faith.** Alongside Buddhist thought, students read the **Vedas**, grammar, medicine, logic, mathematics and the stars. Its patrons included Hindu kings.\n- **Learning as a public good.** [[harsha]] gave the income of 100 villages. Their households sent rice, butter and milk each day, so that scholars need not worry about food.\n\n## What we know\n**Kumaragupta I** of the [[gupta-empire]] founded it in about 427. Later the [[pala-empire|Palas]] kept it going.\n\n| | |\n|---|---|\n| **Students** | The pilgrim **Xuanzang**, who studied here in the 600s, says 10,000. Another, **Yijing**, says a little over 3,000. The rooms found so far fit the smaller figure better |\n| **Library** | Famous across Asia. Copying palm-leaf books was constant work, for they rot in the damp |\n| **What left** | Xuanzang went home with **657 texts** on twenty horses, and translated 74 of them himself |\n| **Teachers** | Dharmapala, Shilabhadra, Dharmakirti, Shantideva |\n\nThrough these books and teachers, Nalanda shaped the Buddhism of **Tibet and East Asia**.\n\nIt is often called the world's first residential university. Some scholars feel that *monastery* is the fairer word.\n\n## How it ended\nSlowly, and more than once. An inscription speaks of a library burned and restored. Newer monasteries nearby drew students away. The blow remembered most came about 1200, in the raids of **Bakhtiyar Khalji**. The chronicle usually quoted for this in fact describes the monastery at Odantapuri, close by. A Tibetan visitor in the 1230s found Nalanda damaged, with a few monks still teaching.\n\n## And after\nThe ruins are a World Heritage Site. In 2010 the government decided to revive the name, and a new **Nalanda University** now stands at Rajgir nearby.\n",
    "linked_from": [
+    "gautama-buddha",
     "gupta-empire",
+    "guru-shishya",
     "harsha",
-    "pala-empire"
+    "pala-empire",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -30266,6 +31250,7 @@
    ],
    "body": "The **Godavari** rises at Trimbakeshwar, not far away, and runs through the old town. On its bank is **Panchavati**, where by tradition Rama, Sita and Lakshmana lived in exile.\n\nAt the **Kalaram temple** [[b-r-ambedkar]] led Dalits in asking to be let in. [[v-d-savarkar]]'s secret society began in the city.\n\nThe currency and stamp presses are here. Farmers grow onions, and table grapes for Europe and Asia, and wine has made it the \"wine capital of India\".\n\n## The Kumbh of 2027\nEvery twelve years the **Kumbh Mela** comes. The next great bathing day is expected in **August 2027**. The council proposed to cut about **1,825 trees** at **Tapovan** for a camp for holy men. There was an outcry, which [[anna-hazare]] joined, and the National Green Tribunal has stopped the cutting until **20 April 2027**. The council says that it will try to manage without.\n\nNashik had **14.9 lakh** people in 2011.\n\nCensus figures are from 2011, the last count published.\n",
    "linked_from": [
+    "kumbh-mela",
     "maharashtra",
     "maharashtra-economy",
     "maharashtra-farming"
@@ -30446,17 +31431,18 @@
    "path": "content/traditions/festivals/navaratri.md",
    "theme": "traditions",
    "folder": "festivals",
-   "title": "Navaratri and the steps of dolls",
+   "title": "Navaratri",
    "type": "festival",
-   "summary": "Nine nights of the goddess; in the south, a season of dolls, songs and visiting.",
+   "summary": "Nine nights of the goddess: what the pot, the lamp, the dolls and the dancing mean, and how each region keeps it.",
    "status": "secondary",
-   "updated": "2026-12-31",
-   "region": "South",
+   "updated": "2027-01-02",
+   "region": "",
    "states": [
     "tamil-nadu",
     "karnataka",
     "andhra-pradesh",
-    "telangana"
+    "telangana",
+    "gujarat"
    ],
    "tags": [
     "Tamil Nadu",
@@ -30468,7 +31454,10 @@
     "durga-puja",
     "mysuru-dasara",
     "durga",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "dussehra",
+    "why-we-celebrate",
+    "bathukamma"
    ],
    "start": null,
    "end": null,
@@ -30486,16 +31475,18 @@
      "url": "https://en.wikipedia.org/wiki/Navaratri"
     }
    ],
-   "body": "For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka, towers of flowers at [[bathukamma]] in Telangana.\n\n## Golu, or kolu\nIn Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.\n\nWomen and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas or lentils), betel leaves and a small gift.\n\n## Three goddesses, three days each\nDurga for strength, Lakshmi for well-being, Saraswati for learning. On the ninth day, books, instruments and tools are placed before the goddess and **not used**. In workshops, lorries and lathes are garlanded: *Ayudha Puja*. The tenth day, *Vijayadashami*, is a good day to begin learning something.\n",
+   "body": "*Nava ratri* means **nine nights**. They belong to the goddess, in nine forms. There are two great ones each year, near the two points when day and night are equal. The **autumn** one is the bigger.\n\n## What it stands for\nThe goddess fights the demon **Mahishasura** for nine nights and wins on the tenth. Another way to see it, common in the south, is as a climb:\n\n| Nights | Goddess | For |\n|---|---|---|\n| First three | **Durga** | Strength, to clear away what is bad |\n| Next three | **Lakshmi** | Well-being |\n| Last three | **Saraswati** | Learning |\n\n## What the acts mean\n| Act | What it stands for |\n|---|---|\n| **The pot of water**, with a coconut on top | The universe, with the goddess in it |\n| **Barley sown around it** | Life and growth |\n| **A lamp kept burning nine days** | Light that does not fail |\n| **Fasting** | Self-control |\n| **Feeding nine young girls** | The goddess is in them |\n| **Resting one's tools and books**, *Ayudha Puja* | Thanks to what one lives by. Workshops, lorries and lathes are garlanded |\n\n## One festival, many faces\n- **Gujarat:** after the evening prayer, whole towns dance the **garba** in circles around a lamp or an image.\n- **Bengal:** [[durga-puja]].\n- **Karnataka:** [[mysuru-dasara]].\n- **Telangana:** towers of flowers at [[bathukamma]].\n- **The north:** the *Ramlila*, ending at [[dussehra]].\n\n## Golu: the steps of dolls\nIn Tamil homes dolls are set on an **odd number of steps**: gods and saints, but also weddings, kitchens and village scenes. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.\n\nWomen and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas), betel leaves and a small gift.\n\nThe tenth day, *Vijayadashami*, is a good day to begin learning something.\n",
    "linked_from": [
     "andhra-festivals",
     "bathukamma",
     "durga-puja",
+    "dussehra",
     "kanaka-durga-temple",
     "kondapalli-toys",
     "mysuru-dasara",
     "tamil-nadu",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -31173,7 +32164,8 @@
     "mundu",
     "onam-sadya",
     "vallam-kali",
-    "vishnu"
+    "vishnu",
+    "why-we-celebrate"
    ]
   },
   {
@@ -31948,6 +32940,51 @@
     "kannada",
     "karnataka",
     "vemulawada-chalukyas"
+   ]
+  },
+  {
+   "id": "panchatantra",
+   "path": "content/philosophy/texts/panchatantra.md",
+   "theme": "philosophy",
+   "folder": "texts",
+   "title": "Panchatantra: lessons in animal stories",
+   "type": "text",
+   "summary": "Five books of talking animals, written to teach three idle princes how to live, and read round the world.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "stories",
+    "animals",
+    "life lessons"
+   ],
+   "related": [
+    "jataka-tales",
+    "proverbs-and-sayings",
+    "sanskrit"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Language": "[[sanskrit]]",
+    "Period": "Perhaps about 200 BCE; certainly before 550 CE",
+    "Author or tradition": "Said to be by Vishnu Sharma"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Panchatantra",
+     "url": "https://en.wikipedia.org/wiki/Panchatantra"
+    },
+    {
+     "title": "Wikipedia — Hitopadesha",
+     "url": "https://en.wikipedia.org/wiki/Hitopadesha"
+    }
+   ],
+   "body": "**The frame.** A king has three sons who will not learn. A wise old man, **Vishnu Sharma**, offers to teach them. He uses no lessons. He tells stories.\n\nWhat they teach is **niti**: wise conduct, good sense in a world with both friends and enemies in it.\n\n## The five books\n| Book | What it teaches |\n|---|---|\n| **1. Losing friends** | A jackal breaks up the friendship of a lion and a bull. Beware of those who carry tales |\n| **2. Winning friends** | A crow, a mouse, a turtle and a deer, all weak, save each other |\n| **3. Crows and owls** | In war, wit beats strength |\n| **4. Losing what you had** | The monkey and the crocodile. A friend who wants your heart is no friend |\n| **5. Acting in haste** | A mother finds blood on the pet mongoose's mouth and kills it. Then she finds her child safe, and a dead snake |\n\n## How far it travelled\nIt was put into Persian by about **550 CE**, into Arabic about **750** as *Kalila wa Dimna*, and from there into the languages of Europe. Its stories turn up in La Fontaine and Grimm. There are some **200 versions in more than 50 languages**.\n\n## The Hitopadesha\nIts younger cousin, 'good counsel', was written by **Narayana**, probably between 800 and 950. He says openly that he drew on the Panchatantra. Its advice on friendship: judge a friend by what they do, not by what they say.\n\nCompare the [[jataka-tales]], where the clever animal is the Buddha in an earlier life.\n",
+   "linked_from": [
+    "jataka-tales",
+    "proverbs-and-sayings"
    ]
   },
   {
@@ -33745,9 +34782,11 @@
     "attukal-pongala",
     "bail-pola",
     "jallikattu",
+    "makar-sankranti",
     "puthandu",
     "tamil-nadu",
-    "tamil-nadu-festivals"
+    "tamil-nadu-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -34025,6 +35064,96 @@
    ]
   },
   {
+   "id": "proverbs-and-sayings",
+   "path": "content/philosophy/knowledge/proverbs-and-sayings.md",
+   "theme": "philosophy",
+   "folder": "knowledge",
+   "title": "Proverbs and sayings, and where they come from",
+   "type": "knowledge-tradition",
+   "summary": "Lines Indians quote every day, what they teach, and the book or poet behind each one.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "proverbs",
+    "life lessons",
+    "wisdom"
+   ],
+   "related": [
+    "panchatantra",
+    "upanishads",
+    "thirukkural",
+    "kabir",
+    "rahim"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Key figures": "The Upanishads, the epics, [[kabir]], [[rahim]], [[vemana]], Thiruvalluvar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Satyameva Jayate",
+     "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate"
+    },
+    {
+     "title": "Wikipedia — Vasudhaiva Kutumbakam",
+     "url": "https://en.wikipedia.org/wiki/Vasudhaiva_Kutumbakam"
+    },
+    {
+     "title": "Wikipedia — Atithi Devo Bhava",
+     "url": "https://en.wikipedia.org/wiki/Atithi_Devo_Bhava"
+    },
+    {
+     "title": "Wikipedia — Ahimsa",
+     "url": "https://en.wikipedia.org/wiki/Ahimsa"
+    },
+    {
+     "title": "Wikipedia — Nishkama Karma",
+     "url": "https://en.wikipedia.org/wiki/Nishkama_Karma"
+    },
+    {
+     "title": "Wikipedia — Janani Janmabhumishcha",
+     "url": "https://en.wikipedia.org/wiki/Janani_Janmabhumishcha_Swargadapi_Gariyasi"
+    },
+    {
+     "title": "Wikipedia — Subhashita",
+     "url": "https://en.wikipedia.org/wiki/Subhashita"
+    },
+    {
+     "title": "Wikipedia — Golden Rule",
+     "url": "https://en.wikipedia.org/wiki/Golden_Rule"
+    },
+    {
+     "title": "Wikipedia — Abdul Rahim Khan-i-Khanan",
+     "url": "https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan"
+    },
+    {
+     "title": "Wikipedia — Makar Sankranti",
+     "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+    },
+    {
+     "title": "The Patriot — Resurrecting the doha",
+     "url": "https://thepatriot.in/culture/doha-movement-resurrecting-a-lost-art-25928/amp"
+    },
+    {
+     "title": "Scroll — Metaphors in Rahim's couplets",
+     "url": "https://scroll.in/article/1084502/rahim-says-those-charred-by-love-blaze-again-and-again-the-metaphors-in-rahims-couplets"
+    }
+   ],
+   "body": "## From the ancient books\n| Saying | Meaning | Where it comes from |\n|---|---|---|\n| **Satyameva jayate** | Truth alone triumphs | The Mundaka [[upanishads|Upanishad]]. Madan Mohan Malaviya made it widely known in 1918. It became the national motto on 26 January 1950 |\n| **Vasudhaiva kutumbakam** | The world is one family | The Maha Upanishad. The full verse: *'this is mine, that is his' is how small minds count; to the large-hearted, the whole earth is family* |\n| **Atithi devo bhava** | Treat the guest as God | The Taittiriya Upanishad, in a teacher's parting advice to pupils |\n| **Ahimsa paramo dharmah** | To do no harm is the highest duty | The [[mahabharata]], more than once. It is also written on the walls of Jain temples |\n| **Karmanye vadhikaraste** | You have a right to the work, never to its fruits | The [[bhagavad-gita]], chapter 2, verse 47 |\n| **Janani janmabhumishcha svargadapi gariyasi** | Mother and motherland are greater than heaven | Said by Rama in some copies of the [[ramayana]]. It is not in the scholars' edition |\n\n## On doing good\n| Saying | Where it comes from |\n|---|---|\n| *Trees bear fruit for others, rivers flow for others, cows give milk for others; this body too is for the good of others* | An old Sanskrit **subhashita** |\n| *Water cleans the clothes, truth the mind, doing no harm the soul, knowledge the intellect* | Another subhashita |\n| *Why does one hurt others, knowing what it is to be hurt?* | The [[thirukkural]], chapter 32 |\n| *Treat others as you treat yourself* | The [[mahabharata]], book 12 |\n\nA **subhashita** is a 'thing well said': one Sanskrit verse, complete in itself, made to be learnt by heart. There are tens of thousands. Nobody knows who wrote most of them.\n\n## On living with others\n| Saying | Meaning | Who said it |\n|---|---|---|\n| **Rahiman dhaga prem ka...** | Do not snap the thread of love. It will not join again, and if it does, there is a knot | [[rahim]] |\n| **Tilgul ghya, god god bola** | Take this sesame and jaggery, and speak sweetly | Said in Maharashtra at [[makar-sankranti]] |\n\n## A story behind a saying\nRahim always looked **down** when he gave to the poor. [[tulsidas]] wrote to ask him why: the higher his hand, the lower his eyes. Rahim is said to have replied that the giver is someone else, who gives day and night, and people wrongly think it is he. So he lowers his eyes.\n\n## Where sayings live\nThey came down in verse because verse is easy to remember: [[kabir]] and Rahim in Hindi couplets called **dohas**, [[vemana]] in Telugu, [[thirukkural]] in Tamil, [[vachana-sahitya|the vachanas]] in Kannada, and [[tukaram]] in Marathi. Others came as the last line of an animal story: see [[panchatantra]].\n\n*A caution.* Many lines passed round today as 'Chanakya said' or 'Kabir said' have no known source. Here we list only those we could trace.\n",
+   "linked_from": [
+    "kabir",
+    "mahabharata",
+    "panchatantra",
+    "rahim",
+    "thinkers-and-poets",
+    "tulsidas",
+    "upanishads"
+   ]
+  },
+  {
    "id": "puducherry",
    "path": "content/land-and-people/union-territories/puducherry.md",
    "theme": "land-and-people",
@@ -34069,6 +35198,82 @@
     "roman-trade",
     "subramania-bharati",
     "tamil"
+   ]
+  },
+  {
+   "id": "puja",
+   "path": "content/traditions/practices/puja.md",
+   "theme": "traditions",
+   "folder": "practices",
+   "title": "Puja: what each act of worship means",
+   "type": "practice",
+   "summary": "Why the lamp, the flowers, the bell, the food and the drawing at the door.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "worship",
+    "ritual",
+    "meaning"
+   ],
+   "related": [
+    "hinduism",
+    "samskaras",
+    "why-we-celebrate"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of India",
+    "Purpose": "To welcome the divine as a guest"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Puja",
+     "url": "https://en.wikipedia.org/wiki/Puja_(Hinduism)"
+    },
+    {
+     "title": "Wikipedia — Arti",
+     "url": "https://en.wikipedia.org/wiki/Arti_(Hinduism)"
+    },
+    {
+     "title": "Wikipedia — Prasada",
+     "url": "https://en.wikipedia.org/wiki/Pras%C4%81da"
+    },
+    {
+     "title": "Wikipedia — Tilaka",
+     "url": "https://en.wikipedia.org/wiki/Tilaka"
+    },
+    {
+     "title": "Wikipedia — Namaste",
+     "url": "https://en.wikipedia.org/wiki/Namaste"
+    },
+    {
+     "title": "Wikipedia — Rangoli",
+     "url": "https://en.wikipedia.org/wiki/Rangoli"
+    },
+    {
+     "title": "Wikipedia — Om",
+     "url": "https://en.wikipedia.org/wiki/Om"
+    },
+    {
+     "title": "Wikipedia — Vrata",
+     "url": "https://en.wikipedia.org/wiki/Vrata"
+    },
+    {
+     "title": "Wikipedia — Tirtha",
+     "url": "https://en.wikipedia.org/wiki/Tirtha_(Hinduism)"
+    },
+    {
+     "title": "Wikipedia — Ganesh Chaturthi",
+     "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    }
+   ],
+   "body": "One idea explains most of it. **God is a guest.** Puja grew from the way an honoured visitor was received at home: welcomed, seated, washed, fed and thanked.\n\nThe short form has **five** offerings: fragrant paste, flowers, incense, a flame and food. The long form has **sixteen**.\n\n| Act | What it stands for |\n|---|---|\n| **Inviting the deity** | In a festival image, a rite called *prana pratishtha* asks the god to be present |\n| **Washing the feet** | What one did for a tired guest |\n| **Flowers and incense** | Giving what is fresh and pleasant |\n| **Arti**, the circling flame | To see and honour the deity by its light. People then pass their palms over the flame and take its blessing |\n| **Darshan** | Seeing, and being seen. The meeting of eyes is itself the blessing |\n| **Prasad** | Food is offered, then given back as a gift. Everyone receives it |\n| **Om** | The sound held to contain all others. It opens prayers among Hindus, Jains and Buddhists |\n\n## Signs of every day\n| Sign | What it means |\n|---|---|\n| **Namaste** | Literally 'a bow to you' |\n| **Tilak** | A mark on the forehead, of sandal, ash or red powder. Its shape can show one's tradition |\n| **Rangoli, kolam, muggu** | Drawn at the door to welcome Lakshmi and good fortune. In the south it may be drawn fresh each morning |\n\n## Three larger acts\n- **Vrata**, a vow. Most fasts are one. The word means resolve, and the point is to master oneself. *Ekadashi*, the eleventh day of each half-month, is the best known.\n- **Tirtha**, a pilgrimage. The word means a **ford**, a place to cross. There are three kinds: the holy person, the holy place, and the holy mind, made of truth, patience and kind speech.\n- **Dana**, giving, often of food.\n\nHomes differ widely. Many traditions, such as [[basavanna|Basavanna's]] and [[kabir|Kabir's]], have taught that the heart matters and the ritual does not.\n",
+   "linked_from": [
+    "samskaras",
+    "why-we-celebrate"
    ]
   },
   {
@@ -34163,9 +35368,11 @@
     "aap",
     "birth-of-the-khalsa",
     "green-revolution",
+    "guru-nanak",
     "huna-invasions",
     "indo-greeks",
     "jallianwala-bagh",
+    "lohri",
     "makar-sankranti",
     "mongol-invasions",
     "partition-of-india",
@@ -34368,10 +35575,12 @@
    ],
    "body": "The sun begins a new round, and so does the Tamil year. The house is cleaned and a **kani** tray is set out with fruit, flowers, betel leaves, gold or coins and a mirror, so that the first sight of the year is a good one. Then come new clothes, the temple, elders' blessings and a vegetarian feast.\n\nOne dish often made is **mango pachadi**: sour mango, sweet jaggery, bitter neem flowers and hot chilli together. A year will hold all of them. [[ugadi]] says the same thing with its own mixture.\n\nThe same day is Vishu in Kerala and New Year in several other parts of India and South-East Asia.\n\n## Which new year?\nSome Tamil scholars and the [[dmk]] have held that the older Tamil year began with **Thai**, at [[pongal]]. A DMK government moved the official new year there by law in 2008; the next government moved it back in 2011. Families mostly went on keeping April.\n",
    "linked_from": [
+    "hindu-calendar",
     "pongal",
     "tamil-nadu",
     "tamil-nadu-festivals",
-    "vishu"
+    "vishu",
+    "why-we-celebrate"
    ]
   },
   {
@@ -34551,8 +35760,10 @@
    "linked_from": [
     "bengal-renaissance",
     "jallianwala-bagh",
+    "kabir",
     "partition-of-bengal-1905",
-    "shivaram-karanth"
+    "shivaram-karanth",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -34598,6 +35809,51 @@
     "karnataka-food",
     "millets",
     "rayalaseema-food"
+   ]
+  },
+  {
+   "id": "rahim",
+   "path": "content/people/rahim.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Rahim (Abdul Rahim Khan-i-Khanan)",
+   "type": "person",
+   "summary": "Akbar's general who wrote some of the best-loved couplets in Hindi.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "delhi"
+   ],
+   "tags": [
+    "poet"
+   ],
+   "related": [
+    "proverbs-and-sayings",
+    "tulsidas",
+    "mughal-empire"
+   ],
+   "start": 1556,
+   "end": 1627,
+   "facts": {
+    "Lived": "1556–1627",
+    "Field": "Poet and commander"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Abdul Rahim Khan-i-Khanan",
+     "url": "https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan"
+    },
+    {
+     "title": "Scroll — Metaphors in Rahim's couplets",
+     "url": "https://scroll.in/article/1084502/rahim-says-those-charred-by-love-blaze-again-and-again-the-metaphors-in-rahims-couplets"
+    }
+   ],
+   "body": "Rahim was the son of **Bairam Khan**, who had guarded the young Akbar. He became one of the **nine jewels** of Akbar's court.\n\nHe is remembered for his **dohas**, couplets about friendship, pride, giving and patience. They use things everyone knows, such as thread, water and trees.\n\nHis best known says that love is a **thread**: do not snap it, for when it is tied again there is always a knot.\n\nHe gave to the poor with his eyes lowered, out of humility. The verses he and [[tulsidas]] exchanged about it are told in [[proverbs-and-sayings]].\n\nA Muslim nobleman writing in the people's Hindi, he shows how mixed the culture of that court was. See [[mughal-empire]].\n",
+   "linked_from": [
+    "proverbs-and-sayings",
+    "thinkers-and-poets",
+    "tulsidas"
    ]
   },
   {
@@ -34966,8 +36222,96 @@
     "battle-of-haldighati",
     "battles-of-tarain",
     "general-election-2024",
+    "mirabai",
     "pokhran-nuclear-tests",
     "pratihara-dynasty"
+   ]
+  },
+  {
+   "id": "raksha-bandhan",
+   "path": "content/traditions/festivals/raksha-bandhan.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Raksha Bandhan",
+   "type": "festival",
+   "summary": "The day sisters tie a thread on a brother's wrist, as a sign of care and protection.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "family",
+    "thread"
+   ],
+   "related": [
+    "why-we-celebrate",
+    "mirabai"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Full moon of Shravana, August",
+    "Where": "Mainly north, west and central India; now much wider",
+    "What it marks": "The bond of brother and sister"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Raksha Bandhan",
+     "url": "https://en.wikipedia.org/wiki/Raksha_Bandhan"
+    },
+    {
+     "title": "Wikipedia — Mirabai",
+     "url": "https://en.wikipedia.org/wiki/Mirabai"
+    }
+   ],
+   "body": "The name means the **tie of protection**. A sister ties a thread, the *rakhi*, on her brother's wrist. He gives a gift, and takes a share in caring for her.\n\n## Two older customs in one\n1. In Hindu texts the day belonged to **priests**. A family priest tied a protecting thread on the wrists of those he served, and was given money. Some places still do this.\n2. The **brother and sister** day came from village life. It had local names such as *saluno*. Sisters put young barley shoots behind their brothers' ears.\n\nUntil the middle of the 1900s, the name *Raksha Bandhan* was used more for the first.\n\n## Why it mattered so much\nIn much of north India a bride married out of her own village, and her parents by custom did not visit her new home. Her brother was her link with the family, and the one to turn to in trouble. Each year on this day many married women went home, or a brother came to fetch them.\n\n## How it has changed\n- Hindi films spread it far beyond the north.\n- Families now live far apart, so light rakhis are made to go by post.\n- People tie it on friends, neighbours and officials. In this way it has sometimes crossed lines of caste, class and religion.\n\nA legend of [[mirabai]] is given as the source of tying a rakhi to Krishna himself.\n",
+   "linked_from": [
+    "why-we-celebrate"
+   ]
+  },
+  {
+   "id": "rama-navami",
+   "path": "content/traditions/festivals/rama-navami.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Rama Navami",
+   "type": "festival",
+   "summary": "The birthday of Rama, kept with readings of the Ramayana, fasting and chariot processions.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Rama",
+    "birth"
+   ],
+   "related": [
+    "ramayana",
+    "vishnu",
+    "tulsidas",
+    "dussehra"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "Ninth day of the bright half of Chaitra, March or April",
+    "Where": "All of India, above all Ayodhya",
+    "What it marks": "The birth of Rama"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Rama Navami",
+     "url": "https://en.wikipedia.org/wiki/Rama_Navami"
+    },
+    {
+     "title": "Wikipedia — Ramayana",
+     "url": "https://en.wikipedia.org/wiki/Ramayana"
+    }
+   ],
+   "body": "Rama was born to King Dasharatha and Queen Kausalya at **Ayodhya**. He is loved as the ideal king and the ideal human being: one who keeps his word, whatever it costs. The day is for remembering *dharma*, right conduct. It closes the spring Navaratri.\n\n## What people do\n| Act | What it stands for |\n|---|---|\n| **Reading the [[ramayana]]** | Keeping the example before one's eyes |\n| **Fasting and giving** | Self-control and care for others |\n| **A dip in the Sarayu**, at Ayodhya | Beginning clean |\n| **Chariot processions** | Rama, Sita, Lakshmana and Hanuman go among the people |\n| **The wedding of Rama and Sita** | Kept in the south, grandly at Bhadrachalam: see [[bhadrachalam]] |\n| **Panaka**, a jaggery drink | Given free in the streets of Karnataka |\n\n## Something new\nAt the Ram temple in Ayodhya, consecrated in January 2024, there is a new custom. At noon a ray of **sunlight** is brought to rest on the forehead of the child Rama. It is called the *Surya Tilak*, and people across the world watch it live.\n",
+   "linked_from": [
+    "ramayana",
+    "why-we-celebrate"
    ]
   },
   {
@@ -35082,6 +36426,57 @@
     "telangana-architecture",
     "warangal",
     "warangal-fort"
+   ]
+  },
+  {
+   "id": "ramayana",
+   "path": "content/philosophy/texts/ramayana.md",
+   "theme": "philosophy",
+   "folder": "texts",
+   "title": "Ramayana",
+   "type": "text",
+   "summary": "The story of Rama, Sita and Hanuman: a poem about keeping one's word.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "epic",
+    "Rama"
+   ],
+   "related": [
+    "mahabharata",
+    "rama-navami",
+    "dussehra",
+    "diwali",
+    "tulsidas",
+    "vishnu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Language": "[[sanskrit]], then almost every Indian language",
+    "Period": "Core perhaps from the middle of the first millennium BCE",
+    "Author or tradition": "Valmiki"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ramayana",
+     "url": "https://en.wikipedia.org/wiki/Ramayana"
+    },
+    {
+     "title": "Wikipedia — Tulsidas",
+     "url": "https://en.wikipedia.org/wiki/Tulsidas"
+    }
+   ],
+   "body": "About **24,000 verses in seven books**. Tradition names **Valmiki** as its poet.\n\n## The story\nRama is about to be crowned at Ayodhya. His stepmother holds the king to an old promise, and Rama is sent to the forest for **fourteen years**. He goes without anger. His wife **Sita** and brother **Lakshmana** go with him.\n\n**Ravana**, king of Lanka, carries Sita off. Rama finds friends among the forest people, above all **Hanuman**, who crosses the sea to find her. There is a war. Ravana falls. They come home, and that homecoming is remembered at [[diwali]].\n\n## What people take from it\nEach person shows a way of being:\n\n| Who | What they stand for |\n|---|---|\n| **Rama** | Keeping one's word, and putting duty first |\n| **Sita** | Courage and faithfulness |\n| **Lakshmana and Bharata** | Brotherhood |\n| **Hanuman** | Strength that serves |\n| **Ravana** | Great learning undone by pride |\n\n*Ramarajya*, 'the rule of Rama', still means a just state where all are cared for.\n\n## Not one Ramayana\n| Version | Who and when |\n|---|---|\n| Tamil | Kamban's *Ramavataram* |\n| Telugu | *Ranganatha Ramayanam*, 1200s; **Molla**, a woman poet, 1400s |\n| Awadhi | [[tulsidas]], *Ramcharitmanas*, 1500s |\n| Buddhist and Jain | Each with its own ending |\n| Thailand, Cambodia, Indonesia | In dance, drama and puppets |\n\nScholars think the last book, and parts of the first, were added later. It is in that last book that Sita is sent away, an episode many readers and poets have struggled with.\n",
+   "linked_from": [
+    "diwali",
+    "dussehra",
+    "mahabharata",
+    "proverbs-and-sayings",
+    "rama-navami",
+    "tulsidas"
    ]
   },
   {
@@ -35239,6 +36634,7 @@
     "accamma-cherian",
     "indian-national-army",
     "revolt-of-1857",
+    "thinkers-and-poets",
     "velu-nachiyar"
    ]
   },
@@ -36710,6 +38106,52 @@
    ]
   },
   {
+   "id": "samskaras",
+   "path": "content/traditions/practices/samskaras.md",
+   "theme": "traditions",
+   "folder": "practices",
+   "title": "Samskaras: the rites of a life",
+   "type": "practice",
+   "summary": "The ceremonies that mark each step from before birth to the last fire, and what they mean.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "life",
+    "wedding",
+    "ritual",
+    "meaning"
+   ],
+   "related": [
+    "puja",
+    "nakshatras-and-stars",
+    "guru-shishya",
+    "hinduism"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Region": "All of India",
+    "Purpose": "To mark each passage of life and prepare for the next"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Samskara",
+     "url": "https://en.wikipedia.org/wiki/Samskara_(rite_of_passage)"
+    },
+    {
+     "title": "Wikipedia — Hindu wedding",
+     "url": "https://en.wikipedia.org/wiki/Hindu_wedding"
+    }
+   ],
+   "body": "*Samskara* means making ready, or making complete. Old books list as many as **40**. The usual number is **16**. Few families keep them all.\n\n| Rite | When | What it stands for |\n|---|---|---|\n| **Simantonnayana** | Late in pregnancy | The hair of the mother is parted. Today it is much like a baby shower |\n| **Jatakarma** | Birth | The father touches honey and ghee to the baby's lips, and welcomes its mind |\n| **Namakarana** | Naming | The child gets a name, often by its birth star: see [[nakshatras-and-stars]] |\n| **Annaprashana** | First solid food | The first taste of rice |\n| **Mundan** | First haircut | A clean start |\n| **Karnavedha** | Ear-piercing | Mostly ornament |\n| **Vidyarambha** | First letters | Learning begins |\n| **Upanayana** | The thread | The pupil is brought to a teacher: see [[guru-shishya]] |\n| **Vivaha** | Marriage | See below |\n| **Antyeshti** | Death | The *last offering* |\n\nAlong with these outward acts the old lists name inner ones, such as **compassion for all living beings**.\n\n## The wedding\nCustoms differ in every community, but three acts are at the centre of many Hindu weddings.\n\n1. **Kanyadana.** The father gives his daughter's hand.\n2. **Panigrahana.** The groom takes her hand before the fire, and promises to care for her.\n3. **Saptapadi, the seven steps.** Together they take seven steps, or go round the fire seven times. With each goes a pair of promises, one from each to the other. The fire is the witness. With the seventh step they are husband and wife.\n\nThen, in many homes, they look for two stars: **Dhruva**, for steadiness, and **Arundhati**, for devotion.\n\nSome communities, such as the Nairs of Kerala and the Bunts of Tulu Nadu, do not take the seven steps, and have their own ways.\n\n## How it has changed\nOnce the thread and study with a teacher belonged mainly to boys of certain castes. Most of these rites are now chosen by each family, shortened, or joined together, and the wedding has taken over as the great event.\n",
+   "linked_from": [
+    "nakshatras-and-stars",
+    "puja"
+   ]
+  },
+  {
    "id": "mysore-sandal-soap",
    "path": "content/economy-development/industries/karnataka/mysore-sandal-soap.md",
    "theme": "economy-development",
@@ -37075,6 +38517,8 @@
    "body": "Sanskrit is an **Indo-Aryan** language. Its oldest form, Vedic Sanskrit, is the language of the Rigveda. Classical Sanskrit was standardised by the grammarian **Panini** (about the 4th century BCE) in the *Ashtadhyayi*, one of the most precise grammars ever written.\n\nThe Ramayana and Mahabharata (including the [[bhagavad-gita]]), Kalidasa's plays, the [[arthashastra]], and works of mathematics, astronomy and [[ayurveda]] were written in Sanskrit. It has no single script and is most often written today in Devanagari.\n\nDeclared a **classical language** in 2005; second official language of [[uttarakhand]] and [[himachal-pradesh]].\n",
    "linked_from": [
     "eighth-schedule-languages",
+    "kalidasa",
+    "panchatantra",
     "vedic-period"
    ]
   },
@@ -37454,7 +38898,8 @@
     "maharashtra",
     "pune",
     "satyashodhak-samaj",
-    "tarabai-shinde"
+    "tarabai-shinde",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -37932,6 +39377,7 @@
     "kadalekai-parishe",
     "karthigai-deepam",
     "lepakshi",
+    "maha-shivaratri",
     "meenakshi-temple",
     "pancharama",
     "rajaraja-chola",
@@ -38399,6 +39845,7 @@
     "bidar",
     "birth-of-the-khalsa",
     "diwali",
+    "guru-nanak",
     "guru-nanak-gurpurab",
     "karnataka-sacred-places",
     "punjab",
@@ -39202,6 +40649,7 @@
     "kerala-communities",
     "kerala-renaissance",
     "kumaran-asan",
+    "thinkers-and-poets",
     "vaikom-satyagraha"
    ]
   },
@@ -39756,7 +41204,8 @@
    "linked_from": [
     "freedom-struggle",
     "indian-national-army",
-    "k-m-cariappa"
+    "k-m-cariappa",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -39803,6 +41252,7 @@
     "tamil",
     "tamil-nadu",
     "tamil-nadu-freedom-struggle",
+    "thinkers-and-poets",
     "tirunelveli",
     "v-o-chidambaram-pillai"
    ]
@@ -40149,7 +41599,8 @@
    "linked_from": [
     "bengal-renaissance",
     "kanyakumari",
-    "vedanta"
+    "vedanta",
+    "yoga"
    ]
   },
   {
@@ -45641,6 +47092,76 @@
    ]
   },
   {
+   "id": "hindu-calendar",
+   "path": "content/philosophy/knowledge/hindu-calendar.md",
+   "theme": "philosophy",
+   "folder": "knowledge",
+   "title": "The Hindu calendar and the panchanga",
+   "type": "knowledge-tradition",
+   "summary": "How India keeps time by the moon and the sun together, and why festival dates move.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "calendar",
+    "moon",
+    "time"
+   ],
+   "related": [
+    "nakshatras-and-stars",
+    "why-we-celebrate",
+    "aryabhata",
+    "indian-mathematics"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Key figures": "[[aryabhata]], Varahamihira, Brahmagupta; Meghnad Saha in modern times"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hindu calendar",
+     "url": "https://en.wikipedia.org/wiki/Hindu_calendar"
+    },
+    {
+     "title": "Wikipedia — Panchangam",
+     "url": "https://en.wikipedia.org/wiki/Panchangam"
+    },
+    {
+     "title": "Wikipedia — Adhika-masa",
+     "url": "https://en.wikipedia.org/wiki/Adhika-masa"
+    },
+    {
+     "title": "Wikipedia — Muhurta",
+     "url": "https://en.wikipedia.org/wiki/Muhurta"
+    },
+    {
+     "title": "Wikipedia — Ritu",
+     "url": "https://en.wikipedia.org/wiki/Ritu_(season)"
+    },
+    {
+     "title": "Wikipedia — Indian national calendar",
+     "url": "https://en.wikipedia.org/wiki/Indian_national_calendar"
+    },
+    {
+     "title": "Wikipedia — Vikram Samvat",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Samvat"
+    }
+   ],
+   "body": "The problem is simple. Twelve moons make about **354 days**. The sun's year is about **365**. Follow only the moon, and festivals drift out of their seasons. Follow only the sun, and the full moon means nothing.\n\nIndia's answer was to follow **both**, and to add a whole extra month when they drift too far apart.\n\n## The month\nEach lunar month has two halves:\n- **Shukla paksha**, the bright half, as the moon grows\n- **Krishna paksha**, the dark half, as it shrinks\n\nEach half has about fifteen lunar days, or **tithis**. So *Ganesha's Fourth* or *Rama's Ninth* is a tithi. The month takes its name from the star group near which the full moon stands: see [[nakshatras-and-stars]].\n\nIn the south and west the month usually ends at the **new moon**. In the north it usually ends at the **full moon**. So for half of each month two families may name the month differently, while keeping the festival on the very same night.\n\n## The extra month\nEvery 32 or 33 months, one month is repeated. It is called **Adhika Masa**, the added month, or *Purushottama Masa*, the month of Vishnu. Weddings and big festivals wait until it is over. Many people give it to prayer instead.\n\n## The five limbs\nThe almanac is the **panchanga**, meaning 'five limbs'. For every day it gives:\n\n| Limb | What it tells you |\n|---|---|\n| **Vara** | The weekday |\n| **Tithi** | The lunar day |\n| **Nakshatra** | The star group the moon is in |\n| **Yoga** | A measure from the sun and moon added together |\n| **Karana** | Half a tithi |\n\nFamilies and priests use it to choose a **muhurta**, a good time to marry, move house or begin a work. In older texts a muhurta is simply a thirtieth of a day: **48 minutes**. On [[ugadi]] the new year's panchanga is read aloud.\n\n## Six seasons, not four\n*Vasanta* (spring), *Grishma* (summer), *Varsha* (rains), *Sharad* (autumn), *Hemanta* (early winter) and *Shishira* (late winter).\n\n## Which year is it?\n| Count | Starts from | Where |\n|---|---|---|\n| **Vikram Samvat** | 57 BCE | North, west and centre; also the official count in Nepal |\n| **Shaka** | 78 CE | The Deccan and the south |\n| **Solar calendars** | Their own new year in April, or August in Kerala | Tamil Nadu, Kerala, Bengal, Assam, Odisha |\n\nThat is why India has several new years: [[ugadi]] and [[gudi-padwa]] by the moon, [[puthandu]], [[vishu]] and [[bihu]] by the sun, and for many traders [[diwali]].\n\n## The calendar of the Republic\nIn **1957** the government adopted one national calendar, on the advice of the Calendar Reform Committee. It uses the Shaka count and starts on **22 March**, or 21 March in a leap year. It is printed on the Gazette of India and read out on All India Radio. Festivals still follow the older almanacs.\n",
+   "linked_from": [
+    "bihu",
+    "chhath",
+    "eid-al-fitr",
+    "kumbh-mela",
+    "makar-sankranti",
+    "nakshatras-and-stars",
+    "ugadi",
+    "why-we-celebrate"
+   ]
+  },
+  {
    "id": "andhra-history",
    "path": "content/history/dynasties-and-empires/andhra-pradesh/andhra-history.md",
    "theme": "history",
@@ -48807,6 +50328,79 @@
    ]
   },
   {
+   "id": "nakshatras-and-stars",
+   "path": "content/philosophy/knowledge/nakshatras-and-stars.md",
+   "theme": "philosophy",
+   "folder": "knowledge",
+   "title": "The stars: nakshatras, planets and the Indian sky",
+   "type": "knowledge-tradition",
+   "summary": "The moon's 27 houses, the nine grahas, the stars with stories, and how people still follow them.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "stars",
+    "astronomy",
+    "jyotisha"
+   ],
+   "related": [
+    "hindu-calendar",
+    "aryabhata",
+    "kumbh-mela",
+    "samskaras"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Key figures": "[[aryabhata]], Varahamihira, Jai Singh II of Jaipur"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nakshatra",
+     "url": "https://en.wikipedia.org/wiki/Nakshatra"
+    },
+    {
+     "title": "Wikipedia — Navagraha",
+     "url": "https://en.wikipedia.org/wiki/Navagraha"
+    },
+    {
+     "title": "Wikipedia — Hindu astrology",
+     "url": "https://en.wikipedia.org/wiki/Hindu_astrology"
+    },
+    {
+     "title": "Wikipedia — Saptarishi",
+     "url": "https://en.wikipedia.org/wiki/Saptarishi"
+    },
+    {
+     "title": "Wikipedia — Dhruva",
+     "url": "https://en.wikipedia.org/wiki/Dhruva"
+    },
+    {
+     "title": "Wikipedia — Rahu",
+     "url": "https://en.wikipedia.org/wiki/Rahu"
+    },
+    {
+     "title": "Wikipedia — Hindu wedding",
+     "url": "https://en.wikipedia.org/wiki/Hindu_wedding"
+    },
+    {
+     "title": "Wikipedia — Aryabhata",
+     "url": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+     "title": "Wikipedia — Jantar Mantar, Jaipur",
+     "url": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+    }
+   ],
+   "body": "## The moon's 27 houses\nNight after night the moon stands near a different group of stars, and comes back to the first in about 27 days. So the sky was divided into **27 nakshatras**, or 28 in some old lists. Vedic priests used them to know the exact nights of the new and full moon.\n\n**The story.** The 27 are sisters, all married to the Moon. He loved only **Rohini** and ignored the rest. Their father cursed him to waste away. That is why the moon shrinks and grows again.\n\nThe oldest lists start with **Krittika**, the Pleiades. Later ones start with **Ashvini**.\n\nTwenty-seven houses with four quarters each make **108**, the number of beads on a prayer string.\n\n## Stars with stories\n| Star | Who it is |\n|---|---|\n| **The Seven Sages** (*Saptarshi*) | The Plough, or Big Dipper |\n| **Arundhati** | The faint star beside Vasishtha in the Plough. She is his wife |\n| **Dhruva** | The pole star: a boy pushed from his father's lap, who prayed so steadily that he was given the one place that never moves |\n\nAt many weddings the couple is led out to look at **Dhruva**, to be steady, and at **Arundhati**, to be faithful. Arundhati and Vasishtha are really a pair of stars, standing close. See [[samskaras]].\n\n## The nine grahas\nThe Sun, the Moon, Mars, Mercury, Jupiter, Venus and Saturn, with **Rahu** and **Ketu**. The seven gave their names to the days of the week in most Indian languages. The seven-day week itself came from Babylonia through the Greek world, and was in use in India after the 200s CE.\n\n**Rahu and Ketu** are not planets. They are the two points where the moon's path crosses the sun's, which is where eclipses happen. The story says the same thing in its own way: a demon stole a sip of nectar, the Sun and Moon told on him, and his head was cut off. The head, Rahu, chases them still, and now and then swallows one.\n\nIn the 5th century [[aryabhata]] explained eclipses by shadows, and said the earth turns on its axis.\n\nMost Hindu temples have a place for the nine. Near Kumbakonam in Tamil Nadu there is a whole round of nine temples.\n\n## How people follow them\n| When | What is looked up |\n|---|---|\n| **A birth** | The moon's nakshatra. Each quarter has its own sounds, and the name often begins with one |\n| **A marriage** | The two birth charts are compared |\n| **A new home or business** | A good time is chosen from the [[hindu-calendar|panchanga]] |\n| **A great festival** | The [[kumbh-mela]] waits for Jupiter |\n\n## Two things under one name\n*Jyotisha* once covered all of it: **timekeeping, astronomy and astrology**.\n\n- The **astronomy** is real measurement. Its texts fixed the calendar, and in the 1700s Jai Singh II built giant stone instruments at Jaipur, the **Jantar Mantar**, with the largest stone sundial in the world.\n- The **astrology**, reading a life from the stars, is a matter of belief. Tests have found no evidence that it works, and scientists do not accept it. For many families it remains a custom, a comfort, or a way of thinking carefully before a big step.\n",
+   "linked_from": [
+    "hindu-calendar",
+    "kumbh-mela",
+    "samskaras"
+   ]
+  },
+  {
    "id": "devaragattu-banni",
    "path": "content/traditions/festivals/andhra-pradesh/devaragattu-banni.md",
    "theme": "traditions",
@@ -49212,6 +50806,58 @@
    ]
   },
   {
+   "id": "upanishads",
+   "path": "content/philosophy/texts/upanishads.md",
+   "theme": "philosophy",
+   "folder": "texts",
+   "title": "The Upanishads",
+   "type": "text",
+   "summary": "Conversations at the end of the Vedas that ask who we really are.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "Vedas",
+    "self",
+    "philosophy"
+   ],
+   "related": [
+    "vedanta",
+    "adi-shankaracharya",
+    "meditation",
+    "bhagavad-gita"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Language": "[[sanskrit]]",
+    "Period": "The oldest from before the Buddha; others much later",
+    "Author or tradition": "Many teachers, among them Yajnavalkya and Uddalaka"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Upanishads",
+     "url": "https://en.wikipedia.org/wiki/Upanishads"
+    },
+    {
+     "title": "Wikipedia — Om",
+     "url": "https://en.wikipedia.org/wiki/Om"
+    },
+    {
+     "title": "Wikipedia — Gargi Vachaknavi",
+     "url": "https://en.wikipedia.org/wiki/Gargi_Vachaknavi"
+    }
+   ],
+   "body": "The earlier Vedas are mostly hymns and rituals. The Upanishads turn from the fire outside to the one inside, and ask questions. What is the self? What is left when we die? What is everything made of?\n\nThey were learnt by heart and passed down by voice. There are **108** in the usual list. The first dozen or so are the oldest and most important.\n\n## The central thought\nTwo words: **Atman**, the self within, and **Brahman**, the reality behind everything. The Upanishads search for the link between them. Some say they are one and the same. Others do not. All of [[vedanta]] grows out of that question.\n\n## Three conversations\n- **The boy and Death.** In the *Katha*, young **Nachiketa** is sent to Yama, the god of death. He is offered wealth and long life, and turns them down. He wants to know what happens after death. Death teaches him to tell the **good** from the merely **pleasant**.\n- **Gargi and the sage.** At King Janaka's court a woman, **Gargi**, stands up in front of the scholars and questions Yajnavalkya harder than anyone.\n- **The sound.** The *Mandukya* unfolds **Om** as waking, dreaming, deep sleep, and the silence beyond all three.\n\n## Their long reach\nThe national motto comes from the *Mundaka*, and *the world is one family* from the *Maha*: see [[proverbs-and-sayings]]. The German philosopher **Schopenhauer** called them the most rewarding reading in the world.\n",
+   "linked_from": [
+    "guru-shishya",
+    "meditation",
+    "proverbs-and-sayings",
+    "thinkers-and-poets"
+   ]
+  },
+  {
    "id": "telangana-agitation-1969",
    "path": "content/history/events/telangana/telangana-agitation-1969.md",
    "theme": "history",
@@ -49614,6 +51260,60 @@
    ]
   },
   {
+   "id": "thinkers-and-poets",
+   "path": "content/philosophy/knowledge/thinkers-and-poets.md",
+   "theme": "philosophy",
+   "folder": "knowledge",
+   "title": "Thinkers, poets and teachers: who shaped the Indian mind",
+   "type": "knowledge-tradition",
+   "summary": "A short guide to the people India learns from, by the question each one asked.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "guide",
+    "philosophers",
+    "poets"
+   ],
+   "related": [
+    "proverbs-and-sayings",
+    "nalanda",
+    "bhakti-movement"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Key figures": "See below"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Gautama Buddha",
+     "url": "https://en.wikipedia.org/wiki/Gautama_Buddha"
+    },
+    {
+     "title": "Wikipedia — Mahavira",
+     "url": "https://en.wikipedia.org/wiki/Mahavira"
+    },
+    {
+     "title": "Wikipedia — Kabir",
+     "url": "https://en.wikipedia.org/wiki/Kabir"
+    },
+    {
+     "title": "Wikipedia — Guru Nanak",
+     "url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+    },
+    {
+     "title": "Wikipedia — Gargi Vachaknavi",
+     "url": "https://en.wikipedia.org/wiki/Gargi_Vachaknavi"
+    }
+   ],
+   "body": "## The seekers\n| Who | When | The question, and the answer |\n|---|---|---|\n| **Gargi and Yajnavalkya** | Vedic times | *What is everything woven on?* See [[upanishads]] |\n| [[gautama-buddha]] | 5th century BCE | *Why do we suffer, and can it end?* Yes, by letting go of craving |\n| [[mahavira]] | 6th or 5th century BCE | *How can I live and harm nothing?* By care in every act, word and thought |\n| [[adi-shankaracharya]] | 8th century | *What is real?* Only the One |\n\n## Those who sang to everyone\nThey left Sanskrit and sang in the language of the street. That is the [[bhakti-movement]].\n\n| Who | Language | Known for |\n|---|---|---|\n| [[andal]] | Tamil | Songs of a girl who would marry only God |\n| [[basavanna]], [[akka-mahadevi]] | Kannada | Work as worship; the body as the temple |\n| [[dnyaneshwar]], [[tukaram]] | Marathi | The Gita, and God, in everyday words |\n| [[kabir]] | Hindi | No temple, no mosque: look within |\n| [[guru-nanak]] | Punjabi | Pray, work honestly, share |\n| [[mirabai]] | Rajasthani and Braj | A princess who left all for Krishna |\n| [[tulsidas]] | Awadhi | The Ramayana for everybody |\n| [[rahim]] | Hindi | A general who wrote like a friend |\n| [[vemana]] | Telugu | Hard truths in tiny verses |\n\n## The makers of beauty\n[[kalidasa]] in Sanskrit; [[rabindranath-tagore]] in Bengali; [[subramania-bharati]] in Tamil; [[kuvempu]] in Kannada.\n\n## Those who measured the world\n[[aryabhata]], and the long line in [[indian-mathematics]] and [[ayurveda]].\n\n## Those who stood up\n[[rani-lakshmibai]], [[kittur-chennamma]], [[birsa-munda]], [[bhagat-singh]], [[subhas-chandra-bose]], [[mahatma-gandhi]]. And those who fought for dignity at home: [[savitribai-phule]], [[narayana-guru]], [[b-r-ambedkar]].\n\n## Where they met\nThe great meeting place was [[nalanda]].\n",
+   "linked_from": [
+    "nalanda"
+   ]
+  },
+  {
    "id": "third-battle-of-panipat",
    "path": "content/history/events/third-battle-of-panipat.md",
    "theme": "history",
@@ -49696,6 +51396,7 @@
    "linked_from": [
     "kanyakumari",
     "periyar",
+    "proverbs-and-sayings",
     "sane-guruji",
     "sangam-literature",
     "tamil",
@@ -50931,7 +52632,55 @@
     "marathi",
     "marathi-cinema",
     "namdev",
-    "pandharpur-wari"
+    "pandharpur-wari",
+    "proverbs-and-sayings",
+    "thinkers-and-poets"
+   ]
+  },
+  {
+   "id": "tulsidas",
+   "path": "content/people/tulsidas.md",
+   "theme": "people",
+   "folder": "",
+   "title": "Tulsidas",
+   "type": "person",
+   "summary": "The poet who gave the Ramayana to ordinary people in their own tongue.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [
+    "uttar-pradesh"
+   ],
+   "tags": [
+    "poet",
+    "bhakti"
+   ],
+   "related": [
+    "ramayana",
+    "dussehra",
+    "rahim"
+   ],
+   "start": 1532,
+   "end": 1623,
+   "facts": {
+    "Lived": "About 1532 to 1623",
+    "Field": "Poet and saint"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Tulsidas",
+     "url": "https://en.wikipedia.org/wiki/Tulsidas"
+    }
+   ],
+   "body": "He lived mostly at **Varanasi** and Ayodhya. He knew Sanskrit, and could have written in it. He chose **Awadhi**, the speech of the villages around him.\n\n## His two great gifts\n- **Ramcharitmanas**, 'the lake of the deeds of Rama'. It is the [[ramayana]] that most of north India knows by heart.\n- **Hanuman Chalisa**, forty verses to Hanuman, said daily by millions.\n\nHe is also held to have started the **Ramlila**, the play of Rama's life performed each autumn before [[dussehra]].\n\nTulsi Ghat in Varanasi is named after him, and he founded the Sankat Mochan temple there. A letter in verse between him and [[rahim]] is told in [[proverbs-and-sayings]].\n",
+   "linked_from": [
+    "dussehra",
+    "kabir",
+    "proverbs-and-sayings",
+    "rahim",
+    "rama-navami",
+    "ramayana",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -51435,9 +53184,9 @@
    "folder": "festivals",
    "title": "Ugadi",
    "type": "festival",
-   "summary": "New Year's Day in Karnataka, Andhra Pradesh and Telangana, celebrated with neem and jaggery.",
+   "summary": "New Year in Karnataka, Andhra Pradesh and Telangana, when six tastes in one mouthful stand for the year to come.",
    "status": "secondary",
-   "updated": "2026-12-30",
+   "updated": "2027-01-02",
    "region": "",
    "states": [
     "karnataka",
@@ -51451,7 +53200,10 @@
    "related": [
     "karnataka-festivals",
     "andhra-festivals",
-    "sankranti-in-karnataka"
+    "sankranti-in-karnataka",
+    "hindu-calendar",
+    "gudi-padwa",
+    "why-we-celebrate"
    ],
    "start": null,
    "end": null,
@@ -51465,16 +53217,18 @@
      "url": "https://en.wikipedia.org/wiki/Ugadi"
     }
    ],
-   "body": "The name comes from *yuga* + *adi*, 'beginning of an age'. Families eat **bevu-bella** (neem and jaggery) — and in Andhra/Telangana a *pachadi* of six tastes — as a reminder that the coming year will bring both bitter and sweet. The *panchanga* (almanac) for the year is read aloud.\n",
+   "body": "The name comes from *yuga* and *adi*, **the beginning of an age**. By one tradition it is the day Brahma began to make the world.\n\n## The taste of a year\nThe heart of the day is something to eat. In Karnataka it is **bevu-bella**, neem and jaggery. In Andhra and Telangana it is a **pachadi** of six tastes:\n\n| Taste | From | It stands for |\n|---|---|---|\n| Bitter | Neem flowers | Sadness |\n| Sweet | Jaggery | Happiness |\n| Hot | Chilli or pepper | Anger |\n| Salty | Salt | Balance |\n| Sour | Tamarind | Challenge |\n| Tangy | Raw mango | Surprise |\n\nYou take them in **one mouthful**. The year will bring all six, and the lesson is to meet each with an even mind.\n\n## The other customs\nHomes are cleaned, mango leaves are hung at the door, and people bathe and wear new clothes. Then the **panchanga**, the almanac, is read aloud, so that everyone hears what the year may hold: see [[hindu-calendar]].\n\nIt is an old day for giving. Inscriptions of the Chalukyas, Kakatiyas and Vijayanagara record gifts and free kitchens on Ugadi.\n\nOn the same day Maharashtra raises a flag: [[gudi-padwa]].\n",
    "linked_from": [
     "andhra-festivals",
     "andhra-pradesh",
     "gudi-padwa",
+    "hindu-calendar",
     "karnataka-festivals",
     "puthandu",
     "sankranti-in-karnataka",
     "telangana",
-    "telangana-festivals"
+    "telangana-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -51697,15 +53451,19 @@
    ],
    "body": "India's most populous state and the largest block of seats in the [[parliament-of-india]] (80 of 543).\n\n## Explore this state\nEach heading below will become its own set of entries over time.\n\n- **Languages and people**\n- **Food**\n- **Festivals**\n- **Clothing, textiles and crafts**\n- **Music, dance and theatre**\n- **Faith and sacred places**\n- **History** — kingdoms, invasions, resistance, freedom fighters\n- **People** — thinkers, poets, leaders\n- **Economy and cities**\n- **Politics today**\n",
    "linked_from": [
+    "chhath",
+    "gautama-buddha",
     "general-election-2024",
     "harsha",
     "indenture",
+    "kabir",
     "kushan-empire",
     "mahajanapadas",
     "mughal-empire",
     "pratihara-dynasty",
     "samajwadi-party",
-    "sarojini-naidu"
+    "sarojini-naidu",
+    "tulsidas"
    ]
   },
   {
@@ -51981,7 +53739,8 @@
     "kannada",
     "karnataka",
     "karnataka-history",
-    "lingayats"
+    "lingayats",
+    "proverbs-and-sayings"
    ]
   },
   {
@@ -52377,6 +54136,7 @@
     "narayana-guru",
     "statue-of-equality",
     "swami-vivekananda",
+    "upanishads",
     "vedic-period",
     "yoga"
    ]
@@ -52673,7 +54433,9 @@
    "linked_from": [
     "andhra-pradesh",
     "gandikota",
-    "kadapa"
+    "kadapa",
+    "proverbs-and-sayings",
+    "thinkers-and-poets"
    ]
   },
   {
@@ -53562,13 +55324,15 @@
     "bhagavad-gita",
     "chithirai-festival",
     "dahi-handi",
-    "diwali",
     "guruvayur",
     "hinduism",
     "holi",
+    "janmashtami",
     "onam",
     "padmanabhaswamy-temple",
     "pandharpur-wari",
+    "rama-navami",
+    "ramayana",
     "rameswaram",
     "sabarimala",
     "shiva",
@@ -53622,10 +55386,12 @@
    ],
    "body": "The night before, someone in the house, often the mother or grandmother, sets out the **kani**. There is a lamp and an image of Krishna. Around it go rice, a golden cucumber, coconut, a mirror, new cloth, coins and a book. Over it all hang the yellow flowers of the **konna** tree, which blooms just in time.\n\nBefore dawn she wakes the others one by one and leads them with eyes shut. The first thing they see in the year is plenty.\n\nThen elders give the young money, *kaineettam*. There are crackers and a [[onam-sadya|sadya]].\n\nThe mirror is there so that you see yourself among the good things.\n\nThe same day is new year for others too: see [[puthandu]] in Tamil Nadu.\n",
    "linked_from": [
+    "hindu-calendar",
     "kasavu-saree",
     "kerala",
     "kerala-clothing",
-    "kerala-festivals"
+    "kerala-festivals",
+    "why-we-celebrate"
    ]
   },
   {
@@ -54476,6 +56242,71 @@
    ]
   },
   {
+   "id": "why-we-celebrate",
+   "path": "content/traditions/festivals/why-we-celebrate.md",
+   "theme": "traditions",
+   "folder": "festivals",
+   "title": "Why we celebrate: the meaning behind the festivals",
+   "type": "festival",
+   "summary": "What the great festivals of India stand for, the stories behind them, and how to find each one.",
+   "status": "secondary",
+   "updated": "2027-01-02",
+   "region": "",
+   "states": [],
+   "tags": [
+    "festival",
+    "guide",
+    "meaning"
+   ],
+   "related": [
+    "hindu-calendar",
+    "puja",
+    "kumbh-mela"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "When": "All year, by the moon, the sun and the harvest",
+    "Where": "All of India"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Diwali",
+     "url": "https://en.wikipedia.org/wiki/Diwali"
+    },
+    {
+     "title": "Wikipedia — Holi",
+     "url": "https://en.wikipedia.org/wiki/Holi"
+    },
+    {
+     "title": "Wikipedia — Navaratri",
+     "url": "https://en.wikipedia.org/wiki/Navaratri"
+    },
+    {
+     "title": "Wikipedia — Makar Sankranti",
+     "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+    }
+   ],
+   "body": "Most Indian festivals do several jobs at once. They mark a turn in the **season**, they retell a **story**, and they bring the **family** back under one roof. The same day can carry a different story in the next state, and both are held to be true to the festival.\n\n## What each one stands for\n| Festival | Season | The idea at its heart |\n|---|---|---|\n| [[makar-sankranti]], [[pongal]], [[lohri]] | Mid-January | Thanks to the sun and the harvest |\n| [[maha-shivaratri]] | February–March | A night awake, to overcome darkness and ignorance |\n| [[holi]] | February–March | Spring; forgiving and starting again |\n| [[ugadi]], [[gudi-padwa]], [[vishu]], [[puthandu]], [[bihu]] | March–April | New year: taking the bitter with the sweet |\n| [[rama-navami]] | March–April | The birth of Rama; right conduct |\n| [[buddha-purnima]] | April–May | The Buddha's birth, awakening and passing |\n| [[guru-purnima]] | June–July | Thanks to one's teachers |\n| [[raksha-bandhan]] | August | The bond of brother and sister |\n| [[janmashtami]] | August–September | The birth of Krishna; joy and play |\n| [[ganeshotsav]], [[gowri-ganesha]] | August–September | Ganesha comes as a guest, and is sent home |\n| [[onam]] | August–September | A good king's yearly visit |\n| [[navaratri]], [[durga-puja]], [[dussehra]] | September–October | The goddess; good over evil |\n| [[diwali]] | October–November | Light over darkness |\n| [[chhath]] | October–November | Thanks to the setting and the rising sun |\n| [[guru-nanak-gurpurab]] | November | Equality, and eating together |\n| [[eid-al-fitr]] | Moves through the year | The end of the fast; charity first |\n| [[christmas-in-india]] | 25 December | The birth of Jesus |\n\nOnce in twelve years, at four places on the rivers, comes the largest gathering of all: the [[kumbh-mela]].\n\n## The same acts, again and again\nLook across the list and you see the same few acts. **Lighting a lamp. Bathing. Fasting, then feasting. Drawing at the doorstep. Offering food, and sharing what comes back.** What they mean is set out in [[puja]].\n\n## Why the dates move\nMost festivals follow the moon, so they shift each year. A few, like Sankranti, follow the sun and hardly move. See [[hindu-calendar]].\n",
+   "linked_from": [
+    "bihu",
+    "diwali",
+    "durga-puja",
+    "eid-al-fitr",
+    "guru-nanak-gurpurab",
+    "guru-purnima",
+    "hindu-calendar",
+    "holi",
+    "lohri",
+    "maha-shivaratri",
+    "makar-sankranti",
+    "navaratri",
+    "puja",
+    "raksha-bandhan",
+    "ugadi"
+   ]
+  },
+  {
    "id": "tamil-nadu-energy",
    "path": "content/economy-development/industries/tamil-nadu/tamil-nadu-energy.md",
    "theme": "economy-development",
@@ -55146,7 +56977,7 @@
    "type": "practice",
    "summary": "An ancient Indian discipline of body, breath and mind, set out in Patanjali's Yoga Sutras and now practised worldwide.",
    "status": "secondary",
-   "updated": "2026-12-18",
+   "updated": "2027-01-02",
    "region": "",
    "states": [],
    "tags": [
@@ -55155,7 +56986,10 @@
     "Mysuru"
    ],
    "related": [
-    "vedanta"
+    "vedanta",
+    "meditation",
+    "bhagavad-gita",
+    "swami-vivekananda"
    ],
    "start": null,
    "end": null,
@@ -55175,12 +57009,17 @@
     {
      "title": "Wikipedia — International Day of Yoga",
      "url": "https://en.wikipedia.org/wiki/International_Day_of_Yoga"
+    },
+    {
+     "title": "Wikipedia — Sun Salutation",
+     "url": "https://en.wikipedia.org/wiki/Surya_Namaskar"
     }
    ],
-   "body": "In Indian philosophy, yoga means 'union' or 'discipline' and is one of the six orthodox schools (*darshanas*). The **Yoga Sutras of Patanjali** (compiled around the early centuries CE) describe eight limbs: ethics, self-discipline, posture (*asana*), breath control (*pranayama*), withdrawal of the senses, concentration, meditation and absorption. The posture-centred yoga common today was developed largely in the 20th century, notably by T. Krishnamacharya in Mysuru and his students (B.K.S. Iyengar, K. Pattabhi Jois).\n\nThe UN declared **21 June International Day of Yoga** in 2014 at India's proposal; UNESCO inscribed yoga as intangible heritage in 2016.\n",
+   "body": "The word comes from a root meaning **to yoke, to join**. Patanjali's own definition is the most famous: yoga is **the stilling of the movements of the mind**. Postures were a small part of it.\n\n## The eight limbs\nPatanjali's *Yoga Sutras*, about 195 short lines from the early centuries CE, give a path of eight parts. They start with how you treat other people.\n\n| Limb | Meaning |\n|---|---|\n| 1. **Yama** | What to hold back from: harm, lies, theft, excess, greed |\n| 2. **Niyama** | What to keep: cleanliness, contentment, effort, study, surrender to God |\n| 3. **Asana** | A steady seat |\n| 4. **Pranayama** | Guiding the breath |\n| 5. **Pratyahara** | Drawing the senses inward |\n| 6. **Dharana** | Holding the mind on one thing |\n| 7. **Dhyana** | [[meditation]] |\n| 8. **Samadhi** | Complete stillness |\n\n## More than one yoga\nThe [[bhagavad-gita]] speaks of three roads to the same place:\n- **Karma yoga**, through work done without grasping at the reward\n- **Bhakti yoga**, through love of God\n- **Jnana yoga**, through knowledge\n\n## How it changed\n| When | What happened |\n|---|---|\n| From about 500 BCE | Ideas of yoga take shape among wandering seekers: early Hindus, Buddhists and Jains |\n| Early centuries CE | The *Yoga Sutras* |\n| 800s to 1000s | **Hatha yoga** begins, with work on body and breath |\n| 1890s | [[swami-vivekananda]] takes yoga to the West, as a philosophy, without the postures |\n| 1920s | The Raja of Aundh makes **Surya Namaskar**, the salute to the sun, popular |\n| 1930s to 1950s | **T. Krishnamacharya** teaches at the Mysore palace. His pupils B.K.S. Iyengar, Pattabhi Jois and Indra Devi carry posture yoga round the world |\n| 2014 | The UN names **21 June** the International Day of Yoga, at India's proposal |\n| 2016 | UNESCO lists yoga as heritage |\n\nSo the class of stretches in a gym is mostly about a hundred years old. The search it comes from is more than two thousand.\n\n## Does it help?\nStudies find that regular practice helps with long-lasting low back pain and with stress. For back pain it does about as well as other exercise.\n",
    "linked_from": [
     "ayurveda",
     "hinduism",
+    "meditation",
     "vedanta"
    ]
   },

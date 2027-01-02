@@ -1,13 +1,12 @@
 ---
-title: Navaratri and the steps of dolls
+title: Navaratri
 type: festival
-summary: Nine nights of the goddess; in the south, a season of dolls, songs and visiting.
+summary: Nine nights of the goddess: what the pot, the lamp, the dolls and the dancing mean, and how each region keeps it.
 status: secondary
-updated: 2026-12-31
-region: South
+updated: 2027-01-02
 tags: [Tamil Nadu, goddess, dolls, women]
-related: [durga-puja, mysuru-dasara, durga, tamil-nadu-festivals]
-states: [tamil-nadu, karnataka, andhra-pradesh, telangana]
+related: [durga-puja, mysuru-dasara, durga, tamil-nadu-festivals, dussehra, why-we-celebrate, bathukamma]
+states: [tamil-nadu, karnataka, andhra-pradesh, telangana, gujarat]
 facts:
   When: September–October
   Where: All India; the doll displays are southern
@@ -16,12 +15,37 @@ sources:
   - Wikipedia — Navaratri — https://en.wikipedia.org/wiki/Navaratri
 ---
 
-For nine nights India honours the goddess, in very different ways: dance in Gujarat, [[durga-puja]] in Bengal, [[mysuru-dasara]] in Karnataka, towers of flowers at [[bathukamma]] in Telangana.
+*Nava ratri* means **nine nights**. They belong to the goddess, in nine forms. There are two great ones each year, near the two points when day and night are equal. The **autumn** one is the bigger.
 
-## Golu, or kolu
-In Tamil homes, dolls are set out on an **odd number of steps**: gods and saints, but also court life, weddings, kitchens and village scenes, each family with its own theme. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.
+## What it stands for
+The goddess fights the demon **Mahishasura** for nine nights and wins on the tenth. Another way to see it, common in the south, is as a climb:
 
-Women and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas or lentils), betel leaves and a small gift.
+| Nights | Goddess | For |
+|---|---|---|
+| First three | **Durga** | Strength, to clear away what is bad |
+| Next three | **Lakshmi** | Well-being |
+| Last three | **Saraswati** | Learning |
 
-## Three goddesses, three days each
-Durga for strength, Lakshmi for well-being, Saraswati for learning. On the ninth day, books, instruments and tools are placed before the goddess and **not used**. In workshops, lorries and lathes are garlanded: *Ayudha Puja*. The tenth day, *Vijayadashami*, is a good day to begin learning something.
+## What the acts mean
+| Act | What it stands for |
+|---|---|
+| **The pot of water**, with a coconut on top | The universe, with the goddess in it |
+| **Barley sown around it** | Life and growth |
+| **A lamp kept burning nine days** | Light that does not fail |
+| **Fasting** | Self-control |
+| **Feeding nine young girls** | The goddess is in them |
+| **Resting one's tools and books**, *Ayudha Puja* | Thanks to what one lives by. Workshops, lorries and lathes are garlanded |
+
+## One festival, many faces
+- **Gujarat:** after the evening prayer, whole towns dance the **garba** in circles around a lamp or an image.
+- **Bengal:** [[durga-puja]].
+- **Karnataka:** [[mysuru-dasara]].
+- **Telangana:** towers of flowers at [[bathukamma]].
+- **The north:** the *Ramlila*, ending at [[dussehra]].
+
+## Golu: the steps of dolls
+In Tamil homes dolls are set on an **odd number of steps**: gods and saints, but also weddings, kitchens and village scenes. In Karnataka it is *gombe habba*, in Andhra and Telangana *bommala koluvu*.
+
+Women and children visit each other's homes, sing, and go away with *sundal* (spiced chickpeas), betel leaves and a small gift.
+
+The tenth day, *Vijayadashami*, is a good day to begin learning something.

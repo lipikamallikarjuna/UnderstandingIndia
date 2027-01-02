@@ -204,3 +204,10 @@
 - [ ] Nashik: green tribunal on the Tapovan trees, 20 April 2027; Kumbh dates.
 - [ ] Mumbai trains: deaths in 2025 and 2026, and how many trains now have closing doors.
 - [ ] Pages still to write on people: Ranade, Agarkar, Irawati Karve, Durga Khote, Ramdas, P. L. Deshpande.
+
+## Traditions and ideas
+- [ ] Festivals, rites and the calendar rest mostly on Wikipedia. Replace with books: P.V. Kane's *History of Dharmashastra* for rites and festivals, and local accounts for each region.
+- [ ] Proverbs: find the source text for each, and add more from each language, with who says them and when.
+- [ ] Kabir: which couplets are in the oldest manuscripts? Add them with the source.
+- [ ] Kumbh at Nashik: recheck the bathing dates (2 and 31 August, 11 and 12 September 2027) and the closing date.
+- [ ] Still to write: Eid al-Adha, Muharram, Parsi new year, Easter and Good Friday, Mahavir Jayanti, Baisakhi, Rath Yatra, Karva Chauth, Hanuman Jayanti, Vasant Panchami; Panini, Charaka, Sushruta, Varahamihira, Ramanuja; Takshashila.
