@@ -506,6 +506,57 @@
    ]
   },
   {
+   "id": "gig-workers-law",
+   "path": "content/society/telangana/gig-workers-law.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "A law for those who deliver",
+   "type": "issue",
+   "summary": "In 2026 Telangana gave app drivers and riders some rights. A former driver had asked for years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "workers",
+    "law",
+    "technology"
+   ],
+   "related": [
+    "hyderabad-it",
+    "hyderabad",
+    "telangana-government"
+   ],
+   "start": 2026,
+   "end": null,
+   "facts": {
+    "Passed": "30 March 2026",
+    "Covers": "About 4 lakh workers"
+   },
+   "sources": [
+    {
+     "title": "Siasat — Newsmakers of 2026",
+     "url": "https://siasat.com/top-10-hyderabad-newsmakers-of-2026-3611215"
+    },
+    {
+     "title": "IANS, in Nation Press — The board is promised (December 2026)",
+     "url": "https://www.nationpress.com/national/telangana-gig-workers-board-coming-in-january"
+    },
+    {
+     "title": "Siasat — The law is passed",
+     "url": "https://www.siasat.com/telangana-passes-bill-mandating-welfare-for-gig-workers-3441412/"
+    }
+   ],
+   "body": "The people who bring the food and drive the cabs are called \"partners\", not workers. So they had no sick pay, no insurance, and no one to ask when the app shut them out.\n\n**Shaik Salauddin** of Hyderabad began driving for such apps in 2012, and built a union. On **30 March 2026** the Assembly passed a law, and the rules came out on 14 November.\n\n- Companies must **register**, and so may workers\n- They pay up to **2%** of each transaction into a welfare fund\n- A worker may not be **cut off** without notice, unless for a crime\n\nThe union says that about 13,000 blocked workers have been let back in.\n\n## Not yet\nThe board that is to run it was promised for **January 2027**, and insurance after that. Rajasthan and [[karnataka]] passed such laws earlier. The test will be whether the money is collected, and reaches anyone.\n",
+   "linked_from": [
+    "hyderabad-it",
+    "telangana"
+   ]
+  },
+  {
    "id": "apj-abdul-kalam",
    "path": "content/people/apj-abdul-kalam.md",
    "theme": "people",
@@ -548,6 +599,59 @@
     "rameswaram",
     "sriharikota",
     "tamil-nadu"
+   ]
+  },
+  {
+   "id": "a-revanth-reddy",
+   "path": "content/people/telangana/a-revanth-reddy.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "A. Revanth Reddy",
+   "type": "person",
+   "summary": "He came to the Congress in 2017. Six years later he had won it a state.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Chief Minister"
+   ],
+   "related": [
+    "telangana-government",
+    "telangana-election-2023",
+    "indian-national-congress"
+   ],
+   "start": 1969,
+   "end": null,
+   "facts": {
+    "Lived": "Born 8 November 1969, Kondareddipalle",
+    "Known for": "Chief Minister since 7 December 2023"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Revanth Reddy",
+     "url": "https://en.wikipedia.org/wiki/Revanth_Reddy"
+    },
+    {
+     "title": "LiveLaw — The Supreme Court reserves its ruling (December 2026)",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "He has belonged to more than one camp. As a student he was in the **ABVP**, linked to the RSS. He won his first posts as an independent, in 2006 and after. He then joined the [[telugu-desam-party|Telugu Desam]] and won Kodangal for it in 2009 and 2014.\n\nHe joined the [[indian-national-congress|Congress]] in October 2017, lost his seat in 2018, and entered Parliament from Malkajgiri in 2019. In July 2021 he was given charge of the party in the state. He led it to victory in the [[telangana-election-2023|election of 2023]].\n\n## In office\nSee [[telangana-government]] for the promises, the money and the quarrels. He has set his name to [[bharat-future-city]] and to clearing lakes and the Musi: see [[hydraa]]. In September 2026 he dropped a minister, Konda Surekha, after her daughter accused his family of corruption.\n\n## The case of 2015\nIn 2015, when he was with the Telugu Desam, he was accused of offering **₹5 crore** to a nominated member, Elvis Stephenson, for a vote in the Legislative Council election. He asked the Supreme Court to end the case. It heard him and **reserved its ruling in December 2026**.\n",
+   "linked_from": [
+    "bharat-future-city",
+    "hydraa",
+    "telangana",
+    "telangana-government",
+    "telangana-politics"
    ]
   },
   {
@@ -816,6 +920,54 @@
     "krishnadevaraya",
     "vijayanagara-empire",
     "vijayapura"
+   ]
+  },
+  {
+   "id": "adilabad",
+   "path": "content/economy-development/cities/telangana/adilabad.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Adilabad",
+   "type": "city",
+   "summary": "White gold in the north, and the country of the Gonds.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "cotton",
+    "Gonds"
+   ],
+   "related": [
+    "gondi",
+    "komaram-bheem",
+    "nagoba-jatara",
+    "podu-land"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Cotton; Gond villages"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Adilabad",
+     "url": "https://en.wikipedia.org/wiki/Adilabad"
+    },
+    {
+     "title": "Hans India — The airport plans (December 2026)",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/warangal-airport-to-be-ready-by-aug-2028-ram-mohan-naidu-1149690"
+    }
+   ],
+   "body": "This is the cool, wooded north, close to Maharashtra. In the town you may hear **Telugu, Urdu, Marathi, Lambadi and [[gondi]]**. It had about **1.17 lakh** people in 2011.\n\nIt lives by **cotton**, \"white gold\". In winter carts and lorries queue at the market, and the mills that clean the cotton run day and night.\n\nThe hills round about were ruled by **Gond** rajas. See [[komaram-bheem]], [[indravelli-1981]] and the [[nagoba-jatara]] at Keslapur. Many here live on land they farm but have no paper for: see [[podu-land]].\n\nAn airport, shared with the air force, is planned.\n",
+   "linked_from": [
+    "podu-land",
+    "telangana"
    ]
   },
   {
@@ -1163,6 +1315,63 @@
     "tamil-nadu-legislature",
     "tamil-nadu-politics",
     "tvk"
+   ]
+  },
+  {
+   "id": "aimim",
+   "path": "content/polity/parties/aimim.md",
+   "theme": "polity",
+   "folder": "parties",
+   "title": "All India Majlis-e-Ittehadul Muslimeen (AIMIM)",
+   "type": "party",
+   "summary": "The party of Hyderabad's old city, which now asks for Muslim votes across India.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "party",
+    "politics",
+    "Hyderabad",
+    "Muslims"
+   ],
+   "related": [
+    "asaduddin-owaisi",
+    "telangana-politics",
+    "operation-polo"
+   ],
+   "start": 1927,
+   "end": null,
+   "facts": {
+    "Founded": "12 November 1927; begun afresh in 1957–58",
+    "Led by": "[[asaduddin-owaisi]]",
+    "Strongest in": "The old city of Hyderabad"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — All India Majlis-e-Ittehadul Muslimeen",
+     "url": "https://en.wikipedia.org/wiki/All_India_Majlis-e-Ittehadul_Muslimeen"
+    },
+    {
+     "title": "Wikipedia — Asaduddin Owaisi",
+     "url": "https://en.wikipedia.org/wiki/Asaduddin_Owaisi"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "People call it the **Majlis**, \"the council\". It began in 1927, under the Nizam, as a body for culture and faith, and soon turned to politics.\n\n## A hard beginning\nIn the 1940s it was led by **Qasim Razvi**, whose armed volunteers, the **Razakars**, fought to keep Hyderabad out of India: see [[operation-polo]]. He was jailed. On his release in 1957, before he left for Pakistan, he handed the party to **Abdul Wahed Owaisi**, a lawyer.\n\nThe new party accepted India and its Constitution. Its president says that it is not the heir of the Razakars. Opponents often say that it is.\n\n## Since then\n- It has held the **Hyderabad** seat in Parliament since 1984: first Sultan Salahuddin Owaisi, then his son Asaduddin.\n- It won **seven** Assembly seats in the city in 2014 and again in 2023.\n- It won **five** in Bihar in 2020. It also fights in Maharashtra and Uttar Pradesh.\n\n## Two views\nSupporters say that Muslims need a voice of their own, as other groups have. Critics on the left say that it splits votes and so helps the [[bjp]], which the party denies. The BJP calls it communal.\n",
+   "linked_from": [
+    "asaduddin-owaisi",
+    "nizamabad",
+    "telangana",
+    "telangana-election-2023",
+    "telangana-government",
+    "telangana-politics"
    ]
   },
   {
@@ -2349,6 +2558,54 @@
    ]
   },
   {
+   "id": "asaduddin-owaisi",
+   "path": "content/people/telangana/asaduddin-owaisi.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Asaduddin Owaisi",
+   "type": "person",
+   "summary": "A London-trained barrister who has spoken for old Hyderabad in Parliament since 2004.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Hyderabad",
+    "Muslims"
+   ],
+   "related": [
+    "aimim",
+    "telangana-politics",
+    "hyderabad"
+   ],
+   "start": 1969,
+   "end": null,
+   "facts": {
+    "Lived": "Born 13 May 1969, Hyderabad",
+    "Known for": "President of the AIMIM; five times a member of Parliament"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Asaduddin Owaisi",
+     "url": "https://en.wikipedia.org/wiki/Asaduddin_Owaisi"
+    },
+    {
+     "title": "Wikipedia — AIMIM",
+     "url": "https://en.wikipedia.org/wiki/All_India_Majlis-e-Ittehadul_Muslimeen"
+    }
+   ],
+   "body": "His grandfather began the [[aimim|AIMIM]] afresh, and his father sat in Parliament for twenty years. He studied at Nizam College, bowled fast for a South Zone universities team, and became a barrister at Lincoln's Inn.\n\nHe entered the state Assembly in **1994** from Charminar, and Parliament in **2004**. He has led the party since his father's death in 2008. His brother Akbaruddin leads it in the Assembly.\n\nIn debate he argues from the Constitution, on the rights of Muslims and other minorities. He opposes the [[bjp]]. For the quarrel over his party, see [[aimim]].\n",
+   "linked_from": [
+    "aimim",
+    "telangana",
+    "telangana-politics"
+   ]
+  },
+  {
    "id": "ashoka",
    "path": "content/people/ashoka.md",
    "theme": "people",
@@ -3040,6 +3297,52 @@
    ]
   },
   {
+   "id": "bandi-sanjay-kumar",
+   "path": "content/people/telangana/bandi-sanjay-kumar.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Bandi Sanjay Kumar",
+   "type": "person",
+   "summary": "From the RSS at twelve to the Home Ministry in Delhi, by way of Karimnagar.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Union government"
+   ],
+   "related": [
+    "bjp",
+    "karimnagar",
+    "telangana-politics"
+   ],
+   "start": 1971,
+   "end": null,
+   "facts": {
+    "Lived": "Born 11 July 1971",
+    "Known for": "Union Minister of State for Home Affairs; member for Karimnagar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bandi Sanjay Kumar",
+     "url": "https://en.wikipedia.org/wiki/Bandi_Sanjay_Kumar"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "He joined the **RSS** at twelve. In 2019 he won Karimnagar, a stronghold of the [[bharat-rashtra-samithi|BRS]], for the [[bjp]].\n\nHe led the party in the state from March 2020 to July 2023.\n\nHe is now a junior minister for home affairs in the Union government. In February 2026 his party took the town council of [[karimnagar]].\n",
+   "linked_from": [
+    "karimnagar",
+    "telangana"
+   ]
+  },
+  {
    "id": "bangladesh-liberation-war-1971",
    "path": "content/defence/wars-and-operations/bangladesh-liberation-war-1971.md",
    "theme": "defence",
@@ -3236,7 +3539,9 @@
    "body": "The rains are ending and the fields are full of wild flowers. Most festivals bring flowers to a god. Here the flowers *are* the goddess.\n\n## The tower\nMen and boys gather the flowers. Women build them up in rings on a plate, narrower and narrower, like a temple tower: **gunugu** (celosia, often dyed in bright colours), yellow senna, marigold, lotus, pumpkin flower. On top sits Gauramma, the goddess, shaped from turmeric.\n\nIn the evening the women put their towers in the middle and move around them in a ring, clapping and singing. On the last day, to the sound of drums, the flowers are given to a lake or pond.\n\n## Nine days, nine foods\nEach day has a name and a simple food. The first is **Engili Pula**; the last and greatest is **Saddula**, when every woman joins in.\n\n## What the name means\n*Bathuku* is to live, and *amma* is mother. People hear in it \"Mother, come to life\", or \"live, mother\".\n\nThere are many stories:\n- A king and queen who had lost all their children were given a daughter, Lakshmi herself, and sages blessed her to live.\n- Durga slept, worn out after killing the buffalo demon, and the women sang to wake her.\n- Chola soldiers carried off the great Shiva stone of Vemulawada, and people consoled the goddess left alone there. This last is local tradition and not proven history.\n\n## A sign of the state\nIn the campaign for Telangana the festival came to stand for a culture of its own. Today it is a state festival. In September 2025 Hyderabad built one **over 19 metres** tall, a world record.\n",
    "linked_from": [
     "bonalu",
+    "k-kavitha",
     "navaratri",
+    "sircilla",
     "telangana",
     "telangana-clothing",
     "telangana-festivals"
@@ -3924,6 +4229,7 @@
    ],
    "body": "His name was **Kancharla Gopanna**, of Nelakondapalli near Khammam. His uncles were ministers of the last sultan of Golconda, **Tana Shah**, and he became a tax collector.\n\nHe built the temple of Rama at **Bhadrachalam**, on the Godavari, partly with gifts and partly with taxes he had gathered. He was put in prison at Golconda, and composed songs to Rama there.\n\n## How was he freed?\n- In the temple's story, Rama and Lakshmana came to the sultan themselves and paid the debt.\n- In others, the sultan tried him again and found him innocent.\n\nTradition says that he was in prison for fourteen years. That is hard to fit with the other dates, since Tana Shah came to the throne in 1672 and lost it in 1687.\n\nHis songs are still sung across the south: see [[carnatic-music]].\n",
    "linked_from": [
+    "khammam",
     "telangana"
    ]
   },
@@ -4046,6 +4352,7 @@
    "body": "He was born Madari Bagaiah, in the **Mala** caste. In **1906** he formed a group that used *Harikatha*, storytelling with song, to reach Dalit people. From **1910** he opened schools.\n\nHis idea was in a name: **Adi-Hindu**, \"original Hindu\". People called untouchable were not the lowest, he said. They were here first.\n\nHe fought the **jogini** and **devadasi** customs, by which girls were given to a temple and often used by powerful men.\n\nIn 1930 he called for [[b-r-ambedkar|Dr Ambedkar]] to speak for Dalits at the Round Table Conference.\n",
    "linked_from": [
     "hyderabad-awakening",
+    "rohith-vemula",
     "telangana"
    ]
   },
@@ -4095,6 +4402,127 @@
     "tamil",
     "vachana-sahitya",
     "vishnu"
+   ]
+  },
+  {
+   "id": "bharat-future-city",
+   "path": "content/economy-development/programmes/telangana/bharat-future-city.md",
+   "theme": "economy-development",
+   "folder": "programmes/telangana",
+   "title": "Bharat Future City",
+   "type": "programme",
+   "summary": "A new city for the south of Hyderabad, on land first taken for something else.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "land",
+    "planning"
+   ],
+   "related": [
+    "a-revanth-reddy",
+    "hyderabad",
+    "hyderabad-medicines"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Started": 2024,
+    "Run by": "Future City Development Authority",
+    "Where": "Mucherla and nearby, Rangareddy district"
+   },
+   "sources": [
+    {
+     "title": "Deccan Chronicle — The land",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/bharat-future-city-land-acquisition-picks-up-pace-1935764"
+    },
+    {
+     "title": "Deccan Chronicle — A plan from Singapore",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/singapore-dpr-for-future-city-1926708"
+    },
+    {
+     "title": "Wikipedia — Hyderabad Pharma City",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_Pharma_City"
+    },
+    {
+     "title": "Hans India — The investment meeting held there (December 2026)",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/warangal-airport-to-be-ready-by-aug-2028-ram-mohan-naidu-1149690"
+    }
+   ],
+   "body": "Hyderabad has Secunderabad, and Cyberabad. [[a-revanth-reddy]] wants a fourth city, planned from the start, with space for artificial intelligence, clean industry and homes.\n\n## The land\nThe government before his set out to take **19,333 acres** here for a **Pharma City**, a town of drug factories. Farmers fought it, in the fields and in court. In opposition the Congress took their side. In office it has turned the same land to a new use. Officials said in 2026 that only 432 acres were still in dispute. Farmers ask why land taken for one purpose should serve another.\n\n## So far\nIt is mostly plans, roads and signed promises. A consultant from Singapore was hired to draw the plan. In December 2026 the state held its investment meeting on the site. The [[bharat-rashtra-samithi|BRS]] says that it would bring back the Pharma City.\n",
+   "linked_from": [
+    "a-revanth-reddy",
+    "hyderabad",
+    "telangana"
+   ]
+  },
+  {
+   "id": "bharat-rashtra-samithi",
+   "path": "content/polity/parties/bharat-rashtra-samithi.md",
+   "theme": "polity",
+   "folder": "parties",
+   "title": "Bharat Rashtra Samithi (BRS)",
+   "type": "party",
+   "summary": "It asked for one thing, a state, and got it. Then it had to find a second reason to exist.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "party",
+    "politics"
+   ],
+   "related": [
+    "k-chandrashekar-rao",
+    "telangana-politics",
+    "telangana-statehood"
+   ],
+   "start": 2001,
+   "end": null,
+   "facts": {
+    "Founded": "27 April 2001, as the Telangana Rashtra Samithi (TRS)",
+    "Led by": "[[k-chandrashekar-rao]]",
+    "Strongest in": "Telangana"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Bharat Rashtra Samithi",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi"
+    },
+    {
+     "title": "Wikipedia — 2023 Telangana Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Telangana_Legislative_Assembly_election"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    },
+    {
+     "title": "Siasat — Kavitha and the party",
+     "url": "https://siasat.com/top-10-hyderabad-newsmakers-of-2026-3611215"
+    }
+   ],
+   "body": "**K. Chandrashekar Rao** left the [[telugu-desam-party|Telugu Desam]] and his post as Deputy Speaker on one day, and founded this party the same day. It had a single aim: a separate [[telangana-statehood|Telangana]].\n\n| Election | Assembly seats, of 119 |\n|---|---|\n| 2014 | 63 |\n| 2018 | 88 |\n| 2023 | 39 |\n\n## In office, 2014–23\n- Money for every acre farmed: [[rythu-bandhu]]\n- Water: [[kaleshwaram]], and [[telangana-water-works|tanks and taps]]\n- A push for software and start-ups: see [[hyderabad-it]]\n\nSupporters say that it made a dry land green. Critics say that it kept power in one family and left heavy debts.\n\n## The name\nIn October 2022 \"Telangana\" became \"Bharat\", because KCR wanted to lead a national party. A year later he lost the state. In 2024 the party won no seat in Parliament.\n\n## A family party\nHis son [[k-t-rama-rao]] is working president. His nephew [[t-harish-rao]] is its other main voice. His daughter [[k-kavitha]] was suspended in September 2025 and has begun a party of her own.\n",
+   "linked_from": [
+    "bandi-sanjay-kumar",
+    "bharat-future-city",
+    "k-chandrashekar-rao",
+    "k-kavitha",
+    "k-t-rama-rao",
+    "t-harish-rao",
+    "telangana",
+    "telangana-election-2023",
+    "telangana-farmer-suicides",
+    "telangana-government",
+    "telangana-politics"
    ]
   },
   {
@@ -4190,14 +4618,19 @@
     "a-k-antony",
     "aap",
     "aiadmk",
+    "aimim",
     "andhra-politics",
     "andhra-pradesh",
     "andhra-pradesh-election-2024",
+    "asaduddin-owaisi",
     "assembly-elections-2026",
     "b-s-yediyurappa",
+    "bandi-sanjay-kumar",
     "coastal-karnataka-tension",
     "dmk",
+    "g-kishan-reddy",
     "general-election-2024",
+    "karimnagar",
     "karnataka-assembly-election-2023",
     "karnataka-politics",
     "kerala-assembly-election-2026",
@@ -4205,10 +4638,12 @@
     "kerala-politics",
     "lingayats",
     "nda",
+    "nizamabad",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-politics",
     "telangana-election-2023",
     "telangana-government",
+    "telangana-politics",
     "telugu-desam-party",
     "thiruparankundram-dispute",
     "thiruvananthapuram",
@@ -4596,6 +5031,7 @@
    "body": "*Bonam* comes from *bhojanam*, a meal. A woman cooks rice with milk and jaggery in a new pot, ties neem leaves round its neck, sets a lamp on top, and carries it on her head to the goddess.\n\n## The plague of 1813\nThe story goes that in 1813 disease was killing thousands in the twin cities. Soldiers from here were posted at Ujjain, far to the north. They prayed to Mahakali there: save our people, and we will build you a temple. It ended, and they kept their word. That is the **Ujjaini Mahakali** temple in Secunderabad.\n\n## A month across the city\nIt opens at the temple inside **Golconda** fort, moves to **Secunderabad**, and ends in the **Old City**, at Lal Darwaza, with a procession to the river. In 2026 it ran from 16 July into August, and the state gave money to 3,427 temples.\n\n## Who you will see\n- **Potharaju**, the goddess's brother: a big man, bare-chested and yellow with turmeric, with bells on his ankles and a whip. He dances in front to clear evil away.\n- **Women in trance**, dancing with neem leaves at the waist.\n- **The oracle.** On the morning after, at **Rangam**, a woman stands on a wet earthen pot. The goddess is believed to speak through her about the year to come.\n",
    "linked_from": [
     "bathukamma",
+    "secunderabad",
     "telangana",
     "telangana-festivals"
    ]
@@ -5409,6 +5845,7 @@
     "kerala-renaissance",
     "kilvenmani-1968",
     "reservation",
+    "rohith-vemula",
     "saundatti-yellamma",
     "savitribai-phule",
     "tamil-nadu-communities",
@@ -5581,6 +6018,7 @@
    "body": "Her name was **Chityala Ilamma** (or Ailamma), of **Palakurthi**. *Chakali* is the name of her caste, the washers. Some people once felt it an insult to call her by it.\n\nWasher families had to work unpaid for the landlords. Ilamma stopped, and rented land from another owner to farm. To the lord of **Visnoor**, Ramachandra Reddy, that was defiance. In the mid-1940s he sent men to take her crop.\n\nShe belonged to the *Sangam*. Its members came, cut the harvest and carried it to her house. Her family paid for it: her husband and sons were jailed, and one son was killed.\n\nShe did not give way. Her stand came before the [[telangana-armed-struggle]] and inspired it.\n\nIn 2024 the Chief Minister announced that the state's university for women would have her name. Accounts of the details differ.\n",
    "linked_from": [
     "mallu-swarajyam",
+    "nalgonda",
     "telangana",
     "telangana-armed-struggle"
    ]
@@ -7461,6 +7899,7 @@
    ],
    "body": "In the 1300s the [[delhi-sultanate]] and then the [[bahmani-sultanate|Bahmanis]] ruled the Deccan. Soldiers, traders and **Sufi** teachers brought the speech of the north with them. Here it met Marathi, Telugu and Kannada, and took in words from each.\n\nKings used Persian. The Sufis preached in Dakhni, because people understood it. The courts of **Golconda** and **Bijapur** later took it up. [[muhammad-quli-qutb-shah]], who founded Hyderabad, left a thick book of poems in it. This was before Urdu had a literature in the north, and it helped to start one.\n\nLater poets turned to a more Persian style. [[mah-laqa-bai]] wrote in the years of that change.\n\n## Today\nPeople in Hyderabad still say **nakko** for \"no\" or \"don't\", where Delhi says *nahin* or *mat*. Formal writing follows standard Urdu. Dakhni lives in everyday talk.\n",
    "linked_from": [
+    "hyderabad",
     "mah-laqa-bai",
     "makhdoom-mohiuddin",
     "muhammad-quli-qutb-shah",
@@ -9043,6 +9482,69 @@
    ]
   },
   {
+   "id": "telangana-farming",
+   "path": "content/economy-development/industries/telangana/telangana-farming.md",
+   "theme": "economy-development",
+   "folder": "industries/telangana",
+   "title": "Farming in Telangana",
+   "type": "industry",
+   "summary": "A dry land that now sells more rice to the government in winter than any other.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economy",
+    "farming",
+    "rice",
+    "cotton"
+   ],
+   "related": [
+    "rythu-bandhu",
+    "kaleshwaram",
+    "telangana-farmer-suicides",
+    "zaheerabad-millets"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main crops": "Rice, cotton, maize, turmeric, chillies",
+    "Main centres": "Nizamabad, Karimnagar and Nalgonda for rice; Adilabad and Warangal for cotton"
+   },
+   "sources": [
+    {
+     "title": "Deccan Chronicle — 147 lakh tonnes bought (2026)",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-procures-record-147-lmt-paddy-uttam-1962493"
+    },
+    {
+     "title": "Wikipedia — Mission Kakatiya",
+     "url": "https://en.wikipedia.org/wiki/Mission_Kakatiya"
+    },
+    {
+     "title": "Wikipedia — Adilabad",
+     "url": "https://en.wikipedia.org/wiki/Adilabad"
+    },
+    {
+     "title": "Wikipedia — Nizamabad",
+     "url": "https://en.wikipedia.org/wiki/Nizamabad,_Telangana"
+    }
+   ],
+   "body": "For centuries rain was caught in **tanks**, small lakes behind earth banks. The [[kakatiya-dynasty|Kakatiyas]] built many. When the tanks were let go, farmers bored wells, and the wells ran dry.\n\nSince 2014 there has been more water, and free power for pumps. The result is **rice**. The government bought over **147 lakh tonnes** in 2025-26, the most ever here. In the winter crop, six of every ten tonnes bought in all India came from this one state.\n\n## Too much of a good thing\nThe Union government had set a target of 52 lakh tonnes for that winter. The state bought 75, and the two quarrel about who pays and who takes it. Rice also drinks deep.\n\nAway from the canals, farmers grow **cotton** on rain. One bad season means debt: see [[telangana-farmer-suicides]].\n\n## Help\nMoney by the acre: [[rythu-bandhu]]. Water: [[kaleshwaram]] and [[telangana-water-works]]. An older way is alive at [[zaheerabad-millets|Zaheerabad]].\n",
+   "linked_from": [
+    "kaleshwaram",
+    "mahabubnagar",
+    "nizamabad",
+    "rythu-bandhu",
+    "telangana",
+    "telangana-economy",
+    "telangana-farmer-suicides",
+    "telangana-water-works"
+   ]
+  },
+  {
    "id": "filter-coffee",
    "path": "content/traditions/food/tamil-nadu/filter-coffee.md",
    "theme": "traditions",
@@ -9348,6 +9850,52 @@
    ]
   },
   {
+   "id": "g-kishan-reddy",
+   "path": "content/people/telangana/g-kishan-reddy.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "G. Kishan Reddy",
+   "type": "person",
+   "summary": "The BJP's senior man in the state, and Union minister for coal and mines.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Union government"
+   ],
+   "related": [
+    "bjp",
+    "secunderabad",
+    "singareni-coal"
+   ],
+   "start": 1960,
+   "end": null,
+   "facts": {
+    "Lived": "Born 15 June 1960, Timmapur",
+    "Known for": "Union Minister for Coal and Mines since 2024"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — G. Kishan Reddy",
+     "url": "https://en.wikipedia.org/wiki/G._Kishan_Reddy"
+    },
+    {
+     "title": "Telangana Today — Coal blocks for Singareni (December 2026)",
+     "url": "https://telanganatoday.com/sccl-secures-koyagudem-coal-block-3-after-four-years"
+    }
+   ],
+   "body": "He has been in the [[bjp]] since **1980**, the year it was founded. He led it in the Assembly of the undivided state, and has been the member of Parliament for **Secunderabad** since 2019.\n\nFrom 2019 he was in the Union government, with tourism, culture and the north-east among his work. He has held **coal and mines** since 2024, which matters at home: see [[singareni-coal]].\n",
+   "linked_from": [
+    "singareni-coal",
+    "telangana"
+   ]
+  },
+  {
    "id": "gaddar",
    "path": "content/people/telangana/gaddar.md",
    "theme": "people",
@@ -9387,6 +9935,7 @@
    "linked_from": [
     "ande-sri",
     "telangana",
+    "telangana-maoists",
     "telangana-statehood"
    ]
   },
@@ -9445,8 +9994,11 @@
    ],
    "body": "## Gadwal\nThe body is **cotton**, cool to wear. The border and the end piece are **silk** with gold thread. Women here often keep one for prayers and weddings. People say a good one folds small enough for a matchbox. By custom a Gadwal cloth is offered to the god at Tirumala when his [[tirumala-brahmotsavam|great festival]] begins.\n\n## Narayanpet\nChecks and double borders in strong, contrasting colours, in silk or cotton. The town lies close to Karnataka and Maharashtra, and the saree is loved there too.\n\nLocal people say that weavers in Shivaji's army stayed behind when he camped here in the 1630s. Shivaji was born in 1630, so at the least the date is wrong.\n\nBy one newspaper's count the town once had 50,000 handlooms and now has **fewer than 200**.\n\n## Siddipet: the gollabhama\nA cotton saree with a small figure repeated in the cloth: the **gollabhama**, a milkmaid. She is woven in, not printed.\n\n## What a weaver earns\nIn 2026 a newspaper added up one Gadwal saree: about ₹3,200 for materials and ₹1,200 for up to five days of a family's work. In a city shop it sold for ₹9,500 to ₹11,000.\n",
    "linked_from": [
+    "siddipet",
+    "sircilla",
     "telangana",
-    "telangana-clothing"
+    "telangana-clothing",
+    "telangana-economy"
    ]
   },
   {
@@ -9820,6 +10372,7 @@
    ],
    "body": "The Gonds call themselves *Koitur*. Their language is a cousin of Telugu, though it is spoken in the middle of India, among speakers of Hindi and Marathi.\n\nIn 2011 about **29.8 lakh** people gave it as their language. That is only about one in five Gonds. UNESCO lists it as vulnerable.\n\n## The letters of Gunjala\nIn **Gunjala**, a village in Adilabad, a team from the University of Hyderabad led by **Jayadheer Tirumala Rao** recovered about a dozen handwritten books in a script of their own. They are thought to date from about 1750, and hold a calendar, grammar, numbers and history. The script was shown to the public in **2014**, and now has computer fonts.\n\nAnother script, **Masaram**, is also used for Gondi.\n\nSee [[nagoba-jatara]], the great gathering of the Gonds of this region, and [[komaram-bheem]].\n",
    "linked_from": [
+    "adilabad",
     "indravelli-1981",
     "komaram-bheem",
     "telangana",
@@ -10210,6 +10763,8 @@
     "politics"
    ],
    "related": [
+    "telangana-politics",
+    "a-revanth-reddy",
     "telangana-election-2023",
     "indian-national-congress",
     "andhra-pradesh-government"
@@ -10222,6 +10777,14 @@
     "Front": "Congress, with the Communist Party of India"
    },
    "sources": [
+    {
+     "title": "Telangana Today — What farmers were promised and paid",
+     "url": "https://telanganatoday.com/uncertainty-looms-over-rythu-bharosa-disbursement"
+    },
+    {
+     "title": "LiveLaw — The 2015 case before the Supreme Court",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963"
+    },
     {
      "title": "Siasat — Telangana politics in 2026",
      "url": "https://siasat.com/telangana-politics-in-2026-a-sacked-minister-a-new-party-a-lost-seat-3604739"
@@ -10287,12 +10850,21 @@
      "url": "https://en.wikipedia.org/wiki/Revanth_Reddy_ministry"
     }
    ],
-   "body": "*As of 1 January 2027.*\n\n## Who governs\n**A. Revanth Reddy** is the second Chief Minister that Telangana has had. The [[indian-national-congress|Congress]] won the state in the [[telangana-election-2023|election of 2023]].\n\n- **Mallu Bhatti Vikramarka** is Deputy Chief Minister, and has Finance and Energy.\n- The Governor is **Shiv Pratap Shukla**.\n- A change of ministers is expected in mid-January. Newspapers say that three ministers may go and six come in.\n\nThe opposition is led by the **BRS** of K. Chandrashekar Rao (KCR), who governed from 2014. His son K.T. Rama Rao (KTR) and nephew T. Harish Rao are its other main voices. The [[bjp]] and the AIMIM, which is strong in old Hyderabad, have smaller groups.\n\n## The six guarantees\nThey were promised within 100 days. The budget for 2026-27 puts **₹50,713 crore** towards them.\n\n| Promise | The government says | A critic's count at 1,000 days |\n|---|---|---|\n| Free buses for women | Over 335 crore trips | Working |\n| Gas cylinder for ₹500 | 43 lakh families | Fewer than half of homes |\n| ₹2,500 a month for women | | Not begun |\n| ₹15,000 an acre a year for farmers | Over ₹36,000 crore paid | ₹12,000, and late for some |\n| ₹12,000 a year for farm workers | | Not begun |\n| 200 free units of power | Over 52 lakh families | Mostly working |\n| ₹5 lakh towards a house | 4.16 lakh houses approved | Bills unpaid, favours alleged |\n| Pensions raised from ₹2,016 to ₹4,000 | 2 lakh new pensions planned | No rise |\n\nApart from these, the government says it cancelled farm loans of up to ₹2 lakh for more than 25 lakh families. It blames its limits on debt left by the BRS. The BRS disputes the sum, and says that this government is borrowing heavily too.\n\n## Money\n| | |\n|---|---|\n| Size of the state economy (projected, 2026-27) | ₹19.62 lakh crore |\n| Spending, without debt repayment | ₹3.01 lakh crore |\n| Fiscal deficit | 3% of the economy |\n| Output per person, 2024-25 | ₹4.20 lakh; India, ₹2.35 lakh |\n\n## One voter in five gone\nOn 22 December 2026 the [[election-commission-of-india|Election Commission]] published a new voter list after its special revision. It fell from **3.38 crore names to 2.70 crore**. In Hyderabad district, 37% went.\n\nMost were marked as absent, moved, dead or listed twice. Citizens' groups that checked some streets said that many had been struck off wrongly. People can appeal.\n\n## Hyderabad\n- **No city council.** In February 2026 the city was split into three corporations: Greater Hyderabad, Cyberabad and Malkajgiri. None has been elected yet, and no date is set.\n- **The metro is public.** On 15 December 2026 the state bought it from the builder L&T for ₹1,461 crore, and took on about ₹13,539 crore of its debt.\n- **The Musi.** The government wants to clean and rebuild 55 km of the riverfront. An official survey listed over 10,000 homes for removal. Residents and campaigners say that it is about land, and that no full plan has been published.\n\n## Caste and counting\nIn late 2024 the state asked nearly every household its caste. **56%** of people belong to Backward Classes, Muslim groups among them. Scheduled Castes are 17% and Scheduled Tribes 10%. The government then raised the Backward Classes' share of local council seats to **42%**. The High Court put this on hold in October 2025, because all quotas together would pass half, and the Supreme Court let that stand. See [[reservation]].\n\n## Votes since\n- **Villages, December 2025:** people backed by the Congress won 53% of village headships, the BRS 28%.\n- **Towns, February 2026:** Congress 1,537 wards of 2,996, BRS 781, BJP 336, AIMIM 70.\n\n## A family and a party divided\nIn April 2026 KCR's daughter **K. Kavitha** launched her own party. Its name, Telangana Rakshana Sena, shortens to TRS, the old name of her father's. The Election Commission first allowed it, then in June asked her for other names. We found no final decision.\n\n## In the courts\n- **Kaleshwaram.** An inquiry blamed KCR for faults in this huge irrigation project. In April 2026 the High Court barred action on its findings against him, saying that the process had been unfair. The state has asked the central police to investigate separately.\n- **Phone tapping.** Police questioned KCR, KTR and Harish Rao early in 2026 over phones tapped under their government.\n- **The car race.** KTR is charged over about ₹55 crore paid for a Formula E race. He denies any wrong.\n- **Changing sides.** Ten members elected for the BRS were accused of crossing to the Congress. The Speaker cleared them all. In September the High Court removed one, **Danam Nagender**, and his seat, Khairatabad, awaits a by-election.\n\n## Watch next\nThe new cabinet, Khairatabad, a date for Hyderabad's vote, and how the [[delimitation-2026|new seats in Parliament]] are drawn. The next state election is due in 2028.\n",
+   "body": "*As of 1 January 2027.*\n\n## Who governs\n**[[a-revanth-reddy]]** is the second Chief Minister that Telangana has had. The [[indian-national-congress|Congress]] won the state in the [[telangana-election-2023|election of 2023]].\n\n- **[[mallu-bhatti-vikramarka]]** is Deputy Chief Minister, and has Finance and Energy.\n- The Governor is **Shiv Pratap Shukla**.\n- A change of ministers is expected in mid-January. Newspapers say that three ministers may go and six come in.\n\nThe opposition is led by the **[[bharat-rashtra-samithi|BRS]]** of [[k-chandrashekar-rao]], who governed from 2014. His son [[k-t-rama-rao]] and nephew [[t-harish-rao]] are its other main voices. The [[bjp]] and the [[aimim|AIMIM]], which is strong in old Hyderabad, have smaller groups.\n\n## The six guarantees\nThey were promised within 100 days. The budget for 2026-27 puts **₹50,713 crore** towards them.\n\n| Promise | The government says | A critic's count at 1,000 days |\n|---|---|---|\n| Free buses for women | Over 335 crore trips | Working |\n| Gas cylinder for ₹500 | 43 lakh families | Fewer than half of homes |\n| ₹2,500 a month for women | | Not begun |\n| ₹15,000 an acre a year for farmers: see [[rythu-bandhu]] | Over ₹36,000 crore paid | ₹12,000, and late for some |\n| ₹12,000 a year for farm workers | | Not begun |\n| 200 free units of power | Over 52 lakh families | Mostly working |\n| ₹5 lakh towards a house | 4.16 lakh houses approved | Bills unpaid, favours alleged |\n| Pensions raised from ₹2,016 to ₹4,000 | 2 lakh new pensions planned | No rise |\n\nApart from these, the government says it cancelled farm loans of up to ₹2 lakh for more than 25 lakh families. It blames its limits on debt left by the BRS. The BRS disputes the sum, and says that this government is borrowing heavily too.\n\n## Money\n| | |\n|---|---|\n| Size of the state economy (projected, 2026-27) | ₹19.62 lakh crore |\n| Spending, without debt repayment | ₹3.01 lakh crore |\n| Fiscal deficit | 3% of the economy |\n| Output per person, 2024-25 | ₹4.20 lakh; India, ₹2.35 lakh |\n\n## One voter in five gone\nOn 22 December 2026 the [[election-commission-of-india|Election Commission]] published a new voter list after its special revision. It fell from **3.38 crore names to 2.70 crore**. In Hyderabad district, 37% went.\n\nMost were marked as absent, moved, dead or listed twice. Citizens' groups that checked some streets said that many had been struck off wrongly. People can appeal.\n\n## Hyderabad\n- **No city council.** In February 2026 the city was split into three corporations: Greater Hyderabad, Cyberabad and Malkajgiri. None has been elected yet, and no date is set.\n- **The [[hyderabad-metro|metro]] is public.** On 15 December 2026 the state bought it from the builder L&T for ₹1,461 crore, and took on about ₹13,539 crore of its debt.\n- **The Musi.** The government wants to clean and rebuild 55 km of the riverfront. An official survey listed over 10,000 homes for removal. Residents and campaigners say that it is about land, and that no full plan has been published.\n\n## Caste and counting\nIn late 2024 the state asked nearly every household its caste. **56%** of people belong to Backward Classes, Muslim groups among them. Scheduled Castes are 17% and Scheduled Tribes 10%. The government then raised the Backward Classes' share of local council seats to **42%**. The High Court put this on hold in October 2025, because all quotas together would pass half, and the Supreme Court let that stand. See [[reservation]].\n\n## Votes since\n- **Villages, December 2025:** people backed by the Congress won 53% of village headships, the BRS 28%.\n- **Towns, February 2026:** Congress 1,537 wards of 2,996, BRS 781, BJP 336, AIMIM 70.\n\n## A family and a party divided\nIn April 2026 KCR's daughter **[[k-kavitha]]** launched her own party. Its name, Telangana Rakshana Sena, shortens to TRS, the old name of her father's. The Election Commission first allowed it, then in June asked her for other names. We found no final decision.\n\n## In the courts\n- **[[kaleshwaram|Kaleshwaram]].** An inquiry blamed KCR for faults in this huge irrigation project. In April 2026 the High Court barred action on its findings against him, saying that the process had been unfair. The state has asked the central police to investigate separately.\n- **Phone tapping.** Police questioned KCR, KTR and Harish Rao early in 2026 over phones tapped under their government.\n- **The Chief Minister's own case.** The Supreme Court has heard his plea to end a bribery case of 2015, and reserved its ruling in December: see [[a-revanth-reddy]].\n- **The car race.** KTR is charged over about ₹55 crore paid for a Formula E race. He denies any wrong.\n- **Changing sides.** Ten members elected for the BRS were accused of crossing to the Congress. The Speaker cleared them all. In September the High Court removed one, **Danam Nagender**, and his seat, Khairatabad, awaits a by-election.\n\n## Watch next\nThe new cabinet, Khairatabad, a date for Hyderabad's vote, and how the [[delimitation-2026|new seats in Parliament]] are drawn. The next state election is due in 2028.\n",
    "linked_from": [
     "2026-12",
+    "a-revanth-reddy",
     "election-commission-of-india",
+    "gig-workers-law",
+    "hyderabad",
+    "hyderabad-metro",
+    "mallu-bhatti-vikramarka",
+    "rythu-bandhu",
+    "seethakka",
     "telangana",
+    "telangana-economy",
     "telangana-election-2023",
+    "telangana-politics",
     "telangana-statehood"
    ]
   },
@@ -10565,6 +11137,58 @@
    ],
    "body": "As Delhi weakened, its governor in [[gujarat]], **Muzaffar Shah**, made himself king. His grandson **Ahmad Shah** moved the capital to **Ahmedabad** in 1411.\n\nThe kingdom was at its richest under **Mahmud Begada**. Its mosques, gates and stepwells are still the glory of Ahmedabad and **Champaner**. Out at sea it fought the [[portuguese-india|Portuguese]], who killed Sultan **Bahadur Shah** in 1537.\n\n[[mughal-empire|Akbar]] took Gujarat in 1573.\n",
    "linked_from": []
+  },
+  {
+   "id": "telangana-gulf-workers",
+   "path": "content/society/telangana/telangana-gulf-workers.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "Gulf workers from Telangana",
+   "type": "issue",
+   "summary": "Northern villages live on wages from Dubai and Riyadh, and wait for coffins too.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "migration",
+    "workers",
+    "Gulf"
+   ],
+   "related": [
+    "karimnagar",
+    "nizamabad",
+    "telangana-economy"
+   ],
+   "start": 1970,
+   "end": null,
+   "facts": {
+    "From": "Jagtial, Nizamabad, Karimnagar, Sircilla, and old Hyderabad",
+    "How many": "About 15 lakh by one estimate; nobody has counted"
+   },
+   "sources": [
+    {
+     "title": "NewSage — War, debt and delay (November 2026)",
+     "url": "https://www.newsage.in/telangana-gulf-workers-war-returnees/"
+    },
+    {
+     "title": "Telangana Today — Families wait for the money (February 2026)",
+     "url": "https://telanganatoday.com/families-of-deceased-gulf-workers-await-rs-5-lakh-ex-gratia-in-karimnagar"
+    },
+    {
+     "title": "Deccan Chronicle — Deaths rise",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/deaths-of-telangana-migrants-rise-in-gulf-1918437"
+    }
+   ],
+   "body": "Kerala's Gulf story is known. Telangana's is poorer and quieter. Men from the dry northern districts go as **building workers, drivers and cleaners**, mostly on loans taken to pay an agent.\n\nIf it goes well there is a new house in the village. If not, there is the debt. An international survey of over 3,000 people who had come back to Hyderabad, Jagtial and Nizamabad found borrowing nearly everywhere. Of the women, 62% had no work.\n\n## Those who do not come back alive\nSome die on the roads, some of the heart, some by their own hand. Since December 2023 the state has given **₹5 lakh** to families of those who die in the Gulf. In February 2026 fifty families in old Karimnagar district were still waiting for it. Those who die in other countries are not covered.\n\n## War\nFighting in West Asia from **February 2026** sent many home. A welfare board and a full policy have been promised and are not yet in place. Officials went to the Philippines in August to see how it is done there.\n",
+   "linked_from": [
+    "karimnagar",
+    "nizamabad",
+    "telangana"
+   ]
   },
   {
    "id": "gunadala",
@@ -11815,12 +12439,14 @@
      "url": "https://www.thenewsminute.com/article/fidaa-ismart-shankar-rise-telangana-dialect-mainstream-cinema-107328"
     }
    ],
-   "body": "## What people asked for\nThree words summed it up: **water, funds, jobs**. People said that the rivers ran through Telangana but filled other people's canals, and that its money and government posts went to others. A fourth thing was harder to count: **respect**. Their [[telangana-telugu|way of speaking]] was a joke in films.\n\n| When | What |\n|---|---|\n| **2001** | **K. Chandrashekar Rao** (KCR) founds a party for the one cause, the Telangana Rashtra Samithi |\n| **29 November 2009** | After the Chief Minister's death in an air crash, KCR begins a fast |\n| **9 December 2009** | The Union government says that a state will be formed. Two weeks later it steps back |\n| **2011** | Strikes, resignations, and the **Million March** in Hyderabad on 10 March. Marchers break 16 statues of Andhra figures |\n| **July 2013** | The Congress, ruling in Delhi, decides in favour |\n| **18 and 20 February 2014** | The two Houses of Parliament vote yes |\n| **2 June 2014** | Telangana is born. KCR is its first Chief Minister |\n\nSome people took their own lives for the cause. No party has produced a reliable count, and police linked some of the deaths to personal troubles.\n\n## The thinker and the singers\nProfessor [[kothapalli-jayashankar]] gave the movement its facts. He died three years too soon. [[gaddar]] and [[ande-sri]] gave it songs.\n\nFor how the other side saw it, read [[andhra-telangana-division]].\n",
+   "body": "## What people asked for\nThree words summed it up: **water, funds, jobs**. People said that the rivers ran through Telangana but filled other people's canals, and that its money and government posts went to others. A fourth thing was harder to count: **respect**. Their [[telangana-telugu|way of speaking]] was a joke in films.\n\n| When | What |\n|---|---|\n| **2001** | [[k-chandrashekar-rao]] founds a party for the one cause, the Telangana Rashtra Samithi |\n| **29 November 2009** | After the Chief Minister's death in an air crash, KCR begins a fast |\n| **9 December 2009** | The Union government says that a state will be formed. Two weeks later it steps back |\n| **2011** | Strikes, resignations, and the **Million March** in Hyderabad on 10 March. Marchers break 16 statues of Andhra figures |\n| **July 2013** | The Congress, ruling in Delhi, decides in favour |\n| **18 and 20 February 2014** | The two Houses of Parliament vote yes |\n| **2 June 2014** | Telangana is born. KCR is its first Chief Minister |\n\nSome people took their own lives for the cause. No party has produced a reliable count, and police linked some of the deaths to personal troubles.\n\n## The thinker and the singers\nProfessor [[kothapalli-jayashankar]] gave the movement its facts. He died three years too soon. [[gaddar]] and [[ande-sri]] gave it songs.\n\nFor how the other side saw it, read [[andhra-telangana-division]].\n",
    "linked_from": [
     "ande-sri",
     "andhra-telangana-division",
+    "bharat-rashtra-samithi",
     "dasarathi-krishnamacharya",
     "gaddar",
+    "k-chandrashekar-rao",
     "konda-laxman-bapuji",
     "kothapalli-jayashankar",
     "telangana",
@@ -12079,6 +12705,67 @@
    ]
   },
   {
+   "id": "hyderabad",
+   "path": "content/economy-development/cities/telangana/hyderabad.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Hyderabad",
+   "type": "city",
+   "summary": "A city laid out in 1591 round four minarets. Today it makes vaccines, software and rockets.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "capital"
+   ],
+   "related": [
+    "founding-of-hyderabad",
+    "secunderabad",
+    "hyderabad-it",
+    "hyderabadi-biryani"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Charminar, pearls, biryani, software, medicines"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad"
+    },
+    {
+     "title": "Wikipedia — Economy of Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Hyderabad"
+    },
+    {
+     "title": "Hyderabad Mail — Why the city has no election date",
+     "url": "https://hyderabadmail.com/ghmc-elections-date-delay-explained/"
+    }
+   ],
+   "body": "**[[muhammad-quli-qutb-shah]]** built it beside the Musi in **1591**, because Golconda was short of water: see [[founding-of-hyderabad]]. From 1769 it was the seat of the [[nizams-of-hyderabad|Nizams]]. In 2011 it had **6.9 million** people within its limits.\n\n## Four cities in one\n- **The old city**, south of the river: Charminar, Mecca Masjid, bangles and pearls, and the Urdu called [[dakhni]]\n- **The city of the last Nizams**, north of it: the High Court, Osmania University, drains laid after the [[musi-flood-1908|flood of 1908]]\n- **[[secunderabad]]**, the soldiers' town\n- **Cyberabad**, the glass towers of the west: see [[hyderabad-it]]\n\n## What it lives on\nPearls and Golconda's diamonds once made its name as a market. Now it is [[hyderabad-medicines|medicines]], software and [[hyderabad-aerospace|aircraft parts]]. Not everyone shares in it: by a count of 2012 about 17 lakh people, one in four, lived in slums.\n\n## To eat\n[[hyderabadi-biryani]], [[hyderabadi-haleem]] and [[irani-chai]].\n\n## Who runs it\nNobody elected, for now. In February 2026 the city was split into three corporations, and no date has been set for a vote: see [[telangana-government]]. The great quarrels are over lakes and homes, in [[hydraa]], and over who will get the new [[bharat-future-city|Future City]].\n",
+   "linked_from": [
+    "asaduddin-owaisi",
+    "bharat-future-city",
+    "gig-workers-law",
+    "hyderabad-aerospace",
+    "hyderabad-encounter-2019",
+    "hyderabad-it",
+    "hyderabad-medicines",
+    "hyderabad-metro",
+    "hydraa",
+    "rohith-vemula",
+    "secunderabad",
+    "telangana"
+   ]
+  },
+  {
    "id": "hyderabad-in-1857",
    "path": "content/history/events/telangana/hyderabad-in-1857.md",
    "theme": "history",
@@ -12130,6 +12817,229 @@
    ]
   },
   {
+   "id": "hyderabad-aerospace",
+   "path": "content/economy-development/industries/telangana/hyderabad-aerospace.md",
+   "theme": "economy-development",
+   "folder": "industries/telangana",
+   "title": "Hyderabad's aircraft parts, missiles and rockets",
+   "type": "industry",
+   "summary": "The state now sells more aircraft parts and arms abroad than medicines.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economy",
+    "defence",
+    "space"
+   ],
+   "related": [
+    "isro",
+    "telangana-economy",
+    "hyderabad"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "Main centres": "Adibatla, and the defence laboratories of south-east Hyderabad",
+    "Exports": "₹32,850 crore in 2025-26"
+   },
+   "sources": [
+    {
+     "title": "Hyderabad Mail — Aerospace passes medicines",
+     "url": "https://hyderabadmail.com/telangana-aerospace-exports-overtake-pharma-hyderabad/"
+    },
+    {
+     "title": "Siasat — Newsmakers of 2026",
+     "url": "https://siasat.com/top-10-hyderabad-newsmakers-of-2026-3611215"
+    },
+    {
+     "title": "ThePrint — Aerospace overtakes medicines",
+     "url": "https://theprint.in/india/aerospace-defence-overtake-pharma-to-form-chunk-of-telanganas-exports-next-stop-aero-engine-capital/2904965/"
+    }
+   ],
+   "body": "It began with the government. The defence laboratories, **Bharat Dynamics**, which makes missiles, and **Mishra Dhatu Nigam**, which makes special metals, have long been here. Small workshops grew up to serve them. Foreign makers came for the skill.\n\n| Goods sold abroad, 2025-26 | Share |\n|---|---|\n| Aircraft parts and defence goods | 33.4% |\n| Medicines | 25% |\n\nTwo years before, aircraft and defence exports were less than half as large, at ₹15,940 crore. Boeing, Lockheed Martin and Safran all have work done here.\n\n## To orbit\nIn 2026 **Skyroot**, started in Hyderabad by two men who had left [[isro]] in 2018, became the first private Indian company to put a rocket into orbit. They named it **Vikram-1**.\n",
+   "linked_from": [
+    "hyderabad",
+    "telangana",
+    "telangana-economy"
+   ]
+  },
+  {
+   "id": "hyderabad-medicines",
+   "path": "content/economy-development/industries/telangana/hyderabad-medicines.md",
+   "theme": "economy-development",
+   "folder": "industries/telangana",
+   "title": "Hyderabad's medicines and vaccines",
+   "type": "industry",
+   "summary": "Two of every five medicines made in India come from here, and much bad water too.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economy",
+    "health",
+    "Hyderabad"
+   ],
+   "related": [
+    "sigachi-explosion",
+    "telangana-economy",
+    "hyderabad"
+   ],
+   "start": 1984,
+   "end": null,
+   "facts": {
+    "Main centres": "Genome Valley, Patancheru, Jeedimetla",
+    "Known for": "Generic medicines, raw drugs, vaccines"
+   },
+   "sources": [
+    {
+     "title": "The South First — Genome Valley, volume and value (July 2026)",
+     "url": "https://thesouthfirst.com/health/curious-case-of-genome-valley-40-of-indias-pharma-output-meagre-gains/"
+    },
+    {
+     "title": "Deccan Chronicle — NITI Aayog on medicines",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-is-key-pillar-of-indias-pharma-production-1966000"
+    },
+    {
+     "title": "Wikipedia — Genome Valley",
+     "url": "https://en.wikipedia.org/wiki/Genome_Valley"
+    },
+    {
+     "title": "Wikipedia — Patancheru",
+     "url": "https://en.wikipedia.org/wiki/Patancheru"
+    },
+    {
+     "title": "Wikipedia — Dr. Reddy's Laboratories",
+     "url": "https://en.wikipedia.org/wiki/Dr._Reddy's_Laboratories"
+    },
+    {
+     "title": "Wikipedia — Bharat Biotech",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Biotech"
+    }
+   ],
+   "body": "NITI Aayog, the Union government's think tank, says that the state makes **nearly 40%** of India's medicines. It counts more than 2,000 companies in the life sciences, and 269 plants approved by the United States.\n\n- **Dr. Reddy's** began in 1984, making the raw stuff of medicines. Others followed.\n- **Genome Valley**, north of the city, is a belt of laboratories and vaccine plants. The idea is credited to Krishna Ella of Bharat Biotech.\n- **Covaxin**, India's own vaccine against Covid, came from Bharat Biotech.\n\n## Cheap, not new\nThe firms copy medicines well and sell them at a low price, and that has saved lives across the world. But they invent few. The newest and dearest drugs, made from living cells, are a field in which India hardly sells.\n\n## The cost nearby\nIn **Patancheru**, to the north-west, researchers found 21 different medicines in the water in 2009, among the highest levels measured anywhere. They had come from the waste of some 90 drug factories. And the work can kill: see [[sigachi-explosion]].\n",
+   "linked_from": [
+    "bharat-future-city",
+    "hyderabad",
+    "sigachi-explosion",
+    "telangana",
+    "telangana-economy"
+   ]
+  },
+  {
+   "id": "hyderabad-metro",
+   "path": "content/economy-development/programmes/telangana/hyderabad-metro.md",
+   "theme": "economy-development",
+   "folder": "programmes/telangana",
+   "title": "Hyderabad's metro",
+   "type": "programme",
+   "summary": "A private company built it and lost money on it. In December 2026 the state bought it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "transport",
+    "Hyderabad"
+   ],
+   "related": [
+    "hyderabad",
+    "telangana-government"
+   ],
+   "start": 2017,
+   "end": null,
+   "facts": {
+    "Started": "November 2017",
+    "Run by": "The state, since 15 December 2026",
+    "Length": "69.2 km, three lines"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Hyderabad Metro",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_Metro"
+    },
+    {
+     "title": "The News Minute — The state takes over (December 2026)",
+     "url": "https://www.thenewsminute.com/telangana/telangana-takes-over-hyderabad-metro-assumes-rs-13538-crore-project-debt"
+    }
+   ],
+   "body": "Most Indian metros are built by governments. Here **Larsen & Toubro** built and ran the trains and was to earn its money back from fares and shops. The rock under the city is so hard that tunnels were ruled out, and the line runs on pillars.\n\nIt opened in November 2017. Fares did not cover the loans, and then came Covid. By early 2020 the company's losses were already reported at over ₹5,000 crore.\n\nOn **15 December 2026** the state bought the company's share for **₹1,461 crore**, and took on about **₹13,539 crore** of debt. The firm that ran the trains, Keolis, goes on running the trains for now.\n\n- **Red:** Miyapur to LB Nagar\n- **Blue:** Nagole to Raidurg\n- **Green:** JBS to MGBS. The stretch through the old city, past Charminar to Falaknuma, was put off because of disputes over land, and is still to come.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-government"
+   ]
+  },
+  {
+   "id": "hyderabad-it",
+   "path": "content/economy-development/industries/telangana/hyderabad-it.md",
+   "theme": "economy-development",
+   "folder": "industries/telangana",
+   "title": "Hyderabad's software offices",
+   "type": "industry",
+   "summary": "Rocks and scrub in 1997. Today, towers that hold over nine lakh jobs.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economy",
+    "Hyderabad",
+    "technology"
+   ],
+   "related": [
+    "it-services",
+    "hyderabad",
+    "telangana-economy"
+   ],
+   "start": 1998,
+   "end": null,
+   "facts": {
+    "Main centres": "Madhapur, Gachibowli and the Financial District",
+    "Began": "Cyber Towers, opened 22 November 1998"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — HITEC City",
+     "url": "https://en.wikipedia.org/wiki/HITEC_City"
+    },
+    {
+     "title": "Deccan Herald — IT exports in 2024-25 (March 2026)",
+     "url": "https://www.deccanherald.com/business/telangana-it-exports-hit-rs-313-lakh-crore-amid-services-sector-surge-3939905"
+    },
+    {
+     "title": "Deccan Chronicle — 515 global centres, a count by FICCI and Anarock",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-houses-515-global-capability-centres-to-add-50-70-in-next-1-year-ficci-anarock-report-1987231"
+    },
+    {
+     "title": "Wikipedia — K. T. Rama Rao",
+     "url": "https://en.wikipedia.org/wiki/K._T._Rama_Rao"
+    }
+   ],
+   "body": "In 1997 [[n-chandrababu-naidu]], then Chief Minister of the united state, came home from Singapore and Malaysia wanting a city of computers. Prime Minister Vajpayee opened the first building of **HITEC City** on **22 November 1998**. Microsoft set up its development centre the same year.\n\nThe land round it, Madhapur and Gachibowli, came to be called **Cyberabad**.\n\n| In 2024-25 | |\n|---|---|\n| Software sold abroad | ₹3.13 lakh crore, up 16.6% |\n| People employed | 9.39 lakh |\n| Companies | Over 1,500 |\n\n## What is new\nForeign firms now run their own offices here, not through Indian contractors: banks, drug makers, shops. One count in 2026 found about **515** of them. Other counts are lower.\n\n## The doubt\nSales rose, but jobs did **not**: a year earlier there were 9.46 lakh. Firms say that machines now do some of the work. See [[it-services]] for the country as a whole, and [[gig-workers-law]] for those who carry the food.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "gig-workers-law",
+    "hyderabad",
+    "k-t-rama-rao",
+    "telangana",
+    "telangana-economy"
+   ]
+  },
+  {
    "id": "hyderabadi-biryani",
    "path": "content/traditions/food/telangana/hyderabadi-biryani.md",
    "theme": "traditions",
@@ -12175,6 +13085,7 @@
    ],
    "body": "## How it is made\nWhat sets the city's best-known biryani apart is that the meat goes in **raw**.\n\n1. Goat meat is left overnight in spices, then soaked in curd.\n2. It is laid at the bottom of a heavy pot, and rice is layered over it.\n3. The lid is sealed with dough, and the pot cooks slowly in its own steam. This is **dum**.\n\nThe cook cannot look inside. Too short and the meat is tough; too long and the rice is ruined. This is *kachchi* (raw) biryani. In *pakki* (cooked) biryani the meat is cooked first.\n\nIt comes with **mirchi ka salan**, a chilli gravy, and with curd.\n\n## Where it came from\nThe story told in the city is that the first Nizam's cook made it on a hunting trip, in the 1700s. But nobody knows exactly. Dishes of rice and meat had come from Iran and with Arab traders long before, and armies cooked such one-pot meals.\n\n## Not only for kings\n**Kalyani biryani**, made with beef, is the affordable kind.\n\nCompare [[ambur-biryani]] and the biryanis of [[malabar-food|Malabar]].\n",
    "linked_from": [
+    "hyderabad",
     "hyderabadi-haleem",
     "telangana",
     "telangana-food"
@@ -12225,6 +13136,7 @@
    "body": "In Ramadan, when the day's fast ends at sunset, much of Hyderabad eats the same thing: a thick, smooth paste of wheat, lentils and meat, topped with fried onion, lime, coriander and ghee.\n\n## From Arabia\nIt began as an Arab dish. The **Chaush**, people of Arab descent who served the Nizams, brought it to Hyderabad. Under the last two Nizams it joined the city's own cooking and took on Deccan spices.\n\nIn **Barkas**, a part of the city where Arab families settled, a **sweet** haleem is still eaten for breakfast.\n\n## Why in Ramadan\nIt is filling, and it gives a lot of energy after a day without food or water. It is served at weddings too.\n\n## A protected name\nIn **2010** it became the first meat dish in India to receive a **GI tag**, which ties a name to a place.\n\nSee [[eid-al-fitr]] for the festival that ends the month.\n",
    "linked_from": [
     "eid-al-fitr",
+    "hyderabad",
     "hyderabadi-biryani",
     "irani-chai",
     "telangana",
@@ -12724,6 +13636,7 @@
    ],
    "body": "Founded on **28 December 1885** in Bombay, with A.O. Hume as an organiser and W.C. Bonnerjee as first president, the Congress led the [[freedom-struggle]] under [[mahatma-gandhi]], [[jawaharlal-nehru]], [[sardar-vallabhbhai-patel]] and others. It ruled India almost continuously from 1947 to 1977 and again in 1980–89, 1991–96 and 2004–14 (the last under Manmohan Singh). It split several times, most importantly in 1969 under Indira Gandhi.\n\n**What it says it stands for:** secularism, social welfare, a mixed economy and inclusive nationalism.\n\n**Main criticisms:** dynastic leadership by the Nehru–Gandhi family, [[the-emergency]], corruption scandals in its 2009–14 term, and weak organisation.\n\n**Now:** President **Mallikarjun Kharge** (from Kalaburagi, [[karnataka]]; since 2022); **Rahul Gandhi** is Leader of the Opposition in the Lok Sabha. It leads the [[india-bloc]] and governs [[karnataka]] (see [[karnataka-government]]), [[telangana]], [[himachal-pradesh]] and, since 2026, leads the government in [[kerala]].\n",
    "linked_from": [
+    "a-revanth-reddy",
     "andhra-politics",
     "assembly-elections-2026",
     "congress-founded",
@@ -12744,9 +13657,13 @@
     "kerala-government",
     "kerala-politics",
     "mahatma-gandhi",
+    "marri-chenna-reddy",
     "p-v-narasimha-rao",
+    "ramagundam",
+    "rohith-vemula",
     "sardar-vallabhbhai-patel",
     "sarojini-naidu",
+    "seethakka",
     "siddaramaiah",
     "tamil-nadu-assembly-election-2026",
     "tamil-nadu-government",
@@ -12754,6 +13671,7 @@
     "telangana",
     "telangana-election-2023",
     "telangana-government",
+    "telangana-politics",
     "the-emergency",
     "y-s-sharmila"
    ]
@@ -13022,7 +13940,9 @@
    ],
    "body": "The Gonds of Adilabad were losing their fields to settlers from outside. A farm workers' group close to the **Naxalites**, armed communists, called a meeting to demand land papers. It was first allowed, and then banned the evening before. Some people had come only for the weekly market.\n\nPolice fired on the crowd.\n\n**What is disputed**\n- **The official report** says that police were attacked first and one was speared to death. It counts **13** dead.\n- **Civil rights groups** say that the police were there in far greater number than was admitted. They put the dead at **60 or more**, and some at up to 250.\n\nFamilies hid their dead, for fear of arrest. In April **2025** the state held an official memorial day for the first time. A minister said that the Chief Minister had apologised, and promised a list of all who died.\n",
    "linked_from": [
+    "adilabad",
     "komaram-bheem",
+    "podu-land",
     "telangana"
    ]
   },
@@ -13156,6 +14076,7 @@
    ],
    "body": "In Iran people mostly drink their tea black. **Irani chai** is a Hyderabad drink. It is named after the people who sold it.\n\n## The method\nTea is brewed long and strong in one large pot. Milk is boiled down in another. Then the two are mixed. Old hands pour it into the saucer and sip from there.\n\nBeside it comes an **Osmania biscuit**, sweet and salty at once. It is said to come from the kitchen of the last Nizam, Osman Ali Khan, whose name it carries.\n\n## More than tea\nIranian settlers ran the cafés: round marble tables, wooden chairs, open from before dawn until midnight. Students split one cup between two. Workers and thinkers argued about politics for hours.\n\n## Fading\nBy one estimate the city had about **450** such cafés in the 2000s and **125** in 2024. Coffee shops and busier lives are both blamed. The Garden café in Secunderabad, seventy years old, was pulled down for the metro.\n",
    "linked_from": [
+    "hyderabad",
     "telangana",
     "telangana-food"
    ]
@@ -13254,6 +14175,7 @@
    "linked_from": [
     "apj-abdul-kalam",
     "bengaluru-aerospace",
+    "hyderabad-aerospace",
     "nambi-narayanan",
     "sriharikota",
     "thumba",
@@ -13310,6 +14232,7 @@
     "bengaluru-aerospace",
     "chennai",
     "economic-liberalisation-1991",
+    "hyderabad-it",
     "karnataka",
     "karnataka-economy",
     "kerala-it",
@@ -13931,6 +14854,74 @@
    ]
   },
   {
+   "id": "k-chandrashekar-rao",
+   "path": "content/people/telangana/k-chandrashekar-rao.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "K. Chandrashekar Rao (KCR)",
+   "type": "person",
+   "summary": "He asked for a state for thirteen years, and was its first Chief Minister for nearly ten.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Chief Minister"
+   ],
+   "related": [
+    "bharat-rashtra-samithi",
+    "telangana-statehood",
+    "kaleshwaram"
+   ],
+   "start": 1954,
+   "end": null,
+   "facts": {
+    "Lived": "Born 17 February 1954, Chintamadaka",
+    "Known for": "Winning Telangana; first Chief Minister, 2014–23"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. Chandrashekar Rao",
+     "url": "https://en.wikipedia.org/wiki/K._Chandrashekar_Rao"
+    },
+    {
+     "title": "Wikipedia — Bharat Rashtra Samithi",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi"
+    },
+    {
+     "title": "NewsMeter — The Kaleshwaram report explained",
+     "url": "https://newsmeter.in/nation/explainer-how-telanganas-dream-irrigation-project-turned-into-a-rs-1-lakh-crore-scandal-754344"
+    },
+    {
+     "title": "Daily Pioneer — The High Court on the report",
+     "url": "https://dailypioneer.com/news/no-action-against-kcr--others-based-on-panel-report-on-kaleshwaram-project-telangana-hc"
+    },
+    {
+     "title": "ThePrint — Questioned over phone tapping (February 2026)",
+     "url": "https://theprint.in/india/former-telangana-cm-kcr-questioned-by-sit-in-phone-tapping-case/2843032/"
+    }
+   ],
+   "body": "He has a master's degree in Telugu literature, writes songs, and speaks in the plain Telugu of the villages. He lost his first election, in 1983, by 877 votes. From 1985 he won Siddipet again and again.\n\n## The long demand\nOn **27 April 2001** he resigned from the [[telugu-desam-party|Telugu Desam]] and founded the party now called the [[bharat-rashtra-samithi|BRS]]. In November 2009 he began a fast. On the eleventh day the Union government said that it would begin to make the state: see [[telangana-statehood]].\n\n## In office\nHe was sworn in on **2 June 2014**, the day that Telangana was born. He is remembered for [[rythu-bandhu|money for farmers]], [[telangana-water-works|tanks and piped water]], and above all [[kaleshwaram]], the giant scheme to lift the Godavari. He won again in 2018.\n\nIn 2023 he stood in two places, won Gajwel and lost Kamareddy. His party lost the state. He broke his hip in a fall soon after.\n\n## The cases\n- **Kaleshwaram.** An inquiry held him directly responsible for its faults. He called the process unfair, and in April 2026 the High Court barred action on its findings against him.\n- **Phone tapping.** Police questioned him for nearly five hours in February 2026. His party calls it revenge.\n\nHe leads the opposition in the Assembly.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "k-kavitha",
+    "k-t-rama-rao",
+    "kaleshwaram",
+    "rythu-bandhu",
+    "siddipet",
+    "t-harish-rao",
+    "telangana",
+    "telangana-election-2023",
+    "telangana-government",
+    "telangana-politics",
+    "telangana-statehood"
+   ]
+  },
+  {
    "id": "k-kamaraj",
    "path": "content/people/tamil-nadu/k-kamaraj.md",
    "theme": "people",
@@ -14033,6 +15024,62 @@
     "kerala",
     "kerala-politics",
     "nambi-narayanan"
+   ]
+  },
+  {
+   "id": "k-kavitha",
+   "path": "content/people/telangana/k-kavitha.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "K. Kavitha",
+   "type": "person",
+   "summary": "She took Bathukamma to the cities, was jailed and then discharged, and left her father's party.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "women"
+   ],
+   "related": [
+    "bharat-rashtra-samithi",
+    "bathukamma",
+    "telangana-politics"
+   ],
+   "start": 1978,
+   "end": null,
+   "facts": {
+    "Lived": "Born 13 March 1978, Karimnagar",
+    "Known for": "Telangana Jagruthi; her own party, 2026"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. Kavitha",
+     "url": "https://en.wikipedia.org/wiki/K._Kavitha"
+    },
+    {
+     "title": "The Tribune — Cleared in the Delhi case (February 2026)",
+     "url": "https://www.tribuneindia.com/news/delhi/judiciary-cut-through-web-of-lies-kavitha-after-court-clears-her-name-in-delhi-excise-policy-case"
+    },
+    {
+     "title": "Siasat — Newsmakers of 2026",
+     "url": "https://siasat.com/top-10-hyderabad-newsmakers-of-2026-3611215"
+    },
+    {
+     "title": "ANI — Her party answers the Election Commission (July 2026)",
+     "url": "https://aninews.in/news/national/politics/k-kavithas-telangana-rakshana-sena-responds-to-eci-notice-seeks-copies-of-objections-and-personal-hearing20260712212752/"
+    }
+   ],
+   "body": "She is the daughter of [[k-chandrashekar-rao]]. In 2006 she founded **Telangana Jagruthi**, \"the awakening\", which used song, language and the festival of [[bathukamma]] to gather women to the cause of a separate state. She was the member of Parliament for Nizamabad from 2014 to 2019.\n\n## The Delhi case\nIn March 2024 she was arrested over Delhi's rules for selling liquor, and held in Tihar Jail. On **27 February 2026** a Delhi court discharged her and 22 others, saying that the evidence showed no conspiracy. The central police have challenged the order.\n\n## The break\nIn May 2025 a private letter to her father was leaked. In it she warned of plots inside the party. The [[bharat-rashtra-samithi|BRS]] suspended her that September, and she resigned.\n\nShe launched a party on **25 April 2026**. The Election Commission first allowed the name Telangana Rakshana Sena, which shortens to TRS, her father's old name. After objections it asked for others, and she contested that. We found no final decision.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "nizamabad",
+    "telangana",
+    "telangana-government"
    ]
   },
   {
@@ -14266,6 +15313,57 @@
    "body": "He was born to a poor Dalit family. His father was respected for his knowledge of medicine. The boy walked some 15 kilometres a day through the rice fields to school, and often could not pay the fees.\n\nHe came first in his university, studied in London on a scholarship and joined the foreign service under [[jawaharlal-nehru]]. He was ambassador in China and in the United States.\n\nIn **1997** he became the tenth President of India, the first Dalit in the post.\n\nHe did not just sign. He twice sent back Cabinet requests to dismiss state governments. In January 2000, when there was talk of rewriting the [[constitution-of-india|Constitution]], he asked whether it had failed us, or we had failed it.\n",
    "linked_from": [
     "kerala"
+   ]
+  },
+  {
+   "id": "k-t-rama-rao",
+   "path": "content/people/telangana/k-t-rama-rao.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "K.T. Rama Rao (KTR)",
+   "type": "person",
+   "summary": "The English-speaking face of his father's government, and now of the opposition.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics"
+   ],
+   "related": [
+    "bharat-rashtra-samithi",
+    "sircilla",
+    "hyderabad-it"
+   ],
+   "start": 1976,
+   "end": null,
+   "facts": {
+    "Lived": "Born 24 July 1976, Karimnagar",
+    "Known for": "Minister for cities, industry and IT; working president of the BRS"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — K. T. Rama Rao",
+     "url": "https://en.wikipedia.org/wiki/K._T._Rama_Rao"
+    },
+    {
+     "title": "IANS, in Punjab Kesari — In court over the car race (September 2026)",
+     "url": "https://english.punjabkesari.com/india/ktr-appears-before-court-in-formula-e-car-race-case"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "He is the son of [[k-chandrashekar-rao]]. He won **Sircilla**, the town of looms, by 171 votes in 2009, and has won it each time since.\n\nAs minister he spoke for Hyderabad to the world's companies. In November 2015 he opened **T-Hub**, a place for young firms to begin. See [[hyderabad-it]].\n\n## The car race\nIn 2023 Hyderabad held a Formula E race for electric cars. The state's anti-corruption police say that about **₹55 crore** went to a foreign firm against the rules. They charged him in March 2026, and he has appeared in court. He calls it a \"bogus case\", and says that he was only promoting the city and electric vehicles. No court has ruled on the charge.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "sircilla",
+    "telangana",
+    "telangana-government"
    ]
   },
   {
@@ -14730,6 +15828,76 @@
     "kerala",
     "kerala-arts",
     "nairs"
+   ]
+  },
+  {
+   "id": "kaleshwaram",
+   "path": "content/economy-development/programmes/telangana/kaleshwaram.md",
+   "theme": "economy-development",
+   "folder": "programmes/telangana",
+   "title": "Kaleshwaram: lifting a river",
+   "type": "programme",
+   "summary": "The world's largest scheme to pump a river uphill. Four years after it opened, a dam pier sank.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "water",
+    "irrigation",
+    "Godavari"
+   ],
+   "related": [
+    "k-chandrashekar-rao",
+    "telangana-farming",
+    "krishna-water-dispute",
+    "polavaram"
+   ],
+   "start": 2016,
+   "end": null,
+   "facts": {
+    "Started": "2016; opened 21 June 2019",
+    "River": "Godavari",
+    "Cost": "Near ₹1 lakh crore spent; one audit estimate is ₹1.47 lakh crore"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Kaleshwaram Lift Irrigation Project",
+     "url": "https://en.wikipedia.org/wiki/Kaleshwaram_Lift_Irrigation_Project"
+    },
+    {
+     "title": "NewsMeter — The Kaleshwaram report explained",
+     "url": "https://newsmeter.in/nation/explainer-how-telanganas-dream-irrigation-project-turned-into-a-rs-1-lakh-crore-scandal-754344"
+    },
+    {
+     "title": "SANDRP — The inquiries, one by one (December 2025)",
+     "url": "https://sandrp.in/2025/12/17/kaleshwaram-project-2025-inquiries-done-actions-missing/"
+    },
+    {
+     "title": "Daily Pioneer — The High Court on the report (April 2026)",
+     "url": "https://dailypioneer.com/news/no-action-against-kcr--others-based-on-panel-report-on-kaleshwaram-project-telangana-hc"
+    },
+    {
+     "title": "The South First — Repairs ordered (April 2026)",
+     "url": "https://thesouthfirst.com/telangana/in-a-u-turn-telangana-orders-expeditious-repairs-of-kaleshwaram-barrages/"
+    }
+   ],
+   "body": "The Godavari runs low, along the edge of the state. The dry fields lie high. So three barrages were built, at **Medigadda**, **Annaram** and **Sundilla**, and giant pumps to push the water up, step by step, through tunnels and lakes.\n\nIt was meant to water 37 lakh acres, new and old, and to send drinking water to Hyderabad. [[k-chandrashekar-rao]] made it the great work of his time in office.\n\n## What went wrong\nIn October 2023, weeks before the election, piers at Medigadda **sank**. Cracks and leaks were found at the other two. The barrages were emptied.\n\n- The national dam safety body blamed planning, design and quality.\n- The Union's auditor said that for each rupee spent the state would gain back only about **52 paise to 75 paise**. Power for the pumps alone would cost about ₹10,000 crore a year.\n- An inquiry under Justice P.C. Ghose, in July 2025, said that KCR had chosen the place against expert advice, and held him responsible.\n\n## The answer, and the courts\nKCR and [[t-harish-rao]] said that the inquiry had been unfair to them. In **April 2026** the High Court agreed on that point, and barred action against them on its findings. It did not rule that the barrages were sound. The state has also asked the central police to investigate. We found no report of charges.\n\n## Now\nIn April 2026 the government, which had called it a man-made disaster, ordered fast repairs. It hopes to have two barrages back by 2028, and Medigadda in part.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "k-chandrashekar-rao",
+    "krishna-water-dispute",
+    "siddipet",
+    "t-harish-rao",
+    "telangana",
+    "telangana-economy",
+    "telangana-farming",
+    "telangana-government",
+    "telangana-politics",
+    "telangana-water-works"
    ]
   },
   {
@@ -15850,6 +17018,58 @@
    ]
   },
   {
+   "id": "karimnagar",
+   "path": "content/economy-development/cities/telangana/karimnagar.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Karimnagar",
+   "type": "city",
+   "summary": "A river town of granite, silver thread and writers.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "silver",
+    "granite"
+   ],
+   "related": [
+    "telangana-gulf-workers",
+    "telangana-maoists",
+    "bandi-sanjay-kumar"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Silver filigree, granite, the Lower Manair dam"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Karimnagar",
+     "url": "https://en.wikipedia.org/wiki/Karimnagar"
+    },
+    {
+     "title": "Wikipedia — Silver Filigree of Karimnagar",
+     "url": "https://en.wikipedia.org/wiki/Silver_Filigree_of_Karimnagar"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "It stands on the **Manair**, which feeds the Godavari. In the Nizam's time a fort commander of Elgandal, **Syed Karimuddin**, gave it his name. About **4 lakh** people lived within its present limits in 2011.\n\n- **Silver filigree:** boxes and trays made of silver wire as fine as thread, protected by name since 2007\n- **Granite:** quarries on the edge of the town\n- **The Lower Manair Dam**, which can water 4 lakh acres\n- **Elgandal Fort**, on its hill\n\nOld Karimnagar district sent many men to the Gulf: see [[telangana-gulf-workers]]. It was also a heartland of the Naxalites: see [[telangana-maoists]]. In February 2026 the [[bjp]] took the town council.\n",
+   "linked_from": [
+    "bandi-sanjay-kumar",
+    "telangana",
+    "telangana-gulf-workers"
+   ]
+  },
+  {
    "id": "karnam-malleswari",
    "path": "content/people/andhra-pradesh/karnam-malleswari.md",
    "theme": "people",
@@ -15976,6 +17196,7 @@
     "dharmasthala",
     "filter-coffee",
     "gangubai-hangal",
+    "gig-workers-law",
     "gowri-ganesha",
     "great-famine-1876",
     "greater-bengaluru-authority",
@@ -17295,6 +18516,53 @@
    ]
   },
   {
+   "id": "khammam",
+   "path": "content/economy-development/cities/telangana/khammam.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Khammam",
+   "type": "city",
+   "summary": "A fort on a hill, a river that floods, and a long red memory.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "fort",
+    "communists"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "bhadrachala-ramadasu",
+    "singareni-coal"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Khammam Fort, granite, the left movement"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Khammam",
+     "url": "https://en.wikipedia.org/wiki/Khammam"
+    },
+    {
+     "title": "Wikipedia — Khammam Fort",
+     "url": "https://en.wikipedia.org/wiki/Khammam_Fort"
+    }
+   ],
+   "body": "Its name comes from **Stambhadri**, \"the pillar hill\", after the rock temple of Narasimha. The fort above the town is credited to the age of the [[kakatiya-dynasty|Kakatiyas]], and later rulers built on it. In 2011 the town and its suburbs had about **3.1 lakh** people.\n\nIt stands on the **Munneru**, a branch of the Krishna, which floods the low streets.\n\nAndhra begins a short way south, and the town looks both ways. It was an early home of the **communists**, and the land round it was part of the [[telangana-armed-struggle]]. [[mallu-bhatti-vikramarka]] comes from this district.\n\nTo the north-east lie coal, forest, the Koya villages, and the temple of Rama at **Bhadrachalam**: see [[bhadrachala-ramadasu]].\n",
+   "linked_from": [
+    "mallu-bhatti-vikramarka",
+    "telangana"
+   ]
+  },
+  {
    "id": "kharavela",
    "path": "content/history/dynasties-and-empires/kharavela.md",
    "theme": "history",
@@ -17933,9 +19201,11 @@
    ],
    "body": "He was a **Gond**, born near Asifabad. Forest guards and landlords were taking fields that his people had always used. His father was killed by forest officials. He himself killed an officer who had come to seize the harvest, and fled. In Assam he worked on a tea plantation, and learned how workers organise.\n\nBack home he asked the Nizam for justice. No answer came. Twelve Gond districts then met in council and chose to fight.\n\nHe turned down an offer of land titles. He wanted the Gonds to govern themselves. For about ten years his men held out around **Jodeghat**, until armed police killed him there in **1940**.\n\nThe words **jal, jangal, zameen**, water, forest, land, are credited to him. Tribal movements all over India use them.\n\n## Afterwards\nThe government hired an Austrian scholar, **Christoph von Fürer-Haimendorf**, to find out why the Gonds had risen. His work led to a law for tribal areas in 1946.\n\nGonds worship Bheem as a *pen*, a divine being. A district has had his name since 2016. Much of his life is known only from what was told and sung later.\n\nThe film *RRR* (2022) borrows his name for an invented story.\n",
    "linked_from": [
+    "adilabad",
     "gondi",
     "hyderabad-in-1857",
     "indravelli-1981",
+    "podu-land",
     "telangana"
    ]
   },
@@ -18718,6 +19988,63 @@
    "linked_from": [
     "buddhism",
     "kargil-war"
+   ]
+  },
+  {
+   "id": "hydraa",
+   "path": "content/society/telangana/hydraa.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "Lakes, land and bulldozers in Hyderabad",
+   "type": "issue",
+   "summary": "Everyone wants the lakes back. Who should lose a home for it?",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "environment",
+    "lakes",
+    "law",
+    "land"
+   ],
+   "related": [
+    "hyderabad",
+    "a-revanth-reddy",
+    "musi-flood-1908"
+   ],
+   "start": 2024,
+   "end": null,
+   "facts": {
+    "Agency": "HYDRAA, formed July 2024; backed by law since September 2026",
+    "Cleared, January–November 2026": "597 encroachments"
+   },
+   "sources": [
+    {
+     "title": "Siasat — HYDRAA in 2026",
+     "url": "https://www.siasat.com/hydraa-in-2026-lakes-restored-land-reclaimed-chief-in-hc-crosshairs-3608934/"
+    },
+    {
+     "title": "Siasat — The High Court's order (April 2026)",
+     "url": "https://www.siasat.com/no-sops-no-demolitions-hc-restrains-hydraa-flags-lack-of-notice-and-due-process-3452589/"
+    },
+    {
+     "title": "Scroll — The Supreme Court on Kancha Gachibowli (2025)",
+     "url": "https://scroll.in/latest/1081411/sc-orders-telangana-to-submit-plan-to-restore-100-acres-of-hyderabads-kancha-gachibowli-land"
+    },
+    {
+     "title": "Deccan Chronicle — Hearing put off to November (2026)",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/sc-defers-hearing-on-kancha-gachibowli-land-issue-1999101"
+    }
+   ],
+   "body": "Hyderabad was a city of lakes. They held the rain and broke the floods. Over the years many were filled, by the poor for huts and by the rich for towers and colleges.\n\nIn **July 2024** the government of [[a-revanth-reddy]] made a new agency, **HYDRAA**, to take them back. It arrives early, with machines.\n\n## For it\nIt says that in eleven months of 2026 it cleared 597 encroachments, 382 of them on lakes. Old tanks in Kukatpally and Shivarampally have water again. Among what it pulled down was a six-storey building that belonged to a Supreme Court lawyer and his brother.\n\n## Against it\nIn **April 2026** the High Court told it to stop pulling down private buildings until it had written rules, and to give notice first. Work on lakes, drains and roads could go on. Its chief has been found in contempt of court, and a judge asked for him to be removed; that order is suspended and is to be heard on 20 January 2027. Tenants and buyers say that they were cheated by sellers, and then put out by the state.\n\n## The other side of the coin: Kancha Gachibowli\nIn spring **2025** the same government sent machines to clear **400 acres** of scrub and rock beside the University of Hyderabad, for offices. Students protested. The Supreme Court stepped in by itself and stopped the felling. It told officials to restore the land or face jail. The state says that it was never a forest. The case was to be heard again in November 2026; we found no result.\n",
+   "linked_from": [
+    "a-revanth-reddy",
+    "hyderabad",
+    "telangana"
    ]
   },
   {
@@ -19871,6 +21198,64 @@
    ]
   },
   {
+   "id": "mahabubnagar",
+   "path": "content/economy-development/cities/telangana/mahabubnagar.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Mahabubnagar (Palamuru)",
+   "type": "city",
+   "summary": "For generations its people built other people's dams.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "migration",
+    "workers"
+   ],
+   "related": [
+    "krishna-water-dispute",
+    "telangana-farming"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Palamuru labour, migration, lift irrigation"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mahbubnagar",
+     "url": "https://en.wikipedia.org/wiki/Mahabubnagar"
+    },
+    {
+     "title": "Hindustan Times — Drought sends workers out (2017)",
+     "url": "https://www.pressreader.com/india/hindustan-times-delhi/20170508/281883003252964"
+    },
+    {
+     "title": "Hans India — Water brings some back",
+     "url": "https://thehansindia.com/telangana/development-water-for-irrigation-reduce-migration-in-mahbubnagar-district-588588"
+    },
+    {
+     "title": "Telangana Today — Leaving again (October 2026)",
+     "url": "https://telanganatoday.com/telangana-farmers-farm-labourers-return-to-migration-amid-water-shortages-crop-losses"
+    },
+    {
+     "title": "Wikipedia — Palamuru-Rangareddy Lift Irrigation Scheme",
+     "url": "https://en.wikipedia.org/wiki/Palamuru-Rangareddy_Lift_Irrigation_Scheme"
+    }
+   ],
+   "body": "People still call it **Palamuru**. It was renamed in 1890 for the sixth Nizam, Mahbub Ali Khan. In 2011 it had about **2.2 lakh** people.\n\n## Palamuru labour\nThe Krishna enters the state here, yet the fields above it are dry. So whole families went off each year with a foreman to dig canals and build roads in Mumbai, Pune and beyond. \"Palamuru labour\" became a byword across India. Nobody counted them well; officials guessed at lakhs.\n\n## Coming home, and going again\nLater, as canals filled, many stayed home to farm. But in October 2026 a newspaper found families leaving once more, after poor crops and dry wells.\n\nThe big **Palamuru–Rangareddy** scheme is to lift Krishna water for 12.3 lakh acres. It is unfinished, and it is part of the [[krishna-water-dispute]].\n",
+   "linked_from": [
+    "krishna-water-dispute",
+    "telangana"
+   ]
+  },
+  {
    "id": "mahamastakabhisheka",
    "path": "content/traditions/festivals/karnataka/mahamastakabhisheka.md",
    "theme": "traditions",
@@ -20373,6 +21758,52 @@
    ]
   },
   {
+   "id": "mallu-bhatti-vikramarka",
+   "path": "content/people/telangana/mallu-bhatti-vikramarka.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Mallu Bhatti Vikramarka",
+   "type": "person",
+   "summary": "Deputy Chief Minister, and the man who has to find the money.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics"
+   ],
+   "related": [
+    "telangana-government",
+    "telangana-economy",
+    "khammam"
+   ],
+   "start": 1961,
+   "end": null,
+   "facts": {
+    "Lived": "Born 15 June 1961, Khammam district",
+    "Known for": "Deputy Chief Minister; Finance and Energy"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mallu Bhatti Vikramarka",
+     "url": "https://en.wikipedia.org/wiki/Mallu_Bhatti_Vikramarka"
+    },
+    {
+     "title": "PRS — Telangana Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/telangana-budget-analysis-2026-27"
+    }
+   ],
+   "body": "He comes from a family of politicians: two of his brothers have been members of Parliament. He has won **Madhira**, in the south-east, at every election since 2009. Before 2023 he led the opposition in the Assembly.\n\nHe presents the state's budget. In March 2026 it came to **₹3.01 lakh crore** of spending, besides debt repaid. See [[telangana-economy]].\n",
+   "linked_from": [
+    "khammam",
+    "telangana",
+    "telangana-government"
+   ]
+  },
+  {
    "id": "mallu-swarajyam",
    "path": "content/people/telangana/mallu-swarajyam.md",
    "theme": "people",
@@ -20418,6 +21849,7 @@
    "body": "She was born into a landowning family in the Nalgonda country. At ten she read Maxim Gorky's novel *Mother*, and it set her course.\n\nAt about sixteen she joined an armed squad in the [[telangana-armed-struggle]], beside her brother, and became a commander. She roused villages with songs. It is told that the Nizam's government put 10,000 rupees on her head.\n\nAfter it she turned to elections, and was elected to the state assembly in 1978 and 1983 for the Communist Party of India (Marxist). Her life story, told in her own words, is called *My Word Is a Bullet*.\n",
    "linked_from": [
     "chakali-ilamma",
+    "nalgonda",
     "telangana",
     "telangana-armed-struggle"
    ]
@@ -21000,6 +22432,52 @@
    ]
   },
   {
+   "id": "marri-chenna-reddy",
+   "path": "content/people/telangana/marri-chenna-reddy.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Marri Chenna Reddy",
+   "type": "person",
+   "summary": "He led the first fight for Telangana, folded it up, and became Chief Minister of the whole.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "Chief Minister"
+   ],
+   "related": [
+    "telangana-agitation-1969",
+    "telangana-politics",
+    "p-v-narasimha-rao"
+   ],
+   "start": 1919,
+   "end": 1996,
+   "facts": {
+    "Lived": "13 January 1919 – 2 December 1996",
+    "Known for": "Telangana Praja Samithi; Chief Minister of Andhra Pradesh, 1978–80 and 1989–90"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Marri Chenna Reddy",
+     "url": "https://en.wikipedia.org/wiki/Marri_Chenna_Reddy"
+    },
+    {
+     "title": "Wikipedia — Telangana Praja Samithi",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Praja_Samithi"
+    }
+   ],
+   "body": "In 1969 students were in the streets for a separate state: see [[telangana-agitation-1969]]. He took over their party, the **Telangana Praja Samithi**. In 1971 it won **10** of the region's seats in Parliament.\n\nThat September he merged it with the [[indian-national-congress|Congress]]. [[p-v-narasimha-rao]], a Telangana man, was made Chief Minister. Many who had marched felt let down.\n\nHe was twice Chief Minister of the united state, and Governor of Uttar Pradesh, Punjab, Rajasthan and Tamil Nadu. He died in that last office.\n",
+   "linked_from": [
+    "telangana",
+    "telangana-politics"
+   ]
+  },
+  {
    "id": "marumakkathayam",
    "path": "content/society/kerala/marumakkathayam.md",
    "theme": "society",
@@ -21226,8 +22704,10 @@
    "body": "The priests are **Koya**, people of this forest, and the rites are theirs. There are no statues. The goddesses come as a box of vermilion and as poles set up on platforms.\n\n## The story\nIt is told in several ways. **Sammakka** was found in the forest as a baby, playing among tigers, and grew up to marry a chief. After years of drought her people could not pay their tax, and the [[kakatiya-dynasty|Kakatiya]] king sent an army. Her husband, her daughter **Saralamma** and her son **Jampanna** died. Jampanna ended in the stream, and it has carried his name since. Sammakka, wounded, walked away into the thickets of a hill. Her people searched, and found a box of red powder, her bangles, and the footprints of a tigress.\n\n## What history can say\nThere was a war here in the time of the Kakatiya king Rudra, in the 1100s. Inscriptions record it. One writer who has read them found nothing in them about a tax. He thinks that the quarrel was over power, and over a marriage that was refused.\n\n## Four days\n1. **Saralamma** is brought from her village, and crosses Jampanna's stream at night.\n2. **Sammakka** comes down from the hill as a box of vermilion. The police fire into the air in salute.\n3. People offer **jaggery**, often their own weight in it. It is called *bangaram*, gold.\n4. The goddesses go back to the forest.\n\nPilgrims bathe in the stream first. Animals are sacrificed too.\n\n## From two thousand to over a crore\n| | |\n|---|---|\n| Before 1955 | About 2,000 people, most of them Koya |\n| 2026 | Over **1.6 crore** by the official count. Others said three crore |\n\nKoya people are now only about 2% of those who come. Before the 2026 festival the state rebuilt the altar for about ₹101 crore. It has asked the Union government to make this a **national festival**. The next is due in early 2028.\n",
    "linked_from": [
     "nagoba-jatara",
+    "seethakka",
     "telangana",
-    "telangana-festivals"
+    "telangana-festivals",
+    "warangal"
    ]
   },
   {
@@ -21737,6 +23217,7 @@
    "linked_from": [
     "dakhni",
     "founding-of-hyderabad",
+    "hyderabad",
     "telangana"
    ]
   },
@@ -22466,6 +23947,7 @@
     "andhra-pradesh-government",
     "andhra-village-volunteers",
     "anti-arrack-movement",
+    "hyderabad-it",
     "kammas",
     "nara-lokesh"
    ]
@@ -22798,6 +24280,7 @@
    ],
    "body": "**Nagoba** is a serpent god. He belongs to the **Mesram** clan of the **Gonds**, a people spread across the middle of India. About two lakh people come, from four neighbouring states as well.\n\n## The walk\nFirst a bullock cart goes round with the news. Then up to 200 of the clan walk barefoot, through forest and hills, about **75 kilometres** to one spot on the Godavari. They carry the water home in a brass vessel that the clan says is 1,400 years old. They camp under banyan trees, and wash the shrine with the water.\n\n## Meeting the god\nWomen who have married into the clan since the last fair are presented to Nagoba in a rite called **bheting**. Only then may they worship there.\n\n## The court\nDuring the fair officials sit in a **Praja Darbar** and hear people's complaints.\n\n## The shrine\nIt was first an anthill. A thatched hut was put up in 1956, later a small temple, and in 2022 one of stone.\n",
    "linked_from": [
+    "adilabad",
     "gondi",
     "komaram-bheem",
     "sammakka-saralamma-jatara",
@@ -22903,6 +24386,107 @@
     "gupta-empire",
     "harsha",
     "pala-empire"
+   ]
+  },
+  {
+   "id": "nalgonda",
+   "path": "content/economy-development/cities/telangana/nalgonda.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Nalgonda",
+   "type": "city",
+   "summary": "The blue hill: rebels, dams, and water that bends the bones.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "Krishna",
+    "dam"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "nalgonda-fluoride",
+    "krishna-water-dispute"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "The peasant war, Nagarjuna Sagar, fluoride"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nalgonda",
+     "url": "https://en.wikipedia.org/wiki/Nalgonda"
+    },
+    {
+     "title": "Wikipedia — Nagarjuna Sagar Dam",
+     "url": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam"
+    }
+   ],
+   "body": "Its older name was **Nilagiri**, \"blue hill\". It had about **1.36 lakh** people in 2011.\n\n- **The revolt.** This district was the heart of the [[telangana-armed-struggle]]: see [[chakali-ilamma]] and [[mallu-swarajyam]]. Here too, at [[bhoodan-at-pochampally|Pochampally]], the land gift movement began\n- **The dam.** **Nagarjuna Sagar**, built of stone across the Krishna between 1955 and 1967, is shared with Andhra, not always calmly: see [[krishna-water-dispute]]\n- **The wells.** In the dry uplands the water carries fluoride: see [[nalgonda-fluoride]]\n- **Old stones.** The temples of **Panagal**, just outside the town\n\nThe canals made one half green. The other half watched the water go by.\n",
+   "linked_from": [
+    "krishna-water-dispute",
+    "nalgonda-fluoride",
+    "slbc-tunnel",
+    "telangana"
+   ]
+  },
+  {
+   "id": "nalgonda-fluoride",
+   "path": "content/society/telangana/nalgonda-fluoride.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "Nalgonda's water: fluoride in the bones",
+   "type": "issue",
+   "summary": "For three generations, people here were bent by what they drank.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "water",
+    "health"
+   ],
+   "related": [
+    "nalgonda",
+    "telangana-water-works",
+    "slbc-tunnel"
+   ],
+   "start": 1945,
+   "end": null,
+   "facts": {
+    "First seen": "1945, at Bhatlapally",
+    "Where": "Marriguda, Munugode and nearby"
+   },
+   "sources": [
+    {
+     "title": "Telangana Today — Fluorosis returns in Marriguda",
+     "url": "https://telanganatoday.com/fresh-alarm-in-nalgonda-as-new-cases-of-fluorosis-detected"
+    },
+    {
+     "title": "India Water Portal — Nalgonda and its method",
+     "url": "https://www.indiawaterportal.org/drinking-water/tackling-fluorosis-following-nalgondas-lead"
+    },
+    {
+     "title": "Wikipedia — Mission Bhagiratha",
+     "url": "https://en.wikipedia.org/wiki/Mission_Bhagiratha"
+    }
+   ],
+   "body": "The rock under these villages gives up **fluoride** to the well water. A trace is good for teeth. Too much stains them brown, then stiffens the joints and bends the bones. Children grow up unable to stand straight. There is no cure, only clean water.\n\nThe first case was found at Bhatlapally in **1945**; another account says 1937. In time **967** villages and hamlets of the old district were found to have bad wells. The **Nalgonda technique**, a simple way to clean water with alum and lime, was named after the place and used across the world.\n\n## The pipes came\nPeople's groups fought for river water for decades. Then [[telangana-water-works|Mission Bhagiratha]] brought it to the villages. In **2020** the government said that there were no new cases.\n\n## And then\nIn **December 2024** new cases were found among children in Marriguda: some **140** with marked teeth in the first five days of a survey. Doctors blame rice and vegetables grown with well water. Others say that the piped supply had become uneven. Parties blame each other.\n",
+   "linked_from": [
+    "nalgonda",
+    "slbc-tunnel",
+    "telangana",
+    "telangana-water-works"
    ]
   },
   {
@@ -23348,6 +24932,57 @@
    ]
   },
   {
+   "id": "nizamabad",
+   "path": "content/economy-development/cities/telangana/nizamabad.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Nizamabad",
+   "type": "city",
+   "summary": "Rice, turmeric and sugar, on water that a Nizam stored.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "turmeric",
+    "rice"
+   ],
+   "related": [
+    "telangana-farming",
+    "telangana-gulf-workers",
+    "k-kavitha"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Turmeric, rice, Nizam Sagar"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Nizamabad",
+     "url": "https://en.wikipedia.org/wiki/Nizamabad,_Telangana"
+    },
+    {
+     "title": "Press Information Bureau — The turmeric board opens (June 2025)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2140623"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "It was **Indur** before it took the Nizam's name. In 2011 it had about **3.1 lakh** people.\n\nIn 1923 the dam of **Nizam Sagar** was begun on the Manjira, to water 2.5 lakh acres. It made this the rice bowl of the old kingdom. The **Nizam Sugar Factory** was said to be the largest in Asia in its day.\n\n## Turmeric\nFarmers here asked for a **turmeric board** for years. In 2019 they made it an election issue. The Union government set one up in January 2025, and its head office opened here that June.\n\n## Elsewhere\nMany families live on wages from the Gulf: see [[telangana-gulf-workers]]. The town is mixed in faith and closely fought. In February 2026 the [[bjp]] won the most wards, but the Congress took the mayor's post with the help of the [[aimim]].\n",
+   "linked_from": [
+    "telangana",
+    "telangana-gulf-workers"
+   ]
+  },
+  {
    "id": "odisha",
    "path": "content/land-and-people/states/odisha.md",
    "theme": "land-and-people",
@@ -23453,6 +25088,58 @@
    ]
   },
   {
+   "id": "telangana-water-works",
+   "path": "content/economy-development/programmes/telangana/telangana-water-works.md",
+   "theme": "economy-development",
+   "folder": "programmes/telangana",
+   "title": "Old tanks and new taps",
+   "type": "programme",
+   "summary": "Two quieter water schemes that began in the state's first years.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "water"
+   ],
+   "related": [
+    "nalgonda-fluoride",
+    "kaleshwaram",
+    "telangana-farming"
+   ],
+   "start": 2014,
+   "end": null,
+   "facts": {
+    "Started": "2014–16",
+    "Run by": "Government of Telangana"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Mission Kakatiya",
+     "url": "https://en.wikipedia.org/wiki/Mission_Kakatiya"
+    },
+    {
+     "title": "Wikipedia — Mission Bhagiratha",
+     "url": "https://en.wikipedia.org/wiki/Mission_Bhagiratha"
+    },
+    {
+     "title": "Telangana Today — Fluorosis returns in Marriguda",
+     "url": "https://telanganatoday.com/fresh-alarm-in-nalgonda-as-new-cases-of-fluorosis-detected"
+    }
+   ],
+   "body": "## Mission Kakatiya: \"our village, our lake\"\nIn 1956 Telangana had about **70,000 tanks**. By 2014 some **46,500** were left, nearly half of them dry. The new state set out to clear the silt and mend the banks. It was named for the [[kakatiya-dynasty|kings who built so many]].\n\n## Mission Bhagiratha: a tap in every home\nThis scheme draws river water, cleans it, and pipes it to villages and towns. Its budget was **₹43,791 crore**. It is named for the king in the old story who brought the Ganga down to earth.\n\nIt mattered most in Nalgonda, where the well water cripples: see [[nalgonda-fluoride]]. In some villages there people have gone back to wells, and the illness has come back too.\n\nBoth were built fast. Keeping them going is the slower work.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "k-chandrashekar-rao",
+    "nalgonda-fluoride",
+    "telangana",
+    "telangana-farming"
+   ]
+  },
+  {
    "id": "onam",
    "path": "content/traditions/festivals/onam.md",
    "theme": "traditions",
@@ -23555,9 +25242,11 @@
     "andhra-politics",
     "andhra-pradesh",
     "andhra-state-movement",
+    "krishna-water-dispute",
     "p-v-narasimha-rao",
     "telangana",
     "telangana-agitation-1969",
+    "telangana-economy",
     "telangana-festivals",
     "telangana-statehood",
     "venkaiah-naidu"
@@ -23782,6 +25471,7 @@
    "linked_from": [
     "economic-liberalisation-1991",
     "hyderabad-awakening",
+    "marri-chenna-reddy",
     "telangana"
    ]
   },
@@ -24956,6 +26646,7 @@
    "body": "In April 1951 the [[telangana-armed-struggle]] was not yet over. **Vinoba Bhave**, a follower of [[mahatma-gandhi|Gandhi]], came on foot to **Pochampally**. Two-thirds of its families had no land.\n\nForty Dalit families told him that they needed 80 acres. He asked whether the village itself could do something. **V. Ramachandra Reddy** stood up and offered 100 acres of his own. Later he gave 800 more.\n\nFrom this grew **Bhoodan**, \"gift of land\". Bhave walked across India asking for more. Even [[mir-osman-ali-khan|the last Nizam]] gave 14,000 acres.\n\nThe village is now known for its cloth too: see [[pochampally-ikat]].\n",
    "linked_from": [
     "mir-osman-ali-khan",
+    "nalgonda",
     "telangana",
     "telangana-armed-struggle"
    ]
@@ -25022,6 +26713,60 @@
     "telangana-clothing",
     "telangana-handlooms",
     "telia-rumal"
+   ]
+  },
+  {
+   "id": "podu-land",
+   "path": "content/society/telangana/podu-land.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "Podu: farming in the forest",
+   "type": "issue",
+   "summary": "Who owns a field that was cleared before there were papers?",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "forest",
+    "Adivasi",
+    "land"
+   ],
+   "related": [
+    "komaram-bheem",
+    "indravelli-1981",
+    "adilabad",
+    "telangana-maoists"
+   ],
+   "start": 2006,
+   "end": null,
+   "facts": {
+    "Claims received": "6.55 lakh by the end of 2025",
+    "Still waiting": "3.29 lakh",
+    "Law": "Forest Rights Act, 2006"
+   },
+   "sources": [
+    {
+     "title": "Deccan Chronicle — Claims left pending (2026)",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/state-tops-in-keeping-podu-applications-pending-centre-1938779"
+    },
+    {
+     "title": "Deccan Chronicle — 2.14 lakh acres questioned (2025)",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/podu-pattas-for-214-lakh-acres-under-scrutiny-1908341"
+    },
+    {
+     "title": "Telangana Today — The High Court halts an eviction (2025)",
+     "url": "https://telanganatoday.com/high-court-halts-eviction-of-tribal-farmers-grants-relief-to-37-podu-farmers"
+    }
+   ],
+   "body": "**Podu** is the old way of farming on cleared forest slopes. Gonds, Koyas, Lambadas and others have done it for generations. To the Forest Department, much of it is trespass.\n\nAn Act of **2006** lets those who were farming forest land by December 2005 claim it. Telangana gave papers in two rounds, in 2008 and in **2023**. Some **7.29 lakh acres** are now held under them, the third most in India. Yet **half of all claims** have had no answer, more than in any other state.\n\n## Two fears\n- **The farmers'.** Without the paper there is no loan and no payment by the acre, and the trench-diggers may come any morning. In one case in 2025 the High Court stopped an eviction, because the claims had not been decided.\n- **The foresters'.** In 2023, an election year, committees approved 3.59 lakh acres, when forest officers had backed only 1.44 lakh. They say that forest was given away. Courts are looking into it.\n\nBoth can be true, in different villages. See also [[indravelli-1981]] and [[komaram-bheem]], whose cry was \"water, forest, land\".\n",
+   "linked_from": [
+    "adilabad",
+    "telangana",
+    "telangana-maoists"
    ]
   },
   {
@@ -25121,6 +26866,7 @@
     "andhra-hill-peoples",
     "andhra-pradesh",
     "andhra-pradesh-government",
+    "kaleshwaram",
     "rajahmundry"
    ]
   },
@@ -25480,6 +27226,70 @@
     "tamil-nadu-legislature",
     "tamil-nadu-welfare",
     "thoothukudi-2018"
+   ]
+  },
+  {
+   "id": "telangana-politics",
+   "path": "content/polity/concepts/telangana/telangana-politics.md",
+   "theme": "polity",
+   "folder": "concepts/telangana",
+   "title": "Politics in Telangana",
+   "type": "concept",
+   "summary": "A party won a state, ruled it for ten years, and lost it. Now three sides want it.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "politics"
+   ],
+   "related": [
+    "telangana-government",
+    "telangana-election-2023",
+    "bharat-rashtra-samithi",
+    "aimim"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "Wikipedia — 2023 Telangana Legislative Assembly election",
+     "url": "https://en.wikipedia.org/wiki/2023_Telangana_Legislative_Assembly_election"
+    },
+    {
+     "title": "Wikipedia — Bharat Rashtra Samithi",
+     "url": "https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi"
+    },
+    {
+     "title": "Wikipedia — 2024 general election in Telangana",
+     "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Telangana"
+    },
+    {
+     "title": "Wikipedia — Telangana Praja Samithi",
+     "url": "https://en.wikipedia.org/wiki/Telangana_Praja_Samithi"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "For most of its life this was the Telugu land's poorer half, governed from Hyderabad by parties that looked to the whole. Since 2014 it has had politics of its own.\n\n| Party | Led by | Assembly 2023, of 119 | Parliament 2024, of 17 |\n|---|---|---|---|\n| [[indian-national-congress|Congress]] | [[a-revanth-reddy]] | 64 | 8 |\n| [[bharat-rashtra-samithi|BRS]] | [[k-chandrashekar-rao]] | 39 | 0 |\n| [[bjp]] | N. Ramchander Rao, state president | 8 | 8 |\n| [[aimim|AIMIM]] | [[asaduddin-owaisi]] | 7 | 1 |\n| Communist Party of India | Ally of the Congress | 1 | 0 |\n\n## How power moved\n| When | What happened |\n|---|---|\n| 1948–56 | The Nizam's rule ends; Hyderabad is a state of its own |\n| 1956–2014 | One state with Andhra |\n| 1971 | The Telangana Praja Samithi of [[marri-chenna-reddy]] wins 10 seats in Parliament, then joins the Congress: see [[telangana-agitation-1969]] |\n| 2001 | [[k-chandrashekar-rao]] starts a party for a separate state |\n| 2014 | The state is made, and his party wins 63 seats |\n| 2018 | It wins 88 |\n| 2023 | The Congress wins: see [[telangana-election-2023]] |\n\n## What shapes a vote\n- **Help in hand.** Money by the acre, pensions, free buses, free power. Each side promises more than the last, and is then counted on it: see [[telangana-government]].\n- **Water.** Much of the state is dry. Who brought the water, and at what price, is the great quarrel: see [[kaleshwaram]] and [[krishna-water-dispute]].\n- **Caste.** Over half the people are from Backward Classes, yet no Chief Minister has been. All parties now speak of it. See [[reservation]].\n- **City and country.** In 2023 the villages went to the Congress, and Hyderabad did not.\n- **Pride.** The BRS still presents itself as the party that won the state.\n\n## Changing sides\nMembers cross over to whoever rules. After 2023 the BRS accused ten of its own of doing so. In September 2026 the High Court removed one, **Danam Nagender**.\n\n## Three cornered\nIn the town elections of February 2026 the Congress took most councils. The BJP took Karimnagar. In Nizamabad it was the largest party, but the Congress and the AIMIM joined to keep it out. The next state election is due in 2028.\n",
+   "linked_from": [
+    "aimim",
+    "asaduddin-owaisi",
+    "bandi-sanjay-kumar",
+    "bharat-rashtra-samithi",
+    "k-kavitha",
+    "marri-chenna-reddy",
+    "telangana",
+    "telangana-economy",
+    "telangana-election-2023",
+    "telangana-government"
    ]
   },
   {
@@ -26547,6 +28357,57 @@
    ]
   },
   {
+   "id": "ramagundam",
+   "path": "content/economy-development/cities/telangana/ramagundam.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Ramagundam",
+   "type": "city",
+   "summary": "The town that lights the south.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "coal",
+    "power"
+   ],
+   "related": [
+    "singareni-coal",
+    "telangana-economy"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Coal, a 2,600 MW power station, fertiliser"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Ramagundam",
+     "url": "https://en.wikipedia.org/wiki/Ramagundam"
+    },
+    {
+     "title": "Wikipedia — Singareni Collieries Company",
+     "url": "https://en.wikipedia.org/wiki/Singareni_Collieries_Company"
+    },
+    {
+     "title": "IANS, in Nation Press — Telangana in 2026",
+     "url": "https://nationpress.com/all/telangana-2026-defections-sackings-civic-wins"
+    }
+   ],
+   "body": "It lies on the Godavari, on top of coal. In 2011 about **2.3 lakh** people lived here.\n\n- **Coal**, from the mines of [[singareni-coal|Singareni]] at Godavarikhani\n- **Power**, 2,600 MW, from the NTPC station, one of the largest in the south\n- **Fertiliser and cement**\n\nIn February 2026 the [[indian-national-congress|Congress]] won the council.\n",
+   "linked_from": [
+    "singareni-coal",
+    "telangana",
+    "telangana-economy"
+   ]
+  },
+  {
    "id": "rameswaram",
    "path": "content/traditions/faith/tamil-nadu/rameswaram.md",
    "theme": "traditions",
@@ -27004,8 +28865,10 @@
     "karnataka-caste-survey",
     "karnataka-communities",
     "krishnaraja-wadiyar-iv",
+    "rohith-vemula",
     "tamil-nadu-communities",
-    "telangana-government"
+    "telangana-government",
+    "telangana-politics"
    ]
   },
   {
@@ -27060,6 +28923,51 @@
     "andhra-economy",
     "andhra-pradesh",
     "guntur-chilli"
+   ]
+  },
+  {
+   "id": "rohith-vemula",
+   "path": "content/people/telangana/rohith-vemula.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Rohith Vemula",
+   "type": "person",
+   "summary": "A research student's death in 2016, and a question universities are still asked.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Dalit",
+    "university"
+   ],
+   "related": [
+    "caste",
+    "reservation",
+    "hyderabad"
+   ],
+   "start": 1989,
+   "end": 2016,
+   "facts": {
+    "Lived": "30 January 1989 – 17 January 2016",
+    "Where": "University of Hyderabad"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Suicide of Rohith Vemula",
+     "url": "https://en.wikipedia.org/wiki/Suicide_of_Rohith_Vemula"
+    },
+    {
+     "title": "All India Radio News — The police report (May 2024)",
+     "url": "https://newsonair.gov.in/telangana-police-submits-closure-report-to-hc-in-rohit-vemula-suicide-case"
+    }
+   ],
+   "body": "*This page is about suicide. If you are in distress in India, Tele-MANAS answers day and night on 14416.*\n\nHe was a doctoral student who loved science, and was active in the **Ambedkar Students' Association**, which speaks for Dalit students.\n\nIn 2015 there was a clash with a leader of the **ABVP**, the student body linked to the RSS. Each side told it differently. A Union minister passed on a complaint against the association. Five students, he among them, were suspended and put out of their hostel rooms. They slept in a tent on the campus.\n\nOn **17 January 2016** he took his own life. He left a letter, in which he blamed no one. Protests spread to universities across India.\n\n## The argument over his caste\nHis father belongs to a Backward Class. His mother is said to have been born a Dalit and brought up by a family of the father's caste. She raised him, and he lived as a Dalit. Officials in Guntur, where he was born, ruled that he was not one. In 2024 police closed the case on that ground, and cleared the vice-chancellor and the politicians. His family and many students were outraged, and the police chief said that there would be a further investigation. We found no result.\n\nThe [[indian-national-congress|Congress]] has promised a law in his name against caste bias in colleges. In this state we did not find that it has been passed. See [[caste]] and [[bhagya-reddy-varma]].\n",
+   "linked_from": [
+    "telangana"
    ]
   },
   {
@@ -27168,6 +29076,65 @@
     "kerala-congress-parties",
     "kerala-economy",
     "kottayam"
+   ]
+  },
+  {
+   "id": "rythu-bandhu",
+   "path": "content/economy-development/programmes/telangana/rythu-bandhu.md",
+   "theme": "economy-development",
+   "folder": "programmes/telangana",
+   "title": "Rythu Bandhu: money by the acre",
+   "type": "programme",
+   "summary": "Cash to every landowner before each sowing, and nothing to those who farm another's land.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "farming",
+    "welfare"
+   ],
+   "related": [
+    "telangana-farming",
+    "telangana-government",
+    "telangana-farmer-suicides"
+   ],
+   "start": 2018,
+   "end": null,
+   "facts": {
+    "Started": "10 May 2018",
+    "Now called": "Rythu Bharosa",
+    "Pays": "₹6,000 an acre a season"
+   },
+   "sources": [
+    {
+     "title": "The News Minute — Why are tenants left out? (2018)",
+     "url": "https://www.thenewsminute.com/telangana/why-are-tenant-farmers-left-out-experts-fume-telanganas-rythu-bandhu-scheme-81061"
+    },
+    {
+     "title": "Down To Earth — One farmer in three is a tenant",
+     "url": "https://www.downtoearth.org.in/amp/story/agriculture/1-out-of-3-farmers-are-tenants-in-telangana-are-excluded-from-any-government-support-86572"
+    },
+    {
+     "title": "Wikipedia — Rythu Bandhu scheme",
+     "url": "https://en.wikipedia.org/wiki/Rythu_Bandhu_scheme"
+    },
+    {
+     "title": "Telangana Today — What was promised and paid (2026)",
+     "url": "https://telanganatoday.com/uncertainty-looms-over-rythu-bharosa-disbursement"
+    }
+   ],
+   "body": "A farmer needs money before the crop, not after. The old way was the moneylender. In 2018 the government of [[k-chandrashekar-rao]] began to pay landowners straight into the bank: **₹4,000 an acre**, twice a year, and later ₹5,000.\n\nIt was simple, and that was its strength. But it was paid on **land**, so the more a man owned the more he got. **Tenants**, who own none and bear the risk, were left out. KCR said that to include them would put the owners' rights in danger. A farmers' group reckons that one farmer in three is a tenant.\n\n## The new version\nThe Congress promised **₹15,000 an acre a year**. It pays **₹12,000**, and calls it Rythu Bharosa, \"the farmer's trust\". In some seasons only those with small holdings were paid, or the money came late. One newspaper's sum puts the shortfall at ₹17,560 crore even at the lower rate. The government points to what it has paid, and to farm loans it has cancelled.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "k-chandrashekar-rao",
+    "telangana",
+    "telangana-farmer-suicides",
+    "telangana-farming",
+    "telangana-government"
    ]
   },
   {
@@ -28488,6 +30455,94 @@
    ]
   },
   {
+   "id": "secunderabad",
+   "path": "content/economy-development/cities/telangana/secunderabad.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Secunderabad",
+   "type": "city",
+   "summary": "A British army camp of 1806 that grew into Hyderabad's twin.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "army",
+    "British rule"
+   ],
+   "related": [
+    "hyderabad",
+    "nizams-of-hyderabad",
+    "bonalu"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Army cantonment, railways, Ronald Ross and malaria"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Secunderabad",
+     "url": "https://en.wikipedia.org/wiki/Secunderabad"
+    }
+   ],
+   "body": "In 1798 the Nizam had to accept British troops. They camped in the village of Ulwul, north of the Hussain Sagar lake. In **1806** the place was named after the Nizam **Sikandar Jah**.\n\nAcross the water from Hyderabad it was another world. English was its official language, and goods came in free of customs duty, so traders flourished.\n\n- **Winston Churchill** was posted here as a young officer in the 1890s\n- **Ronald Ross** began his work here on how malaria spreads\n- The **railway station** dates from 1874. South Central Railway has its head office in the town\n- The feast of [[bonalu]] at the Ujjaini Mahankali temple\n\nThe cantonment is still one of the largest in India.\n",
+   "linked_from": [
+    "g-kishan-reddy",
+    "hyderabad",
+    "telangana"
+   ]
+  },
+  {
+   "id": "seethakka",
+   "path": "content/people/telangana/seethakka.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "Seethakka (Dansari Anasuya)",
+   "type": "person",
+   "summary": "At fourteen she joined an armed group. Now she is a minister with a doctorate.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics",
+    "women",
+    "Koya",
+    "Adivasi"
+   ],
+   "related": [
+    "telangana-maoists",
+    "sammakka-saralamma-jatara",
+    "telangana-government"
+   ],
+   "start": 1971,
+   "end": null,
+   "facts": {
+    "Lived": "Born 9 July 1971, Jaggannapet",
+    "Known for": "Koya leader; minister for villages and for women and children"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Seethakka",
+     "url": "https://en.wikipedia.org/wiki/Seethakka"
+    }
+   ],
+   "body": "She was born **Dansari Anasuya** in a Koya family near Mulugu. \"Seethakka\" is the name she took in the forest.\n\nAt **fourteen** she joined the Janashakti Naxalites. After eleven years she no longer believed in it, and gave herself up in 1997 under an amnesty. She studied law and became a lawyer. She was first elected in 2009, and since 2018 has won Mulugu for the [[indian-national-congress|Congress]].\n\nIn the lockdown of 2020 she went to more than 400 villages near the Chhattisgarh border with rice, dal and masks. In 2022 Osmania University gave her a doctorate in political science.\n\nShe is now minister for village councils, rural water, and women and children. Her seat holds the great gathering of [[sammakka-saralamma-jatara|Medaram]]. See also [[telangana-maoists]].\n",
+   "linked_from": [
+    "telangana",
+    "telangana-maoists"
+   ]
+  },
+  {
    "id": "operation-polo",
    "path": "content/history/events/telangana/operation-polo.md",
    "theme": "history",
@@ -28550,6 +30605,7 @@
    ],
    "body": "When the British left, each prince was asked to choose. The Nizam wanted Hyderabad to be **independent**. It lay in the middle of India, and about 85% of its people were Hindu. In November 1947 both sides agreed to leave things as they were for a year. Each then accused the other of breaking the agreement. India blocked supplies; Hyderabad built up forces.\n\n## The Razakars\nThis armed volunteer force, led by **Qasim Razvi**, wanted Muslim rule to go on. It killed, raped and looted, mostly in Hindu villages and against the peasant rebels. It also murdered a Muslim editor, **Shoebullah Khan**, who had written in favour of joining India.\n\n## Five days\nIndia called it a \"police action\". It was an army operation, named **Polo**, pressed for by [[sardar-vallabhbhai-patel|Sardar Patel]]. It began on **13 September 1948**. On the **17th** Hyderabad surrendered.\n\n## The killings afterwards\nThen Muslims were killed in large numbers, mostly in the Marathi and Kannada districts, by local people and at times with soldiers taking part. Women were raped and abducted. Nehru sent a team under **Pandit Sunderlal**. It put the dead at **27,000 to 40,000**. Some others have said 200,000. The report was kept from the public for decades, and was opened to readers in 2013.\n\n## What to call the day\n| Name for 17 September | Who uses it |\n|---|---|\n| **Liberation Day** | The BJP and the Union government: freedom from the Nizam and the Razakars |\n| **National Integration Day** | The BRS when it ruled; also the Communist Party of India |\n| **People's Governance Day** (*Praja Palana*) | The Congress government since 2024: from a king to democracy |\n\nIn September 2026 the state and the BJP again held separate events.\n",
    "linked_from": [
+    "aimim",
     "hyderabad-awakening",
     "kalyana-karnataka",
     "mir-osman-ali-khan",
@@ -28975,6 +31031,52 @@
    ]
   },
   {
+   "id": "siddipet",
+   "path": "content/economy-development/cities/telangana/siddipet.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Siddipet",
+   "type": "city",
+   "summary": "The small town that gave the state its first Chief Minister.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "politics"
+   ],
+   "related": [
+    "k-chandrashekar-rao",
+    "t-harish-rao",
+    "telangana-handlooms"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "KCR and Harish Rao; nine in ten can read"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Siddipet",
+     "url": "https://en.wikipedia.org/wiki/Siddipet"
+    },
+    {
+     "title": "Wikipedia — K. Chandrashekar Rao",
+     "url": "https://en.wikipedia.org/wiki/K._Chandrashekar_Rao"
+    }
+   ],
+   "body": "[[k-chandrashekar-rao]] won his first seat here in 1985, and his nephew [[t-harish-rao]] has held it since 2004. When they came to power the town became a district headquarters, and roads and offices followed.\n\nIt grew from 62,000 people in 2001 to **1.11 lakh** in 2011. Nine in ten could read, well above the country as a whole.\n\nNear it is the [[kaleshwaram|lake of Mallanna Sagar]], made to hold water lifted from the Godavari. Villages were moved to make room for it. South of the town weavers made the [[telangana-handlooms|Gollabhama sari]], with its milkmaids.\n",
+   "linked_from": [
+    "t-harish-rao",
+    "telangana"
+   ]
+  },
+  {
    "id": "sikh-empire",
    "path": "content/history/dynasties-and-empires/sikh-empire.md",
    "theme": "history",
@@ -29318,6 +31420,60 @@
    ]
   },
   {
+   "id": "singareni-coal",
+   "path": "content/economy-development/industries/telangana/singareni-coal.md",
+   "theme": "economy-development",
+   "folder": "industries/telangana",
+   "title": "Singareni: the coal of the south",
+   "type": "industry",
+   "summary": "A company older than the republic, which keeps forty thousand families and is running out of mines.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "economy",
+    "coal",
+    "workers"
+   ],
+   "related": [
+    "ramagundam",
+    "telangana-economy",
+    "g-kishan-reddy"
+   ],
+   "start": 1871,
+   "end": null,
+   "facts": {
+    "Main centres": "Kothagudem, Yellandu, Ramagundam, Mancherial, Bhupalpally",
+    "Owned by": "Telangana 51%, Union government 49%"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Singareni Collieries Company",
+     "url": "https://en.wikipedia.org/wiki/Singareni_Collieries_Company"
+    },
+    {
+     "title": "Telangana Today — Two new blocks (December 2026)",
+     "url": "https://telanganatoday.com/sccl-secures-koyagudem-coal-block-3-after-four-years"
+    },
+    {
+     "title": "IANS, in Social News XYZ — The festival bonus (October 2026)",
+     "url": "https://www.socialnews.xyz/2026/10/13/telangana-to-pay-rs-596-crore-as-dasara-bonus-for-singareni-employees/"
+    }
+   ],
+   "body": "In 1871 a geologist, **William King**, found coal near Yellandu. An English company took the mining rights in 1886. It has been called Singareni since 1920. It feeds the power stations of the south.\n\n- **Mines:** 17 open pits and 22 underground\n- **Coal:** 58 million tonnes in 2025-26, about 9% of what India digs\n- **People:** about 41,000 on the rolls, and 30,000 on contract\n\nEach autumn, at Dasara, the workers get a share of the profit. In 2026 it was **34%: ₹596 crore**.\n\n## The worry\nCoal blocks are now sold at auction to anyone. Singareni stayed out of some sales, and in 2022 a private firm took a block on tribal land, to loud protest. Old mines were closing. In December 2026 it bid, and won **Sravanapalli** and **Koyagudem-3**.\n\nThe company is also moving into solar power.\n",
+   "linked_from": [
+    "g-kishan-reddy",
+    "khammam",
+    "ramagundam",
+    "telangana",
+    "telangana-economy"
+   ]
+  },
+  {
    "id": "sino-indian-war-1962",
    "path": "content/defence/wars-and-operations/sino-indian-war-1962.md",
    "theme": "defence",
@@ -29400,6 +31556,63 @@
     "mysore-kingdom",
     "mysore-sandal-soap",
     "shivamogga"
+   ]
+  },
+  {
+   "id": "sircilla",
+   "path": "content/economy-development/cities/telangana/sircilla.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Sircilla",
+   "type": "city",
+   "summary": "Forty thousand power looms, and far too many weavers' funerals.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "weaving",
+    "workers"
+   ],
+   "related": [
+    "k-t-rama-rao",
+    "telangana-handlooms",
+    "bathukamma"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Power looms"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Sircilla",
+     "url": "https://en.wikipedia.org/wiki/Sircilla"
+    },
+    {
+     "title": "Telangana Today — Despair returns (2026)",
+     "url": "https://telanganatoday.com/despair-suicides-among-weavers-return-to-sircilla-town-over-past-3-years"
+    },
+    {
+     "title": "Deccan Chronicle — A plea for the loom workers (2024)",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-cm-revanth-urged-to-save-lives-of-40000-powerloom-workers-1813133"
+    },
+    {
+     "title": "Wikipedia — K. T. Rama Rao",
+     "url": "https://en.wikipedia.org/wiki/K._T._Rama_Rao"
+    }
+   ],
+   "body": "In this town on the Manair, whole streets hum. There are over **40,000 power looms**, weaving plain cotton and polyester cloth. It had about **93,000** people in 2011.\n\n## One buyer\nThe work pays little, and debt is common. A newspaper counted **402** weavers who took their own lives between 2004 and 2014.\n\nThen the state became the chief buyer. It ordered about a crore of saris a year here, to give to women at [[bathukamma]], and uniforms for schools. The saris alone were worth some ₹320 crore.\n\nThe new government stopped those saris. The Chief Minister said that they were poor cloth, that some women had burnt them, and that there had been cheating in the scheme. His government has placed orders for others, for women's savings groups, but weavers say that they are fewer, and that they wait long for payment. The same newspaper, which is hard on this government, reports **34** suicides in three years. We found no official figure.\n\nA town that lives by one customer lives by each election. [[k-t-rama-rao]] has been its member since 2009.\n\n*If you are in distress in India, Tele-MANAS answers day and night on 14416.*\n",
+   "linked_from": [
+    "k-t-rama-rao",
+    "telangana",
+    "telangana-economy",
+    "telangana-farmer-suicides"
    ]
   },
   {
@@ -30641,6 +32854,54 @@
    ]
   },
   {
+   "id": "t-harish-rao",
+   "path": "content/people/telangana/t-harish-rao.md",
+   "theme": "people",
+   "folder": "telangana",
+   "title": "T. Harish Rao",
+   "type": "person",
+   "summary": "KCR's nephew, who built the canals and has never lost Siddipet.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "politics"
+   ],
+   "related": [
+    "bharat-rashtra-samithi",
+    "siddipet",
+    "kaleshwaram"
+   ],
+   "start": 1972,
+   "end": null,
+   "facts": {
+    "Lived": "Born 3 June 1972, Thotapalli",
+    "Known for": "Minister for irrigation, then finance and health"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — T. Harish Rao",
+     "url": "https://en.wikipedia.org/wiki/T._Harish_Rao"
+    },
+    {
+     "title": "NewsMeter — The Kaleshwaram report explained",
+     "url": "https://newsmeter.in/nation/explainer-how-telanganas-dream-irrigation-project-turned-into-a-rs-1-lakh-crore-scandal-754344"
+    }
+   ],
+   "body": "His uncle [[k-chandrashekar-rao]] gave up the Siddipet seat in 2004, and he has held it ever since.\n\nHe was minister for irrigation from 2014 to 2018, when [[kaleshwaram]] was being built, and later for finance and for health. The inquiry into that project criticised him too. With his uncle he went to the High Court against it.\n",
+   "linked_from": [
+    "bharat-rashtra-samithi",
+    "kaleshwaram",
+    "siddipet",
+    "telangana",
+    "telangana-government"
+   ]
+  },
+  {
    "id": "tamil",
    "path": "content/land-and-people/languages/tamil.md",
    "theme": "land-and-people",
@@ -31593,16 +33854,23 @@
      "url": "https://www.mha.gov.in/en/divisionofmha/centre-state-division/zonal-council"
     }
    ],
-   "body": "India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.\n\n## How the state was made\nUntil 1948 this was the heart of the [[nizams-of-hyderabad|Nizam's]] kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After [[telangana-statehood|a long campaign]] Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].\n\n## The past in one page\nSee [[telangana-history|the rulers, one by one]], and [[telangana-regions|the lands of the state]].\n\n## Government now (as of Jan 2027)\n**A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].\n\n## Start here\n- **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]\n- **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]\n- **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]\n- **History:** [[vemulawada-chalukyas]], [[recherla-nayakas]], [[founding-of-hyderabad]], [[nizams-of-hyderabad]], [[hyderabad-in-1857|1857 and the Gonds]], [[musi-flood-1908]], [[hyderabad-awakening]], [[telangana-armed-struggle]], [[operation-polo|September 1948]], [[bhoodan-at-pochampally]], [[telangana-agitation-1969]], [[indravelli-1981]], [[telangana-statehood]]\n- **Languages:** [[telangana-languages|overview]], [[telangana-telugu]], [[dakhni]], [[gondi]]\n- **Kings, saints and poets of old:** [[muhammad-quli-qutb-shah]], [[mah-laqa-bai]], [[pothana]], [[bhadrachala-ramadasu]], [[mir-osman-ali-khan]]\n- **Fighters and reformers:** [[komaram-bheem]], [[chakali-ilamma]], [[mallu-swarajyam]], [[bhagya-reddy-varma]], [[sarojini-naidu]], [[konda-laxman-bapuji]], [[kothapalli-jayashankar]]\n- **Writers and singers:** [[suravaram-pratapa-reddy]], [[kaloji-narayana-rao]], [[dasarathi-krishnamacharya]], [[makhdoom-mohiuddin]], [[c-narayana-reddy]], [[gaddar]], [[ande-sri]]\n- **In public life and sport:** [[p-v-narasimha-rao]], [[nikhat-zareen]], [[p-v-sindhu]]\n- **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]\n- **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]\n\n## Still to write\nPolitics, work and cities; sacred places, communities, arts and crafts.\n",
+   "body": "India's youngest state lies inland on the high, dry Deccan, between the Godavari and the Krishna. The language is mostly **Telugu**, with **Urdu** beside it, above all in Hyderabad, and the languages of the Gonds, Koyas and others in the forests of the north and east.\n\n## How the state was made\nUntil 1948 this was the heart of the [[nizams-of-hyderabad|Nizam's]] kingdom of Hyderabad, and not British India. In 1956 it was joined with Andhra to make one Telugu state. Many here felt from the start that the promises made to them were broken. After [[telangana-statehood|a long campaign]] Telangana became a state on **2 June 2014**: see [[andhra-telangana-division]].\n\n## The past in one page\nSee [[telangana-history|the rulers, one by one]], and [[telangana-regions|the lands of the state]].\n\n## Government now (as of Jan 2027)\n**A. Revanth Reddy** of the [[indian-national-congress|Congress]] has been Chief Minister since 7 December 2023. See [[telangana-government]].\n\n## Start here\n- **Food:** [[telangana-food|two kitchens]], [[hyderabadi-biryani]], [[hyderabadi-haleem]], [[irani-chai]], [[sakinalu-and-sarva-pindi]], [[zaheerabad-millets]]\n- **Clothing:** [[telangana-clothing|cloth by town]], [[pochampally-ikat]], [[telia-rumal]], [[telangana-handlooms]], [[khada-dupatta]]\n- **Festivals:** [[telangana-festivals|the festival year]], [[bathukamma]], [[bonalu]], [[sammakka-saralamma-jatara]], [[nagoba-jatara]], [[peerla-panduga]], [[ugadi]]\n- **History:** [[vemulawada-chalukyas]], [[recherla-nayakas]], [[founding-of-hyderabad]], [[nizams-of-hyderabad]], [[hyderabad-in-1857|1857 and the Gonds]], [[musi-flood-1908]], [[hyderabad-awakening]], [[telangana-armed-struggle]], [[operation-polo|September 1948]], [[bhoodan-at-pochampally]], [[telangana-agitation-1969]], [[indravelli-1981]], [[telangana-statehood]]\n- **Languages:** [[telangana-languages|overview]], [[telangana-telugu]], [[dakhni]], [[gondi]]\n- **Kings, saints and poets of old:** [[muhammad-quli-qutb-shah]], [[mah-laqa-bai]], [[pothana]], [[bhadrachala-ramadasu]], [[mir-osman-ali-khan]]\n- **Fighters and reformers:** [[komaram-bheem]], [[chakali-ilamma]], [[mallu-swarajyam]], [[bhagya-reddy-varma]], [[sarojini-naidu]], [[konda-laxman-bapuji]], [[kothapalli-jayashankar]]\n- **Writers and singers:** [[suravaram-pratapa-reddy]], [[kaloji-narayana-rao]], [[dasarathi-krishnamacharya]], [[makhdoom-mohiuddin]], [[c-narayana-reddy]], [[gaddar]], [[ande-sri]]\n- **In public life and sport:** [[p-v-narasimha-rao]], [[nikhat-zareen]], [[p-v-sindhu]]\n- **Politics:** [[telangana-politics|how it works]], [[telangana-government|the government now]], [[telangana-election-2023]], [[bharat-rashtra-samithi|BRS]], [[aimim|AIMIM]]\n- **Leaders:** [[a-revanth-reddy]], [[k-chandrashekar-rao]], [[k-t-rama-rao]], [[k-kavitha]], [[t-harish-rao]], [[mallu-bhatti-vikramarka]], [[seethakka]], [[asaduddin-owaisi]], [[g-kishan-reddy]], [[bandi-sanjay-kumar]], [[marri-chenna-reddy]]\n- **Work:** [[telangana-economy|the economy]], [[hyderabad-it|software]], [[hyderabad-medicines|medicines]], [[hyderabad-aerospace|aircraft and rockets]], [[singareni-coal]], [[telangana-farming]]\n- **Big schemes:** [[kaleshwaram]], [[telangana-water-works|tanks and taps]], [[rythu-bandhu]], [[hyderabad-metro]], [[bharat-future-city]]\n- **Cities:** [[hyderabad]], [[secunderabad]], [[warangal]], [[karimnagar]], [[nizamabad]], [[khammam]], [[nalgonda]], [[mahabubnagar]], [[adilabad]], [[ramagundam]], [[siddipet]], [[sircilla]]\n- **Hard questions:** [[krishna-water-dispute]], [[telangana-maoists]], [[telangana-farmer-suicides]], [[nalgonda-fluoride]], [[telangana-gulf-workers]], [[podu-land]], [[hydraa|lakes and bulldozers]], [[gig-workers-law]], [[slbc-tunnel]], [[sigachi-explosion]], [[hyderabad-encounter-2019]], [[rohith-vemula]]\n- **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]\n\n## Still to write\nSacred places, communities, arts and crafts.\n",
    "linked_from": [
+    "a-revanth-reddy",
+    "adilabad",
+    "aimim",
     "amaravati-capital",
     "ande-sri",
     "andhra-pradesh",
     "andhra-telangana-division",
+    "asaduddin-owaisi",
     "bahmani-sultanate",
+    "bandi-sanjay-kumar",
     "bathukamma",
     "bhadrachala-ramadasu",
     "bhagya-reddy-varma",
+    "bharat-future-city",
+    "bharat-rashtra-samithi",
     "bhoodan-at-pochampally",
     "bonalu",
     "burrakatha",
@@ -31612,62 +33880,103 @@
     "dappu",
     "dasarathi-krishnamacharya",
     "founding-of-hyderabad",
+    "g-kishan-reddy",
     "gaddar",
+    "gig-workers-law",
     "golconda-and-the-coast",
     "gondi",
+    "hyderabad",
+    "hyderabad-aerospace",
     "hyderabad-awakening",
+    "hyderabad-encounter-2019",
     "hyderabad-in-1857",
+    "hyderabad-it",
+    "hyderabad-medicines",
+    "hyderabad-metro",
     "hyderabadi-biryani",
     "hyderabadi-haleem",
+    "hydraa",
     "indian-national-congress",
     "indravelli-1981",
     "irani-chai",
     "jana-sena-party",
+    "k-chandrashekar-rao",
+    "k-kavitha",
+    "k-t-rama-rao",
     "kakatiya-dynasty",
+    "kaleshwaram",
     "kaloji-narayana-rao",
     "kapus",
+    "karimnagar",
     "khada-dupatta",
+    "khammam",
     "komaram-bheem",
     "konda-laxman-bapuji",
     "kothapalli-jayashankar",
+    "krishna-water-dispute",
     "krishnadevaraya",
     "mah-laqa-bai",
+    "mahabubnagar",
     "makar-sankranti",
     "makhdoom-mohiuddin",
+    "mallu-bhatti-vikramarka",
     "mallu-swarajyam",
+    "marri-chenna-reddy",
     "mir-osman-ali-khan",
     "muhammad-quli-qutb-shah",
     "musi-flood-1908",
     "n-t-rama-rao",
     "nagoba-jatara",
+    "nalgonda",
+    "nalgonda-fluoride",
     "navaratri",
     "nikhat-zareen",
+    "nizamabad",
     "nizams-of-hyderabad",
     "operation-polo",
     "p-v-narasimha-rao",
     "p-v-sindhu",
     "peerla-panduga",
     "pochampally-ikat",
+    "podu-land",
     "pothana",
+    "ramagundam",
     "recherla-nayakas",
+    "rohith-vemula",
+    "rythu-bandhu",
     "sakinalu-and-sarva-pindi",
     "sammakka-saralamma-jatara",
     "sarojini-naidu",
     "satavahana-dynasty",
+    "secunderabad",
+    "seethakka",
+    "siddipet",
+    "sigachi-explosion",
+    "singareni-coal",
+    "sircilla",
+    "slbc-tunnel",
     "suravaram-pratapa-reddy",
+    "t-harish-rao",
     "telangana-agitation-1969",
     "telangana-armed-struggle",
     "telangana-clothing",
+    "telangana-economy",
     "telangana-election-2023",
+    "telangana-farmer-suicides",
+    "telangana-farming",
     "telangana-festivals",
     "telangana-food",
     "telangana-government",
+    "telangana-gulf-workers",
     "telangana-handlooms",
     "telangana-history",
     "telangana-languages",
+    "telangana-maoists",
+    "telangana-politics",
     "telangana-regions",
     "telangana-statehood",
     "telangana-telugu",
+    "telangana-water-works",
     "telia-rumal",
     "telugu",
     "telugu-desam-party",
@@ -31675,6 +33984,7 @@
     "telugu-script",
     "ugadi",
     "vemulawada-chalukyas",
+    "warangal",
     "y-s-sharmila",
     "zaheerabad-millets"
    ]
@@ -31700,6 +34010,7 @@
     "BRS"
    ],
    "related": [
+    "telangana-politics",
     "telangana-government",
     "indian-national-congress"
    ],
@@ -31723,10 +34034,12 @@
      "url": "https://thesouthfirst.com/telangana/revanth-reddy-government-a-hundred-has-become-a-thousand-adding-a-zero/"
     }
    ],
-   "body": "| Party | Seats | Vote |\n|---|---|---|\n| [[indian-national-congress|Congress]] | **64** | 39.40% |\n| Communist Party of India, its ally | **1** | |\n| Bharat Rashtra Samithi (BRS) | **39** | 37.35% |\n| [[bjp]] | **8** | 13.90% |\n| All India Majlis-e-Ittehadul Muslimeen (AIMIM) | **7** | |\n\nThere are 119 seats, and 60 make a majority. The Congress led by **two votes in a hundred**, and won 25 more seats than the BRS.\n\n## Two maps\nIn the countryside, north and south, the Congress swept. In and around Hyderabad it won **one** seat of 25, and the BRS took 16. The AIMIM kept its seven seats in the city.\n\n## Who lost\n**K. Chandrashekar Rao**, known as KCR, founded his party in 2001 to win a separate state. He was its first Chief Minister, from 2014. In 2023 he stood in two seats. In Kamareddy he was beaten by a BJP candidate who also beat Revanth Reddy of the Congress.\n\n## What it was about\nThe Congress promised **six guarantees** within 100 days: see [[telangana-government]]. Critics said that the old government had grown distant and would not listen.\n",
+   "body": "| Party | Seats | Vote |\n|---|---|---|\n| [[indian-national-congress|Congress]] | **64** | 39.40% |\n| Communist Party of India, its ally | **1** | |\n| [[bharat-rashtra-samithi]] | **39** | 37.35% |\n| [[bjp]] | **8** | 13.90% |\n| [[aimim|AIMIM]] | **7** | |\n\nThere are 119 seats, and 60 make a majority. The Congress led by **two votes in a hundred**, and won 25 more seats than the BRS.\n\n## Two maps\nIn the countryside, north and south, the Congress swept. In and around Hyderabad it won **one** seat of 25, and the BRS took 16. The AIMIM kept its seven seats in the city.\n\n## Who lost\n**[[k-chandrashekar-rao]]** founded his party in 2001 to win a separate state. He was its first Chief Minister, from 2014. In 2023 he stood in two seats. In Kamareddy he was beaten by a BJP candidate who also beat Revanth Reddy of the Congress.\n\n## What it was about\nThe Congress promised **six guarantees** within 100 days: see [[telangana-government]]. Critics said that the old government had grown distant and would not listen.\n",
    "linked_from": [
+    "a-revanth-reddy",
     "telangana",
-    "telangana-government"
+    "telangana-government",
+    "telangana-politics"
    ]
   },
   {
@@ -31964,6 +34277,7 @@
     "pawan-kalyan",
     "surabhi-theatre",
     "telangana",
+    "telangana-economy",
     "telangana-telugu"
    ]
   },
@@ -32014,9 +34328,12 @@
    ],
    "body": "The name means *Telugu land*. NTR started it in the name of Telugu self-respect, against a Congress that had ruled for over 26 years. Within a year it was in power.\n\n| When | What |\n|---|---|\n| 1983 | Wins the state at its first attempt |\n| 1984 | Wins 30 of 42 Lok Sabha seats while the rest of India votes Congress, and becomes the main opposition there: the first regional party to do so |\n| 1995 | The party's legislators drop NTR for Naidu |\n| 1996 | Helps to make the United Front governments in Delhi |\n| 1999, 2014 | In power beside the [[bjp]] |\n| 2018 | Leaves the [[nda]], angry that the state was refused special status |\n| 2019 | Beaten badly |\n| 2024 | Back, with 135 seats, and back in the NDA |\n\nIn [[telangana]] the party has almost vanished.\n\n## What it stands for\nTelugu pride, and business. Its flag is yellow, with a house, a plough and a wheel. Supporters credit it with Hyderabad's software industry. Critics say that it cares more for investors than for farmers, and that it is a family firm.\n\n## Now\nIn April 2026 Naidu's son Lokesh became the party's first national working president. Many read it as naming the heir. In May he proposed that **a third of its candidates in 2029 be women**.\n",
    "linked_from": [
+    "a-revanth-reddy",
     "andhra-politics",
     "andhra-pradesh",
     "andhra-pradesh-election-2024",
+    "bharat-rashtra-samithi",
+    "k-chandrashekar-rao",
     "kammas",
     "n-chandrababu-naidu",
     "nara-lokesh"
@@ -33330,6 +35647,65 @@
    ]
   },
   {
+   "id": "telangana-economy",
+   "path": "content/economy-development/concepts/telangana/telangana-economy.md",
+   "theme": "economy-development",
+   "folder": "concepts/telangana",
+   "title": "The economy of Telangana",
+   "type": "concept",
+   "summary": "One very rich city, and a countryside that grows more rice than anyone thought it could.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "overview",
+    "economy"
+   ],
+   "related": [
+    "telangana-politics",
+    "hyderabad-it",
+    "telangana-farming",
+    "kaleshwaram"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {},
+   "sources": [
+    {
+     "title": "PRS — Telangana Budget Analysis 2026-27",
+     "url": "https://prsindia.org/budgets/states/telangana-budget-analysis-2026-27"
+    },
+    {
+     "title": "Deccan Herald — IT exports in 2024-25 (March 2026)",
+     "url": "https://www.deccanherald.com/business/telangana-it-exports-hit-rs-313-lakh-crore-amid-services-sector-surge-3939905"
+    },
+    {
+     "title": "Hyderabad Mail — Aerospace passes medicines",
+     "url": "https://hyderabadmail.com/telangana-aerospace-exports-overtake-pharma-hyderabad/"
+    },
+    {
+     "title": "Outlook Business — The debt, as the government counts it",
+     "url": "https://www.outlookbusiness.com/economy-and-policy/telanganas-total-debt-stands-at-8-lakh-cr-as-on-dec-2025-govt-report"
+    }
+   ],
+   "body": "Hyderabad went to Telangana when [[andhra-telangana-division|the state was divided]], and with it most of the offices, laboratories and taxes.\n\n| Share of the state's output, 2024-25 | |\n|---|---|\n| Services | 66% |\n| Farming, animals and the rest | 17% |\n| Manufacturing | 16% |\n\nOutput per head was **₹4,20,347** in 2024-25, against ₹2,34,859 for India. That is an average. Much of it is made in and around one city.\n\n## What it does\n- **Software and offices:** [[hyderabad-it]]\n- **Medicines and vaccines:** [[hyderabad-medicines]]\n- **Aircraft parts, missiles and rockets:** [[hyderabad-aerospace]]\n- **Coal and power:** [[singareni-coal]], [[ramagundam]]\n- **Rice and cotton:** [[telangana-farming]]\n- **Cloth:** [[sircilla|power looms]], [[telangana-handlooms|hand looms]]\n- **Films:** [[telugu-cinema]], with Ramoji Film City outside Hyderabad\n\n## Owing\nThe government's own survey put all debt, with that of state companies and loans it has guaranteed, at about **₹8 lakh crore** in December 2025. The Congress blames the years before it. The BRS disputes the sum: see [[telangana-government]].\n\n## Argued over\nThe government says that the economy grew by **10.7%** in 2025-26, before taking out price rises. Its opponents say that growth is slower than it was. A fair test needs more years.\n",
+   "linked_from": [
+    "hyderabad-aerospace",
+    "hyderabad-it",
+    "hyderabad-medicines",
+    "mallu-bhatti-vikramarka",
+    "ramagundam",
+    "sigachi-explosion",
+    "singareni-coal",
+    "telangana",
+    "telangana-gulf-workers"
+   ]
+  },
+  {
    "id": "the-emergency",
    "path": "content/history/events/the-emergency.md",
    "theme": "history",
@@ -34380,6 +36756,7 @@
    "body": "By the late 1500s the fort city of Golconda was overcrowded and unhealthy. Sultan [[muhammad-quli-qutb-shah]] built a new city on the other bank of the Musi, on a grid of straight streets.\n\nAt the centre stood the **Charminar**, \"four minarets\", with a mosque on its top floor. It stayed the tallest building in Hyderabad until 1987.\n\n## Why was it built?\nThere is no single answer.\n- Most people say that it gives thanks for the end of a **plague**.\n- A French traveller of the 1600s, using Persian texts, says that it marked the start of the **second thousand years of Islam**, the year 1000 of the Muslim calendar.\n\nIt is said that the king prayed for his city to be as full of people as a river is of fish.\n",
    "linked_from": [
     "golconda-and-the-coast",
+    "hyderabad",
     "muhammad-quli-qutb-shah",
     "telangana",
     "telangana-history"
@@ -35041,7 +37418,8 @@
     "recherla-nayakas",
     "telangana",
     "telangana-regions",
-    "vemulawada-chalukyas"
+    "vemulawada-chalukyas",
+    "warangal"
    ]
   },
   {
@@ -35145,12 +37523,16 @@
    "linked_from": [
     "andhra-history",
     "andhra-pradesh",
+    "khammam",
     "recherla-nayakas",
     "reddy-kingdom",
     "reddys",
     "sammakka-saralamma-jatara",
     "telangana",
-    "telangana-history"
+    "telangana-farming",
+    "telangana-history",
+    "telangana-water-works",
+    "warangal"
    ]
   },
   {
@@ -35273,6 +37655,115 @@
     "kerala-tribal-peoples",
     "kudumbashree",
     "silent-valley"
+   ]
+  },
+  {
+   "id": "hyderabad-encounter-2019",
+   "path": "content/society/telangana/hyderabad-encounter-2019.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "The killings at Chatanpally, 2019",
+   "type": "issue",
+   "summary": "A young doctor was murdered. Nine days later police shot the four accused. Crowds threw petals.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "police",
+    "justice",
+    "women"
+   ],
+   "related": [
+    "telangana-maoists",
+    "hyderabad"
+   ],
+   "start": 2019,
+   "end": null,
+   "facts": {
+    "Date": "27 November and 6 December 2019",
+    "Where": "Shamshabad and Shadnagar, near Hyderabad"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — 2019 Hyderabad gang rape and murder",
+     "url": "https://en.wikipedia.org/wiki/2019_Hyderabad_gang_rape_and_murder"
+    },
+    {
+     "title": "The News Minute — The inquiry's findings (May 2022)",
+     "url": "https://www.thenewsminute.com/telangana/disha-case-sc-makes-report-proving-fake-encounter-public-164185"
+    },
+    {
+     "title": "Siasat — The High Court halts action (May 2024)",
+     "url": "https://www.siasat.com/hyderabad-high-court-halts-action-against-disha-encounter-cops-3018767"
+    }
+   ],
+   "body": "On the night of 27 November 2019 a vet of 26 was raped and killed near a toll gate outside Hyderabad. Indian law forbids naming her. There was fury across the country. Three policemen were suspended for delay in taking up the report that she was missing.\n\nFour men were arrested. Before dawn on **6 December** police took them to the spot and shot all four dead. They said that the men had seized guns and attacked. People cheered the police in the streets. Others asked what a court is for.\n\n## The inquiry\nThe Supreme Court set up a commission under a retired judge, **V.S. Sirpurkar**. In 2022 it reported that:\n- the police account could not be believed, and the men had been shot on purpose\n- three of the four were under eighteen\n- ten officers should be tried for murder\n\n## And then\nThe officers went to the High Court, which in **May 2024** stopped any action on the report. Petitions for a trial were heard later that year. We found no ruling.\n\nSo the young woman's case never came to judgment, and the deaths of the four have not either.\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
+   "id": "krishna-water-dispute",
+   "path": "content/society/telangana/krishna-water-dispute.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "The Krishna: how to share a river",
+   "type": "issue",
+   "summary": "Two states that were one argue over 811 units of water.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "water",
+    "Krishna",
+    "law"
+   ],
+   "related": [
+    "andhra-telangana-division",
+    "nalgonda",
+    "mahabubnagar",
+    "kaleshwaram"
+   ],
+   "start": 2014,
+   "end": null,
+   "facts": {
+    "Between": "Telangana and Andhra Pradesh, with Karnataka upstream",
+    "Decided by": "Krishna Water Disputes Tribunal II"
+   },
+   "sources": [
+    {
+     "title": "Hyderabad Mail — Telangana asks for 71%",
+     "url": "https://hyderabadmail.com/telangana-71-percent-krishna-water-share-tribunal/"
+    },
+    {
+     "title": "The News Minute — The claim before the tribunal (2025)",
+     "url": "https://www.thenewsminute.com/telangana/telangana-claims-70-per-cent-of-krishna-water-before-tribunal"
+    },
+    {
+     "title": "Wikipedia — Krishna Water Disputes Tribunal",
+     "url": "https://en.wikipedia.org/wiki/Krishna_Water_Disputes_Tribunal"
+    },
+    {
+     "title": "Wikipedia — Disputes between Andhra Pradesh and Telangana",
+     "url": "https://en.wikipedia.org/wiki/Disputes_between_Andhra_Pradesh_and_Telangana"
+    }
+   ],
+   "body": "A \"TMC\" is a thousand million cubic feet of water. When the two states were one, a tribunal gave them **811 TMC** of the Krishna in a normal year. In 2014 they [[andhra-telangana-division|parted]], and someone had to cut that in two.\n\n| | Andhra Pradesh | Telangana |\n|---|---|---|\n| The working split since 2015 | 512 | 299 |\n| What Telangana now asks | | 555 |\n\n## Telangana says\nAbout **two-thirds** of the river's basin in the two states lies in Telangana. Its fields are dry and its projects came late, because the old state built for the coast first. Water should go to the land it runs through.\n\n## Andhra Pradesh says\nIts delta has farmed with this water for over a century. Whole districts depend on it. Shares once fixed should not be undone because a border has moved.\n\n## Where it stands\nThe Union government sent the question to the tribunal in 2023. Hearings went on through 2026, and Telangana's minister has said that he expects a ruling within months. Andhra Pradesh has challenged the reference in the Supreme Court.\n\nUpstream, Karnataka wants to raise the **Almatti** dam. On that, both are against it.\n",
+   "linked_from": [
+    "kaleshwaram",
+    "mahabubnagar",
+    "nalgonda",
+    "slbc-tunnel",
+    "telangana",
+    "telangana-politics"
    ]
   },
   {
@@ -35698,6 +38189,65 @@
    ]
   },
   {
+   "id": "telangana-maoists",
+   "path": "content/society/telangana/telangana-maoists.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "The Maoists: fifty years in the forest",
+   "type": "issue",
+   "summary": "It began with landlords and bonded labour. Police say that it ended in 2026.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "Naxalites",
+    "police",
+    "land"
+   ],
+   "related": [
+    "telangana-armed-struggle",
+    "seethakka",
+    "gaddar",
+    "podu-land"
+   ],
+   "start": 1970,
+   "end": 2026,
+   "facts": {
+    "Began": "1970s; the People's War group, 1980",
+    "Ended, say police": 2026
+   },
+   "sources": [
+    {
+     "title": "Telangana Today — The movement's end, as police tell it (December 2026)",
+     "url": "https://telanganatoday.com/2026-marks-collapse-of-maoist-movement-in-former-stronghold-telangana"
+    },
+    {
+     "title": "Scroll — Devuji gives himself up (February 2026)",
+     "url": "https://scroll.in/latest/1090986/key-maoist-leader-devuji-surrenders-before-telangana-police"
+    },
+    {
+     "title": "Wikipedia — Communist Party of India (Marxist–Leninist) People's War",
+     "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist–Leninist)_People%27s_War"
+    },
+    {
+     "title": "Wikipedia — Seethakka",
+     "url": "https://en.wikipedia.org/wiki/Seethakka"
+    }
+   ],
+   "body": "The [[telangana-armed-struggle|revolt of the 1940s]] was over, but in many villages a few families still owned the land and the poor still worked for nothing. In the 1970s young people went from the colleges to the villages to change that. In **1980** some of them formed the **People's War** group. In 2004 it joined with another to become the **CPI (Maoist)**.\n\n## Two truths\nTo its supporters it stood up to landlords and officials when nobody else would. To its opponents it was a banned armed group that killed police, politicians and villagers it called informers. The police killed in their turn, and were accused of shooting prisoners. Villagers were caught between.\n\n## The end\nThe movement shrank here for more than ten years, and its fighters were by then mostly across the border in Chhattisgarh. Several of their leaders were still from Telangana.\n\nOn **24 February 2026** the senior leader **Devuji**, 44 years underground, gave himself up with three others. Police say that 260 came in that year, and that the state is now free of the movement. About 11 from the state are said to be still in hiding.\n\nThe songs remain: see [[gaddar]]. So do some of the causes: see [[podu-land]]. One who left in 1997 is now a minister: [[seethakka]].\n",
+   "linked_from": [
+    "hyderabad-encounter-2019",
+    "karimnagar",
+    "podu-land",
+    "seethakka",
+    "telangana"
+   ]
+  },
+  {
    "id": "zaheerabad-millets",
    "path": "content/traditions/food/telangana/zaheerabad-millets.md",
    "theme": "traditions",
@@ -35747,6 +38297,7 @@
    "linked_from": [
     "millets",
     "telangana",
+    "telangana-farming",
     "telangana-food"
    ]
   },
@@ -35849,6 +38400,8 @@
    ],
    "body": "About 17 inches of rain fell in 36 hours. The Musi rose far over its banks, carried off three bridges, and destroyed a hospital with its patients inside. Over 80,000 houses fell.\n\n**How many died is not known.** Estimates run from 15,000 to 50,000.\n\nA tamarind tree saved more than 150 people who climbed it. The poet **Amjad Hyderabadi** was 22. He lost his mother, wife and daughter, and his verse is full of it.\n\nThe Nizam, **Mahbub Ali Khan**, opened his palaces to people who had lost their homes. It is told that he, a Muslim king, also offered flowers, silk and coconuts to the river in the Hindu way.\n\n## What came after\nTwo reservoirs were built to hold back the next flood: **Osman Sagar** and **Himayat Sagar**.\n",
    "linked_from": [
+    "hyderabad",
+    "hydraa",
     "mir-osman-ali-khan",
     "telangana",
     "telangana-history"
@@ -35967,11 +38520,13 @@
    "body": "**Nizam-ul-Mulk** means \"one who orders the realm\". It was the title of a [[mughal-empire|Mughal]] governor of the Deccan. In **1724** he beat a rival sent against him and ruled for himself, though he never formally broke with Delhi.\n\n## Between stronger powers\nThe Nizams lost again and again to the [[maratha-empire|Marathas]], and paid them tax. In **1798** the second Nizam became the first Indian prince to accept British protection. He gave up the coast: see [[northern-circars]]. The family sided with the British in [[hyderabad-in-1857|1857]].\n\n## A modern state from above\n**Salar Jung I** became chief minister in 1853, in his early twenties. Before him there was hardly any regular government. He set up courts, police, districts, schools and a post, and one coin for the whole state. Railways followed.\n\nIn the 1880s the language of government changed from Persian to **Urdu**. Most people spoke something else.\n\n| Language, before 1948 | Share |\n|---|---|\n| Telugu | 48% |\n| Marathi | 26% |\n| Kannada | 12% |\n| Urdu | 10% |\n\n## The bottom\nAbout 85% of the people were Hindu, but the army and the high offices were mostly Muslim. The Nizam and his nobles owned about 40% of the land.\n\nIn the Telangana villages the landlords were mostly **Hindu**, of the Reddy, Velama and Brahmin castes. People called them **doras**, lords. Families owed them unpaid labour, called **vetti**. Out of this came the [[telangana-armed-struggle]].\n\nThe last Nizam was [[mir-osman-ali-khan]].\n",
    "linked_from": [
     "founding-of-hyderabad",
+    "hyderabad",
     "hyderabad-in-1857",
     "mah-laqa-bai",
     "mir-osman-ali-khan",
     "musi-flood-1908",
     "operation-polo",
+    "secunderabad",
     "telangana",
     "telangana-history"
    ]
@@ -36699,6 +39254,61 @@
    ]
   },
   {
+   "id": "sigachi-explosion",
+   "path": "content/society/telangana/sigachi-explosion.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "The Sigachi factory explosion, 2025",
+   "type": "issue",
+   "summary": "Fifty-four people died making a white powder that holds pills together.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "accident",
+    "workers",
+    "factory"
+   ],
+   "related": [
+    "hyderabad-medicines",
+    "telangana-economy"
+   ],
+   "start": 2025,
+   "end": null,
+   "facts": {
+    "Date": "30 June 2025",
+    "Where": "Pashamylaram, Sangareddy district",
+    "Killed": "54, by the count given in court"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Telangana chemical factory explosion",
+     "url": "https://en.wikipedia.org/wiki/Telangana_chemical_factory_explosion"
+    },
+    {
+     "title": "Deccan Chronicle — ₹42 lakh paid",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/sigachi-says-rs-42-lakh-paid-to-blast-victims-families-silent-on-rs-1-cr-promise-1927533"
+    },
+    {
+     "title": "Siasat — The High Court asks about the money (January 2026)",
+     "url": "https://www.siasat.com/telangana-hc-seeks-clarity-on-compensation-in-sigachi-blast-case-3333668/"
+    },
+    {
+     "title": "Deccan Herald — Old machines, no safety measures",
+     "url": "https://www.deccanherald.com/amp/story/india%2Ftelangana%2Fold-machineries-no-safety-measures-sigachi-plant-explosion-probe-points-to-gross-negligence-3612775"
+    }
+   ],
+   "body": "**Sigachi Industries** makes a fine cellulose powder used in tablets. On the morning of **30 June 2025** its plant west of Hyderabad blew up. The building fell on the people at work.\n\nMost were migrants, from Bihar, Uttar Pradesh, Odisha and elsewhere. **Eight** were never found, and were declared dead after six months. The court was told of 54 deaths; some reports give 56.\n\n## Why\nFamilies said that the machines were old and that warnings had been brushed aside. An early inquiry pointed to gross carelessness. The company denied that a reactor had burst. Police opened a case against its managers.\n\n## The money\nThe company promised **₹1 crore** to each family. In court it said that it had paid **₹42 lakh**, and that governments would give much of the rest. In January 2026 the High Court asked for a full account. We found no later report of a trial or a final payment.\n\nIt was not the first such fire in this belt of factories, and [[hyderabad-medicines|the medicines]] go all over the world.\n",
+   "linked_from": [
+    "hyderabad-medicines",
+    "telangana"
+   ]
+  },
+  {
    "id": "mahajanapadas",
    "path": "content/history/eras/mahajanapadas.md",
    "theme": "history",
@@ -36746,6 +39356,57 @@
    "linked_from": [
     "magadha-and-the-nandas",
     "telangana-history"
+   ]
+  },
+  {
+   "id": "slbc-tunnel",
+   "path": "content/society/telangana/slbc-tunnel.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "The SLBC tunnel collapse, 2025",
+   "type": "issue",
+   "summary": "Eight men went in to dig a canal under a tiger forest. Two bodies came out.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "accident",
+    "workers",
+    "water"
+   ],
+   "related": [
+    "nalgonda",
+    "nalgonda-fluoride",
+    "krishna-water-dispute"
+   ],
+   "start": 2025,
+   "end": null,
+   "facts": {
+    "Date": "22 February 2025",
+    "Where": "Domalapenta, Nagarkurnool district"
+   },
+   "sources": [
+    {
+     "title": "Telangana Today — One year on (February 2026)",
+     "url": "https://telanganatoday.com/one-year-on-no-closure-for-slbc-victims-families"
+    },
+    {
+     "title": "Telangana Today — Digging begins again (2026)",
+     "url": "https://telanganatoday.com/slbc-tunnel-excavation-resumes-breakthrough-targeted-by-mid-2027-uttam"
+    },
+    {
+     "title": "Wikipedia — Telangana tunnel collapse",
+     "url": "https://en.wikipedia.org/wiki/Telangana_tunnel_collapse"
+    }
+   ],
+   "body": "The **Srisailam Left Bank Canal** is to carry Krishna water by its own weight, with no pumps, to dry Nalgonda. For that it must pass under the hills of the Amrabad forest in a tunnel of about **44 km**. It has been under way for some twenty years.\n\nOn **22 February 2025**, days after work began again at the Srisailam end, the roof fell in. Water and mud filled the tunnel. **Eight** men were inside.\n\nMore than 700 rescuers from many services dug for over two months. They found **two** bodies: Gurpreet Singh, a machine operator from Punjab, and Manoj Kumar, an engineer from Uttar Pradesh. The other six men were declared dead where they lay.\n\n## Since then\nThe ruined boring machine was cut up. In 2026 digging began again from the other end, at Devarakonda, this time by drilling and blasting. About 10 km are left. The minister hopes to break through in the middle of 2027. The plan at the fallen end is to dig **round** the place where the men are.\n",
+   "linked_from": [
+    "nalgonda-fluoride",
+    "telangana"
    ]
   },
   {
@@ -36898,12 +39559,15 @@
     "bhoodan-at-pochampally",
     "chakali-ilamma",
     "hyderabad-awakening",
+    "khammam",
     "makhdoom-mohiuddin",
     "mallu-swarajyam",
+    "nalgonda",
     "nizams-of-hyderabad",
     "operation-polo",
     "telangana",
-    "telangana-history"
+    "telangana-history",
+    "telangana-maoists"
    ]
   },
   {
@@ -37197,8 +39861,10 @@
     "andhra-telangana-division",
     "konda-laxman-bapuji",
     "kothapalli-jayashankar",
+    "marri-chenna-reddy",
     "telangana",
     "telangana-history",
+    "telangana-politics",
     "telangana-statehood"
    ]
   },
@@ -40884,6 +43550,60 @@
    ]
   },
   {
+   "id": "warangal",
+   "path": "content/economy-development/cities/telangana/warangal.md",
+   "theme": "economy-development",
+   "folder": "cities/telangana",
+   "title": "Warangal",
+   "type": "city",
+   "summary": "Capital of the Kakatiyas, \"one stone\", and the state's second city.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "city",
+    "Kakatiya",
+    "heritage"
+   ],
+   "related": [
+    "kakatiya-dynasty",
+    "sammakka-saralamma-jatara",
+    "telangana-history"
+   ],
+   "start": null,
+   "end": null,
+   "facts": {
+    "State": "[[telangana]]",
+    "Known for": "Kakatiya fort and gateways, cotton, carpets"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia — Warangal",
+     "url": "https://en.wikipedia.org/wiki/Warangal"
+    },
+    {
+     "title": "Wikipedia — Ramappa Temple",
+     "url": "https://en.wikipedia.org/wiki/Ramappa_Temple"
+    },
+    {
+     "title": "Hyderabad Mail — The textile park",
+     "url": "https://hyderabadmail.com/warangal-kakatiya-textile-park-opening-jobs-investment/"
+    },
+    {
+     "title": "Hans India — The airport plans (December 2026)",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/warangal-airport-to-be-ready-by-aug-2028-ram-mohan-naidu-1149690"
+    }
+   ],
+   "body": "Its old name, **Orugallu**, means \"one stone\", for the huge rock inside the fort. From here the [[kakatiya-dynasty|Kakatiyas]] ruled the Telugu country until Delhi took it in **1323**. Four carved stone gateways still stand where a great temple was. One of them is on the state's emblem.\n\nWarangal, **Hanamkonda** and the railway town of **Kazipet** make one city of about 8.3 lakh people.\n\n- The **Thousand Pillar Temple**, in Hanamkonda\n- **Ramappa**, 70 km off, a World Heritage Site since 2021\n- A grain market among the largest in Asia, at Enumamula\n- The **great gathering at Medaram**, in the forest beyond: see [[sammakka-saralamma-jatara]]\n\n## Waiting\nThe **Kakatiya Mega Textile Park** was founded in 2017 to turn local cotton into clothes. It was to give 60,000 jobs in a year. Nearly ten years on a few factories have begun work, and farmers who gave land have protested that they got none of the jobs. The old **Mamnoor airfield** is to open to passengers by August 2028.\n",
+   "linked_from": [
+    "telangana"
+   ]
+  },
+  {
    "id": "wayanad",
    "path": "content/economy-development/cities/kerala/wayanad.md",
    "theme": "economy-development",
@@ -41294,6 +44014,58 @@
     "tiruppur-knitwear",
     "toda-embroidery",
     "veshti"
+   ]
+  },
+  {
+   "id": "telangana-farmer-suicides",
+   "path": "content/society/telangana/telangana-farmer-suicides.md",
+   "theme": "society",
+   "folder": "telangana",
+   "title": "When farmers give up",
+   "type": "issue",
+   "summary": "Far fewer are counted than ten years ago. Not everyone trusts the count.",
+   "status": "secondary",
+   "updated": "2027-01-01",
+   "region": "South",
+   "states": [
+    "telangana"
+   ],
+   "tags": [
+    "Telangana",
+    "farming",
+    "debt",
+    "health"
+   ],
+   "related": [
+    "rythu-bandhu",
+    "telangana-farming",
+    "sircilla"
+   ],
+   "start": 2014,
+   "end": null,
+   "facts": {
+    "Counted in 2023": "56 farmers",
+    "Source": "National Crime Records Bureau"
+   },
+   "sources": [
+    {
+     "title": "National Herald — The count for 2023, by state",
+     "url": "https://www.nationalheraldindia.com/national/ncrb-report-2023-indicates-one-farmer-suicide-in-india-every-day"
+    },
+    {
+     "title": "Telangana Today — A 95% fall, as the BRS tells it",
+     "url": "https://telanganatoday.com/telangana-saw-95-percent-drop-in-farmer-suicides-during-kcr-regime-proves-ncrb-data"
+    },
+    {
+     "title": "ThePrint — The farm payment debated (2018)",
+     "url": "https://theprint.in/talk-point/is-trs-game-changing-rythu-bandhu-answer-to-indias-farm-woes-or-just-a-sop-in-disguise/162518"
+    }
+   ],
+   "body": "*This page is about suicide. If you are in distress in India, Tele-MANAS answers day and night on 14416.*\n\nWhen the state was made, more than **a thousand** people who lived by farming were recorded as taking their own lives each year here. In 2015 it was 1,400, one in nine of all such deaths in India.\n\n## Why\nNo death has one cause. But the same things come up again:\n- **Cotton on rain.** Seed, sprays and wells cost money at the start. If the rain fails the debt stays\n- **Dry borewells,** each one a loan\n- **Private lenders,** at high interest\n- **Land on rent.** One survey, reported in 2018, found that three in four of the farmers who died were **tenants**, who get little help\n\n## Did it get better?\nBy the national count, yes: **56 farmers** in 2023. The [[bharat-rashtra-samithi|BRS]] says that its [[rythu-bandhu|payments]], free power and water did it. It now says that deaths are rising again under the Congress.\n\nThe figures given by different sides do not match, partly because some add farm workers and some do not.\n",
+   "linked_from": [
+    "rythu-bandhu",
+    "telangana",
+    "telangana-farming"
    ]
   },
   {

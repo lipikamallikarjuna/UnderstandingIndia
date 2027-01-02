@@ -26,7 +26,7 @@ Three words summed it up: **water, funds, jobs**. People said that the rivers ra
 
 | When | What |
 |---|---|
-| **2001** | **K. Chandrashekar Rao** (KCR) founds a party for the one cause, the Telangana Rashtra Samithi |
+| **2001** | [[k-chandrashekar-rao]] founds a party for the one cause, the Telangana Rashtra Samithi |
 | **29 November 2009** | After the Chief Minister's death in an air crash, KCR begins a fast |
 | **9 December 2009** | The Union government says that a state will be formed. Two weeks later it steps back |
 | **2011** | Strikes, resignations, and the **Million March** in Hyderabad on 10 March. Marchers break 16 statues of Andhra figures |

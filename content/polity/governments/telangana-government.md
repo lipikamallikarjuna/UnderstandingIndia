@@ -7,13 +7,15 @@ updated: 2027-01-01
 region: South
 start: 2023
 tags: [Telangana, government, politics]
-related: [telangana-election-2023, indian-national-congress, andhra-pradesh-government]
+related: [telangana-politics, a-revanth-reddy, telangana-election-2023, indian-national-congress, andhra-pradesh-government]
 states: [telangana]
 facts:
   Head: Chief Minister A. Revanth Reddy (Congress)
   Since: 7 December 2023
   Front: Congress, with the Communist Party of India
 sources:
+  - Telangana Today — What farmers were promised and paid — https://telanganatoday.com/uncertainty-looms-over-rythu-bharosa-disbursement
+  - LiveLaw — The 2015 case before the Supreme Court — https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963
   - Siasat — Telangana politics in 2026 — https://siasat.com/telangana-politics-in-2026-a-sacked-minister-a-new-party-a-lost-seat-3604739
   - PRS — Telangana Budget Analysis 2026-27 — https://prsindia.org/budgets/states/telangana-budget-analysis-2026-27
   - IANS, in Punjab Kesari — The Chief Minister on three years (December 2026) — https://english.punjabkesari.com/india/despite-odds-government-successfully-completed-three-years-telangana-cm
@@ -35,13 +37,13 @@ sources:
 *As of 1 January 2027.*
 
 ## Who governs
-**A. Revanth Reddy** is the second Chief Minister that Telangana has had. The [[indian-national-congress|Congress]] won the state in the [[telangana-election-2023|election of 2023]].
+**[[a-revanth-reddy]]** is the second Chief Minister that Telangana has had. The [[indian-national-congress|Congress]] won the state in the [[telangana-election-2023|election of 2023]].
 
-- **Mallu Bhatti Vikramarka** is Deputy Chief Minister, and has Finance and Energy.
+- **[[mallu-bhatti-vikramarka]]** is Deputy Chief Minister, and has Finance and Energy.
 - The Governor is **Shiv Pratap Shukla**.
 - A change of ministers is expected in mid-January. Newspapers say that three ministers may go and six come in.
 
-The opposition is led by the **BRS** of K. Chandrashekar Rao (KCR), who governed from 2014. His son K.T. Rama Rao (KTR) and nephew T. Harish Rao are its other main voices. The [[bjp]] and the AIMIM, which is strong in old Hyderabad, have smaller groups.
+The opposition is led by the **[[bharat-rashtra-samithi|BRS]]** of [[k-chandrashekar-rao]], who governed from 2014. His son [[k-t-rama-rao]] and nephew [[t-harish-rao]] are its other main voices. The [[bjp]] and the [[aimim|AIMIM]], which is strong in old Hyderabad, have smaller groups.
 
 ## The six guarantees
 They were promised within 100 days. The budget for 2026-27 puts **₹50,713 crore** towards them.
@@ -51,7 +53,7 @@ They were promised within 100 days. The budget for 2026-27 puts **₹50,713 cror
 | Free buses for women | Over 335 crore trips | Working |
 | Gas cylinder for ₹500 | 43 lakh families | Fewer than half of homes |
 | ₹2,500 a month for women | | Not begun |
-| ₹15,000 an acre a year for farmers | Over ₹36,000 crore paid | ₹12,000, and late for some |
+| ₹15,000 an acre a year for farmers: see [[rythu-bandhu]] | Over ₹36,000 crore paid | ₹12,000, and late for some |
 | ₹12,000 a year for farm workers | | Not begun |
 | 200 free units of power | Over 52 lakh families | Mostly working |
 | ₹5 lakh towards a house | 4.16 lakh houses approved | Bills unpaid, favours alleged |
@@ -74,7 +76,7 @@ Most were marked as absent, moved, dead or listed twice. Citizens' groups that c
 
 ## Hyderabad
 - **No city council.** In February 2026 the city was split into three corporations: Greater Hyderabad, Cyberabad and Malkajgiri. None has been elected yet, and no date is set.
-- **The metro is public.** On 15 December 2026 the state bought it from the builder L&T for ₹1,461 crore, and took on about ₹13,539 crore of its debt.
+- **The [[hyderabad-metro|metro]] is public.** On 15 December 2026 the state bought it from the builder L&T for ₹1,461 crore, and took on about ₹13,539 crore of its debt.
 - **The Musi.** The government wants to clean and rebuild 55 km of the riverfront. An official survey listed over 10,000 homes for removal. Residents and campaigners say that it is about land, and that no full plan has been published.
 
 ## Caste and counting
@@ -85,11 +87,12 @@ In late 2024 the state asked nearly every household its caste. **56%** of people
 - **Towns, February 2026:** Congress 1,537 wards of 2,996, BRS 781, BJP 336, AIMIM 70.
 
 ## A family and a party divided
-In April 2026 KCR's daughter **K. Kavitha** launched her own party. Its name, Telangana Rakshana Sena, shortens to TRS, the old name of her father's. The Election Commission first allowed it, then in June asked her for other names. We found no final decision.
+In April 2026 KCR's daughter **[[k-kavitha]]** launched her own party. Its name, Telangana Rakshana Sena, shortens to TRS, the old name of her father's. The Election Commission first allowed it, then in June asked her for other names. We found no final decision.
 
 ## In the courts
-- **Kaleshwaram.** An inquiry blamed KCR for faults in this huge irrigation project. In April 2026 the High Court barred action on its findings against him, saying that the process had been unfair. The state has asked the central police to investigate separately.
+- **[[kaleshwaram|Kaleshwaram]].** An inquiry blamed KCR for faults in this huge irrigation project. In April 2026 the High Court barred action on its findings against him, saying that the process had been unfair. The state has asked the central police to investigate separately.
 - **Phone tapping.** Police questioned KCR, KTR and Harish Rao early in 2026 over phones tapped under their government.
+- **The Chief Minister's own case.** The Supreme Court has heard his plea to end a bribery case of 2015, and reserved its ruling in December: see [[a-revanth-reddy]].
 - **The car race.** KTR is charged over about ₹55 crore paid for a Formula E race. He denies any wrong.
 - **Changing sides.** Ten members elected for the BRS were accused of crossing to the Congress. The Speaker cleared them all. In September the High Court removed one, **Danam Nagender**, and his seat, Khairatabad, awaits a by-election.
 

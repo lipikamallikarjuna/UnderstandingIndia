@@ -104,6 +104,18 @@
 - [ ] Komaram Bheem: which parts of his life are in records, and which only in song?
 - [ ] Gondi, Koya and Lambadi: numbers of speakers in Telangana alone.
 - [ ] Women's university named for Chakali Ilamma: has the law been passed?
+- [ ] Kaleshwaram: have the central police opened a case? Progress of the repairs after April 2026.
+- [ ] Revanth Reddy's 2015 case: Supreme Court ruling, reserved December 2026.
+- [ ] Formula E case against KTR: hearings after October 2026. Phone tapping: has a new charge sheet named KCR?
+- [ ] Krishna tribunal: its ruling, expected in 2027, and Andhra Pradesh's challenge in the Supreme Court.
+- [ ] Kancha Gachibowli: what happened at the Supreme Court on or after 16 November 2026.
+- [ ] HYDRAA chief's contempt case: 20 January 2027.
+- [ ] Sigachi: charge sheet, trial and final payment to families. The counts of dead differ (46, 54, 56).
+- [ ] Hyderabad encounter of 2019 and Rohith Vemula: no ruling or report found after 2024.
+- [ ] Farmer suicides: the national count for Telangana alone in 2024, farmers and farm workers apart.
+- [ ] Weavers' suicides in Sircilla: only newspaper counts so far.
+- [ ] Gig workers' board: was it formed in January 2027?
+- [ ] Warangal airport and textile park: foundation stone, and jobs actually made.
 
 ## Andhra Pradesh: gaps found while writing
 - [ ] Is the promised ₹3,000 a month for jobless young people being paid?

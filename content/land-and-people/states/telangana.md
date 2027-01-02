@@ -40,8 +40,13 @@ See [[telangana-history|the rulers, one by one]], and [[telangana-regions|the la
 - **Fighters and reformers:** [[komaram-bheem]], [[chakali-ilamma]], [[mallu-swarajyam]], [[bhagya-reddy-varma]], [[sarojini-naidu]], [[konda-laxman-bapuji]], [[kothapalli-jayashankar]]
 - **Writers and singers:** [[suravaram-pratapa-reddy]], [[kaloji-narayana-rao]], [[dasarathi-krishnamacharya]], [[makhdoom-mohiuddin]], [[c-narayana-reddy]], [[gaddar]], [[ande-sri]]
 - **In public life and sport:** [[p-v-narasimha-rao]], [[nikhat-zareen]], [[p-v-sindhu]]
-- **Politics:** [[telangana-government|the government now]], [[telangana-election-2023]]
+- **Politics:** [[telangana-politics|how it works]], [[telangana-government|the government now]], [[telangana-election-2023]], [[bharat-rashtra-samithi|BRS]], [[aimim|AIMIM]]
+- **Leaders:** [[a-revanth-reddy]], [[k-chandrashekar-rao]], [[k-t-rama-rao]], [[k-kavitha]], [[t-harish-rao]], [[mallu-bhatti-vikramarka]], [[seethakka]], [[asaduddin-owaisi]], [[g-kishan-reddy]], [[bandi-sanjay-kumar]], [[marri-chenna-reddy]]
+- **Work:** [[telangana-economy|the economy]], [[hyderabad-it|software]], [[hyderabad-medicines|medicines]], [[hyderabad-aerospace|aircraft and rockets]], [[singareni-coal]], [[telangana-farming]]
+- **Big schemes:** [[kaleshwaram]], [[telangana-water-works|tanks and taps]], [[rythu-bandhu]], [[hyderabad-metro]], [[bharat-future-city]]
+- **Cities:** [[hyderabad]], [[secunderabad]], [[warangal]], [[karimnagar]], [[nizamabad]], [[khammam]], [[nalgonda]], [[mahabubnagar]], [[adilabad]], [[ramagundam]], [[siddipet]], [[sircilla]]
+- **Hard questions:** [[krishna-water-dispute]], [[telangana-maoists]], [[telangana-farmer-suicides]], [[nalgonda-fluoride]], [[telangana-gulf-workers]], [[podu-land]], [[hydraa|lakes and bulldozers]], [[gig-workers-law]], [[slbc-tunnel]], [[sigachi-explosion]], [[hyderabad-encounter-2019]], [[rohith-vemula]]
 - **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]
 
 ## Still to write
-Politics, work and cities; sacred places, communities, arts and crafts.
+Sacred places, communities, arts and crafts.
