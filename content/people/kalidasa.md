@@ -10,6 +10,8 @@ states: [madhya-pradesh]
 facts:
   Lived: About the 4th or 5th century CE
   Field: Poet and playwright
+  Known as: Servant of Kali
+  Region: Ujjain, by many accounts
 sources:
   - Wikipedia — Kalidasa — https://en.wikipedia.org/wiki/Kalidasa
 ---

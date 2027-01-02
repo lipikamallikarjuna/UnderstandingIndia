@@ -9,6 +9,7 @@ related: [hinduism, vishnu, why-we-celebrate, janmashtami]
 facts:
   When: Phalguna Purnima (full moon) — February or March
   Where: Mainly north and central India; now widespread
+  What it marks: Spring, and the saving of Prahlada
 sources:
   - Wikipedia — Holi — https://en.wikipedia.org/wiki/Holi
 ---

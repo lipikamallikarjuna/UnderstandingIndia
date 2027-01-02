@@ -9,6 +9,7 @@ related: [hindu-calendar, puja, kumbh-mela]
 facts:
   When: All year, by the moon, the sun and the harvest
   Where: All of India
+  What it marks: The seasons, the stories and the family
 sources:
   - Wikipedia — Diwali — https://en.wikipedia.org/wiki/Diwali
   - Wikipedia — Holi — https://en.wikipedia.org/wiki/Holi

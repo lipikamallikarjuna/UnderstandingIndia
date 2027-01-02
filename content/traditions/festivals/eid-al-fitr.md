@@ -9,6 +9,7 @@ related: [islam-in-india, why-we-celebrate, hindu-calendar]
 facts:
   When: 1 Shawwal in the Islamic lunar calendar (moves about 11 days earlier each year)
   Where: All of India
+  What it marks: The end of the fast of Ramadan
 sources:
   - Wikipedia — Eid al-Fitr — https://en.wikipedia.org/wiki/Eid_al-Fitr
 ---

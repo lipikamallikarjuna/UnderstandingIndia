@@ -10,6 +10,7 @@ states: [karnataka, andhra-pradesh, telangana]
 facts:
   When: Chaitra Shukla Pratipada — March or April
   Where: [[karnataka]], [[andhra-pradesh]], [[telangana]] (as [[gudi-padwa]] in [[maharashtra]])
+  What it marks: New Year
 sources:
   - Wikipedia — Ugadi — https://en.wikipedia.org/wiki/Ugadi
 ---

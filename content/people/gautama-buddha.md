@@ -10,6 +10,8 @@ states: [bihar, uttar-pradesh]
 facts:
   Lived: Dates debated: about the 5th century BCE; he lived to 80
   Field: Teacher
+  Known as: The Buddha; Shakyamuni, sage of the Shakyas
+  Region: The Ganga plain: Bodh Gaya, Sarnath, Kushinagar
 sources:
   - Wikipedia — Gautama Buddha — https://en.wikipedia.org/wiki/Gautama_Buddha
 ---

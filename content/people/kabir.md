@@ -12,6 +12,8 @@ states: [uttar-pradesh]
 facts:
   Lived: 15th century
   Field: Poet and saint
+  Known as: Kabir Das; Sant Kabir
+  Region: Varanasi
 sources:
   - Wikipedia — Kabir — https://en.wikipedia.org/wiki/Kabir
   - Wikipedia — Doha — https://en.wikipedia.org/wiki/Doha_(Indian_literature)

@@ -9,6 +9,7 @@ related: [sikhism, guru-nanak, why-we-celebrate]
 facts:
   When: Kartik Purnima — October or November
   Where: [[punjab]] and Sikhs everywhere
+  What it marks: The birth of Guru Nanak
 sources:
   - Wikipedia — Guru Nanak Gurpurab — https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab
 ---

@@ -12,6 +12,8 @@ states: [uttar-pradesh]
 facts:
   Lived: About 1532 to 1623
   Field: Poet and saint
+  Known as: Goswami Tulsidas; born Rambola
+  Region: Varanasi and Ayodhya
 sources:
   - Wikipedia — Tulsidas — https://en.wikipedia.org/wiki/Tulsidas
 ---

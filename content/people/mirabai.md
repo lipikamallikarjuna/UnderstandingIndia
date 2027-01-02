@@ -12,6 +12,8 @@ states: [rajasthan, gujarat]
 facts:
   Lived: About 1498 to 1546
   Field: Poet and saint
+  Known as: Meera; Sant Mirabai
+  Region: Rajasthan
 sources:
   - Wikipedia — Mirabai — https://en.wikipedia.org/wiki/Mirabai
 ---

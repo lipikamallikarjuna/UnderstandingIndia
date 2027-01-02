@@ -10,6 +10,8 @@ states: [bihar]
 facts:
   Lived: Traditionally from about 599 BCE; historians say 6th or 5th century BCE
   Field: Teacher
+  Known as: Vardhamana; the 24th Tirthankara
+  Region: Bihar
 sources:
   - Wikipedia — Mahavira — https://en.wikipedia.org/wiki/Mahavira
 ---

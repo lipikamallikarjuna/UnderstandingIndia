@@ -12,6 +12,8 @@ states: [punjab]
 facts:
   Lived: 15 April 1469 – 22 September 1539
   Field: Teacher and poet
+  Known as: The first Sikh Guru
+  Region: Punjab
 sources:
   - Wikipedia — Guru Nanak — https://en.wikipedia.org/wiki/Guru_Nanak
 ---

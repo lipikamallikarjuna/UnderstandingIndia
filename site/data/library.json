@@ -5889,7 +5889,8 @@
    "end": null,
    "facts": {
     "When": "Rongali (Bohag) Bihu mid-April; Kongali (Kati) Bihu October; Bhogali (Magh) Bihu January",
-    "Where": "[[assam]]"
+    "Where": "[[assam]]",
+    "What it marks": "The farming year, from sowing to harvest"
    },
    "sources": [
     {
@@ -11662,7 +11663,8 @@
    "end": null,
    "facts": {
     "When": "1 Shawwal in the Islamic lunar calendar (moves about 11 days earlier each year)",
-    "Where": "All of India"
+    "Where": "All of India",
+    "What it marks": "The end of the fast of Ramadan"
    },
    "sources": [
     {
@@ -13005,7 +13007,9 @@
    "end": null,
    "facts": {
     "Lived": "Dates debated: about the 5th century BCE; he lived to 80",
-    "Field": "Teacher"
+    "Field": "Teacher",
+    "Known as": "The Buddha; Shakyamuni, sage of the Shakyas",
+    "Region": "The Ganga plain: Bodh Gaya, Sarnath, Kushinagar"
    },
    "sources": [
     {
@@ -14801,7 +14805,9 @@
    "end": 1539,
    "facts": {
     "Lived": "15 April 1469 – 22 September 1539",
-    "Field": "Teacher and poet"
+    "Field": "Teacher and poet",
+    "Known as": "The first Sikh Guru",
+    "Region": "Punjab"
    },
    "sources": [
     {
@@ -14842,7 +14848,8 @@
    "end": null,
    "facts": {
     "When": "Kartik Purnima — October or November",
-    "Where": "[[punjab]] and Sikhs everywhere"
+    "Where": "[[punjab]] and Sikhs everywhere",
+    "What it marks": "The birth of Guru Nanak"
    },
    "sources": [
     {
@@ -15754,7 +15761,8 @@
    "end": null,
    "facts": {
     "When": "Phalguna Purnima (full moon) — February or March",
-    "Where": "Mainly north and central India; now widespread"
+    "Where": "Mainly north and central India; now widespread",
+    "What it marks": "Spring, and the saving of Prahlada"
    },
    "sources": [
     {
@@ -19408,7 +19416,9 @@
    "end": 1500,
    "facts": {
     "Lived": "15th century",
-    "Field": "Poet and saint"
+    "Field": "Poet and saint",
+    "Known as": "Kabir Das; Sant Kabir",
+    "Region": "Varanasi"
    },
    "sources": [
     {
@@ -19992,7 +20002,9 @@
    "end": null,
    "facts": {
     "Lived": "About the 4th or 5th century CE",
-    "Field": "Poet and playwright"
+    "Field": "Poet and playwright",
+    "Known as": "Servant of Kali",
+    "Region": "Ujjain, by many accounts"
    },
    "sources": [
     {
@@ -26978,7 +26990,9 @@
    "end": null,
    "facts": {
     "Lived": "Traditionally from about 599 BCE; historians say 6th or 5th century BCE",
-    "Field": "Teacher"
+    "Field": "Teacher",
+    "Known as": "Vardhamana; the 24th Tirthankara",
+    "Region": "Bihar"
    },
    "sources": [
     {
@@ -27022,7 +27036,8 @@
    "end": null,
    "facts": {
     "When": "Around 14 January (fixed by the solar calendar)",
-    "Where": "All of India, with regional names"
+    "Where": "All of India, with regional names",
+    "What it marks": "The harvest, and the sun turning north"
    },
    "sources": [
     {
@@ -28950,7 +28965,9 @@
    "end": 1546,
    "facts": {
     "Lived": "About 1498 to 1546",
-    "Field": "Poet and saint"
+    "Field": "Poet and saint",
+    "Known as": "Meera; Sant Mirabai",
+    "Region": "Rajasthan"
    },
    "sources": [
     {
@@ -31463,7 +31480,8 @@
    "end": null,
    "facts": {
     "When": "September–October",
-    "Where": "All India; the doll displays are southern"
+    "Where": "All India; the doll displays are southern",
+    "What it marks": "The goddess's nine nights of battle with Mahishasura"
    },
    "sources": [
     {
@@ -35837,7 +35855,9 @@
    "end": 1627,
    "facts": {
     "Lived": "1556–1627",
-    "Field": "Poet and commander"
+    "Field": "Poet and commander",
+    "Known as": "Khan-i-Khanan; one of the nine jewels of Akbar",
+    "Region": "Born at Lahore, died at Agra"
    },
    "sources": [
     {
@@ -52664,7 +52684,9 @@
    "end": 1623,
    "facts": {
     "Lived": "About 1532 to 1623",
-    "Field": "Poet and saint"
+    "Field": "Poet and saint",
+    "Known as": "Goswami Tulsidas; born Rambola",
+    "Region": "Varanasi and Ayodhya"
    },
    "sources": [
     {
@@ -53209,7 +53231,8 @@
    "end": null,
    "facts": {
     "When": "Chaitra Shukla Pratipada — March or April",
-    "Where": "[[karnataka]], [[andhra-pradesh]], [[telangana]] (as [[gudi-padwa]] in [[maharashtra]])"
+    "Where": "[[karnataka]], [[andhra-pradesh]], [[telangana]] (as [[gudi-padwa]] in [[maharashtra]])",
+    "What it marks": "New Year"
    },
    "sources": [
     {
@@ -56267,7 +56290,8 @@
    "end": null,
    "facts": {
     "When": "All year, by the moon, the sun and the harvest",
-    "Where": "All of India"
+    "Where": "All of India",
+    "What it marks": "The seasons, the stories and the family"
    },
    "sources": [
     {

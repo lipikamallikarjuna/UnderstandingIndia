@@ -9,6 +9,7 @@ related: [hindu-calendar, why-we-celebrate]
 facts:
   When: Rongali (Bohag) Bihu mid-April; Kongali (Kati) Bihu October; Bhogali (Magh) Bihu January
   Where: [[assam]]
+  What it marks: The farming year, from sowing to harvest
 sources:
   - Wikipedia — Bihu — https://en.wikipedia.org/wiki/Bihu
 ---

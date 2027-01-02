@@ -12,6 +12,8 @@ states: [delhi]
 facts:
   Lived: 1556–1627
   Field: Poet and commander
+  Known as: Khan-i-Khanan; one of the nine jewels of Akbar
+  Region: Born at Lahore, died at Agra
 sources:
   - Wikipedia — Abdul Rahim Khan-i-Khanan — https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan
   - Scroll — Metaphors in Rahim's couplets — https://scroll.in/article/1084502/rahim-says-those-charred-by-love-blaze-again-and-again-the-metaphors-in-rahims-couplets

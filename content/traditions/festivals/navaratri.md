@@ -10,6 +10,7 @@ states: [tamil-nadu, karnataka, andhra-pradesh, telangana, gujarat]
 facts:
   When: September–October
   Where: All India; the doll displays are southern
+  What it marks: The goddess's nine nights of battle with Mahishasura
 sources:
   - Wikipedia — Golu (festival) — https://en.wikipedia.org/wiki/Bommai_Kolu
   - Wikipedia — Navaratri — https://en.wikipedia.org/wiki/Navaratri

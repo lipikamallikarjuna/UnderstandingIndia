@@ -9,6 +9,7 @@ related: [sankranti-in-karnataka, karnataka-festivals, lohri, pongal, hindu-cale
 facts:
   When: Around 14 January (fixed by the solar calendar)
   Where: All of India, with regional names
+  What it marks: The harvest, and the sun turning north
 sources:
   - Wikipedia — Makar Sankranti — https://en.wikipedia.org/wiki/Makar_Sankranti
 ---
