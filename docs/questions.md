@@ -116,6 +116,18 @@
 - [ ] Weavers' suicides in Sircilla: only newspaper counts so far.
 - [ ] Gig workers' board: was it formed in January 2027?
 - [ ] Warangal airport and textile park: foundation stone, and jobs actually made.
+- [ ] Ramappa: what the National Green Tribunal decided on 21 December 2026 or after, and how far the planned mine is from the lake (300 m or 5 km).
+- [ ] Lambadas on the Scheduled Tribes list: the Supreme Court's ruling.
+- [ ] Vemulawada: the High Court's final word on the moved dargah; the temple's reopening (August 2027 was spoken of).
+- [ ] Yadagirigutta: the High Court case on the temple board. How much gold: 60 or 68 kg?
+- [ ] The sheep scheme: charges, trial and the real loss.
+- [ ] Caste survey: shares of Malas, Kurumas, Munnuru Kapus, Padmashalis, Velamas, Gonds and Koyas from the official volumes (des.telangana.gov.in).
+- [ ] GI tags for Naikpod masks and Siddipet batik; the full official list.
+- [ ] Oggu katha, Chindu yakshaganam and Perini: a scholar's book for each.
+- [ ] Medak Cathedral: which famine, from mission records.
+- [ ] Mecca Masjid blast: was the acquittal of 2018 appealed?
+- [ ] Mogulaiah's land: has he been given it?
+- [ ] Still to write: Padmashalis, Munnuru Kapus, Mudirajs, Malas; Sikhs, Parsis and Christians of Hyderabad.
 
 ## Andhra Pradesh: gaps found while writing
 - [ ] Is the promised ₹3,000 a month for jobless young people being paid?

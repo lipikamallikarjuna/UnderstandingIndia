@@ -19,7 +19,7 @@ sources:
   - Telangana Today — The High Court halts an eviction (2025) — https://telanganatoday.com/high-court-halts-eviction-of-tribal-farmers-grants-relief-to-37-podu-farmers
 ---
 
-**Podu** is the old way of farming on cleared forest slopes. Gonds, Koyas, Lambadas and others have done it for generations. To the Forest Department, much of it is trespass.
+**Podu** is the old way of farming on cleared forest slopes. [[gonds-and-kolams|Gonds]], [[koyas]], [[lambadas]] and others have done it for generations. To the Forest Department, much of it is trespass.
 
 An Act of **2006** lets those who were farming forest land by December 2005 claim it. Telangana gave papers in two rounds, in 2008 and in **2023**. Some **7.29 lakh acres** are now held under them, the third most in India. Yet **half of all claims** have had no answer, more than in any other state.
 

@@ -29,7 +29,7 @@ About 27.4 lakh people here belonged to Scheduled Tribes in 2011, some 5.5% of t
 | **Gadaba** | Around [[araku]] | Famous for the [[dhimsa]]. Women traditionally wore heavy neck rings for life |
 | **Konda Reddi** | The Godavari hills | No relation to the [[reddys]] of the plains |
 | **Konda Dora, Bagata, Jatapu, Khond** | The northern hills | |
-| **Lambadi**, or Sugali | The dry south | Once traders with bullock trains: see [[lambani-dress]] |
+| **Lambadi**, or Sugali | The dry south | Once traders with bullock trains: see [[lambadas]] and [[lambani-dress]] |
 | **Yanadi** | Rivers and coast of the south | Fishers and farm workers |
 
 See also [[chenchus]], [[yerukalas]] and [[andhra-languages]].

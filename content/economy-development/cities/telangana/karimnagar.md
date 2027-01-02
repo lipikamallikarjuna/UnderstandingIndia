@@ -19,7 +19,7 @@ sources:
 
 It stands on the **Manair**, which feeds the Godavari. In the Nizam's time a fort commander of Elgandal, **Syed Karimuddin**, gave it his name. About **4 lakh** people lived within its present limits in 2011.
 
-- **Silver filigree:** boxes and trays made of silver wire as fine as thread, protected by name since 2007
+- **[[karimnagar-filigree|Silver filigree]]:** boxes and trays made of silver wire as fine as thread, protected by name since 2007
 - **Granite:** quarries on the edge of the town
 - **The Lower Manair Dam**, which can water 4 lakh acres
 - **Elgandal Fort**, on its hill

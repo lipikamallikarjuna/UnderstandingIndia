@@ -23,7 +23,7 @@ Its old name, **Orugallu**, means "one stone", for the huge rock inside the fort
 Warangal, **Hanamkonda** and the railway town of **Kazipet** make one city of about 8.3 lakh people.
 
 - The **Thousand Pillar Temple**, in Hanamkonda
-- **Ramappa**, 70 km off, a World Heritage Site since 2021
+- **[[ramappa-temple|Ramappa]]**, 70 km off, a World Heritage Site since 2021
 - A grain market among the largest in Asia, at Enumamula
 - The **great gathering at Medaram**, in the forest beyond: see [[sammakka-saralamma-jatara]]
 

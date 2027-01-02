@@ -19,7 +19,7 @@ sources:
 
 By the late 1500s the fort city of Golconda was overcrowded and unhealthy. Sultan [[muhammad-quli-qutb-shah]] built a new city on the other bank of the Musi, on a grid of straight streets.
 
-At the centre stood the **Charminar**, "four minarets", with a mosque on its top floor. It stayed the tallest building in Hyderabad until 1987.
+At the centre stood the [[charminar]], "four minarets", with a mosque on its top floor. It stayed the tallest building in Hyderabad until 1987.
 
 ## Why was it built?
 There is no single answer.

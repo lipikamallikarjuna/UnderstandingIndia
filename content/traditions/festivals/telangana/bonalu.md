@@ -24,7 +24,7 @@ sources:
 The story goes that in 1813 disease was killing thousands in the twin cities. Soldiers from here were posted at Ujjain, far to the north. They prayed to Mahakali there: save our people, and we will build you a temple. It ended, and they kept their word. That is the **Ujjaini Mahakali** temple in Secunderabad.
 
 ## A month across the city
-It opens at the temple inside **Golconda** fort, moves to **Secunderabad**, and ends in the **Old City**, at Lal Darwaza, with a procession to the river. In 2026 it ran from 16 July into August, and the state gave money to 3,427 temples.
+It opens at the temple inside [[golconda-fort]], moves to **Secunderabad**, and ends in the **Old City**, at Lal Darwaza, with a procession to the river. In 2026 it ran from 16 July into August, and the state gave money to 3,427 temples.
 
 ## Who you will see
 - **Potharaju**, the goddess's brother: a big man, bare-chested and yellow with turmeric, with bells on his ankles and a whip. He dances in front to clear evil away.

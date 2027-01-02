@@ -20,7 +20,7 @@ sources:
 **[[muhammad-quli-qutb-shah]]** built it beside the Musi in **1591**, because Golconda was short of water: see [[founding-of-hyderabad]]. From 1769 it was the seat of the [[nizams-of-hyderabad|Nizams]]. In 2011 it had **6.9 million** people within its limits.
 
 ## Four cities in one
-- **The old city**, south of the river: Charminar, Mecca Masjid, bangles and pearls, and the Urdu called [[dakhni]]
+- **The old city**, south of the river: [[charminar]], [[makkah-masjid]], [[lac-bangles|bangles]] and pearls, and the Urdu called [[dakhni]]
 - **The city of the last Nizams**, north of it: the High Court, Osmania University, drains laid after the [[musi-flood-1908|flood of 1908]]
 - **[[secunderabad]]**, the soldiers' town
 - **Cyberabad**, the glass towers of the west: see [[hyderabad-it]]

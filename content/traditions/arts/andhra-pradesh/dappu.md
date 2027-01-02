@@ -7,7 +7,7 @@ updated: 2027-01-01
 region: South
 tags: [Andhra Pradesh, music, Dalit, drum]
 related: [andhra-dalits, andhra-arts]
-states: [andhra-pradesh]
+states: [andhra-pradesh, telangana]
 facts:
   Kind: Drum
   Region: [[andhra-pradesh]] and [[telangana]]

@@ -19,7 +19,7 @@ sources:
 
 His name was **Kancharla Gopanna**, of Nelakondapalli near Khammam. His uncles were ministers of the last sultan of Golconda, **Tana Shah**, and he became a tax collector.
 
-He built the temple of Rama at **Bhadrachalam**, on the Godavari, partly with gifts and partly with taxes he had gathered. He was put in prison at Golconda, and composed songs to Rama there.
+He built the temple of Rama at [[bhadrachalam]], on the Godavari, partly with gifts and partly with taxes he had gathered. He was put in prison at Golconda, and composed songs to Rama there.
 
 ## How was he freed?
 - In the temple's story, Rama and Lakshmana came to the sultan themselves and paid the debt.

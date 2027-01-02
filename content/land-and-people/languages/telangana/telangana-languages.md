@@ -28,7 +28,7 @@ sources:
 
 - **[[telangana-telugu|Telangana Telugu]]** has its own words and music.
 - **[[dakhni|Dakhni]]** is the Urdu of the Deccan, and older as a written language than the Urdu of Delhi.
-- **Lambadi** is the speech of the Lambadas or Banjaras: see [[lambani-dress]].
+- **Lambadi** is the speech of the [[lambadas]] or Banjaras: see [[lambani-dress]].
 
 ## In the forests
 - **[[gondi]]**, in the north

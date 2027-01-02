@@ -46,7 +46,12 @@ See [[telangana-history|the rulers, one by one]], and [[telangana-regions|the la
 - **Big schemes:** [[kaleshwaram]], [[telangana-water-works|tanks and taps]], [[rythu-bandhu]], [[hyderabad-metro]], [[bharat-future-city]]
 - **Cities:** [[hyderabad]], [[secunderabad]], [[warangal]], [[karimnagar]], [[nizamabad]], [[khammam]], [[nalgonda]], [[mahabubnagar]], [[adilabad]], [[ramagundam]], [[siddipet]], [[sircilla]]
 - **Hard questions:** [[krishna-water-dispute]], [[telangana-maoists]], [[telangana-farmer-suicides]], [[nalgonda-fluoride]], [[telangana-gulf-workers]], [[podu-land]], [[hydraa|lakes and bulldozers]], [[gig-workers-law]], [[slbc-tunnel]], [[sigachi-explosion]], [[hyderabad-encounter-2019]], [[rohith-vemula]]
+- **Sacred places:** [[telangana-sacred-places|overview]], [[yadagirigutta]], [[bhadrachalam]], [[vemulawada-temple]], [[basar]], [[alampur]], [[chilkoor-balaji]], [[makkah-masjid]], [[badshahi-ashurkhana]], [[jahangir-peer-dargah]], [[kulpakji]], [[medak-cathedral]], [[statue-of-equality]]
+- **Buildings:** [[telangana-architecture|overview]], [[ramappa-temple]], [[warangal-fort]], [[golconda-fort]], [[qutb-shahi-tombs]], [[charminar]], [[hyderabad-palaces]], [[paigah-tombs]], [[mudumal-menhirs]], [[telangana-buddhist-sites]]
+- **Communities:** [[telangana-communities|overview]], [[telangana-caste-survey|the caste survey]], [[telangana-dalits]], [[lambadas]], [[gonds-and-kolams]], [[koyas]], [[gollas-and-kurumas]], [[velamas]], [[reddys]], [[hyderabadi-muslims]], [[chaush-and-siddis]]
+- **Arts:** [[telangana-arts|overview]], [[oggu-katha]], [[chindu-yakshaganam]], [[gussadi]], [[perini]], [[kinnera]], [[deccan-painting]], [[thota-vaikuntam]]
+- **Crafts:** [[telangana-crafts|overview]], [[cheriyal-scrolls]], [[nirmal-toys]], [[pembarthi-brass]], [[adilabad-dokra]], [[karimnagar-filigree]], [[lac-bangles]], [[warangal-dhurries]]
 - **Shared with Andhra Pradesh:** [[telugu]], [[telugu-script]], [[kakatiya-dynasty]], [[satavahana-dynasty]], [[golconda-and-the-coast]], [[telugu-cinema]], [[burrakatha]], [[dappu]], [[chenchus]]
 
 ## Still to write
-Sacred places, communities, arts and crafts.
+Padmashalis, Munnuru Kapus, Mudirajs and Malas in pages of their own; Sikhs, Parsis and Christians of Hyderabad; smaller towns; rivers, forests and wildlife.
